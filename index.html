@@ -1073,24 +1073,20 @@ setTimeout(()=>{try{const _st=A.start;A.start=function(){const r=_st.apply(this,
 let DRAC=false;try{DRAC=localStorage.getItem(K+"-drac")==="1"}catch(e){}
 const DPAL={K:"#141018",W:"#9bd88a",S:"#6fae5f",C:"#e98a9c",R:"#c3142e",D:"#6e0a1a",E:"#ff2b3d",F:"#ffffff",G:"#e2b84a",M:"#3a0610",H:"#ff3b2f",T:"#ff6f91"};
 const DMAP=["..H..........H..","..HH.KKKKKK.HH..","...HKKKKKKKKH...","..KKKKKWWKKKKK..","..KKWWWWWWWWKK..","..KWWEEWWWKKWK..","..KWWWWWWWWWWK..","..KCWWWSSWWWCK..","...WMFMMMMFMW...","...WMMMTTMMMW...","....WWWTTWWW....","RR..KKWWWWKK..RR","RRRKKKKRRKKKKRRR",".RRKKKKGKKKKKRRT","..KKKKKKKKKKKK.T","..KKKKKKKKKKKKTT","...KK......KK..."];
-function dracGrid(){const p={sk:"#a8dc8c",sk2:"#80b86a",hr:"#1a1626",hr2:"#3e3658",cp:"#1c1a2a",cp2:"#2e2b44",ln:"#d0243c",ln2:"#8e1426",ol:"#0c0a14",md:"#f2c14e",ck:"#f28aa0",tg:"#ff6f8f",w:"#ffffff",ey:"#2a1636"},N=32,G=Array.from({length:N},()=>Array(N).fill(null)),f=(x,y,c)=>{if(x>=0&&x<N&&y>=0&&y<N)G[y][x]=c};
-for(let y=20;y<32;y++){const w=8+Math.floor((y-20)*0.9);for(let x=16-w;x<16+w;x++)f(x,y,x>16+w*.35?p.cp2:p.cp)}
-for(let y=14;y<24;y++){const k=23-y;for(let d=0;d<3;d++){f(4+k+d,y,d===0?p.ln2:p.ln);f(27-k-d,y,d===0?p.ln2:p.ln)}}
-for(let y=21;y<27;y++){const w=Math.max(0,4-(y-21));for(let x=16-w;x<16+w;x++)f(x,y,"#f4ece0")}
-for(let y=4;y<21;y++){const t=(y-12)/8.5,w=Math.round(9.5*Math.sqrt(Math.max(0,1-t*t)));for(let x=16-w;x<16+w;x++)f(x,y,x>=16+w-3?p.sk2:p.sk)}
-for(let x=7;x<26;x++){f(x,3,p.hr);f(x,4,p.hr);f(x,5,p.hr)}for(let x=9;x<24;x++)f(x,2,p.hr);for(let x=11;x<21;x++)f(x,1,p.hr);
-for(let y=6;y<10;y++)for(let x=12;x<20;x++)if(Math.abs(x-15.5)<=4-(y-6))f(x,y,p.hr);
-for(let y=6;y<13;y++){f(7,y,p.hr);f(24,y,p.hr);if(y<11){f(8,y,p.hr);f(23,y,p.hr)}}
-f(12,2,p.hr2);f(13,2,p.hr2);f(10,3,p.hr2);f(11,3,p.hr2);f(18,2,p.hr2);
-for(let y=9;y<13;y++){f(5,y,p.sk);f(26,y,p.sk2)}f(4,8,p.sk);f(3,7,p.sk);f(27,8,p.sk2);f(28,7,p.sk2);
-/* raised brow left, flat sassy brow right */f(9,9,p.ol);f(10,8,p.ol);f(11,8,p.ol);f(12,9,p.ol);f(19,11,p.ol);f(20,11,p.ol);f(21,11,p.ol);f(22,10,p.ol);
-/* left eye open with shine */for(let y=11;y<15;y++)for(let x=10;x<13;x++)f(x,y,p.w);for(let y=12;y<15;y++){f(11,y,p.ey);f(12,y,p.ey)}f(12,12,p.w);
-/* right eye half-lidded */for(let x=19;x<23;x++){f(x,12,p.sk2);f(x,13,p.ol)}f(20,14,p.ey);f(21,14,p.ey);f(19,14,p.w);f(22,14,p.w);
-f(8,16,p.ck);f(9,16,p.ck);f(22,16,p.ck);f(23,16,p.ck);f(24,15,p.ol);
-/* smirk to one side, one fang, tongue */f(13,17,p.ol);f(14,17,p.ol);f(15,17,p.ol);f(16,17,p.ol);f(17,16,p.ol);f(18,16,p.ol);f(19,15,p.ol);f(14,18,p.w);f(16,18,p.tg);f(17,18,p.tg);f(16,19,p.tg);
-for(let y=24;y<27;y++)for(let x=15;x<17;x++)f(x,y,p.md);f(15,24,"#fff8d0");
+function dracGrid(){const p={sk:"#e4d8f2",sk2:"#c6b6de",hr:"#1a1626",cp:"#1c1a2a",ln:"#d0243c",ey:"#1a1626",w:"#fff",md:"#f2c14e",ck:"#ff9ab8",lp:"#e2185a",ol:"#0a0810"},N=18,G=Array.from({length:N},()=>Array(N).fill(null)),f=(x,y,c)=>{x++;y++;if(x>=0&&x<N&&y>=0&&y<N&&c)G[y][x]=c};
+for(let y=11;y<16;y++){const w=4+(y-11);for(let x=8-w;x<8+w;x++)f(x,y,p.cp)}
+for(let y=8;y<12;y++){const k=11-y;f(2+k,y,p.ln);f(3+k,y,p.ln);f(13-k,y,p.ln);f(12-k,y,p.ln)}
+for(let y=2;y<11;y++){const w=y<3||y>9?3:4;for(let x=8-w;x<8+w;x++)f(x,y,x>=8+w-1?p.sk2:p.sk)}
+f(3,4,p.sk);f(12,4,p.sk2);f(2,3,p.sk);f(13,3,p.sk2);
+for(let x=4;x<12;x++){f(x,1,p.hr);f(x,2,p.hr)}for(let x=5;x<11;x++)f(x,0,p.hr);[4,5,6,9,10,11].forEach(x=>f(x,3,p.hr));f(7,3,p.hr);f(8,3,p.hr);f(7,4,p.hr);f(8,4,p.hr);f(4,4,p.hr);f(11,4,p.hr);
+f(4,5,p.ey);f(5,6,p.ey);f(6,6,p.ey);f(11,5,p.ey);f(9,6,p.ey);f(10,6,p.ey);f(5,7,p.ey);f(10,7,p.ey);
+f(4,7,p.ck);f(11,7,p.ck);
+f(7,8,p.lp);f(8,8,p.lp);f(7,9,p.lp);f(8,9,p.lp);f(6,9,p.w);f(9,9,p.w);
+f(13,6,p.lp);f(14,5,p.lp);f(12,7,"#ff5a8a");
+f(7,12,p.md);f(8,12,p.md);
+f(13,9,"#9a9aa8");f(14,9,"#c8c8d4");f(13,10,"#9a9aa8");f(14,10,"#9a9aa8");f(13,11,"#333");f(13,12,"#333");f(13,13,"#333");f(12,12,p.sk);f(12,13,p.sk);
 const O=G.map(r=>r.slice());for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!G[y][x]&&[[1,0],[-1,0],[0,1],[0,-1]].some(([a,b])=>G[y+b]&&G[y+b][x+a]))O[y][x]=p.ol;return O}
-let DGRID=null;function dracSvg(){DGRID=DGRID||dracGrid();let r="";DGRID.forEach((row,y)=>row.forEach((c,x)=>{if(c)r+=`<rect x="${x}" y="${y}" width="1.04" height="1.04" fill="${c}" style="--dx:${(Math.random()*40-20).toFixed(1)}px;--dy:${(Math.random()*30+10).toFixed(1)}px;--dl:${(Math.random()*.6).toFixed(2)}s"/>`}));return`<svg viewBox="0 0 32 32" width="96" height="96" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
+let DGRID=null;function dracSvg(){DGRID=DGRID||dracGrid();let r="";DGRID.forEach((row,y)=>row.forEach((c,x)=>{if(c)r+=`<rect x="${x}" y="${y}" width="1.04" height="1.04" fill="${c}" style="--dx:${(Math.random()*40-20).toFixed(1)}px;--dy:${(Math.random()*30+10).toFixed(1)}px;--dl:${(Math.random()*.6).toFixed(2)}s"/>`}));return`<svg viewBox="0 0 18 18" width="96" height="96" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
 const DLINES=[a=>`${a}? That answer sucked!`,a=>`You just got spooked!`,a=>`Woopsie poopsie, I just went bat mode!`,a=>`${a}? You absolute muppet.`,a=>`${a}? Bless. Did you come up with that all by yourself?`,a=>`${a}? Numpty behaviour.`,a=>`${a}? The audacity. The sheer audacity.`,a=>`${a}? Put it back where you found it, plonker.`,a=>`${a}? Mate. MATE.`,a=>`Pffbbbt! ${a}? Behave.`,a=>`${a}? Fangs for nothing.`,a=>`Coffin up those points.`,a=>`${a}? Ooh, you’ve gone and done it now.`,a=>`${a}. Bless your little cotton socks.`,a=>`Oh sure, ${a}. And I’m a vegetarian.`,a=>`${a}? That’s a right moody answer, that.`];
 const DHECK=["You just got spooked!","That answer sucked!","Woopsie poopsie, I just went bat mode!","Who dressed you? Asking for a friend. The friend is me. I’m horrified.","Ooh, someone’s got a juicy neck. Not you, obviously.","Cape: swished. Fangs: polished. You: a mess.","Shh… I’m being mysterious. Look at me being mysterious.","Wanna see a trick? *flips* You’re welcome.","BOO! Hahaha, your face! Oh wait, that’s just your face.","Nyeh nyeh nyeh!","Hehehe, I licked the question bank.","I’ve licked all the biscuits. Sorry, not sorry.","Who keeps opening the curtains?!","Night shift again. Story of my afterlife."];
 const DGOOD=[a=>`${a}? Who told you? WHO TOLD YOU?`,a=>`${a}. Don’t let it go to your head, it’s empty enough.`];
@@ -1098,13 +1094,14 @@ function dracCss(){if(document.getElementById("dracss"))return;const st=document
 function dracBats(){document.querySelectorAll(".bat").forEach(b=>b.remove());if(!DRAC)return;for(let i=0;i<4;i++){const b=document.createElement("div");b.className="bat";b.textContent="🦇";b.style.top=(6+i*14)+"vh";b.style.animationDelay=(-i*2.3)+"s";b.style.animationDuration=(8+i*2)+"s";document.body.appendChild(b)}}
 const DBAG={};function dpick(name,arr){let b=DBAG[name];if(!b||!b.length){b=DBAG[name]=arr.map((_,i)=>i).sort(()=>Math.random()-.5)}return arr[b.pop()]}
 let DT=0;function dracGone(o){o.classList.add("out");setTimeout(()=>o.remove(),700)}
-function dracPop(line,die,fl){if(!DRAC&&!die)return;dracCss();document.querySelectorAll(".drac").forEach(x=>x.remove());clearTimeout(DT);const o=document.createElement("div");o.className="drac"+(fl?" fl":"");o.setAttribute("role","status");
+let DBUSY=0,DQT=0;function dracRead(l){return Math.max(5000,2600+String(l).length*95)}
+function dracPop(line,die,fl,_q){if(!DRAC&&!die)return;if(!die&&!_q&&Date.now()<DBUSY){clearTimeout(DQT);DQT=setTimeout(()=>dracPop(line,die,fl,1),DBUSY-Date.now()+300);return}clearTimeout(DQT);DBUSY=Date.now()+(die?6000:dracRead(line));dracCss();document.querySelectorAll(".drac").forEach(x=>x.remove());clearTimeout(DT);const o=document.createElement("div");o.className="drac"+(fl?" fl":"");o.setAttribute("role","status");
  if(fl){const W=Math.max(10,innerWidth-290),H=Math.max(60,innerHeight-360),L=Math.random()*W,T=90+Math.random()*H,rx=()=>Math.round(Math.random()*W-L)*.6+"px",ry=()=>Math.round(90+Math.random()*H-T)*.6+"px";o.style.left=L+"px";o.style.top=T+"px";["1","2","3"].forEach(i=>{o.style.setProperty("--gx"+i,rx());o.style.setProperty("--gy"+i,ry())})}
  o.innerHTML=`<div class="bub">${esc(line)}</div>${dracSvg()}${die?`<div class="rip">RIP DRAC</div>`:""}`;document.body.appendChild(o);requestAnimationFrame(()=>o.classList.add("up"));
  if(/bat mode/i.test(line))setTimeout(()=>o.classList.add("batm"),500);else if(!die&&Math.random()<.5)setTimeout(()=>o.classList.add("flip"),400+Math.random()*900);
- const sv=o.querySelector("svg");if(sv&&!die)sv.addEventListener("click",e=>{e.stopPropagation();o.classList.remove("batm");o.classList.add("mad");o.querySelector(".bub").textContent="Hands off me batty, buddy!";if(navigator.vibrate)navigator.vibrate(80);clearTimeout(DT);DT=setTimeout(()=>dracGone(o),2600)});
- if(die){setTimeout(()=>o.classList.add("die"),1400);setTimeout(()=>o.classList.add("dust"),2200);DT=setTimeout(()=>dracGone(o),5200)}else DT=setTimeout(()=>dracGone(o),Math.max(3800,2200+line.length*70))}
-let DNEXT=Date.now()+12000;setInterval(()=>{try{if(!DRAC||document.hidden||document.querySelector(".drac")||Date.now()<DNEXT)return;DNEXT=Date.now()+9000+Math.random()*21000;dracPop(dpick("h",DHECK),false,true)}catch(e){}},4000);
+ const sv=o.querySelector("svg");if(sv&&!die)sv.addEventListener("click",e=>{e.stopPropagation();o.classList.remove("batm");o.classList.add("mad");o.querySelector(".bub").textContent="Hands off me batty, buddy!";if(navigator.vibrate)navigator.vibrate(80);clearTimeout(DT);DBUSY=Date.now()+3500;DT=setTimeout(()=>dracGone(o),3500)});
+ if(die){setTimeout(()=>o.classList.add("die"),1400);setTimeout(()=>o.classList.add("dust"),2200);DT=setTimeout(()=>dracGone(o),5200)}else DT=setTimeout(()=>dracGone(o),dracRead(line))}
+let DNEXT=Date.now()+12000;setInterval(()=>{try{if(!DRAC||document.hidden||document.querySelector(".drac")||Date.now()<DNEXT)return;DNEXT=Date.now()+14000+Math.random()*20000;dracPop(dpick("h",DHECK),false,true)}catch(e){}},4000);
 const GSEEN=new Set();
 document.addEventListener("input",e=>{if(!DRAC)return;const t=e.target,v=String(t&&t.value||"");if(/garlic/i.test(v)){const k=(t.dataset&&t.dataset.f||t.id||"x")+"|"+((S.cur&&S.cur.id)||"");if(!GSEEN.has(k)){GSEEN.add(k);dracGarlic()}}else if(/\bsteaks?\b|\bstakes?\b/i.test(v)){const k="st|"+(t.dataset&&t.dataset.f||t.id||"x")+"|"+((S.cur&&S.cur.id)||"");if(!GSEEN.has(k)){GSEEN.add(k);dracPop("Steak?! I’ll have mine rare!",false,true)}}});
 function dracGarlic(){if(S.cur){if(S.cur.dracDead)return;S.cur.dracDead=1}if(dracFinal())S.dracWin=1;dracPop(dracFinal()?"You bloody got me, ya big bastard!":"GARLIC?! Who invited the Italian?! Noooo!",true);if(navigator.vibrate)navigator.vibrate([60,40,120])}
