@@ -48,3 +48,6 @@ The anon key is designed to sit in a public website. The rules above mean each p
 In the menu, **🔑 User ID** now starts with a **Sign in** card. Players get an email link, then their progress saves to their account automatically. They set the name they play under, and their handicap joins the shared list on the front page.
 
 To switch accounts off again, set `window.NINETY_CFG = null;`.
+
+## Playing on separate phones
+Once `config.js` has your Supabase details, the player setup screen shows **Play on separate phones**. The host taps **Host an online game** and reads out the 4-letter code; everyone else opens the game, taps **Join with a code**, and answers on their own phone. Answers go in turn order and nobody can repeat one. This needs no sign-in and no extra tables: it uses Supabase Realtime, which is on by default.
