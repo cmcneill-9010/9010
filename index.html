@@ -437,9 +437,9 @@ return[`${head()}<h2>League table</h2><p class="mute" style="margin-top:0">Every
 A.league=()=>{LEAGUE=null;S.screen="league";save();render();window.scrollTo(0,0)};
 function viewFinal(){const t=totals();const h=S.hall.slice(0,3);leagueRecord();try{RECAP=recapCanvas().toDataURL("image/jpeg",.85)}catch(e){RECAP=""}
 return[`${head()}<div class="hero" style="padding:8px 0 4px"><p style="font-size:18px;margin:0">Winner</p><div class="logo" style="font-size:46px">${t.length?esc(t[0].name):""}</div><p style="font-size:18px">${t.length?fmt(t[0].total)+(t[0].total<0?" points, bonuses and all,":" points off")+" over "+S.rounds.length+(S.rounds.length===1?" round":" rounds"):""}</p></div>
-${RECAP?`<img class="recap" src="${RECAP}" alt="Game recap card">`:""}<button class="go" data-act="recapsave" style="width:100%;margin:4px 0 6px">📤 Share or save the recap</button><button class="ghost" data-act="league" style="width:100%;margin-bottom:6px">🏆 League table</button><button class="ghost" data-act="new" style="width:100%;margin-bottom:6px">👥 New game with different players</button><p class="mute" style="font-size:13px;text-align:center;margin:0 0 6px">🔁 Rematch keeps the same players and number of rounds.</p>
+${RECAP?`<img class="recap" src="${RECAP}" alt="Game recap card">`:""}<button class="go" data-act="recapsave" style="width:100%;margin:4px 0 6px">📤 Share or save the recap</button><button class="ghost" data-act="league" style="width:100%;margin-bottom:6px">🧠 Mental handicaps</button><button class="ghost" data-act="new" style="width:100%;margin-bottom:6px">👥 New game with different players</button><p class="mute" style="font-size:13px;text-align:center;margin:0 0 6px">🔁 Rematch keeps the same players and number of rounds.</p>
 <h2>Standings</h2>${t.map((p,i)=>`<div class="card res ${i===0?"win":""}"><div><b>${i+1}. ${esc(p.name)}</b><div class="mute">${p.wins} round${p.wins===1?"":"s"} won</div></div><div class="big">${fmt(p.total)}</div></div>`).join("")}
-${awardsHtml()}${h.length?`<h2>Closest ever</h2>${h.map(x=>`<div class="card res"><div><b>${esc(x.name)}</b><div class="mute">${esc(x.a)}, ${fmt(x.p)}%<br>${esc(x.q)}</div></div><div class="big g">${fmt(x.diff)} off</div></div>`).join("")}`:""}
+${awardsHtml()}${fbCard()}${h.length?`<h2>Closest ever</h2>${h.map(x=>`<div class="card res"><div><b>${esc(x.name)}</b><div class="mute">${esc(x.a)}, ${fmt(x.p)}%<br>${esc(x.q)}</div></div><div class="big g">${fmt(x.diff)} off</div></div>`).join("")}`:""}
 <h2>Round by round</h2>${S.rounds.map((r,i)=>histCard(r,i)).join("")}
 <div class="row" style="margin-top:10px"><button class="ghost" data-act="copy">Copy results</button><button class="ghost" data-act="export">Save data</button></div><p class="mute" id="xst" style="margin-top:8px"></p>`,
 dock(D("undo","Undo last","ghost"),D("again","🔁 Rematch"))]}
@@ -1044,6 +1044,29 @@ document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target&&e.target.i
 /* ---------- Ownership notice ---------- */
 const OWNER="Cameron";
 function ownerLine(){return`<p class="mute" style="font-size:12px;text-align:center;margin:18px 0 4px;line-height:1.5">90/10 © 2026 ${OWNER}. All rights reserved.<br>The game, its design and its question bank may not be copied or reused without permission.</p>`}
+/* ---------- Game report: collected automatically, sent once when the game ends ---------- */
+function fbUrl(){try{const u=window.NINETY_FEEDBACK_URL;return(!window.claude&&u&&/^https:\/\/script\.google\.com\//.test(u))?u:null}catch(e){return null}}
+function fbOn(){return!!window.claude||!!fbUrl()}
+
+
+
+function gameReport(){const R=S.rounds||[];return{
+ at:new Date().toISOString(),version:window.claude?"claude":"web",bank:(DATA&&DATA.version)||"",game:S.gameId||"",players:(S.players||[]).join(", "),rounds:R.length,
+ questions:R.map(r=>({q:r.q,cat:r.cat||"",written:r.cat==="Written in play"||!!(r.ent&&r.ent.some(e=>e.writer)),answers:(r.rows||[]).filter(x=>x.a).map(x=>({who:x.name,a:x.a,p:x.p,off:x.diff})),closest:r.best?{a:r.best.a,p:r.best.p}:null})),
+ written:R.filter(r=>r.cat==="Written in play"||(r.ent&&r.ent.some(e=>e.writer))).map(r=>({q:r.q,answers:(r.rows||[]).filter(x=>x.a&&x.p!==null).map(x=>({a:x.a,p:x.p}))})),
+ binned:S.gBins||[],flagged:S.gFlags||[],
+ scores:(typeof totals==="function"?totals():[]).map(p=>({who:p.name,total:p.total,played:p.played}))}}
+async function sendReport(extra){if(!fbOn()||!(S.rounds||[]).length)return false;const p=Object.assign(gameReport(),extra||{});const flat={at:p.at,version:p.version,bank:p.bank,game:p.game,players:p.players,rounds:p.rounds,stars:p.stars||"",note:p.note||"",binned:JSON.stringify(p.binned),flagged:JSON.stringify(p.flagged),written:JSON.stringify(p.written),questions:JSON.stringify(p.questions),scores:JSON.stringify(p.scores)};
+ try{if(window.claude){const db=await claude.use("db");if(!db)return false;await db.collection("reports").doc((p.game||"g")+"-"+Date.now().toString(36)).set(flat);return true}
+  const u=fbUrl();if(!u)return false;await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}catch(e){return false}}
+async function autoReport(){if(S.fbSent===(S.gameId||"x")||!(S.rounds||[]).length)return;S.fbSent=S.gameId||"x";save();const ok=await sendReport();if(!ok){S.fbSent=null;save()}}
+
+function fbCard(){if(!fbOn()||!S.rounds.length)return"";setTimeout(autoReport,0);const F=UI.fb=UI.fb||{};
+ if(F.sent===S.gameId)return`<div class="card mute" style="text-align:center;font-size:14px">🙏 Thanks, that’s been passed on.</div>`;
+ return`<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><b>Rate the game?</b><span>${[1,2,3,4,5].map(n=>`<button class="ghost sm" data-act="fbstar" data-n="${n}" style="flex:0 0 auto;width:auto;min-width:36px;padding:0 6px;${F.stars>=n?"color:var(--gold2)":""}">${F.stars>=n?"★":"☆"}</button>`).join("")}</span></div>${F.stars?`<textarea id="fbnote" rows="2" maxlength="600" placeholder="Anything to add? (optional)" style="width:100%;margin-top:8px">${esc(F.note||"")}</textarea><button class="go sm" data-act="fbsend" style="width:100%;margin-top:8px" ${F.busy?"disabled":""}>${F.busy?"Sending…":"Send"}</button>`:""}<div class="mute" style="font-size:12px;margin-top:6px">This game’s questions, answers, bins and flags go to the game’s owner automatically, to improve the questions.</div></div>`}
+A.fbstar=el=>{const F=UI.fb=UI.fb||{};const n=document.getElementById("fbnote");if(n)F.note=n.value;F.stars=+el.dataset.n;render()};
+A.fbsend=async()=>{const F=UI.fb=UI.fb||{};const n=document.getElementById("fbnote");if(n)F.note=n.value;F.busy=true;render();const ok=await sendReport({stars:F.stars||"",note:String(F.note||"").slice(0,600),kind:"rating"});F.busy=false;if(ok){F.sent=S.gameId}else toast("Couldn’t send just now. Try again in a moment.");render()};
+setTimeout(()=>{try{const _st=A.start;A.start=function(){const r=_st.apply(this,arguments);S.gameStart=Date.now();S.gBins=[];S.gFlags=[];S.fbSent=null;save();return r}}catch(e){}try{const _b=A.bin;A.bin=function(){const k=UI.cand;if(k&&k.q){S.gBins=(S.gBins||[]).concat({q:k.q,cat:k.cat||"",id:k.did||""}).slice(-30)}return _b.apply(this,arguments)}}catch(e){}try{const _f=A.fsend;A.fsend=async function(){const c=S.cur;if(c&&c.q)S.gFlags=(S.gFlags||[]).concat({q:c.q,id:c.did||"",reasons:(UI.fr||[]).slice(),note:String(UI.fnote||"").trim().slice(0,300)}).slice(-30);return _f.apply(this,arguments)}}catch(e){}try{const _n=A.new;A.new=function(){if((S.rounds||[]).length&&S.fbSent!==(S.gameId||"x"))autoReport();return _n.apply(this,arguments)}}catch(e){}},0);
 
 /* ---------- V4: write your own ---------- */
 const UKRE=/\b(UK|Britain|British|Brits?|England|English|Scotland|Scottish|Wales|Welsh|Northern Ireland|London|Premier League|FA Cup|League Cup|Wimbledon|BBC|ITV|Great Britain|Six Nations|Birdwatch)\b/;function isUK(q){return (q.sub||q.cat)==="UK"||UKRE.test(q.q)}
