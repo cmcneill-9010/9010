@@ -28,3 +28,6 @@ This folder is a ready-to-publish static website. There is nothing to build or i
 - `bank.json` the question bank
 - `manifest.webmanifest`, `sw.js`, `icons/` make it installable and offline
 - `data/` the source logs behind each batch of questions
+
+## Optional accounts
+See `SETUP-ACCOUNTS.md` to let players sign in and share handicaps. Off by default (`config.js`).

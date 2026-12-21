@@ -1,1776 +1,7341 @@
 {
- "reason": "Duplicate of a newer or fuller question, found while tightening wording",
- "questions": [
-  {
-   "cat": "Sport",
-   "q": "A player’s share of all men’s Grand Slam singles titles in the Open era (1968–2019)",
-   "pool": "tennis player",
-   "structure": "partition",
-   "unit": "",
-   "total": 208.0,
-   "src": [
-    {
-     "name": "Grand Slam champions (Wikipedia) via TidyTuesday",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
-    }
-   ],
-   "asOf": "1968–2019",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Through the 2019 US Open.",
-   "id": "d1d6c6266",
-   "theme": "A player’s share of all men’s Grand Slam singles titles in the Open era (1968–2019)",
-   "deck": "Object",
-   "w": 1,
-   "broad": false,
-   "items": [
-    {
-     "n": "Roger Federer",
-     "v": 20.0,
-     "p": 9.62
-    },
-    {
-     "n": "Rafael Nadal",
-     "v": 17.0,
-     "p": 8.17
-    },
-    {
-     "n": "Novak Djokovic",
-     "v": 15.0,
-     "p": 7.21
-    },
-    {
-     "n": "Pete Sampras",
-     "v": 14.0,
-     "p": 6.73
-    },
-    {
-     "n": "Björn Borg",
-     "v": 12.0,
-     "p": 5.77
-    },
-    {
-     "n": "Jimmy Connors",
-     "v": 8.0,
-     "p": 3.85
-    },
-    {
-     "n": "Ivan Lendl",
-     "v": 8.0,
-     "p": 3.85
-    },
-    {
-     "n": "Andre Agassi",
-     "v": 8.0,
-     "p": 3.85
-    },
-    {
-     "n": "John McEnroe",
-     "v": 7.0,
-     "p": 3.37
-    },
-    {
-     "n": "Mats Wilander",
-     "v": 7.0,
-     "p": 3.37
-    },
-    {
-     "n": "Guillermo Vilas",
-     "v": 6.0,
-     "p": 2.88
-    },
-    {
-     "n": "Stefan Edberg",
-     "v": 6.0,
-     "p": 2.88
-    },
-    {
-     "n": "Boris Becker",
-     "v": 6.0,
-     "p": 2.88
-    },
-    {
-     "n": "Rod Laver",
-     "v": 5.0,
-     "p": 2.4
-    },
-    {
-     "n": "John Newcombe",
-     "v": 5.0,
-     "p": 2.4
-    },
-    {
-     "n": "Ken Rosewall",
-     "v": 4.0,
-     "p": 1.92
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Sport"
-  },
-  {
-   "cat": "Sport",
-   "q": "A player’s share of the men’s singles titles at Wimbledon in the Open era (1968–2019)",
-   "pool": "tennis player",
-   "structure": "partition",
-   "unit": "",
-   "total": 52.0,
-   "src": [
-    {
-     "name": "Grand Slam champions (Wikipedia) via TidyTuesday",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
-    }
-   ],
-   "asOf": "1968–2019",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Through 2019.",
-   "id": "d4370916e",
-   "theme": "A player’s share of the men’s singles titles at Wimbledon in the Open era (1968–2019)",
-   "deck": "Object",
-   "w": 1,
-   "broad": false,
-   "items": [
-    {
-     "n": "Roger Federer",
-     "v": 8.0,
-     "p": 15.38
-    },
-    {
-     "n": "Pete Sampras",
-     "v": 7.0,
-     "p": 13.46
-    },
-    {
-     "n": "Björn Borg",
-     "v": 6.0,
-     "p": 11.54
-    },
-    {
-     "n": "Novak Djokovic",
-     "v": 4.0,
-     "p": 7.69
-    },
-    {
-     "n": "John McEnroe",
-     "v": 3.0,
-     "p": 5.77
-    },
-    {
-     "n": "Boris Becker",
-     "v": 3.0,
-     "p": 5.77
-    },
-    {
-     "n": "Rod Laver",
-     "v": 2.0,
-     "p": 3.85
-    },
-    {
-     "n": "John Newcombe",
-     "v": 2.0,
-     "p": 3.85
-    },
-    {
-     "n": "Jimmy Connors",
-     "v": 2.0,
-     "p": 3.85
-    },
-    {
-     "n": "Stefan Edberg",
-     "v": 2.0,
-     "p": 3.85
-    },
-    {
-     "n": "Rafael Nadal",
-     "v": 2.0,
-     "p": 3.85
-    },
-    {
-     "n": "Andy Murray",
-     "v": 2.0,
-     "p": 3.85
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Sport"
-  },
-  {
-   "cat": "Sport",
-   "q": "A player’s share of all women’s Grand Slam singles titles in the Open era (1968–2019)",
-   "pool": "tennis player",
-   "structure": "partition",
-   "unit": "",
-   "total": 208.0,
-   "src": [
-    {
-     "name": "Grand Slam champions (Wikipedia) via TidyTuesday",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
-    }
-   ],
-   "asOf": "1968–2019",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Through the 2019 US Open.",
-   "id": "d745501df",
-   "theme": "A player’s share of all women’s Grand Slam singles titles in the Open era (1968–2019)",
-   "deck": "Object",
-   "w": 1,
-   "broad": false,
-   "items": [
-    {
-     "n": "Serena Williams",
-     "v": 23.0,
-     "p": 11.06
-    },
-    {
-     "n": "Steffi Graf",
-     "v": 22.0,
-     "p": 10.58
-    },
-    {
-     "n": "Chris Evert",
-     "v": 19.0,
-     "p": 9.13
-    },
-    {
-     "n": "Martina Navratilova",
-     "v": 18.0,
-     "p": 8.65
-    },
-    {
-     "n": "Margaret Court",
-     "v": 11.0,
-     "p": 5.29
-    },
-    {
-     "n": "Billie Jean King",
-     "v": 9.0,
-     "p": 4.33
-    },
-    {
-     "n": "Monica Seles",
-     "v": 9.0,
-     "p": 4.33
-    },
-    {
-     "n": "Evonne Goolagong Cawley",
-     "v": 7.0,
-     "p": 3.37
-    },
-    {
-     "n": "Venus Williams",
-     "v": 7.0,
-     "p": 3.37
-    },
-    {
-     "n": "Justine Henin",
-     "v": 7.0,
-     "p": 3.37
-    },
-    {
-     "n": "Martina Hingis",
-     "v": 5.0,
-     "p": 2.4
-    },
-    {
-     "n": "Maria Sharapova",
-     "v": 5.0,
-     "p": 2.4
-    },
-    {
-     "n": "Virginia Wade",
-     "v": 4.0,
-     "p": 1.92
-    },
-    {
-     "n": "Hana Mandlíková",
-     "v": 4.0,
-     "p": 1.92
-    },
-    {
-     "n": "Arantxa Sánchez Vicario",
-     "v": 4.0,
-     "p": 1.92
-    },
-    {
-     "n": "Kim Clijsters",
-     "v": 4.0,
-     "p": 1.92
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Sport"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of South America",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 435299309.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "df9f0790d",
-   "theme": "A country’s share of the population of South America",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Brazil",
-     "v": 211998573.0,
-     "p": 48.7
-    },
-    {
-     "n": "Colombia",
-     "v": 52886363.0,
-     "p": 12.15
-    },
-    {
-     "n": "Argentina",
-     "v": 45696159.0,
-     "p": 10.5
-    },
-    {
-     "n": "Peru",
-     "v": 34217848.0,
-     "p": 7.86
-    },
-    {
-     "n": "Venezuela",
-     "v": 28405543.0,
-     "p": 6.53
-    },
-    {
-     "n": "Chile",
-     "v": 19764771.0,
-     "p": 4.54
-    },
-    {
-     "n": "Ecuador",
-     "v": 18135478.0,
-     "p": 4.17
-    },
-    {
-     "n": "Bolivia",
-     "v": 12413315.0,
-     "p": 2.85
-    },
-    {
-     "n": "Paraguay",
-     "v": 6929153.0,
-     "p": 1.59
-    },
-    {
-     "n": "Uruguay",
-     "v": 3386588.0,
-     "p": 0.78
-    },
-    {
-     "n": "Guyana",
-     "v": 831087.0,
-     "p": 0.19
-    },
-    {
-     "n": "Suriname",
-     "v": 634431.0,
-     "p": 0.15
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Money & work",
-   "q": "A country’s share of the GDP of South America",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 4321442182254.6465,
-   "src": [
-    {
-     "name": "World Bank via datasets/gdp",
-     "url": "https://github.com/datasets/gdp"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Current US dollars.",
-   "id": "d0d58cf7d",
-   "theme": "A country’s share of the GDP of South America",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Brazil",
-     "v": 2185821610689.31,
-     "p": 50.58
-    },
-    {
-     "n": "Argentina",
-     "v": 638876440535.089,
-     "p": 14.78
-    },
-    {
-     "n": "Colombia",
-     "v": 420504033177.61,
-     "p": 9.73
-    },
-    {
-     "n": "Chile",
-     "v": 329260633698.726,
-     "p": 7.62
-    },
-    {
-     "n": "Peru",
-     "v": 291751523018.903,
-     "p": 6.75
-    },
-    {
-     "n": "Ecuador",
-     "v": 123802374000.0,
-     "p": 2.86
-    },
-    {
-     "n": "Venezuela",
-     "v": 120566112397.063,
-     "p": 2.79
-    },
-    {
-     "n": "Uruguay",
-     "v": 82322859144.2816,
-     "p": 1.9
-    },
-    {
-     "n": "Bolivia",
-     "v": 54881327452.9667,
-     "p": 1.27
-    },
-    {
-     "n": "Paraguay",
-     "v": 44738819362.3269,
-     "p": 1.04
-    },
-    {
-     "n": "Guyana",
-     "v": 24662709832.1343,
-     "p": 0.57
-    },
-    {
-     "n": "Suriname",
-     "v": 4253738946.2357,
-     "p": 0.1
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Money & business"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of Western Europe",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 275457707.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "db7182858",
-   "theme": "A country’s share of the population of Western Europe",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Germany",
-     "v": 83516593.0,
-     "p": 30.32
-    },
-    {
-     "n": "United Kingdom",
-     "v": 69281000.0,
-     "p": 25.15
-    },
-    {
-     "n": "France",
-     "v": 68551653.0,
-     "p": 24.89
-    },
-    {
-     "n": "Netherlands",
-     "v": 17993485.0,
-     "p": 6.53
-    },
-    {
-     "n": "Belgium",
-     "v": 11858610.0,
-     "p": 4.31
-    },
-    {
-     "n": "Austria",
-     "v": 9177982.0,
-     "p": 3.33
-    },
-    {
-     "n": "Switzerland",
-     "v": 9005582.0,
-     "p": 3.27
-    },
-    {
-     "n": "Ireland",
-     "v": 5395790.0,
-     "p": 1.96
-    },
-    {
-     "n": "Luxembourg",
-     "v": 677012.0,
-     "p": 0.25
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of West Africa",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 455137412.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "dc3b73b10",
-   "theme": "A country’s share of the population of West Africa",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Nigeria",
-     "v": 232679478.0,
-     "p": 51.12
-    },
-    {
-     "n": "Ghana",
-     "v": 34427414.0,
-     "p": 7.56
-    },
-    {
-     "n": "Côte d’Ivoire",
-     "v": 31934230.0,
-     "p": 7.02
-    },
-    {
-     "n": "Niger",
-     "v": 27032412.0,
-     "p": 5.94
-    },
-    {
-     "n": "Mali",
-     "v": 24478595.0,
-     "p": 5.38
-    },
-    {
-     "n": "Burkina Faso",
-     "v": 23548781.0,
-     "p": 5.17
-    },
-    {
-     "n": "Senegal",
-     "v": 18501984.0,
-     "p": 4.07
-    },
-    {
-     "n": "Guinea",
-     "v": 14754785.0,
-     "p": 3.24
-    },
-    {
-     "n": "Benin",
-     "v": 14462724.0,
-     "p": 3.18
-    },
-    {
-     "n": "Sierra Leone",
-     "v": 8642022.0,
-     "p": 1.9
-    },
-    {
-     "n": "Togo",
-     "v": 8406558.0,
-     "p": 1.85
-    },
-    {
-     "n": "Liberia",
-     "v": 5612817.0,
-     "p": 1.23
-    },
-    {
-     "n": "Mauritania",
-     "v": 5169395.0,
-     "p": 1.14
-    },
-    {
-     "n": "Gambia",
-     "v": 2759988.0,
-     "p": 0.61
-    },
-    {
-     "n": "Guinea-Bissau",
-     "v": 2201352.0,
-     "p": 0.48
-    },
-    {
-     "n": "Cape Verde",
-     "v": 524877.0,
-     "p": 0.12
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Money & work",
-   "q": "A country’s share of the GDP of West Africa",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 634445871131.868,
-   "src": [
-    {
-     "name": "World Bank via datasets/gdp",
-     "url": "https://github.com/datasets/gdp"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Current US dollars.",
-   "id": "d30bac172",
-   "theme": "A country’s share of the GDP of West Africa",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Nigeria",
-     "v": 252261880140.271,
-     "p": 39.76
-    },
-    {
-     "n": "Côte d’Ivoire",
-     "v": 87113179149.284,
-     "p": 13.73
-    },
-    {
-     "n": "Ghana",
-     "v": 83288585604.0268,
-     "p": 13.13
-    },
-    {
-     "n": "Guinea",
-     "v": 38517218038.6305,
-     "p": 6.07
-    },
-    {
-     "n": "Senegal",
-     "v": 37513090437.1258,
-     "p": 5.91
-    },
-    {
-     "n": "Mali",
-     "v": 26815093732.2845,
-     "p": 4.23
-    },
-    {
-     "n": "Benin",
-     "v": 25457375807.4253,
-     "p": 4.01
-    },
-    {
-     "n": "Burkina Faso",
-     "v": 23136514855.7646,
-     "p": 3.65
-    },
-    {
-     "n": "Niger",
-     "v": 19729786046.7618,
-     "p": 3.11
-    },
-    {
-     "n": "Mauritania",
-     "v": 10813496067.9459,
-     "p": 1.7
-    },
-    {
-     "n": "Togo",
-     "v": 10643440332.2445,
-     "p": 1.68
-    },
-    {
-     "n": "Sierra Leone",
-     "v": 6971127234.0724,
-     "p": 1.1
-    },
-    {
-     "n": "Liberia",
-     "v": 4779300900.0,
-     "p": 0.75
-    },
-    {
-     "n": "Cape Verde",
-     "v": 2713721857.3915,
-     "p": 0.43
-    },
-    {
-     "n": "Gambia",
-     "v": 2496254572.605,
-     "p": 0.39
-    },
-    {
-     "n": "Guinea-Bissau",
-     "v": 2195806356.0345,
-     "p": 0.35
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Money & business"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of East Africa",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 366324872.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "d0555d00d",
-   "theme": "A country’s share of the population of East Africa",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Ethiopia",
-     "v": 132059767.0,
-     "p": 36.05
-    },
-    {
-     "n": "Tanzania",
-     "v": 68560157.0,
-     "p": 18.72
-    },
-    {
-     "n": "Kenya",
-     "v": 56432944.0,
-     "p": 15.41
-    },
-    {
-     "n": "Uganda",
-     "v": 50015092.0,
-     "p": 13.65
-    },
-    {
-     "n": "Somalia, Fed. Rep.",
-     "v": 19009151.0,
-     "p": 5.19
-    },
-    {
-     "n": "Rwanda",
-     "v": 14256567.0,
-     "p": 3.89
-    },
-    {
-     "n": "Burundi",
-     "v": 14047786.0,
-     "p": 3.83
-    },
-    {
-     "n": "South Sudan",
-     "v": 11943408.0,
-     "p": 3.26
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of South Asia",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 1971301188.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "de6c9065b",
-   "theme": "A country’s share of the population of South Asia",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "India",
-     "v": 1450935791.0,
-     "p": 73.6
-    },
-    {
-     "n": "Pakistan",
-     "v": 251269164.0,
-     "p": 12.75
-    },
-    {
-     "n": "Bangladesh",
-     "v": 173562364.0,
-     "p": 8.8
-    },
-    {
-     "n": "Afghanistan",
-     "v": 42647492.0,
-     "p": 2.16
-    },
-    {
-     "n": "Nepal",
-     "v": 29651054.0,
-     "p": 1.5
-    },
-    {
-     "n": "Sri Lanka",
-     "v": 21916000.0,
-     "p": 1.11
-    },
-    {
-     "n": "Bhutan",
-     "v": 791524.0,
-     "p": 0.04
-    },
-    {
-     "n": "Maldives",
-     "v": 527799.0,
-     "p": 0.03
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Money & work",
-   "q": "A country’s share of the GDP of South Asia",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 4753710619885.961,
-   "src": [
-    {
-     "name": "World Bank via datasets/gdp",
-     "url": "https://github.com/datasets/gdp"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Current US dollars.",
-   "id": "d80e619ca",
-   "theme": "A country’s share of the GDP of South Asia",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "India",
-     "v": 3759774813082.04,
-     "p": 79.09
-    },
-    {
-     "n": "Bangladesh",
-     "v": 450119432068.852,
-     "p": 9.47
-    },
-    {
-     "n": "Pakistan",
-     "v": 372725338569.397,
-     "p": 7.84
-    },
-    {
-     "n": "Sri Lanka",
-     "v": 99616111265.6074,
-     "p": 2.1
-    },
-    {
-     "n": "Nepal",
-     "v": 43298911699.9284,
-     "p": 0.91
-    },
-    {
-     "n": "Afghanistan",
-     "v": 17778508875.7396,
-     "p": 0.37
-    },
-    {
-     "n": "Maldives",
-     "v": 7041654461.87,
-     "p": 0.15
-    },
-    {
-     "n": "Bhutan",
-     "v": 3355849862.5263,
-     "p": 0.07
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Money & business"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of Oceania",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 45706419.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "d65e153cd",
-   "theme": "A country’s share of the population of Oceania",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Australia",
-     "v": 27194286.0,
-     "p": 59.5
-    },
-    {
-     "n": "Papua New Guinea",
-     "v": 10576502.0,
-     "p": 23.14
-    },
-    {
-     "n": "New Zealand",
-     "v": 5290000.0,
-     "p": 11.57
-    },
-    {
-     "n": "Fiji",
-     "v": 928784.0,
-     "p": 2.03
-    },
-    {
-     "n": "Solomon Islands",
-     "v": 819198.0,
-     "p": 1.79
-    },
-    {
-     "n": "Vanuatu",
-     "v": 327777.0,
-     "p": 0.72
-    },
-    {
-     "n": "Samoa",
-     "v": 218019.0,
-     "p": 0.48
-    },
-    {
-     "n": "Kiribati",
-     "v": 134518.0,
-     "p": 0.29
-    },
-    {
-     "n": "Micronesia",
-     "v": 113160.0,
-     "p": 0.25
-    },
-    {
-     "n": "Tonga",
-     "v": 104175.0,
-     "p": 0.23
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Places & flags",
-   "q": "A country’s share of the population of the Caribbean",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 39675542.0,
-   "src": [
-    {
-     "name": "World Bank via datasets/population",
-     "url": "https://github.com/datasets/population"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "World Bank estimate.",
-   "id": "df1360057",
-   "theme": "A country’s share of the population of the Caribbean",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Haiti",
-     "v": 11772557.0,
-     "p": 29.67
-    },
-    {
-     "n": "Dominican Republic",
-     "v": 11427557.0,
-     "p": 28.8
-    },
-    {
-     "n": "Cuba",
-     "v": 10979783.0,
-     "p": 27.67
-    },
-    {
-     "n": "Jamaica",
-     "v": 2839175.0,
-     "p": 7.16
-    },
-    {
-     "n": "Trinidad and Tobago",
-     "v": 1368333.0,
-     "p": 3.45
-    },
-    {
-     "n": "Bahamas",
-     "v": 401283.0,
-     "p": 1.01
-    },
-    {
-     "n": "Barbados",
-     "v": 282467.0,
-     "p": 0.71
-    },
-    {
-     "n": "St. Lucia",
-     "v": 179744.0,
-     "p": 0.45
-    },
-    {
-     "n": "Grenada",
-     "v": 117207.0,
-     "p": 0.3
-    },
-    {
-     "n": "St. Vincent and the Grenadines",
-     "v": 100616.0,
-     "p": 0.25
-    },
-    {
-     "n": "Antigua and Barbuda",
-     "v": 93772.0,
-     "p": 0.24
-    },
-    {
-     "n": "Dominica",
-     "v": 66205.0,
-     "p": 0.17
-    },
-    {
-     "n": "St. Kitts and Nevis",
-     "v": 46843.0,
-     "p": 0.12
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Geography"
-  },
-  {
-   "cat": "Money & work",
-   "q": "A country’s share of the GDP of the Caribbean",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 229223818530.3683,
-   "src": [
-    {
-     "name": "World Bank via datasets/gdp",
-     "url": "https://github.com/datasets/gdp"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Current US dollars.",
-   "id": "d57d11b08",
-   "theme": "A country’s share of the GDP of the Caribbean",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Dominican Republic",
-     "v": 124282245638.568,
-     "p": 54.22
-    },
-    {
-     "n": "Trinidad and Tobago",
-     "v": 25923270465.1062,
-     "p": 11.31
-    },
-    {
-     "n": "Haiti",
-     "v": 24255657481.2502,
-     "p": 10.58
-    },
-    {
-     "n": "Jamaica",
-     "v": 22014429050.9995,
-     "p": 9.6
-    },
-    {
-     "n": "Bahamas",
-     "v": 16042700000.0,
-     "p": 7.0
-    },
-    {
-     "n": "Barbados",
-     "v": 7597571450.0,
-     "p": 3.31
-    },
-    {
-     "n": "St. Lucia",
-     "v": 2605148148.1481,
-     "p": 1.14
-    },
-    {
-     "n": "Antigua and Barbuda",
-     "v": 2162366666.6667,
-     "p": 0.94
-    },
-    {
-     "n": "Grenada",
-     "v": 1402681481.4815,
-     "p": 0.61
-    },
-    {
-     "n": "St. Kitts and Nevis",
-     "v": 1122388888.8889,
-     "p": 0.49
-    },
-    {
-     "n": "St. Vincent and the Grenadines",
-     "v": 1126477777.7778,
-     "p": 0.49
-    },
-    {
-     "n": "Dominica",
-     "v": 688881481.4815,
-     "p": 0.3
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Money & business"
-  },
-  {
-   "cat": "Food & drink",
-   "q": "A country’s share of the cocoa beans in reviewed craft chocolate bars",
-   "pool": "bean origin",
-   "structure": "partition",
-   "unit": "",
-   "total": 2530.0,
-   "src": [
-    {
-     "name": "Flavors of Cacao via TidyTuesday",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-01-18"
-    }
-   ],
-   "asOf": "2006–2021",
-   "method": "dataset",
-   "conf": "high",
-   "note": "2,500 bars.",
-   "id": "dd89c30fa",
-   "theme": "A country’s share of the cocoa beans in reviewed craft chocolate bars",
-   "deck": "Object",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Venezuela",
-     "v": 253.0,
-     "p": 10.0
-    },
-    {
-     "n": "Peru",
-     "v": 244.0,
-     "p": 9.64
-    },
-    {
-     "n": "Dominican Republic",
-     "v": 226.0,
-     "p": 8.93
-    },
-    {
-     "n": "Ecuador",
-     "v": 219.0,
-     "p": 8.66
-    },
-    {
-     "n": "Madagascar",
-     "v": 177.0,
-     "p": 7.0
-    },
-    {
-     "n": "Blend",
-     "v": 156.0,
-     "p": 6.17
-    },
-    {
-     "n": "Nicaragua",
-     "v": 100.0,
-     "p": 3.95
-    },
-    {
-     "n": "Bolivia",
-     "v": 80.0,
-     "p": 3.16
-    },
-    {
-     "n": "Tanzania",
-     "v": 79.0,
-     "p": 3.12
-    },
-    {
-     "n": "Colombia",
-     "v": 79.0,
-     "p": 3.12
-    },
-    {
-     "n": "Brazil",
-     "v": 78.0,
-     "p": 3.08
-    },
-    {
-     "n": "Belize",
-     "v": 76.0,
-     "p": 3.0
-    },
-    {
-     "n": "Vietnam",
-     "v": 73.0,
-     "p": 2.89
-    },
-    {
-     "n": "Guatemala",
-     "v": 62.0,
-     "p": 2.45
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Food & drink"
-  },
-  {
-   "cat": "Science & nature",
-   "q": "A country’s share of the world’s CO₂ emissions",
-   "pool": "country",
-   "structure": "partition",
-   "unit": "",
-   "total": 38647.414,
-   "src": [
-    {
-     "name": "Our World in Data CO₂ dataset (Global Carbon Project)",
-     "url": "https://github.com/owid/co2-data"
-    }
-   ],
-   "asOf": "2024",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Fossil fuels and industry; top 14.",
-   "id": "dfce897f4",
-   "theme": "A country’s share of the world’s CO₂ emissions",
-   "deck": "World",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "China",
-     "v": 12401.106,
-     "p": 32.09
-    },
-    {
-     "n": "United States",
-     "v": 4911.72,
-     "p": 12.71
-    },
-    {
-     "n": "India",
-     "v": 3175.552,
-     "p": 8.22
-    },
-    {
-     "n": "Russia",
-     "v": 1788.47,
-     "p": 4.63
-    },
-    {
-     "n": "Japan",
-     "v": 969.621,
-     "p": 2.51
-    },
-    {
-     "n": "Iran",
-     "v": 842.602,
-     "p": 2.18
-    },
-    {
-     "n": "Indonesia",
-     "v": 791.918,
-     "p": 2.05
-    },
-    {
-     "n": "Saudi Arabia",
-     "v": 630.765,
-     "p": 1.63
-    },
-    {
-     "n": "South Korea",
-     "v": 584.773,
-     "p": 1.51
-    },
-    {
-     "n": "Germany",
-     "v": 573.925,
-     "p": 1.49
-    },
-    {
-     "n": "Canada",
-     "v": 540.0,
-     "p": 1.4
-    },
-    {
-     "n": "Brazil",
-     "v": 490.744,
-     "p": 1.27
-    },
-    {
-     "n": "Mexico",
-     "v": 471.448,
-     "p": 1.22
-    },
-    {
-     "n": "Türkiye",
-     "v": 467.814,
-     "p": 1.21
-    }
-   ],
-   "diff": "medium",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Science & nature"
-  },
-  {
-   "cat": "TV, film & music",
-   "q": "A film’s share of the worldwide takings of the 2000s’ ten biggest films (in this dataset)",
-   "pool": "film",
-   "structure": "partition",
-   "unit": "",
-   "total": 8045394278.0,
-   "src": [
-    {
-     "name": "The Numbers via FiveThirtyEight (TidyTuesday)",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2018/2018-10-23"
-    }
-   ],
-   "asOf": "2000s",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Films with a known budget; not inflation-adjusted.",
-   "id": "d56630dea",
-   "theme": "A film’s share of the worldwide takings of the 2000s’ ten biggest films (in this dataset)",
-   "deck": "Object",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Shrek 2",
-     "v": 937008132.0,
-     "p": 11.65
-    },
-    {
-     "n": "Finding Nemo",
-     "v": 936429370.0,
-     "p": 11.64
-    },
-    {
-     "n": "Harry Potter and the Goblet of Fire",
-     "v": 896911078.0,
-     "p": 11.15
-    },
-    {
-     "n": "Ice Age: Dawn of the Dinosaurs",
-     "v": 859701857.0,
-     "p": 10.69
-    },
-    {
-     "n": "Spider-Man",
-     "v": 821706375.0,
-     "p": 10.21
-    },
-    {
-     "n": "Shrek the Third",
-     "v": 807330936.0,
-     "p": 10.03
-    },
-    {
-     "n": "The Matrix Reloaded",
-     "v": 738576929.0,
-     "p": 9.18
-    },
-    {
-     "n": "Transformers",
-     "v": 708272592.0,
-     "p": 8.8
-    },
-    {
-     "n": "The Twilight Saga: New Moon",
-     "v": 687557727.0,
-     "p": 8.55
-    },
-    {
-     "n": "Ice Age: The Meltdown",
-     "v": 651899282.0,
-     "p": 8.1
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Film & TV"
-  },
-  {
-   "cat": "TV, film & music",
-   "q": "A film’s share of the worldwide takings of the 2010s’ ten biggest films (in this dataset)",
-   "pool": "film",
-   "structure": "partition",
-   "unit": "",
-   "total": 9911384764.0,
-   "src": [
-    {
-     "name": "The Numbers via FiveThirtyEight (TidyTuesday)",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2018/2018-10-23"
-    }
-   ],
-   "asOf": "2010s",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Films with a known budget; not inflation-adjusted.",
-   "id": "d1e394d32",
-   "theme": "A film’s share of the worldwide takings of the 2010s’ ten biggest films (in this dataset)",
-   "deck": "Object",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "Jurassic World: Fallen Kingdom",
-     "v": 1304866322.0,
-     "p": 13.17
-    },
-    {
-     "n": "Minions",
-     "v": 1162781621.0,
-     "p": 11.73
-    },
-    {
-     "n": "Despicable Me 3",
-     "v": 1034520868.0,
-     "p": 10.44
-    },
-    {
-     "n": "Zootopia",
-     "v": 1019706594.0,
-     "p": 10.29
-    },
-    {
-     "n": "Despicable Me 2",
-     "v": 975216835.0,
-     "p": 9.84
-    },
-    {
-     "n": "Jumanji: Welcome to the Jungle",
-     "v": 961758540.0,
-     "p": 9.7
-    },
-    {
-     "n": "The Secret Life of Pets",
-     "v": 886767422.0,
-     "p": 8.95
-    },
-    {
-     "n": "Ice Age: Continental Drift",
-     "v": 879765137.0,
-     "p": 8.88
-    },
-    {
-     "n": "The Hunger Games: Catching Fire",
-     "v": 864868047.0,
-     "p": 8.73
-    },
-    {
-     "n": "Wonder Woman",
-     "v": 821133378.0,
-     "p": 8.28
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Film & TV"
-  },
-  {
-   "cat": "Books & words",
-   "q": "An author’s share of all weeks on the New York Times fiction best-seller list, among the 12 authors with the most",
-   "pool": "author",
-   "structure": "partition",
-   "unit": "",
-   "total": null,
-   "items": [
-    {
-     "n": "Danielle Steel",
-     "v": 957.0,
-     "p": 14.95
-    },
-    {
-     "n": "Stephen King",
-     "v": 892.0,
-     "p": 13.93
-    },
-    {
-     "n": "John Grisham",
-     "v": 789.0,
-     "p": 12.32
-    },
-    {
-     "n": "Taylor Caldwell",
-     "v": 524.0,
-     "p": 8.18
-    },
-    {
-     "n": "James A. Michener",
-     "v": 477.0,
-     "p": 7.45
-    },
-    {
-     "n": "Robert Ludlum",
-     "v": 406.0,
-     "p": 6.34
-    },
-    {
-     "n": "Leon Uris",
-     "v": 405.0,
-     "p": 6.33
-    },
-    {
-     "n": "Mary Higgins Clark",
-     "v": 403.0,
-     "p": 6.29
-    },
-    {
-     "n": "David Baldacci",
-     "v": 396.0,
-     "p": 6.19
-    },
-    {
-     "n": "Nicholas Sparks",
-     "v": 390.0,
-     "p": 6.09
-    },
-    {
-     "n": "Tom Clancy",
-     "v": 388.0,
-     "p": 6.06
-    },
-    {
-     "n": "Herman Wouk",
-     "v": 375.0,
-     "p": 5.86
-    }
-   ],
-   "src": [
-    {
-     "name": "New York Times fiction best sellers (Post45 Data Collective) via TidyTuesday",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-10",
-     "licence": ""
-    }
-   ],
-   "asOf": "1931–2020",
-   "method": "dataset",
-   "conf": "high",
-   "note": "",
-   "theme": "An author’s share of all weeks on the New York Times fiction best-seller list, among the 12 authors with the most",
-   "deck": "Person",
-   "w": 1,
-   "id": "d2f068610",
-   "broad": false,
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "Books"
-  },
-  {
-   "cat": "History & people",
-   "q": "A type of password’s share of the 500 most common passwords",
-   "pool": "password type",
-   "structure": "partition",
-   "unit": "",
-   "total": 500.0,
-   "src": [
-    {
-     "name": "Information is Beautiful via TidyTuesday",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-14"
-    }
-   ],
-   "asOf": "2019",
-   "method": "dataset",
-   "conf": "high",
-   "note": "Information is Beautiful.",
-   "id": "db4fdf2bf",
-   "theme": "A type of password’s share of the 500 most common passwords",
-   "deck": "Object",
-   "w": 1,
-   "broad": true,
-   "items": [
-    {
-     "n": "name",
-     "v": 183.0,
-     "p": 36.6
-    },
-    {
-     "n": "cool-macho",
-     "v": 79.0,
-     "p": 15.8
-    },
-    {
-     "n": "simple-alphanumeric",
-     "v": 61.0,
-     "p": 12.2
-    },
-    {
-     "n": "fluffy",
-     "v": 44.0,
-     "p": 8.8
-    },
-    {
-     "n": "sport",
-     "v": 37.0,
-     "p": 7.4
-    },
-    {
-     "n": "nerdy-pop",
-     "v": 30.0,
-     "p": 6.0
-    },
-    {
-     "n": "animal",
-     "v": 29.0,
-     "p": 5.8
-    },
-    {
-     "n": "password-related",
-     "v": 15.0,
-     "p": 3.0
-    },
-    {
-     "n": "food",
-     "v": 11.0,
-     "p": 2.2
-    },
-    {
-     "n": "rebellious-rude",
-     "v": 11.0,
-     "p": 2.2
-    }
-   ],
-   "diff": "easy",
-   "style": "A",
-   "sample": "n/a (records or official statistics)",
-   "sub": "People & society"
-  }
- ]
+"reason": "Duplicate of a newer or fuller question, found while tightening wording",
+"questions": [
+{
+"cat": "Sport",
+"q": "A player’s share of all men’s Grand Slam singles titles in the Open era (1968–2019)",
+"pool": "tennis player",
+"structure": "partition",
+"unit": "",
+"total": 208.0,
+"src": [
+{
+"name": "Grand Slam champions (Wikipedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
+}
+],
+"asOf": "1968–2019",
+"method": "dataset",
+"conf": "high",
+"note": "Through the 2019 US Open.",
+"id": "d1d6c6266",
+"theme": "A player’s share of all men’s Grand Slam singles titles in the Open era (1968–2019)",
+"deck": "Object",
+"w": 1,
+"broad": false,
+"items": [
+{
+"n": "Roger Federer",
+"v": 20.0,
+"p": 9.62
+},
+{
+"n": "Rafael Nadal",
+"v": 17.0,
+"p": 8.17
+},
+{
+"n": "Novak Djokovic",
+"v": 15.0,
+"p": 7.21
+},
+{
+"n": "Pete Sampras",
+"v": 14.0,
+"p": 6.73
+},
+{
+"n": "Björn Borg",
+"v": 12.0,
+"p": 5.77
+},
+{
+"n": "Jimmy Connors",
+"v": 8.0,
+"p": 3.85
+},
+{
+"n": "Ivan Lendl",
+"v": 8.0,
+"p": 3.85
+},
+{
+"n": "Andre Agassi",
+"v": 8.0,
+"p": 3.85
+},
+{
+"n": "John McEnroe",
+"v": 7.0,
+"p": 3.37
+},
+{
+"n": "Mats Wilander",
+"v": 7.0,
+"p": 3.37
+},
+{
+"n": "Guillermo Vilas",
+"v": 6.0,
+"p": 2.88
+},
+{
+"n": "Stefan Edberg",
+"v": 6.0,
+"p": 2.88
+},
+{
+"n": "Boris Becker",
+"v": 6.0,
+"p": 2.88
+},
+{
+"n": "Rod Laver",
+"v": 5.0,
+"p": 2.4
+},
+{
+"n": "John Newcombe",
+"v": 5.0,
+"p": 2.4
+},
+{
+"n": "Ken Rosewall",
+"v": 4.0,
+"p": 1.92
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Sport"
+},
+{
+"cat": "Sport",
+"q": "A player’s share of the men’s singles titles at Wimbledon in the Open era (1968–2019)",
+"pool": "tennis player",
+"structure": "partition",
+"unit": "",
+"total": 52.0,
+"src": [
+{
+"name": "Grand Slam champions (Wikipedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
+}
+],
+"asOf": "1968–2019",
+"method": "dataset",
+"conf": "high",
+"note": "Through 2019.",
+"id": "d4370916e",
+"theme": "A player’s share of the men’s singles titles at Wimbledon in the Open era (1968–2019)",
+"deck": "Object",
+"w": 1,
+"broad": false,
+"items": [
+{
+"n": "Roger Federer",
+"v": 8.0,
+"p": 15.38
+},
+{
+"n": "Pete Sampras",
+"v": 7.0,
+"p": 13.46
+},
+{
+"n": "Björn Borg",
+"v": 6.0,
+"p": 11.54
+},
+{
+"n": "Novak Djokovic",
+"v": 4.0,
+"p": 7.69
+},
+{
+"n": "John McEnroe",
+"v": 3.0,
+"p": 5.77
+},
+{
+"n": "Boris Becker",
+"v": 3.0,
+"p": 5.77
+},
+{
+"n": "Rod Laver",
+"v": 2.0,
+"p": 3.85
+},
+{
+"n": "John Newcombe",
+"v": 2.0,
+"p": 3.85
+},
+{
+"n": "Jimmy Connors",
+"v": 2.0,
+"p": 3.85
+},
+{
+"n": "Stefan Edberg",
+"v": 2.0,
+"p": 3.85
+},
+{
+"n": "Rafael Nadal",
+"v": 2.0,
+"p": 3.85
+},
+{
+"n": "Andy Murray",
+"v": 2.0,
+"p": 3.85
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Sport"
+},
+{
+"cat": "Sport",
+"q": "A player’s share of all women’s Grand Slam singles titles in the Open era (1968–2019)",
+"pool": "tennis player",
+"structure": "partition",
+"unit": "",
+"total": 208.0,
+"src": [
+{
+"name": "Grand Slam champions (Wikipedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
+}
+],
+"asOf": "1968–2019",
+"method": "dataset",
+"conf": "high",
+"note": "Through the 2019 US Open.",
+"id": "d745501df",
+"theme": "A player’s share of all women’s Grand Slam singles titles in the Open era (1968–2019)",
+"deck": "Object",
+"w": 1,
+"broad": false,
+"items": [
+{
+"n": "Serena Williams",
+"v": 23.0,
+"p": 11.06
+},
+{
+"n": "Steffi Graf",
+"v": 22.0,
+"p": 10.58
+},
+{
+"n": "Chris Evert",
+"v": 19.0,
+"p": 9.13
+},
+{
+"n": "Martina Navratilova",
+"v": 18.0,
+"p": 8.65
+},
+{
+"n": "Margaret Court",
+"v": 11.0,
+"p": 5.29
+},
+{
+"n": "Billie Jean King",
+"v": 9.0,
+"p": 4.33
+},
+{
+"n": "Monica Seles",
+"v": 9.0,
+"p": 4.33
+},
+{
+"n": "Evonne Goolagong Cawley",
+"v": 7.0,
+"p": 3.37
+},
+{
+"n": "Venus Williams",
+"v": 7.0,
+"p": 3.37
+},
+{
+"n": "Justine Henin",
+"v": 7.0,
+"p": 3.37
+},
+{
+"n": "Martina Hingis",
+"v": 5.0,
+"p": 2.4
+},
+{
+"n": "Maria Sharapova",
+"v": 5.0,
+"p": 2.4
+},
+{
+"n": "Virginia Wade",
+"v": 4.0,
+"p": 1.92
+},
+{
+"n": "Hana Mandlíková",
+"v": 4.0,
+"p": 1.92
+},
+{
+"n": "Arantxa Sánchez Vicario",
+"v": 4.0,
+"p": 1.92
+},
+{
+"n": "Kim Clijsters",
+"v": 4.0,
+"p": 1.92
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Sport"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of South America",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 435299309.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "df9f0790d",
+"theme": "A country’s share of the population of South America",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Brazil",
+"v": 211998573.0,
+"p": 48.7
+},
+{
+"n": "Colombia",
+"v": 52886363.0,
+"p": 12.15
+},
+{
+"n": "Argentina",
+"v": 45696159.0,
+"p": 10.5
+},
+{
+"n": "Peru",
+"v": 34217848.0,
+"p": 7.86
+},
+{
+"n": "Venezuela",
+"v": 28405543.0,
+"p": 6.53
+},
+{
+"n": "Chile",
+"v": 19764771.0,
+"p": 4.54
+},
+{
+"n": "Ecuador",
+"v": 18135478.0,
+"p": 4.17
+},
+{
+"n": "Bolivia",
+"v": 12413315.0,
+"p": 2.85
+},
+{
+"n": "Paraguay",
+"v": 6929153.0,
+"p": 1.59
+},
+{
+"n": "Uruguay",
+"v": 3386588.0,
+"p": 0.78
+},
+{
+"n": "Guyana",
+"v": 831087.0,
+"p": 0.19
+},
+{
+"n": "Suriname",
+"v": 634431.0,
+"p": 0.15
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Money & work",
+"q": "A country’s share of the GDP of South America",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 4321442182254.6465,
+"src": [
+{
+"name": "World Bank via datasets/gdp",
+"url": "https://github.com/datasets/gdp"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "Current US dollars.",
+"id": "d0d58cf7d",
+"theme": "A country’s share of the GDP of South America",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Brazil",
+"v": 2185821610689.31,
+"p": 50.58
+},
+{
+"n": "Argentina",
+"v": 638876440535.089,
+"p": 14.78
+},
+{
+"n": "Colombia",
+"v": 420504033177.61,
+"p": 9.73
+},
+{
+"n": "Chile",
+"v": 329260633698.726,
+"p": 7.62
+},
+{
+"n": "Peru",
+"v": 291751523018.903,
+"p": 6.75
+},
+{
+"n": "Ecuador",
+"v": 123802374000.0,
+"p": 2.86
+},
+{
+"n": "Venezuela",
+"v": 120566112397.063,
+"p": 2.79
+},
+{
+"n": "Uruguay",
+"v": 82322859144.2816,
+"p": 1.9
+},
+{
+"n": "Bolivia",
+"v": 54881327452.9667,
+"p": 1.27
+},
+{
+"n": "Paraguay",
+"v": 44738819362.3269,
+"p": 1.04
+},
+{
+"n": "Guyana",
+"v": 24662709832.1343,
+"p": 0.57
+},
+{
+"n": "Suriname",
+"v": 4253738946.2357,
+"p": 0.1
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Money & business"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of Western Europe",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 275457707.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "db7182858",
+"theme": "A country’s share of the population of Western Europe",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Germany",
+"v": 83516593.0,
+"p": 30.32
+},
+{
+"n": "United Kingdom",
+"v": 69281000.0,
+"p": 25.15
+},
+{
+"n": "France",
+"v": 68551653.0,
+"p": 24.89
+},
+{
+"n": "Netherlands",
+"v": 17993485.0,
+"p": 6.53
+},
+{
+"n": "Belgium",
+"v": 11858610.0,
+"p": 4.31
+},
+{
+"n": "Austria",
+"v": 9177982.0,
+"p": 3.33
+},
+{
+"n": "Switzerland",
+"v": 9005582.0,
+"p": 3.27
+},
+{
+"n": "Ireland",
+"v": 5395790.0,
+"p": 1.96
+},
+{
+"n": "Luxembourg",
+"v": 677012.0,
+"p": 0.25
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of West Africa",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 455137412.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "dc3b73b10",
+"theme": "A country’s share of the population of West Africa",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Nigeria",
+"v": 232679478.0,
+"p": 51.12
+},
+{
+"n": "Ghana",
+"v": 34427414.0,
+"p": 7.56
+},
+{
+"n": "Côte d’Ivoire",
+"v": 31934230.0,
+"p": 7.02
+},
+{
+"n": "Niger",
+"v": 27032412.0,
+"p": 5.94
+},
+{
+"n": "Mali",
+"v": 24478595.0,
+"p": 5.38
+},
+{
+"n": "Burkina Faso",
+"v": 23548781.0,
+"p": 5.17
+},
+{
+"n": "Senegal",
+"v": 18501984.0,
+"p": 4.07
+},
+{
+"n": "Guinea",
+"v": 14754785.0,
+"p": 3.24
+},
+{
+"n": "Benin",
+"v": 14462724.0,
+"p": 3.18
+},
+{
+"n": "Sierra Leone",
+"v": 8642022.0,
+"p": 1.9
+},
+{
+"n": "Togo",
+"v": 8406558.0,
+"p": 1.85
+},
+{
+"n": "Liberia",
+"v": 5612817.0,
+"p": 1.23
+},
+{
+"n": "Mauritania",
+"v": 5169395.0,
+"p": 1.14
+},
+{
+"n": "Gambia",
+"v": 2759988.0,
+"p": 0.61
+},
+{
+"n": "Guinea-Bissau",
+"v": 2201352.0,
+"p": 0.48
+},
+{
+"n": "Cape Verde",
+"v": 524877.0,
+"p": 0.12
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Money & work",
+"q": "A country’s share of the GDP of West Africa",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 634445871131.868,
+"src": [
+{
+"name": "World Bank via datasets/gdp",
+"url": "https://github.com/datasets/gdp"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "Current US dollars.",
+"id": "d30bac172",
+"theme": "A country’s share of the GDP of West Africa",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Nigeria",
+"v": 252261880140.271,
+"p": 39.76
+},
+{
+"n": "Côte d’Ivoire",
+"v": 87113179149.284,
+"p": 13.73
+},
+{
+"n": "Ghana",
+"v": 83288585604.0268,
+"p": 13.13
+},
+{
+"n": "Guinea",
+"v": 38517218038.6305,
+"p": 6.07
+},
+{
+"n": "Senegal",
+"v": 37513090437.1258,
+"p": 5.91
+},
+{
+"n": "Mali",
+"v": 26815093732.2845,
+"p": 4.23
+},
+{
+"n": "Benin",
+"v": 25457375807.4253,
+"p": 4.01
+},
+{
+"n": "Burkina Faso",
+"v": 23136514855.7646,
+"p": 3.65
+},
+{
+"n": "Niger",
+"v": 19729786046.7618,
+"p": 3.11
+},
+{
+"n": "Mauritania",
+"v": 10813496067.9459,
+"p": 1.7
+},
+{
+"n": "Togo",
+"v": 10643440332.2445,
+"p": 1.68
+},
+{
+"n": "Sierra Leone",
+"v": 6971127234.0724,
+"p": 1.1
+},
+{
+"n": "Liberia",
+"v": 4779300900.0,
+"p": 0.75
+},
+{
+"n": "Cape Verde",
+"v": 2713721857.3915,
+"p": 0.43
+},
+{
+"n": "Gambia",
+"v": 2496254572.605,
+"p": 0.39
+},
+{
+"n": "Guinea-Bissau",
+"v": 2195806356.0345,
+"p": 0.35
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Money & business"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of East Africa",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 366324872.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "d0555d00d",
+"theme": "A country’s share of the population of East Africa",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Ethiopia",
+"v": 132059767.0,
+"p": 36.05
+},
+{
+"n": "Tanzania",
+"v": 68560157.0,
+"p": 18.72
+},
+{
+"n": "Kenya",
+"v": 56432944.0,
+"p": 15.41
+},
+{
+"n": "Uganda",
+"v": 50015092.0,
+"p": 13.65
+},
+{
+"n": "Somalia, Fed. Rep.",
+"v": 19009151.0,
+"p": 5.19
+},
+{
+"n": "Rwanda",
+"v": 14256567.0,
+"p": 3.89
+},
+{
+"n": "Burundi",
+"v": 14047786.0,
+"p": 3.83
+},
+{
+"n": "South Sudan",
+"v": 11943408.0,
+"p": 3.26
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of South Asia",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 1971301188.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "de6c9065b",
+"theme": "A country’s share of the population of South Asia",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "India",
+"v": 1450935791.0,
+"p": 73.6
+},
+{
+"n": "Pakistan",
+"v": 251269164.0,
+"p": 12.75
+},
+{
+"n": "Bangladesh",
+"v": 173562364.0,
+"p": 8.8
+},
+{
+"n": "Afghanistan",
+"v": 42647492.0,
+"p": 2.16
+},
+{
+"n": "Nepal",
+"v": 29651054.0,
+"p": 1.5
+},
+{
+"n": "Sri Lanka",
+"v": 21916000.0,
+"p": 1.11
+},
+{
+"n": "Bhutan",
+"v": 791524.0,
+"p": 0.04
+},
+{
+"n": "Maldives",
+"v": 527799.0,
+"p": 0.03
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Money & work",
+"q": "A country’s share of the GDP of South Asia",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 4753710619885.961,
+"src": [
+{
+"name": "World Bank via datasets/gdp",
+"url": "https://github.com/datasets/gdp"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "Current US dollars.",
+"id": "d80e619ca",
+"theme": "A country’s share of the GDP of South Asia",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "India",
+"v": 3759774813082.04,
+"p": 79.09
+},
+{
+"n": "Bangladesh",
+"v": 450119432068.852,
+"p": 9.47
+},
+{
+"n": "Pakistan",
+"v": 372725338569.397,
+"p": 7.84
+},
+{
+"n": "Sri Lanka",
+"v": 99616111265.6074,
+"p": 2.1
+},
+{
+"n": "Nepal",
+"v": 43298911699.9284,
+"p": 0.91
+},
+{
+"n": "Afghanistan",
+"v": 17778508875.7396,
+"p": 0.37
+},
+{
+"n": "Maldives",
+"v": 7041654461.87,
+"p": 0.15
+},
+{
+"n": "Bhutan",
+"v": 3355849862.5263,
+"p": 0.07
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Money & business"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of Oceania",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 45706419.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "d65e153cd",
+"theme": "A country’s share of the population of Oceania",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Australia",
+"v": 27194286.0,
+"p": 59.5
+},
+{
+"n": "Papua New Guinea",
+"v": 10576502.0,
+"p": 23.14
+},
+{
+"n": "New Zealand",
+"v": 5290000.0,
+"p": 11.57
+},
+{
+"n": "Fiji",
+"v": 928784.0,
+"p": 2.03
+},
+{
+"n": "Solomon Islands",
+"v": 819198.0,
+"p": 1.79
+},
+{
+"n": "Vanuatu",
+"v": 327777.0,
+"p": 0.72
+},
+{
+"n": "Samoa",
+"v": 218019.0,
+"p": 0.48
+},
+{
+"n": "Kiribati",
+"v": 134518.0,
+"p": 0.29
+},
+{
+"n": "Micronesia",
+"v": 113160.0,
+"p": 0.25
+},
+{
+"n": "Tonga",
+"v": 104175.0,
+"p": 0.23
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the population of the Caribbean",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 39675542.0,
+"src": [
+{
+"name": "World Bank via datasets/population",
+"url": "https://github.com/datasets/population"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "World Bank estimate.",
+"id": "df1360057",
+"theme": "A country’s share of the population of the Caribbean",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Haiti",
+"v": 11772557.0,
+"p": 29.67
+},
+{
+"n": "Dominican Republic",
+"v": 11427557.0,
+"p": 28.8
+},
+{
+"n": "Cuba",
+"v": 10979783.0,
+"p": 27.67
+},
+{
+"n": "Jamaica",
+"v": 2839175.0,
+"p": 7.16
+},
+{
+"n": "Trinidad and Tobago",
+"v": 1368333.0,
+"p": 3.45
+},
+{
+"n": "Bahamas",
+"v": 401283.0,
+"p": 1.01
+},
+{
+"n": "Barbados",
+"v": 282467.0,
+"p": 0.71
+},
+{
+"n": "St. Lucia",
+"v": 179744.0,
+"p": 0.45
+},
+{
+"n": "Grenada",
+"v": 117207.0,
+"p": 0.3
+},
+{
+"n": "St. Vincent and the Grenadines",
+"v": 100616.0,
+"p": 0.25
+},
+{
+"n": "Antigua and Barbuda",
+"v": 93772.0,
+"p": 0.24
+},
+{
+"n": "Dominica",
+"v": 66205.0,
+"p": 0.17
+},
+{
+"n": "St. Kitts and Nevis",
+"v": 46843.0,
+"p": 0.12
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Geography"
+},
+{
+"cat": "Money & work",
+"q": "A country’s share of the GDP of the Caribbean",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 229223818530.3683,
+"src": [
+{
+"name": "World Bank via datasets/gdp",
+"url": "https://github.com/datasets/gdp"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "Current US dollars.",
+"id": "d57d11b08",
+"theme": "A country’s share of the GDP of the Caribbean",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Dominican Republic",
+"v": 124282245638.568,
+"p": 54.22
+},
+{
+"n": "Trinidad and Tobago",
+"v": 25923270465.1062,
+"p": 11.31
+},
+{
+"n": "Haiti",
+"v": 24255657481.2502,
+"p": 10.58
+},
+{
+"n": "Jamaica",
+"v": 22014429050.9995,
+"p": 9.6
+},
+{
+"n": "Bahamas",
+"v": 16042700000.0,
+"p": 7.0
+},
+{
+"n": "Barbados",
+"v": 7597571450.0,
+"p": 3.31
+},
+{
+"n": "St. Lucia",
+"v": 2605148148.1481,
+"p": 1.14
+},
+{
+"n": "Antigua and Barbuda",
+"v": 2162366666.6667,
+"p": 0.94
+},
+{
+"n": "Grenada",
+"v": 1402681481.4815,
+"p": 0.61
+},
+{
+"n": "St. Kitts and Nevis",
+"v": 1122388888.8889,
+"p": 0.49
+},
+{
+"n": "St. Vincent and the Grenadines",
+"v": 1126477777.7778,
+"p": 0.49
+},
+{
+"n": "Dominica",
+"v": 688881481.4815,
+"p": 0.3
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Money & business"
+},
+{
+"cat": "Food & drink",
+"q": "A country’s share of the cocoa beans in reviewed craft chocolate bars",
+"pool": "bean origin",
+"structure": "partition",
+"unit": "",
+"total": 2530.0,
+"src": [
+{
+"name": "Flavors of Cacao via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-01-18"
+}
+],
+"asOf": "2006–2021",
+"method": "dataset",
+"conf": "high",
+"note": "2,500 bars.",
+"id": "dd89c30fa",
+"theme": "A country’s share of the cocoa beans in reviewed craft chocolate bars",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Venezuela",
+"v": 253.0,
+"p": 10.0
+},
+{
+"n": "Peru",
+"v": 244.0,
+"p": 9.64
+},
+{
+"n": "Dominican Republic",
+"v": 226.0,
+"p": 8.93
+},
+{
+"n": "Ecuador",
+"v": 219.0,
+"p": 8.66
+},
+{
+"n": "Madagascar",
+"v": 177.0,
+"p": 7.0
+},
+{
+"n": "Blend",
+"v": 156.0,
+"p": 6.17
+},
+{
+"n": "Nicaragua",
+"v": 100.0,
+"p": 3.95
+},
+{
+"n": "Bolivia",
+"v": 80.0,
+"p": 3.16
+},
+{
+"n": "Tanzania",
+"v": 79.0,
+"p": 3.12
+},
+{
+"n": "Colombia",
+"v": 79.0,
+"p": 3.12
+},
+{
+"n": "Brazil",
+"v": 78.0,
+"p": 3.08
+},
+{
+"n": "Belize",
+"v": 76.0,
+"p": 3.0
+},
+{
+"n": "Vietnam",
+"v": 73.0,
+"p": 2.89
+},
+{
+"n": "Guatemala",
+"v": 62.0,
+"p": 2.45
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Food & drink"
+},
+{
+"cat": "Science & nature",
+"q": "A country’s share of the world’s CO₂ emissions",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 38647.414,
+"src": [
+{
+"name": "Our World in Data CO₂ dataset (Global Carbon Project)",
+"url": "https://github.com/owid/co2-data"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "Fossil fuels and industry; top 14.",
+"id": "dfce897f4",
+"theme": "A country’s share of the world’s CO₂ emissions",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "China",
+"v": 12401.106,
+"p": 32.09
+},
+{
+"n": "United States",
+"v": 4911.72,
+"p": 12.71
+},
+{
+"n": "India",
+"v": 3175.552,
+"p": 8.22
+},
+{
+"n": "Russia",
+"v": 1788.47,
+"p": 4.63
+},
+{
+"n": "Japan",
+"v": 969.621,
+"p": 2.51
+},
+{
+"n": "Iran",
+"v": 842.602,
+"p": 2.18
+},
+{
+"n": "Indonesia",
+"v": 791.918,
+"p": 2.05
+},
+{
+"n": "Saudi Arabia",
+"v": 630.765,
+"p": 1.63
+},
+{
+"n": "South Korea",
+"v": 584.773,
+"p": 1.51
+},
+{
+"n": "Germany",
+"v": 573.925,
+"p": 1.49
+},
+{
+"n": "Canada",
+"v": 540.0,
+"p": 1.4
+},
+{
+"n": "Brazil",
+"v": 490.744,
+"p": 1.27
+},
+{
+"n": "Mexico",
+"v": 471.448,
+"p": 1.22
+},
+{
+"n": "Türkiye",
+"v": 467.814,
+"p": 1.21
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "TV, film & music",
+"q": "A film’s share of the worldwide takings of the 2000s’ ten biggest films (in this dataset)",
+"pool": "film",
+"structure": "partition",
+"unit": "",
+"total": 8045394278.0,
+"src": [
+{
+"name": "The Numbers via FiveThirtyEight (TidyTuesday)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2018/2018-10-23"
+}
+],
+"asOf": "2000s",
+"method": "dataset",
+"conf": "high",
+"note": "Films with a known budget; not inflation-adjusted.",
+"id": "d56630dea",
+"theme": "A film’s share of the worldwide takings of the 2000s’ ten biggest films (in this dataset)",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Shrek 2",
+"v": 937008132.0,
+"p": 11.65
+},
+{
+"n": "Finding Nemo",
+"v": 936429370.0,
+"p": 11.64
+},
+{
+"n": "Harry Potter and the Goblet of Fire",
+"v": 896911078.0,
+"p": 11.15
+},
+{
+"n": "Ice Age: Dawn of the Dinosaurs",
+"v": 859701857.0,
+"p": 10.69
+},
+{
+"n": "Spider-Man",
+"v": 821706375.0,
+"p": 10.21
+},
+{
+"n": "Shrek the Third",
+"v": 807330936.0,
+"p": 10.03
+},
+{
+"n": "The Matrix Reloaded",
+"v": 738576929.0,
+"p": 9.18
+},
+{
+"n": "Transformers",
+"v": 708272592.0,
+"p": 8.8
+},
+{
+"n": "The Twilight Saga: New Moon",
+"v": 687557727.0,
+"p": 8.55
+},
+{
+"n": "Ice Age: The Meltdown",
+"v": 651899282.0,
+"p": 8.1
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Film & TV"
+},
+{
+"cat": "TV, film & music",
+"q": "A film’s share of the worldwide takings of the 2010s’ ten biggest films (in this dataset)",
+"pool": "film",
+"structure": "partition",
+"unit": "",
+"total": 9911384764.0,
+"src": [
+{
+"name": "The Numbers via FiveThirtyEight (TidyTuesday)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2018/2018-10-23"
+}
+],
+"asOf": "2010s",
+"method": "dataset",
+"conf": "high",
+"note": "Films with a known budget; not inflation-adjusted.",
+"id": "d1e394d32",
+"theme": "A film’s share of the worldwide takings of the 2010s’ ten biggest films (in this dataset)",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Jurassic World: Fallen Kingdom",
+"v": 1304866322.0,
+"p": 13.17
+},
+{
+"n": "Minions",
+"v": 1162781621.0,
+"p": 11.73
+},
+{
+"n": "Despicable Me 3",
+"v": 1034520868.0,
+"p": 10.44
+},
+{
+"n": "Zootopia",
+"v": 1019706594.0,
+"p": 10.29
+},
+{
+"n": "Despicable Me 2",
+"v": 975216835.0,
+"p": 9.84
+},
+{
+"n": "Jumanji: Welcome to the Jungle",
+"v": 961758540.0,
+"p": 9.7
+},
+{
+"n": "The Secret Life of Pets",
+"v": 886767422.0,
+"p": 8.95
+},
+{
+"n": "Ice Age: Continental Drift",
+"v": 879765137.0,
+"p": 8.88
+},
+{
+"n": "The Hunger Games: Catching Fire",
+"v": 864868047.0,
+"p": 8.73
+},
+{
+"n": "Wonder Woman",
+"v": 821133378.0,
+"p": 8.28
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Film & TV"
+},
+{
+"cat": "Books & words",
+"q": "An author’s share of all weeks on the New York Times fiction best-seller list, among the 12 authors with the most",
+"pool": "author",
+"structure": "partition",
+"unit": "",
+"total": null,
+"items": [
+{
+"n": "Danielle Steel",
+"v": 957.0,
+"p": 14.95
+},
+{
+"n": "Stephen King",
+"v": 892.0,
+"p": 13.93
+},
+{
+"n": "John Grisham",
+"v": 789.0,
+"p": 12.32
+},
+{
+"n": "Taylor Caldwell",
+"v": 524.0,
+"p": 8.18
+},
+{
+"n": "James A. Michener",
+"v": 477.0,
+"p": 7.45
+},
+{
+"n": "Robert Ludlum",
+"v": 406.0,
+"p": 6.34
+},
+{
+"n": "Leon Uris",
+"v": 405.0,
+"p": 6.33
+},
+{
+"n": "Mary Higgins Clark",
+"v": 403.0,
+"p": 6.29
+},
+{
+"n": "David Baldacci",
+"v": 396.0,
+"p": 6.19
+},
+{
+"n": "Nicholas Sparks",
+"v": 390.0,
+"p": 6.09
+},
+{
+"n": "Tom Clancy",
+"v": 388.0,
+"p": 6.06
+},
+{
+"n": "Herman Wouk",
+"v": 375.0,
+"p": 5.86
+}
+],
+"src": [
+{
+"name": "New York Times fiction best sellers (Post45 Data Collective) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-10",
+"licence": ""
+}
+],
+"asOf": "1931–2020",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "An author’s share of all weeks on the New York Times fiction best-seller list, among the 12 authors with the most",
+"deck": "Person",
+"w": 1,
+"id": "d2f068610",
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Books"
+},
+{
+"cat": "History & people",
+"q": "A type of password’s share of the 500 most common passwords",
+"pool": "password type",
+"structure": "partition",
+"unit": "",
+"total": 500.0,
+"src": [
+{
+"name": "Information is Beautiful via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-14"
+}
+],
+"asOf": "2019",
+"method": "dataset",
+"conf": "high",
+"note": "Information is Beautiful.",
+"id": "db4fdf2bf",
+"theme": "A type of password’s share of the 500 most common passwords",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "name",
+"v": 183.0,
+"p": 36.6
+},
+{
+"n": "cool-macho",
+"v": 79.0,
+"p": 15.8
+},
+{
+"n": "simple-alphanumeric",
+"v": 61.0,
+"p": 12.2
+},
+{
+"n": "fluffy",
+"v": 44.0,
+"p": 8.8
+},
+{
+"n": "sport",
+"v": 37.0,
+"p": 7.4
+},
+{
+"n": "nerdy-pop",
+"v": 30.0,
+"p": 6.0
+},
+{
+"n": "animal",
+"v": 29.0,
+"p": 5.8
+},
+{
+"n": "password-related",
+"v": 15.0,
+"p": 3.0
+},
+{
+"n": "food",
+"v": 11.0,
+"p": 2.2
+},
+{
+"n": "rebellious-rude",
+"v": 11.0,
+"p": 2.2
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "People & society"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of France’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 569.98,
+"items": [
+{
+"n": "Nuclear",
+"v": 392.07,
+"p": 68.79
+},
+{
+"n": "Hydro",
+"v": 59.41,
+"p": 10.42
+},
+{
+"n": "Wind",
+"v": 46.49,
+"p": 8.16
+},
+{
+"n": "Solar",
+"v": 31.82,
+"p": 5.58
+},
+{
+"n": "Gas",
+"v": 17.25,
+"p": 3.03
+},
+{
+"n": "Oil",
+"v": 10.36,
+"p": 1.82
+},
+{
+"n": "Bioenergy",
+"v": 10.27,
+"p": 1.8
+},
+{
+"n": "Coal",
+"v": 1.74,
+"p": 0.31
+},
+{
+"n": "Other renewables",
+"v": 0.57,
+"p": 0.1
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d45e6b86e",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Spain’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 287.89,
+"items": [
+{
+"n": "Solar",
+"v": 62.9,
+"p": 21.85
+},
+{
+"n": "Gas",
+"v": 62.06,
+"p": 21.56
+},
+{
+"n": "Wind",
+"v": 58.76,
+"p": 20.41
+},
+{
+"n": "Nuclear",
+"v": 54.07,
+"p": 18.78
+},
+{
+"n": "Hydro",
+"v": 32.74,
+"p": 11.37
+},
+{
+"n": "Oil",
+"v": 10.03,
+"p": 3.48
+},
+{
+"n": "Bioenergy",
+"v": 6.41,
+"p": 2.23
+},
+{
+"n": "Coal",
+"v": 0.92,
+"p": 0.32
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dc0751cf0",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Italy’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 264.7,
+"items": [
+{
+"n": "Gas",
+"v": 125.05,
+"p": 47.24
+},
+{
+"n": "Solar",
+"v": 44.63,
+"p": 16.86
+},
+{
+"n": "Hydro",
+"v": 41.7,
+"p": 15.75
+},
+{
+"n": "Wind",
+"v": 21.48,
+"p": 8.11
+},
+{
+"n": "Bioenergy",
+"v": 15.61,
+"p": 5.9
+},
+{
+"n": "Oil",
+"v": 6.81,
+"p": 2.57
+},
+{
+"n": "Other renewables",
+"v": 5.69,
+"p": 2.15
+},
+{
+"n": "Coal",
+"v": 3.73,
+"p": 1.41
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d63bb3ecc",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of the Netherlands’ electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 134.96,
+"items": [
+{
+"n": "Gas",
+"v": 47.09,
+"p": 34.89
+},
+{
+"n": "Wind",
+"v": 33.7,
+"p": 24.97
+},
+{
+"n": "Solar",
+"v": 28.5,
+"p": 21.12
+},
+{
+"n": "Coal",
+"v": 9.55,
+"p": 7.08
+},
+{
+"n": "Bioenergy",
+"v": 6.85,
+"p": 5.08
+},
+{
+"n": "Oil",
+"v": 5.23,
+"p": 3.88
+},
+{
+"n": "Nuclear",
+"v": 3.99,
+"p": 2.96
+},
+{
+"n": "Hydro",
+"v": 0.05,
+"p": 0.04
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "def5ec688",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Sweden’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 170.71,
+"items": [
+{
+"n": "Hydro",
+"v": 68.24,
+"p": 39.97
+},
+{
+"n": "Nuclear",
+"v": 47.1,
+"p": 27.59
+},
+{
+"n": "Wind",
+"v": 38.9,
+"p": 22.79
+},
+{
+"n": "Bioenergy",
+"v": 9.96,
+"p": 5.83
+},
+{
+"n": "Solar",
+"v": 4.43,
+"p": 2.6
+},
+{
+"n": "Oil",
+"v": 1.97,
+"p": 1.15
+},
+{
+"n": "Gas",
+"v": 0.11,
+"p": 0.06
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d320d0dea",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Germany’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 500.47,
+"items": [
+{
+"n": "Wind",
+"v": 136.03,
+"p": 27.18
+},
+{
+"n": "Coal",
+"v": 103.15,
+"p": 20.61
+},
+{
+"n": "Solar",
+"v": 89.62,
+"p": 17.91
+},
+{
+"n": "Gas",
+"v": 82.67,
+"p": 16.52
+},
+{
+"n": "Bioenergy",
+"v": 50.53,
+"p": 10.1
+},
+{
+"n": "Hydro",
+"v": 19.56,
+"p": 3.91
+},
+{
+"n": "Oil",
+"v": 18.91,
+"p": 3.78
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d03a0ced9",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of the USA’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 4519.79,
+"items": [
+{
+"n": "Gas",
+"v": 1807.34,
+"p": 39.99
+},
+{
+"n": "Nuclear",
+"v": 784.78,
+"p": 17.36
+},
+{
+"n": "Coal",
+"v": 737.15,
+"p": 16.31
+},
+{
+"n": "Wind",
+"v": 464.39,
+"p": 10.27
+},
+{
+"n": "Solar",
+"v": 388.82,
+"p": 8.6
+},
+{
+"n": "Hydro",
+"v": 241.7,
+"p": 5.35
+},
+{
+"n": "Bioenergy",
+"v": 46.19,
+"p": 1.02
+},
+{
+"n": "Oil",
+"v": 31.72,
+"p": 0.7
+},
+{
+"n": "Other renewables",
+"v": 17.7,
+"p": 0.39
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dc67f67c9",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Finland’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 82.3,
+"items": [
+{
+"n": "Nuclear",
+"v": 32.82,
+"p": 39.88
+},
+{
+"n": "Wind",
+"v": 22.58,
+"p": 27.44
+},
+{
+"n": "Hydro",
+"v": 12.44,
+"p": 15.12
+},
+{
+"n": "Bioenergy",
+"v": 10.34,
+"p": 12.56
+},
+{
+"n": "Oil",
+"v": 1.9,
+"p": 2.31
+},
+{
+"n": "Solar",
+"v": 0.98,
+"p": 1.19
+},
+{
+"n": "Gas",
+"v": 0.95,
+"p": 1.15
+},
+{
+"n": "Coal",
+"v": 0.16,
+"p": 0.19
+},
+{
+"n": "Other renewables",
+"v": 0.13,
+"p": 0.16
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d921589fa",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of China’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 10583.36,
+"items": [
+{
+"n": "Coal",
+"v": 5751.56,
+"p": 54.35
+},
+{
+"n": "Hydro",
+"v": 1397.06,
+"p": 13.2
+},
+{
+"n": "Solar",
+"v": 1174.96,
+"p": 11.1
+},
+{
+"n": "Wind",
+"v": 1135.44,
+"p": 10.73
+},
+{
+"n": "Nuclear",
+"v": 487.61,
+"p": 4.61
+},
+{
+"n": "Gas",
+"v": 334.17,
+"p": 3.16
+},
+{
+"n": "Bioenergy",
+"v": 213.01,
+"p": 2.01
+},
+{
+"n": "Oil",
+"v": 89.55,
+"p": 0.85
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d85c60250",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of India’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 2081.6,
+"items": [
+{
+"n": "Coal",
+"v": 1474.15,
+"p": 70.82
+},
+{
+"n": "Solar",
+"v": 195.99,
+"p": 9.42
+},
+{
+"n": "Hydro",
+"v": 177.97,
+"p": 8.55
+},
+{
+"n": "Wind",
+"v": 103.98,
+"p": 5.0
+},
+{
+"n": "Nuclear",
+"v": 53.83,
+"p": 2.59
+},
+{
+"n": "Gas",
+"v": 48.54,
+"p": 2.33
+},
+{
+"n": "Bioenergy",
+"v": 23.04,
+"p": 1.11
+},
+{
+"n": "Oil",
+"v": 4.1,
+"p": 0.2
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d237426d8",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Japan’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 1029.86,
+"items": [
+{
+"n": "Gas",
+"v": 337.57,
+"p": 32.78
+},
+{
+"n": "Coal",
+"v": 330.08,
+"p": 32.05
+},
+{
+"n": "Solar",
+"v": 101.06,
+"p": 9.81
+},
+{
+"n": "Nuclear",
+"v": 94.09,
+"p": 9.14
+},
+{
+"n": "Hydro",
+"v": 73.9,
+"p": 7.18
+},
+{
+"n": "Bioenergy",
+"v": 54.92,
+"p": 5.33
+},
+{
+"n": "Oil",
+"v": 25.39,
+"p": 2.47
+},
+{
+"n": "Wind",
+"v": 12.85,
+"p": 1.25
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d2705cd9c",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Chile’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 88.5,
+"items": [
+{
+"n": "Solar",
+"v": 22.18,
+"p": 25.06
+},
+{
+"n": "Hydro",
+"v": 19.68,
+"p": 22.24
+},
+{
+"n": "Coal",
+"v": 15.72,
+"p": 17.76
+},
+{
+"n": "Gas",
+"v": 13.54,
+"p": 15.3
+},
+{
+"n": "Wind",
+"v": 11.58,
+"p": 13.08
+},
+{
+"n": "Bioenergy",
+"v": 5.03,
+"p": 5.68
+},
+{
+"n": "Oil",
+"v": 0.5,
+"p": 0.56
+},
+{
+"n": "Other renewables",
+"v": 0.27,
+"p": 0.31
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d99afd6ca",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "An energy source’s share of United Kingdom’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 100.0,
+"src": [
+{
+"name": "Our World in Data energy dataset (Ember, Energy Institute)",
+"url": "https://github.com/owid/energy-data"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Share of electricity generated.",
+"id": "d4e1a1691",
+"theme": "An energy source’s share of United Kingdom’s electricity",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Gas",
+"v": 31.101,
+"p": 31.1
+},
+{
+"n": "Wind",
+"v": 29.366,
+"p": 29.37
+},
+{
+"n": "Bioenergy",
+"v": 14.098,
+"p": 14.1
+},
+{
+"n": "Nuclear",
+"v": 12.446,
+"p": 12.45
+},
+{
+"n": "Solar",
+"v": 6.609,
+"p": 6.61
+},
+{
+"n": "Oil",
+"v": 4.369,
+"p": 4.37
+},
+{
+"n": "Hydro",
+"v": 1.899,
+"p": 1.9
+},
+{
+"n": "Coal",
+"v": 0.113,
+"p": 0.11
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of the UK’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 292.31,
+"items": [
+{
+"n": "Gas",
+"v": 90.91,
+"p": 31.1
+},
+{
+"n": "Wind",
+"v": 85.84,
+"p": 29.37
+},
+{
+"n": "Bioenergy",
+"v": 41.21,
+"p": 14.1
+},
+{
+"n": "Nuclear",
+"v": 36.38,
+"p": 12.45
+},
+{
+"n": "Solar",
+"v": 19.32,
+"p": 6.61
+},
+{
+"n": "Oil",
+"v": 12.77,
+"p": 4.37
+},
+{
+"n": "Hydro",
+"v": 5.55,
+"p": 1.9
+},
+{
+"n": "Coal",
+"v": 0.33,
+"p": 0.11
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d12dd898c",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Brazil’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 750.53,
+"items": [
+{
+"n": "Hydro",
+"v": 388.63,
+"p": 51.78
+},
+{
+"n": "Wind",
+"v": 117.58,
+"p": 15.67
+},
+{
+"n": "Solar",
+"v": 88.64,
+"p": 11.81
+},
+{
+"n": "Bioenergy",
+"v": 55.12,
+"p": 7.34
+},
+{
+"n": "Gas",
+"v": 54.85,
+"p": 7.31
+},
+{
+"n": "Coal",
+"v": 17.19,
+"p": 2.29
+},
+{
+"n": "Nuclear",
+"v": 15.87,
+"p": 2.11
+},
+{
+"n": "Oil",
+"v": 12.65,
+"p": 1.69
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dcfcdc5a4",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Canada’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 652.44,
+"items": [
+{
+"n": "Hydro",
+"v": 344.74,
+"p": 52.84
+},
+{
+"n": "Gas",
+"v": 115.9,
+"p": 17.76
+},
+{
+"n": "Nuclear",
+"v": 85.32,
+"p": 13.08
+},
+{
+"n": "Wind",
+"v": 51.48,
+"p": 7.89
+},
+{
+"n": "Coal",
+"v": 26.68,
+"p": 4.09
+},
+{
+"n": "Bioenergy",
+"v": 10.52,
+"p": 1.61
+},
+{
+"n": "Solar",
+"v": 10.17,
+"p": 1.56
+},
+{
+"n": "Oil",
+"v": 7.63,
+"p": 1.17
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d24ddafa8",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Poland’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 173.26,
+"items": [
+{
+"n": "Coal",
+"v": 87.32,
+"p": 50.4
+},
+{
+"n": "Gas",
+"v": 24.82,
+"p": 14.33
+},
+{
+"n": "Wind",
+"v": 24.62,
+"p": 14.21
+},
+{
+"n": "Solar",
+"v": 19.55,
+"p": 11.28
+},
+{
+"n": "Bioenergy",
+"v": 8.48,
+"p": 4.89
+},
+{
+"n": "Oil",
+"v": 6.53,
+"p": 3.77
+},
+{
+"n": "Hydro",
+"v": 1.7,
+"p": 0.98
+},
+{
+"n": "Other renewables",
+"v": 0.24,
+"p": 0.14
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "db9bbed94",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Mexico’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 356.96999999999997,
+"items": [
+{
+"n": "Gas",
+"v": 219.92,
+"p": 61.61
+},
+{
+"n": "Oil",
+"v": 33.58,
+"p": 9.41
+},
+{
+"n": "Hydro",
+"v": 28.75,
+"p": 8.05
+},
+{
+"n": "Solar",
+"v": 26.34,
+"p": 7.38
+},
+{
+"n": "Wind",
+"v": 21.38,
+"p": 5.99
+},
+{
+"n": "Coal",
+"v": 10.88,
+"p": 3.05
+},
+{
+"n": "Nuclear",
+"v": 10.16,
+"p": 2.85
+},
+{
+"n": "Bioenergy",
+"v": 5.96,
+"p": 1.67
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "db51eaf5a",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Turkey’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 353.86,
+"items": [
+{
+"n": "Coal",
+"v": 121.4,
+"p": 34.31
+},
+{
+"n": "Gas",
+"v": 78.36,
+"p": 22.14
+},
+{
+"n": "Hydro",
+"v": 57.27,
+"p": 16.18
+},
+{
+"n": "Wind",
+"v": 39.42,
+"p": 11.14
+},
+{
+"n": "Solar",
+"v": 37.25,
+"p": 10.53
+},
+{
+"n": "Other renewables",
+"v": 10.65,
+"p": 3.01
+},
+{
+"n": "Bioenergy",
+"v": 8.48,
+"p": 2.4
+},
+{
+"n": "Oil",
+"v": 1.03,
+"p": 0.29
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d2aa33791",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Ukraine’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 111.51,
+"items": [
+{
+"n": "Nuclear",
+"v": 62.18,
+"p": 55.76
+},
+{
+"n": "Coal",
+"v": 23.32,
+"p": 20.91
+},
+{
+"n": "Hydro",
+"v": 11.02,
+"p": 9.88
+},
+{
+"n": "Gas",
+"v": 7.18,
+"p": 6.44
+},
+{
+"n": "Solar",
+"v": 5.08,
+"p": 4.56
+},
+{
+"n": "Wind",
+"v": 1.42,
+"p": 1.27
+},
+{
+"n": "Bioenergy",
+"v": 0.78,
+"p": 0.7
+},
+{
+"n": "Oil",
+"v": 0.53,
+"p": 0.48
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2022",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "de42c7c57",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Czechia’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 75.5,
+"items": [
+{
+"n": "Nuclear",
+"v": 31.94,
+"p": 42.3
+},
+{
+"n": "Coal",
+"v": 26.6,
+"p": 35.23
+},
+{
+"n": "Bioenergy",
+"v": 6.05,
+"p": 8.01
+},
+{
+"n": "Solar",
+"v": 4.39,
+"p": 5.81
+},
+{
+"n": "Gas",
+"v": 4.08,
+"p": 5.4
+},
+{
+"n": "Hydro",
+"v": 1.71,
+"p": 2.26
+},
+{
+"n": "Wind",
+"v": 0.57,
+"p": 0.75
+},
+{
+"n": "Oil",
+"v": 0.16,
+"p": 0.21
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d169bedbc",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Romania’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 49.81,
+"items": [
+{
+"n": "Hydro",
+"v": 12.09,
+"p": 24.27
+},
+{
+"n": "Nuclear",
+"v": 10.2,
+"p": 20.48
+},
+{
+"n": "Gas",
+"v": 9.32,
+"p": 18.71
+},
+{
+"n": "Coal",
+"v": 6.68,
+"p": 13.41
+},
+{
+"n": "Wind",
+"v": 5.97,
+"p": 11.99
+},
+{
+"n": "Solar",
+"v": 4.88,
+"p": 9.8
+},
+{
+"n": "Bioenergy",
+"v": 0.49,
+"p": 0.98
+},
+{
+"n": "Oil",
+"v": 0.18,
+"p": 0.36
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d4e9690a0",
+"deck": "Nature",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Pakistan’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 195.03,
+"items": [
+{
+"n": "Gas",
+"v": 41.05,
+"p": 21.05
+},
+{
+"n": "Hydro",
+"v": 39.35,
+"p": 20.18
+},
+{
+"n": "Solar",
+"v": 36.61,
+"p": 18.77
+},
+{
+"n": "Coal",
+"v": 28.91,
+"p": 14.82
+},
+{
+"n": "Nuclear",
+"v": 23.71,
+"p": 12.16
+},
+{
+"n": "Oil",
+"v": 17.99,
+"p": 9.22
+},
+{
+"n": "Wind",
+"v": 5.74,
+"p": 2.94
+},
+{
+"n": "Bioenergy",
+"v": 1.67,
+"p": 0.86
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "dca175e98",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Argentina’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 153.15,
+"items": [
+{
+"n": "Gas",
+"v": 80.69,
+"p": 52.69
+},
+{
+"n": "Hydro",
+"v": 26.25,
+"p": 17.14
+},
+{
+"n": "Wind",
+"v": 18.62,
+"p": 12.16
+},
+{
+"n": "Nuclear",
+"v": 10.76,
+"p": 7.03
+},
+{
+"n": "Oil",
+"v": 5.92,
+"p": 3.87
+},
+{
+"n": "Solar",
+"v": 5.14,
+"p": 3.36
+},
+{
+"n": "Bioenergy",
+"v": 2.95,
+"p": 1.93
+},
+{
+"n": "Coal",
+"v": 2.82,
+"p": 1.84
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dbf358b11",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Indonesia’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 371.54,
+"items": [
+{
+"n": "Coal",
+"v": 228.43,
+"p": 61.48
+},
+{
+"n": "Gas",
+"v": 68.78,
+"p": 18.51
+},
+{
+"n": "Hydro",
+"v": 27.29,
+"p": 7.35
+},
+{
+"n": "Bioenergy",
+"v": 21.33,
+"p": 5.74
+},
+{
+"n": "Other renewables",
+"v": 16.77,
+"p": 4.51
+},
+{
+"n": "Oil",
+"v": 7.12,
+"p": 1.92
+},
+{
+"n": "Solar",
+"v": 1.35,
+"p": 0.36
+},
+{
+"n": "Wind",
+"v": 0.47,
+"p": 0.13
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2024",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "defc13719",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of New Zealand’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 43.339999999999996,
+"items": [
+{
+"n": "Hydro",
+"v": 23.77,
+"p": 54.85
+},
+{
+"n": "Other renewables",
+"v": 9.44,
+"p": 21.78
+},
+{
+"n": "Wind",
+"v": 4.22,
+"p": 9.74
+},
+{
+"n": "Gas",
+"v": 3.84,
+"p": 8.86
+},
+{
+"n": "Oil",
+"v": 0.64,
+"p": 1.48
+},
+{
+"n": "Bioenergy",
+"v": 0.57,
+"p": 1.32
+},
+{
+"n": "Coal",
+"v": 0.49,
+"p": 1.13
+},
+{
+"n": "Solar",
+"v": 0.37,
+"p": 0.85
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dd8266cfd",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of South Korea’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 624.66,
+"items": [
+{
+"n": "Coal",
+"v": 194.53,
+"p": 31.14
+},
+{
+"n": "Nuclear",
+"v": 184.67,
+"p": 29.56
+},
+{
+"n": "Gas",
+"v": 174.58,
+"p": 27.95
+},
+{
+"n": "Solar",
+"v": 37.8,
+"p": 6.05
+},
+{
+"n": "Bioenergy",
+"v": 19.69,
+"p": 3.15
+},
+{
+"n": "Oil",
+"v": 5.95,
+"p": 0.95
+},
+{
+"n": "Hydro",
+"v": 3.8,
+"p": 0.61
+},
+{
+"n": "Wind",
+"v": 3.64,
+"p": 0.58
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d3fae225a",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Switzerland’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 65.02000000000001,
+"items": [
+{
+"n": "Hydro",
+"v": 33.99,
+"p": 52.28
+},
+{
+"n": "Nuclear",
+"v": 19.42,
+"p": 29.87
+},
+{
+"n": "Solar",
+"v": 7.89,
+"p": 12.13
+},
+{
+"n": "Oil",
+"v": 1.23,
+"p": 1.89
+},
+{
+"n": "Bioenergy",
+"v": 1.04,
+"p": 1.6
+},
+{
+"n": "Other renewables",
+"v": 1.04,
+"p": 1.6
+},
+{
+"n": "Gas",
+"v": 0.27,
+"p": 0.42
+},
+{
+"n": "Wind",
+"v": 0.14,
+"p": 0.22
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "db3af2479",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of the Philippines’ electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 123.12,
+"items": [
+{
+"n": "Coal",
+"v": 72.23,
+"p": 58.67
+},
+{
+"n": "Gas",
+"v": 21.25,
+"p": 17.26
+},
+{
+"n": "Hydro",
+"v": 12.7,
+"p": 10.32
+},
+{
+"n": "Other renewables",
+"v": 10.09,
+"p": 8.2
+},
+{
+"n": "Solar",
+"v": 3.0,
+"p": 2.44
+},
+{
+"n": "Wind",
+"v": 1.46,
+"p": 1.19
+},
+{
+"n": "Bioenergy",
+"v": 1.45,
+"p": 1.18
+},
+{
+"n": "Oil",
+"v": 0.94,
+"p": 0.76
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d218207fe",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Greece’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 58.27,
+"items": [
+{
+"n": "Gas",
+"v": 22.39,
+"p": 38.42
+},
+{
+"n": "Solar",
+"v": 12.92,
+"p": 22.17
+},
+{
+"n": "Wind",
+"v": 11.91,
+"p": 20.44
+},
+{
+"n": "Oil",
+"v": 4.18,
+"p": 7.17
+},
+{
+"n": "Hydro",
+"v": 3.42,
+"p": 5.87
+},
+{
+"n": "Coal",
+"v": 2.74,
+"p": 4.7
+},
+{
+"n": "Bioenergy",
+"v": 0.71,
+"p": 1.22
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d2abaef71",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Denmark’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 33.300000000000004,
+"items": [
+{
+"n": "Wind",
+"v": 19.21,
+"p": 57.69
+},
+{
+"n": "Bioenergy",
+"v": 6.68,
+"p": 20.06
+},
+{
+"n": "Solar",
+"v": 4.45,
+"p": 13.36
+},
+{
+"n": "Oil",
+"v": 1.24,
+"p": 3.72
+},
+{
+"n": "Coal",
+"v": 0.89,
+"p": 2.67
+},
+{
+"n": "Gas",
+"v": 0.81,
+"p": 2.43
+},
+{
+"n": "Hydro",
+"v": 0.02,
+"p": 0.06
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d744f156b",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Belgium’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 72.89,
+"items": [
+{
+"n": "Nuclear",
+"v": 24.11,
+"p": 33.08
+},
+{
+"n": "Gas",
+"v": 15.7,
+"p": 21.54
+},
+{
+"n": "Wind",
+"v": 13.72,
+"p": 18.82
+},
+{
+"n": "Solar",
+"v": 10.45,
+"p": 14.34
+},
+{
+"n": "Oil",
+"v": 4.7,
+"p": 6.45
+},
+{
+"n": "Bioenergy",
+"v": 3.77,
+"p": 5.17
+},
+{
+"n": "Hydro",
+"v": 0.44,
+"p": 0.6
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d8f962f4d",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Vietnam’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 309.99,
+"items": [
+{
+"n": "Coal",
+"v": 149.24,
+"p": 48.14
+},
+{
+"n": "Hydro",
+"v": 102.35,
+"p": 33.02
+},
+{
+"n": "Solar",
+"v": 23.04,
+"p": 7.43
+},
+{
+"n": "Gas",
+"v": 19.34,
+"p": 6.24
+},
+{
+"n": "Wind",
+"v": 14.37,
+"p": 4.64
+},
+{
+"n": "Bioenergy",
+"v": 1.03,
+"p": 0.33
+},
+{
+"n": "Oil",
+"v": 0.62,
+"p": 0.2
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d314888ee",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Morocco’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 44.5,
+"items": [
+{
+"n": "Coal",
+"v": 27.37,
+"p": 61.51
+},
+{
+"n": "Wind",
+"v": 7.14,
+"p": 16.04
+},
+{
+"n": "Gas",
+"v": 4.86,
+"p": 10.92
+},
+{
+"n": "Solar",
+"v": 2.57,
+"p": 5.78
+},
+{
+"n": "Oil",
+"v": 1.61,
+"p": 3.62
+},
+{
+"n": "Hydro",
+"v": 0.91,
+"p": 2.04
+},
+{
+"n": "Bioenergy",
+"v": 0.04,
+"p": 0.09
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d13bc3afc",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Portugal’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 51.13,
+"items": [
+{
+"n": "Hydro",
+"v": 15.18,
+"p": 29.69
+},
+{
+"n": "Wind",
+"v": 13.67,
+"p": 26.74
+},
+{
+"n": "Solar",
+"v": 8.86,
+"p": 17.33
+},
+{
+"n": "Gas",
+"v": 8.39,
+"p": 16.41
+},
+{
+"n": "Bioenergy",
+"v": 3.48,
+"p": 6.81
+},
+{
+"n": "Oil",
+"v": 1.35,
+"p": 2.64
+},
+{
+"n": "Other renewables",
+"v": 0.2,
+"p": 0.39
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d1c7ad119",
+"theme": "elec-mix",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Thailand’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 188.24,
+"items": [
+{
+"n": "Gas",
+"v": 123.34,
+"p": 65.52
+},
+{
+"n": "Coal",
+"v": 33.56,
+"p": 17.83
+},
+{
+"n": "Bioenergy",
+"v": 10.19,
+"p": 5.41
+},
+{
+"n": "Solar",
+"v": 9.98,
+"p": 5.3
+},
+{
+"n": "Hydro",
+"v": 7.62,
+"p": 4.05
+},
+{
+"n": "Wind",
+"v": 3.41,
+"p": 1.81
+},
+{
+"n": "Oil",
+"v": 0.14,
+"p": 0.07
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "d50a04657",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "Science & nature",
+"q": "A source’s share of Colombia’s electricity",
+"pool": "energy source",
+"structure": "partition",
+"unit": "",
+"total": 90.36,
+"items": [
+{
+"n": "Hydro",
+"v": 62.5,
+"p": 69.17
+},
+{
+"n": "Gas",
+"v": 12.43,
+"p": 13.76
+},
+{
+"n": "Coal",
+"v": 5.53,
+"p": 6.12
+},
+{
+"n": "Solar",
+"v": 4.6,
+"p": 5.09
+},
+{
+"n": "Oil",
+"v": 2.8,
+"p": 3.1
+},
+{
+"n": "Bioenergy",
+"v": 2.35,
+"p": 2.6
+},
+{
+"n": "Wind",
+"v": 0.15,
+"p": 0.17
+}
+],
+"src": [
+{
+"name": "Our World in Data, energy dataset (GitHub)",
+"url": "https://github.com/owid/energy-data",
+"licence": "CC BY 4.0"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "elec-mix",
+"id": "dbfff8ba5",
+"deck": "Nature",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Science & nature"
+},
+{
+"cat": "TV, film & music",
+"q": "A country’s share of all Best International Feature Oscar wins",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 70.0,
+"items": [
+{
+"n": "Italy",
+"v": 11.0,
+"p": 15.71
+},
+{
+"n": "France",
+"v": 9.0,
+"p": 12.86
+},
+{
+"n": "Spain",
+"v": 4.0,
+"p": 5.71
+},
+{
+"n": "Denmark",
+"v": 4.0,
+"p": 5.71
+},
+{
+"n": "Sweden",
+"v": 3.0,
+"p": 4.29
+},
+{
+"n": "Soviet Union",
+"v": 3.0,
+"p": 4.29
+},
+{
+"n": "Netherlands",
+"v": 3.0,
+"p": 4.29
+},
+{
+"n": "Germany",
+"v": 3.0,
+"p": 4.29
+},
+{
+"n": "Czechoslovakia",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Hungary",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Switzerland",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Argentina",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Austria",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Japan",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Iran",
+"v": 2.0,
+"p": 2.86
+},
+{
+"n": "Algeria",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Ivory Coast",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Russia",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Taiwan",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Bosnia & Herzegovina",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Canada",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "South Africa",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Chile",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Mexico",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "South Korea",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "United Kingdom",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 1.43
+},
+{
+"n": "Norway",
+"v": 1.0,
+"p": 1.43
+}
+],
+"src": [
+{
+"name": "Academy Awards database (DLu/oscar_data, GitHub)",
+"url": "https://github.com/DLu/oscar_data",
+"licence": "Open data"
+}
+],
+"asOf": "1956–2026 ceremony",
+"method": "dataset",
+"conf": "high",
+"note": "Competitive award only (from 1956); earlier honorary awards excluded.",
+"id": "dc1cb2d2e",
+"theme": "A country’s share of all Best International Feature Oscar wins",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Film & TV"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all London Marathon men’s winners",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": null,
+"items": [
+{
+"n": "Kenya",
+"v": 16.0,
+"p": 37.21
+},
+{
+"n": "United Kingdom",
+"v": 6.0,
+"p": 13.95
+},
+{
+"n": "Ethiopia",
+"v": 5.0,
+"p": 11.63
+},
+{
+"n": "Portugal",
+"v": 3.0,
+"p": 6.98
+},
+{
+"n": "Mexico",
+"v": 3.0,
+"p": 6.98
+},
+{
+"n": "United States",
+"v": 2.0,
+"p": 4.65
+},
+{
+"n": "Japan",
+"v": 2.0,
+"p": 4.65
+},
+{
+"n": "Morocco",
+"v": 2.0,
+"p": 4.65
+},
+{
+"n": "Norway",
+"v": 1.0,
+"p": 2.33
+},
+{
+"n": "Denmark",
+"v": 1.0,
+"p": 2.33
+},
+{
+"n": "Soviet Union",
+"v": 1.0,
+"p": 2.33
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 2.33
+}
+],
+"src": [
+{
+"name": "London Marathon winners (Wikipedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-04-25",
+"licence": ""
+}
+],
+"asOf": "1981–2022",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "A country’s share of all London Marathon men’s winners",
+"deck": "World",
+"w": 1,
+"id": "d25b790e4",
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Sport"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all London Marathon women’s winners",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": null,
+"items": [
+{
+"n": "Kenya",
+"v": 14.0,
+"p": 33.33
+},
+{
+"n": "United Kingdom",
+"v": 7.0,
+"p": 16.67
+},
+{
+"n": "Norway",
+"v": 6.0,
+"p": 14.29
+},
+{
+"n": "Germany",
+"v": 5.0,
+"p": 11.9
+},
+{
+"n": "Ethiopia",
+"v": 4.0,
+"p": 9.52
+},
+{
+"n": "Poland",
+"v": 2.0,
+"p": 4.76
+},
+{
+"n": "Portugal",
+"v": 1.0,
+"p": 2.38
+},
+{
+"n": "Ireland",
+"v": 1.0,
+"p": 2.38
+},
+{
+"n": "United States",
+"v": 1.0,
+"p": 2.38
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 2.38
+}
+],
+"src": [
+{
+"name": "London Marathon winners (Wikipedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-04-25",
+"licence": ""
+}
+],
+"asOf": "1981–2022",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "A country’s share of all London Marathon women’s winners",
+"deck": "World",
+"w": 1,
+"id": "df9ff9d7d",
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Sport"
+},
+{
+"cat": "History & people",
+"q": "A country’s share of the oldest people ever verified",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 200.0,
+"src": [
+{
+"name": "Verified oldest people (Gerontology Research Group / Wikipedia), via TidyTuesday (2023-05-30)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+}
+],
+"asOf": "2023",
+"method": "dataset",
+"conf": "high",
+"note": "Where the 200 oldest verified people (100 men, 100 women) died or lived.",
+"id": "dc065d0ee",
+"theme": "A country’s share of the oldest people ever verified",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "People",
+"items": [
+{
+"n": "United States",
+"v": 66.0,
+"p": 33.0
+},
+{
+"n": "Japan",
+"v": 46.0,
+"p": 23.0
+},
+{
+"n": "France",
+"v": 9.0,
+"p": 4.5
+},
+{
+"n": "Italy",
+"v": 9.0,
+"p": 4.5
+},
+{
+"n": "Spain",
+"v": 9.0,
+"p": 4.5
+},
+{
+"n": "United Kingdom",
+"v": 9.0,
+"p": 4.5
+},
+{
+"n": "Brazil",
+"v": 6.0,
+"p": 3.0
+},
+{
+"n": "Canada",
+"v": 5.0,
+"p": 2.5
+},
+{
+"n": "Portugal",
+"v": 5.0,
+"p": 2.5
+},
+{
+"n": "Mexico",
+"v": 4.0,
+"p": 2.0
+},
+{
+"n": "Colombia",
+"v": 3.0,
+"p": 1.5
+},
+{
+"n": "Puerto Rico",
+"v": 3.0,
+"p": 1.5
+},
+{
+"n": "Poland",
+"v": 2.0,
+"p": 1.0
+},
+{
+"n": "Netherlands",
+"v": 2.0,
+"p": 1.0
+},
+{
+"n": "Germany",
+"v": 2.0,
+"p": 1.0
+},
+{
+"n": "China",
+"v": 2.0,
+"p": 1.0
+},
+{
+"n": "Jamaica",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Ecuador",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "France (French Guiana)",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "France (Saint Barthélemy)",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Cuba",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Peru",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Dominican Republic",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Venezuela",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Israel",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Barbados",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "France (Martinique)",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "India",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "El Salvador",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Romania",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Norway",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Australia",
+"v": 1.0,
+"p": 0.5
+},
+{
+"n": "Chile",
+"v": 1.0,
+"p": 0.5
+}
+]
+},
+{
+"cat": "TV, film & music",
+"q": "A film’s share of the Oscars won by the 1950s’ ten most-awarded films",
+"pool": "film",
+"structure": "partition",
+"unit": "",
+"total": 71.0,
+"src": [
+{
+"name": "Academy Awards database (DLu/oscar_data)",
+"url": "https://github.com/DLu/oscar_data"
+}
+],
+"asOf": "1950s",
+"method": "dataset",
+"conf": "high",
+"note": "Competitive Oscars, by ceremony year.",
+"id": "d5fc329bf",
+"theme": "A film’s share of the Oscars won by the 1950s’ ten most-awarded films",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Ben-Hur",
+"v": 11.0,
+"p": 15.49
+},
+{
+"n": "Gigi",
+"v": 9.0,
+"p": 12.68
+},
+{
+"n": "From Here to Eternity",
+"v": 8.0,
+"p": 11.27
+},
+{
+"n": "On the Waterfront",
+"v": 8.0,
+"p": 11.27
+},
+{
+"n": "The Bridge on the River Kwai",
+"v": 7.0,
+"p": 9.86
+},
+{
+"n": "All about Eve",
+"v": 6.0,
+"p": 8.45
+},
+{
+"n": "An American in Paris",
+"v": 6.0,
+"p": 8.45
+},
+{
+"n": "A Place in the Sun",
+"v": 6.0,
+"p": 8.45
+},
+{
+"n": "The Bad and the Beautiful",
+"v": 5.0,
+"p": 7.04
+},
+{
+"n": "The King and I",
+"v": 5.0,
+"p": 7.04
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Film & TV"
+},
+{
+"cat": "TV, film & music",
+"q": "A film’s share of the Oscars won by the 2020s’ ten most-awarded films",
+"pool": "film",
+"structure": "partition",
+"unit": "",
+"total": 49.0,
+"src": [
+{
+"name": "Academy Awards database (DLu/oscar_data)",
+"url": "https://github.com/DLu/oscar_data"
+}
+],
+"asOf": "2020s",
+"method": "dataset",
+"conf": "high",
+"note": "Competitive Oscars, by ceremony year.",
+"id": "d0aa249cd",
+"theme": "A film’s share of the Oscars won by the 2020s’ ten most-awarded films",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Everything Everywhere All at Once",
+"v": 7.0,
+"p": 14.29
+},
+{
+"n": "Oppenheimer",
+"v": 7.0,
+"p": 14.29
+},
+{
+"n": "Dune",
+"v": 6.0,
+"p": 12.24
+},
+{
+"n": "One Battle after Another",
+"v": 6.0,
+"p": 12.24
+},
+{
+"n": "Anora",
+"v": 5.0,
+"p": 10.2
+},
+{
+"n": "All Quiet on the Western Front",
+"v": 4.0,
+"p": 8.16
+},
+{
+"n": "Poor Things",
+"v": 4.0,
+"p": 8.16
+},
+{
+"n": "Sinners",
+"v": 4.0,
+"p": 8.16
+},
+{
+"n": "Nomadland",
+"v": 3.0,
+"p": 6.12
+},
+{
+"n": "CODA",
+"v": 3.0,
+"p": 6.12
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Film & TV"
+},
+{
+"cat": "Food & drink",
+"q": "A type of drink’s share of everything in TheCocktailDB",
+"pool": "type of drink",
+"structure": "partition",
+"unit": "",
+"total": 546.0,
+"items": [
+{
+"n": "Ordinary Drink",
+"v": 275.0,
+"p": 50.37
+},
+{
+"n": "Cocktail",
+"v": 64.0,
+"p": 11.72
+},
+{
+"n": "Shot",
+"v": 49.0,
+"p": 8.97
+},
+{
+"n": "Punch / Party Drink",
+"v": 37.0,
+"p": 6.78
+},
+{
+"n": "Other/Unknown",
+"v": 34.0,
+"p": 6.23
+},
+{
+"n": "Coffee / Tea",
+"v": 25.0,
+"p": 4.58
+},
+{
+"n": "Milk / Float / Shake",
+"v": 17.0,
+"p": 3.11
+},
+{
+"n": "Beer",
+"v": 13.0,
+"p": 2.38
+},
+{
+"n": "Homemade Liqueur",
+"v": 12.0,
+"p": 2.2
+},
+{
+"n": "Soft Drink / Soda",
+"v": 11.0,
+"p": 2.01
+},
+{
+"n": "Cocoa",
+"v": 9.0,
+"p": 1.65
+}
+],
+"src": [
+{
+"name": "TheCocktailDB via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-05-26",
+"licence": ""
+}
+],
+"asOf": "2020",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "cocktail-cat",
+"deck": "Object",
+"id": "d8e43b76b",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Food & drink"
+},
+{
+"cat": "Books & words",
+"q": "A book’s share of all words in the Sherlock Holmes stories",
+"pool": "Sherlock Holmes book",
+"structure": "partition",
+"unit": "",
+"total": 574596.0,
+"src": [
+{
+"name": "The Complete Sherlock Holmes, via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-11-18"
+}
+],
+"asOf": "Conan Doyle’s complete canon",
+"method": "dataset",
+"conf": "high",
+"note": "Four novels and five story collections.",
+"id": "d3b1ddfd6",
+"theme": "A book’s share of all the words in the Sherlock Holmes stories",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "The Hound of the Baskervilles",
+"v": 59175.0,
+"p": 10.3
+},
+{
+"n": "The Valley Of Fear",
+"v": 57745.0,
+"p": 10.05
+},
+{
+"n": "A Study In Scarlet",
+"v": 43383.0,
+"p": 7.55
+},
+{
+"n": "The Sign of the Four",
+"v": 43070.0,
+"p": 7.5
+},
+{
+"n": "The Naval Treaty",
+"v": 12606.0,
+"p": 2.19
+},
+{
+"n": "The Adventure of the Priory School",
+"v": 11464.0,
+"p": 2.0
+},
+{
+"n": "The Adventure of Wisteria Lodge",
+"v": 11405.0,
+"p": 1.98
+},
+{
+"n": "The Adventure of the Bruce-Partington Plans",
+"v": 10674.0,
+"p": 1.86
+},
+{
+"n": "The Adventure of the Devil's Foot",
+"v": 9974.0,
+"p": 1.74
+},
+{
+"n": "The Adventure of the Copper Beeches",
+"v": 9949.0,
+"p": 1.73
+},
+{
+"n": "The Adventure of the Speckled Band",
+"v": 9807.0,
+"p": 1.71
+},
+{
+"n": "The Adventure of the Dancing Men",
+"v": 9708.0,
+"p": 1.69
+},
+{
+"n": "The Adventure of the Beryl Coronet",
+"v": 9680.0,
+"p": 1.68
+},
+{
+"n": "The Adventure of the Second Stain",
+"v": 9627.0,
+"p": 1.68
+},
+{
+"n": "The Boscombe Valley Mystery",
+"v": 9618.0,
+"p": 1.67
+},
+{
+"n": "Silver Blaze",
+"v": 9575.0,
+"p": 1.67
+},
+{
+"n": "The Adventure of the Norwood Builder",
+"v": 9219.0,
+"p": 1.6
+},
+{
+"n": "The Man with the Twisted Lip",
+"v": 9198.0,
+"p": 1.6
+},
+{
+"n": "The Adventure of the Abbey Grange",
+"v": 9147.0,
+"p": 1.59
+},
+{
+"n": "The Red-Headed League",
+"v": 9101.0,
+"p": 1.58
+},
+{
+"n": "The Adventure of the Golden Pince-Nez",
+"v": 8927.0,
+"p": 1.55
+},
+{
+"n": "The Adventure of the Empty House",
+"v": 8695.0,
+"p": 1.51
+},
+{
+"n": "The Adventure of the Cardboard Box",
+"v": 8637.0,
+"p": 1.5
+},
+{
+"n": "A Scandal in Bohemia",
+"v": 8531.0,
+"p": 1.48
+},
+{
+"n": "The Adventure of the Six Napoleons",
+"v": 8325.0,
+"p": 1.45
+},
+{
+"n": "The Adventure of the Engineer's Thumb",
+"v": 8287.0,
+"p": 1.44
+},
+{
+"n": "The Adventure of the Noble Bachelor",
+"v": 8106.0,
+"p": 1.41
+},
+{
+"n": "The Adventure of Black Peter",
+"v": 8103.0,
+"p": 1.41
+},
+{
+"n": "The Adventure of the Missing Three-Quarter",
+"v": 8017.0,
+"p": 1.4
+},
+{
+"n": "The \"Gloria Scott\"",
+"v": 7838.0,
+"p": 1.36
+},
+{
+"n": "The Adventure of the Solitary Cyclist",
+"v": 7830.0,
+"p": 1.36
+},
+{
+"n": "The Adventure of the Blue Carbuncle",
+"v": 7811.0,
+"p": 1.36
+},
+{
+"n": "The Disappearance of Lady Frances Carfax",
+"v": 7671.0,
+"p": 1.34
+},
+{
+"n": "The Musgrave Ritual",
+"v": 7571.0,
+"p": 1.32
+},
+{
+"n": "The Yellow Face",
+"v": 7500.0,
+"p": 1.31
+},
+{
+"n": "The Five Orange Pips",
+"v": 7316.0,
+"p": 1.27
+},
+{
+"n": "The Adventure of the Red Circle",
+"v": 7298.0,
+"p": 1.27
+},
+{
+"n": "The Reigate Squires",
+"v": 7199.0,
+"p": 1.25
+},
+{
+"n": "The Final Problem",
+"v": 7157.0,
+"p": 1.25
+},
+{
+"n": "The Crooked Man",
+"v": 7129.0,
+"p": 1.24
+},
+{
+"n": "The Greek Interpreter",
+"v": 6999.0,
+"p": 1.22
+},
+{
+"n": "A Case of Identity",
+"v": 6975.0,
+"p": 1.21
+},
+{
+"n": "The Stock-Broker's Clerk",
+"v": 6785.0,
+"p": 1.18
+},
+{
+"n": "The Adventure of Charles Augustus Milverton",
+"v": 6705.0,
+"p": 1.17
+},
+{
+"n": "The Resident Patient",
+"v": 6610.0,
+"p": 1.15
+},
+{
+"n": "The Adventure of the Three Students",
+"v": 6462.0,
+"p": 1.12
+},
+{
+"n": "His Last Bow",
+"v": 6212.0,
+"p": 1.08
+},
+{
+"n": "The Adventure of the Dying Detective",
+"v": 5775.0,
+"p": 1.01
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Books",
+"q_orig": "A book’s share of all the words in the Sherlock Holmes stories"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all London Marathon wins",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 163.0,
+"src": [
+{
+"name": "London Marathon winners (Wikipedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-04-25"
+}
+],
+"asOf": "1981–2022",
+"method": "dataset",
+"conf": "high",
+"note": "All four races (men, women, wheelchair men and women).",
+"id": "dacdb9bc1",
+"theme": "A country’s share of all London Marathon wins",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "United Kingdom",
+"v": 44.0,
+"p": 26.99
+},
+{
+"n": "Kenya",
+"v": 30.0,
+"p": 18.4
+},
+{
+"n": "United States",
+"v": 11.0,
+"p": 6.75
+},
+{
+"n": "Switzerland",
+"v": 10.0,
+"p": 6.13
+},
+{
+"n": "Ethiopia",
+"v": 9.0,
+"p": 5.52
+},
+{
+"n": "Norway",
+"v": 7.0,
+"p": 4.29
+},
+{
+"n": "Ireland",
+"v": 6.0,
+"p": 3.68
+},
+{
+"n": "Mexico",
+"v": 5.0,
+"p": 3.07
+},
+{
+"n": "Germany",
+"v": 5.0,
+"p": 3.07
+},
+{
+"n": "Portugal",
+"v": 4.0,
+"p": 2.45
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 2.45
+},
+{
+"n": "Italy",
+"v": 4.0,
+"p": 2.45
+},
+{
+"n": "Japan",
+"v": 3.0,
+"p": 1.84
+},
+{
+"n": "Denmark",
+"v": 3.0,
+"p": 1.84
+},
+{
+"n": "Sweden",
+"v": 3.0,
+"p": 1.84
+},
+{
+"n": "France",
+"v": 3.0,
+"p": 1.84
+},
+{
+"n": "Australia",
+"v": 3.0,
+"p": 1.84
+},
+{
+"n": "Morocco",
+"v": 2.0,
+"p": 1.23
+},
+{
+"n": "Poland",
+"v": 2.0,
+"p": 1.23
+},
+{
+"n": "Soviet Union",
+"v": 1.0,
+"p": 0.61
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 0.61
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 0.61
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 0.61
+},
+{
+"n": "Netherlands",
+"v": 1.0,
+"p": 0.61
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Sport"
+},
+{
+"cat": "Places & flags",
+"q": "A colour’s share of all Western Africa’s flags put together",
+"pool": "colour",
+"structure": "partition",
+"unit": "",
+"total": 1599.9912,
+"src": [
+{
+"name": "Flag artwork: hampusborgos/country-flags (public domain), colours measured pixel by pixel",
+"url": "https://github.com/hampusborgos/country-flags"
+}
+],
+"asOf": "2026",
+"method": "dataset",
+"conf": "high",
+"note": "Every flag counted at the same size.",
+"id": "d1bbc03e5",
+"theme": "A colour’s share of all Western Africa’s flags put together",
+"deck": "World",
+"w": 1,
+"broad": false,
+"items": [
+{
+"n": "Green",
+"v": 559.1681,
+"p": 34.95
+},
+{
+"n": "Red",
+"v": 395.1373,
+"p": 24.7
+},
+{
+"n": "Yellow",
+"v": 233.3447,
+"p": 14.58
+},
+{
+"n": "White",
+"v": 196.2404,
+"p": 12.27
+},
+{
+"n": "Blue",
+"v": 139.2399,
+"p": 8.7
+},
+{
+"n": "Orange",
+"v": 72.8904,
+"p": 4.56
+},
+{
+"n": "Black",
+"v": 3.9704,
+"p": 0.25
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Flags"
+},
+{
+"cat": "History & people",
+"q": "A country’s share of Europe’s population, 2000",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 469671162.728,
+"src": [
+{
+"name": "Maddison Project Database 2020 via Our World in Data",
+"url": "https://github.com/owid/owid-datasets"
+}
+],
+"asOf": "2000",
+"method": "dataset",
+"conf": "high",
+"note": "Maddison estimates for 20 countries.",
+"id": "db0defba8",
+"theme": "A country’s share of Europe’s population in 2000 (20 countries)",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Germany",
+"v": 82157031.39,
+"p": 17.49
+},
+{
+"n": "France",
+"v": 60819184.54,
+"p": 12.95
+},
+{
+"n": "United Kingdom",
+"v": 59145295.46,
+"p": 12.59
+},
+{
+"n": "Italy",
+"v": 56965847.41,
+"p": 12.13
+},
+{
+"n": "Spain",
+"v": 41072463.03,
+"p": 8.74
+},
+{
+"n": "Poland",
+"v": 38657638.29,
+"p": 8.23
+},
+{
+"n": "Romania",
+"v": 22118067.45,
+"p": 4.71
+},
+{
+"n": "Netherlands",
+"v": 15925513.03,
+"p": 3.39
+},
+{
+"n": "Greece",
+"v": 10734606.58,
+"p": 2.29
+},
+{
+"n": "Belgium",
+"v": 10253236.01,
+"p": 2.18
+},
+{
+"n": "Portugal",
+"v": 10227509.58,
+"p": 2.18
+},
+{
+"n": "Hungary",
+"v": 10208894.16,
+"p": 2.17
+},
+{
+"n": "Sweden",
+"v": 8872280.558,
+"p": 1.89
+},
+{
+"n": "Bulgaria",
+"v": 8334862.804,
+"p": 1.77
+},
+{
+"n": "Austria",
+"v": 8058629.392,
+"p": 1.72
+},
+{
+"n": "Switzerland",
+"v": 7313809.539,
+"p": 1.56
+},
+{
+"n": "Denmark",
+"v": 5339631.58,
+"p": 1.14
+},
+{
+"n": "Finland",
+"v": 5176209.019,
+"p": 1.1
+},
+{
+"n": "Norway",
+"v": 4491530.852,
+"p": 0.96
+},
+{
+"n": "Ireland",
+"v": 3798922.054,
+"p": 0.81
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "History & politics",
+"q_orig": "A country’s share of Europe’s population in 2000 (20 countries)"
+},
+{
+"cat": "History & people",
+"q": "A birth country’s share of Nobel Prize winners in Physics",
+"pool": "birth country",
+"structure": "partition",
+"unit": "",
+"total": 204.0,
+"src": [
+{
+"name": "Nobel Prize winners (Kaggle/nobelprize.org) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-05-14"
+}
+],
+"asOf": "1901–2016",
+"method": "dataset",
+"conf": "high",
+"note": "By country of birth (today’s borders); top 14.",
+"id": "d42a4c333",
+"theme": "A birth country’s share of Nobel Prize winners in Physics",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "United States",
+"v": 66.0,
+"p": 32.35
+},
+{
+"n": "Germany",
+"v": 24.0,
+"p": 11.76
+},
+{
+"n": "United Kingdom",
+"v": 23.0,
+"p": 11.27
+},
+{
+"n": "Japan",
+"v": 11.0,
+"p": 5.39
+},
+{
+"n": "Russia",
+"v": 10.0,
+"p": 4.9
+},
+{
+"n": "Netherlands",
+"v": 9.0,
+"p": 4.41
+},
+{
+"n": "France",
+"v": 9.0,
+"p": 4.41
+},
+{
+"n": "Poland",
+"v": 8.0,
+"p": 3.92
+},
+{
+"n": "Italy",
+"v": 5.0,
+"p": 2.45
+},
+{
+"n": "China",
+"v": 5.0,
+"p": 2.45
+},
+{
+"n": "Sweden",
+"v": 4.0,
+"p": 1.96
+},
+{
+"n": "Switzerland",
+"v": 4.0,
+"p": 1.96
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 1.96
+},
+{
+"n": "Austria",
+"v": 3.0,
+"p": 1.47
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "History & politics"
+},
+{
+"cat": "History & people",
+"q": "A country’s share of Latin America’s population, 2018",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 547052894.021,
+"src": [
+{
+"name": "Maddison Project Database 2020 via Our World in Data",
+"url": "https://github.com/owid/owid-datasets"
+}
+],
+"asOf": "2018",
+"method": "dataset",
+"conf": "high",
+"note": "Maddison estimates for 11 countries.",
+"id": "da9fa9a28",
+"theme": "A country’s share of Latin America’s population in 2018 (11 countries)",
+"deck": "World",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Brazil",
+"v": 211307770.0,
+"p": 38.63
+},
+{
+"n": "Mexico",
+"v": 121655764.4,
+"p": 22.24
+},
+{
+"n": "Colombia",
+"v": 48128326.39,
+"p": 8.8
+},
+{
+"n": "Argentina",
+"v": 44694768.93,
+"p": 8.17
+},
+{
+"n": "Peru",
+"v": 31382084.41,
+"p": 5.74
+},
+{
+"n": "Venezuela",
+"v": 28890237.1,
+"p": 5.28
+},
+{
+"n": "Chile",
+"v": 18676227.52,
+"p": 3.41
+},
+{
+"n": "Ecuador",
+"v": 16498502.0,
+"p": 3.02
+},
+{
+"n": "Bolivia",
+"v": 11306341.0,
+"p": 2.07
+},
+{
+"n": "Cuba",
+"v": 11116396.0,
+"p": 2.03
+},
+{
+"n": "Uruguay",
+"v": 3396476.271,
+"p": 0.62
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "History & politics",
+"q_orig": "A country’s share of Latin America’s population in 2018 (11 countries)"
+},
+{
+"cat": "History & people",
+"q": "A country’s share of the 100 oldest women ever verified",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 100.0,
+"src": [
+{
+"name": "Wikipedia lists of the oldest people (TidyTuesday)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+}
+],
+"asOf": "2023",
+"method": "dataset",
+"conf": "high",
+"note": "Where they died or, if still alive, where they live.",
+"id": "d66169c05",
+"theme": "A country’s share of the 100 oldest women ever verified",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "United States",
+"v": 36.0,
+"p": 36.0
+},
+{
+"n": "Japan",
+"v": 25.0,
+"p": 25.0
+},
+{
+"n": "France",
+"v": 5.0,
+"p": 5.0
+},
+{
+"n": "Italy",
+"v": 5.0,
+"p": 5.0
+},
+{
+"n": "Brazil",
+"v": 5.0,
+"p": 5.0
+},
+{
+"n": "United Kingdom",
+"v": 5.0,
+"p": 5.0
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 4.0
+},
+{
+"n": "Spain",
+"v": 3.0,
+"p": 3.0
+},
+{
+"n": "Portugal",
+"v": 2.0,
+"p": 2.0
+},
+{
+"n": "Jamaica",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Ecuador",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Netherlands",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Colombia",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "France (French Guiana)",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Puerto Rico",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "France (Saint Barthélemy)",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Cuba",
+"v": 1.0,
+"p": 1.0
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "People & society"
+},
+{
+"cat": "History & people",
+"q": "A country’s share of the 100 oldest men ever verified",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 100.0,
+"src": [
+{
+"name": "Wikipedia lists of the oldest people (TidyTuesday)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+}
+],
+"asOf": "2023",
+"method": "dataset",
+"conf": "high",
+"note": "Where they died or, if still alive, where they live.",
+"id": "d8017b309",
+"theme": "A country’s share of the 100 oldest men ever verified",
+"deck": "Object",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "United States",
+"v": 30.0,
+"p": 30.0
+},
+{
+"n": "Japan",
+"v": 21.0,
+"p": 21.0
+},
+{
+"n": "Spain",
+"v": 6.0,
+"p": 6.0
+},
+{
+"n": "Mexico",
+"v": 4.0,
+"p": 4.0
+},
+{
+"n": "United Kingdom",
+"v": 4.0,
+"p": 4.0
+},
+{
+"n": "Italy",
+"v": 4.0,
+"p": 4.0
+},
+{
+"n": "France",
+"v": 4.0,
+"p": 4.0
+},
+{
+"n": "Portugal",
+"v": 3.0,
+"p": 3.0
+},
+{
+"n": "Puerto Rico",
+"v": 2.0,
+"p": 2.0
+},
+{
+"n": "Germany",
+"v": 2.0,
+"p": 2.0
+},
+{
+"n": "Colombia",
+"v": 2.0,
+"p": 2.0
+},
+{
+"n": "China",
+"v": 2.0,
+"p": 2.0
+},
+{
+"n": "Peru",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Dominican Republic",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Venezuela",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Israel",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Barbados",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "France (Martinique)",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "India",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "El Salvador",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Netherlands",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Romania",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Norway",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Australia",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Chile",
+"v": 1.0,
+"p": 1.0
+},
+{
+"n": "Canada",
+"v": 1.0,
+"p": 1.0
+}
+],
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "People & society"
+},
+{
+"cat": "Books & words",
+"q": "A language’s share of Project Gutenberg’s non-English books",
+"pool": "language",
+"structure": "partition",
+"unit": "",
+"total": 15658.0,
+"src": [
+{
+"name": "Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Books in the free Project Gutenberg library written in one language other than English.",
+"id": "d6fcce0b0",
+"theme": "A language’s share of Project Gutenberg’s non-English books",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Books",
+"items": [
+{
+"n": "French",
+"v": 4091.0,
+"p": 26.13
+},
+{
+"n": "Finnish",
+"v": 3388.0,
+"p": 21.64
+},
+{
+"n": "German",
+"v": 2365.0,
+"p": 15.1
+},
+{
+"n": "Dutch",
+"v": 1186.0,
+"p": 7.57
+},
+{
+"n": "Italian",
+"v": 1077.0,
+"p": 6.88
+},
+{
+"n": "Spanish",
+"v": 909.0,
+"p": 5.81
+},
+{
+"n": "Portuguese",
+"v": 671.0,
+"p": 4.29
+},
+{
+"n": "Hungarian",
+"v": 616.0,
+"p": 3.93
+},
+{
+"n": "Chinese",
+"v": 443.0,
+"p": 2.83
+},
+{
+"n": "Swedish",
+"v": 244.0,
+"p": 1.56
+},
+{
+"n": "Greek",
+"v": 219.0,
+"p": 1.4
+},
+{
+"n": "Esperanto",
+"v": 125.0,
+"p": 0.8
+},
+{
+"n": "Latin",
+"v": 116.0,
+"p": 0.74
+},
+{
+"n": "Danish",
+"v": 81.0,
+"p": 0.52
+},
+{
+"n": "Catalan",
+"v": 69.0,
+"p": 0.44
+},
+{
+"n": "Tagalog",
+"v": 58.0,
+"p": 0.37
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A country’s share of the world’s languages",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 6485.0,
+"src": [
+{
+"name": "Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Languages spoken in each of the 20 countries with the most; a language spoken in two countries counts in both.",
+"id": "d59d460f1",
+"theme": "A country’s share of the world’s languages",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Language",
+"items": [
+{
+"n": "Papua New Guinea",
+"v": 899.0,
+"p": 13.86
+},
+{
+"n": "Indonesia",
+"v": 753.0,
+"p": 11.61
+},
+{
+"n": "Nigeria",
+"v": 589.0,
+"p": 9.08
+},
+{
+"n": "India",
+"v": 518.0,
+"p": 7.99
+},
+{
+"n": "China",
+"v": 452.0,
+"p": 6.97
+},
+{
+"n": "Australia",
+"v": 401.0,
+"p": 6.18
+},
+{
+"n": "Mexico",
+"v": 339.0,
+"p": 5.23
+},
+{
+"n": "Brazil",
+"v": 338.0,
+"p": 5.21
+},
+{
+"n": "United States",
+"v": 321.0,
+"p": 4.95
+},
+{
+"n": "Cameroon",
+"v": 317.0,
+"p": 4.89
+},
+{
+"n": "DR Congo",
+"v": 245.0,
+"p": 3.78
+},
+{
+"n": "Philippines",
+"v": 179.0,
+"p": 2.76
+},
+{
+"n": "Russia",
+"v": 168.0,
+"p": 2.59
+},
+{
+"n": "Myanmar",
+"v": 150.0,
+"p": 2.31
+},
+{
+"n": "Chad",
+"v": 146.0,
+"p": 2.25
+},
+{
+"n": "Tanzania",
+"v": 143.0,
+"p": 2.21
+},
+{
+"n": "Colombia",
+"v": 136.0,
+"p": 2.1
+},
+{
+"n": "Peru",
+"v": 131.0,
+"p": 2.02
+},
+{
+"n": "Malaysia",
+"v": 131.0,
+"p": 2.02
+},
+{
+"n": "Nepal",
+"v": 129.0,
+"p": 1.99
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A country’s share of Africa’s languages",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 2352.0,
+"src": [
+{
+"name": "Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Languages spoken in each of Africa’s 15 most language-rich countries; shared languages count in each.",
+"id": "d76078381",
+"theme": "A country’s share of Africa’s languages",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Language",
+"items": [
+{
+"n": "Nigeria",
+"v": 589.0,
+"p": 25.04
+},
+{
+"n": "Cameroon",
+"v": 317.0,
+"p": 13.48
+},
+{
+"n": "DR Congo",
+"v": 245.0,
+"p": 10.42
+},
+{
+"n": "Chad",
+"v": 146.0,
+"p": 6.21
+},
+{
+"n": "Tanzania",
+"v": 143.0,
+"p": 6.08
+},
+{
+"n": "Ivory Coast",
+"v": 112.0,
+"p": 4.76
+},
+{
+"n": "Ethiopia",
+"v": 105.0,
+"p": 4.46
+},
+{
+"n": "Sudan",
+"v": 102.0,
+"p": 4.34
+},
+{
+"n": "Ghana",
+"v": 96.0,
+"p": 4.08
+},
+{
+"n": "Central African Republic",
+"v": 94.0,
+"p": 4.0
+},
+{
+"n": "South Sudan",
+"v": 87.0,
+"p": 3.7
+},
+{
+"n": "Kenya",
+"v": 84.0,
+"p": 3.57
+},
+{
+"n": "Burkina Faso",
+"v": 83.0,
+"p": 3.53
+},
+{
+"n": "Mali",
+"v": 79.0,
+"p": 3.36
+},
+{
+"n": "Congo",
+"v": 70.0,
+"p": 2.98
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A country’s share of Asia’s languages",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 2966.0,
+"src": [
+{
+"name": "Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Languages spoken in each of Asia’s 15 most language-rich countries; shared languages count in each.",
+"id": "d8dbf4f20",
+"theme": "A country’s share of Asia’s languages",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Language",
+"items": [
+{
+"n": "Indonesia",
+"v": 753.0,
+"p": 25.39
+},
+{
+"n": "India",
+"v": 518.0,
+"p": 17.46
+},
+{
+"n": "China",
+"v": 452.0,
+"p": 15.24
+},
+{
+"n": "Philippines",
+"v": 179.0,
+"p": 6.04
+},
+{
+"n": "Myanmar",
+"v": 150.0,
+"p": 5.06
+},
+{
+"n": "Malaysia",
+"v": 131.0,
+"p": 4.42
+},
+{
+"n": "Nepal",
+"v": 129.0,
+"p": 4.35
+},
+{
+"n": "Vietnam",
+"v": 120.0,
+"p": 4.05
+},
+{
+"n": "Laos",
+"v": 106.0,
+"p": 3.57
+},
+{
+"n": "Iran",
+"v": 96.0,
+"p": 3.24
+},
+{
+"n": "Pakistan",
+"v": 86.0,
+"p": 2.9
+},
+{
+"n": "Thailand",
+"v": 83.0,
+"p": 2.8
+},
+{
+"n": "Türkiye",
+"v": 59.0,
+"p": 1.99
+},
+{
+"n": "Afghanistan",
+"v": 54.0,
+"p": 1.82
+},
+{
+"n": "Bangladesh",
+"v": 50.0,
+"p": 1.69
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A country’s share of the Americas’ languages",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 1733.0,
+"src": [
+{
+"name": "Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Languages spoken in each of the Americas’s 15 most language-rich countries; shared languages count in each.",
+"id": "df0e26536",
+"theme": "A country’s share of the Americas’ languages",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Language",
+"items": [
+{
+"n": "Mexico",
+"v": 339.0,
+"p": 19.56
+},
+{
+"n": "Brazil",
+"v": 338.0,
+"p": 19.5
+},
+{
+"n": "United States",
+"v": 321.0,
+"p": 18.52
+},
+{
+"n": "Colombia",
+"v": 136.0,
+"p": 7.85
+},
+{
+"n": "Peru",
+"v": 131.0,
+"p": 7.56
+},
+{
+"n": "Canada",
+"v": 102.0,
+"p": 5.89
+},
+{
+"n": "Bolivia",
+"v": 68.0,
+"p": 3.92
+},
+{
+"n": "Venezuela",
+"v": 64.0,
+"p": 3.69
+},
+{
+"n": "Guatemala",
+"v": 64.0,
+"p": 3.69
+},
+{
+"n": "Argentina",
+"v": 41.0,
+"p": 2.37
+},
+{
+"n": "Paraguay",
+"v": 33.0,
+"p": 1.9
+},
+{
+"n": "Ecuador",
+"v": 30.0,
+"p": 1.73
+},
+{
+"n": "Guyana",
+"v": 26.0,
+"p": 1.5
+},
+{
+"n": "Suriname",
+"v": 22.0,
+"p": 1.27
+},
+{
+"n": "Chile",
+"v": 18.0,
+"p": 1.04
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A country’s share of Europe’s languages",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 568.0,
+"src": [
+{
+"name": "Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Languages spoken in each of Europe’s 15 most language-rich countries; shared languages count in each.",
+"id": "d002cc276",
+"theme": "A country’s share of Europe’s languages",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Language",
+"items": [
+{
+"n": "Russia",
+"v": 168.0,
+"p": 29.58
+},
+{
+"n": "Italy",
+"v": 57.0,
+"p": 10.04
+},
+{
+"n": "Germany",
+"v": 38.0,
+"p": 6.69
+},
+{
+"n": "France",
+"v": 37.0,
+"p": 6.51
+},
+{
+"n": "Ukraine",
+"v": 32.0,
+"p": 5.63
+},
+{
+"n": "United Kingdom",
+"v": 29.0,
+"p": 5.11
+},
+{
+"n": "Greece",
+"v": 29.0,
+"p": 5.11
+},
+{
+"n": "Spain",
+"v": 28.0,
+"p": 4.93
+},
+{
+"n": "Netherlands",
+"v": 24.0,
+"p": 4.23
+},
+{
+"n": "Finland",
+"v": 22.0,
+"p": 3.87
+},
+{
+"n": "Romania",
+"v": 22.0,
+"p": 3.87
+},
+{
+"n": "Poland",
+"v": 22.0,
+"p": 3.87
+},
+{
+"n": "Sweden",
+"v": 21.0,
+"p": 3.7
+},
+{
+"n": "Bulgaria",
+"v": 20.0,
+"p": 3.52
+},
+{
+"n": "Switzerland",
+"v": 19.0,
+"p": 3.35
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A country’s share of Oceania’s languages",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 1616.0,
+"src": [
+{
+"name": "Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+}
+],
+"asOf": "2025",
+"method": "dataset",
+"conf": "high",
+"note": "Languages spoken in each of Oceania’s 15 most language-rich countries; shared languages count in each.",
+"id": "d261fc48f",
+"theme": "A country’s share of Oceania’s languages",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Language",
+"items": [
+{
+"n": "Papua New Guinea",
+"v": 899.0,
+"p": 55.63
+},
+{
+"n": "Australia",
+"v": 401.0,
+"p": 24.81
+},
+{
+"n": "Vanuatu",
+"v": 123.0,
+"p": 7.61
+},
+{
+"n": "Solomon Islands",
+"v": 78.0,
+"p": 4.83
+},
+{
+"n": "New Caledonia",
+"v": 38.0,
+"p": 2.35
+},
+{
+"n": "Micronesia",
+"v": 18.0,
+"p": 1.11
+},
+{
+"n": "Fiji",
+"v": 14.0,
+"p": 0.87
+},
+{
+"n": "New Zealand",
+"v": 11.0,
+"p": 0.68
+},
+{
+"n": "French Polynesia",
+"v": 10.0,
+"p": 0.62
+},
+{
+"n": "Cook Islands",
+"v": 6.0,
+"p": 0.37
+},
+{
+"n": "Palau",
+"v": 4.0,
+"p": 0.25
+},
+{
+"n": "Nauru",
+"v": 4.0,
+"p": 0.25
+},
+{
+"n": "Northern Mariana Islands",
+"v": 4.0,
+"p": 0.25
+},
+{
+"n": "Tonga",
+"v": 4.0,
+"p": 0.25
+},
+{
+"n": "Samoa",
+"v": 2.0,
+"p": 0.12
+}
+]
+},
+{
+"cat": "Places & flags",
+"q": "A country’s share of the twin towns of British cities",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 347.0,
+"src": [
+{
+"name": "Twinned cities, via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+}
+],
+"asOf": "2026",
+"method": "dataset",
+"conf": "high",
+"note": "Twinning and sister-city links of UK cities.",
+"id": "d5eb9b97f",
+"theme": "A country’s share of the twin towns of British cities",
+"deck": "Random",
+"w": 1,
+"broad": true,
+"items": [
+{
+"n": "Germany",
+"v": 74.0,
+"p": 21.33
+},
+{
+"n": "France",
+"v": 36.0,
+"p": 10.37
+},
+{
+"n": "China",
+"v": 29.0,
+"p": 8.36
+},
+{
+"n": "United States",
+"v": 26.0,
+"p": 7.49
+},
+{
+"n": "Poland",
+"v": 18.0,
+"p": 5.19
+},
+{
+"n": "Italy",
+"v": 15.0,
+"p": 4.32
+},
+{
+"n": "Russia",
+"v": 13.0,
+"p": 3.75
+},
+{
+"n": "Netherlands",
+"v": 8.0,
+"p": 2.31
+},
+{
+"n": "Japan",
+"v": 7.0,
+"p": 2.02
+},
+{
+"n": "Hungary",
+"v": 7.0,
+"p": 2.02
+},
+{
+"n": "Romania",
+"v": 6.0,
+"p": 1.73
+},
+{
+"n": "India",
+"v": 5.0,
+"p": 1.44
+},
+{
+"n": "Mexico",
+"v": 4.0,
+"p": 1.15
+},
+{
+"n": "Israel",
+"v": 4.0,
+"p": 1.15
+}
+],
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "UK"
+},
+{
+"cat": "Books & words",
+"q": "A character’s share of the words spoken in Hamlet",
+"pool": "character",
+"structure": "partition",
+"unit": "",
+"total": 26852.0,
+"src": [
+{
+"name": "Shakespeare dialogue (Project Gutenberg texts), via TidyTuesday (2024-09-17)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-17"
+}
+],
+"asOf": "1600s",
+"method": "dataset",
+"conf": "high",
+"note": "Words of dialogue spoken by each of the 12 biggest parts in Hamlet.",
+"id": "d8c0700e4",
+"theme": "A character’s share of the words spoken in Hamlet",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Books",
+"items": [
+{
+"n": "Hamlet",
+"v": 11543.0,
+"p": 42.99
+},
+{
+"n": "King Claudius",
+"v": 4053.0,
+"p": 15.09
+},
+{
+"n": "Lord Polonius",
+"v": 2667.0,
+"p": 9.93
+},
+{
+"n": "Horatio",
+"v": 2039.0,
+"p": 7.59
+},
+{
+"n": "Laertes",
+"v": 1439.0,
+"p": 5.36
+},
+{
+"n": "Ophelia",
+"v": 1178.0,
+"p": 4.39
+},
+{
+"n": "Queen Gertrude",
+"v": 1050.0,
+"p": 3.91
+},
+{
+"n": "First Clown",
+"v": 734.0,
+"p": 2.73
+},
+{
+"n": "Rosencrantz",
+"v": 692.0,
+"p": 2.58
+},
+{
+"n": "Ghost",
+"v": 677.0,
+"p": 2.52
+},
+{
+"n": "Marcellus",
+"v": 415.0,
+"p": 1.55
+},
+{
+"n": "First Player",
+"v": 365.0,
+"p": 1.36
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A character’s share of the words spoken in Macbeth",
+"pool": "character",
+"structure": "partition",
+"unit": "",
+"total": 13766.0,
+"src": [
+{
+"name": "Shakespeare dialogue (Project Gutenberg texts), via TidyTuesday (2024-09-17)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-17"
+}
+],
+"asOf": "1600s",
+"method": "dataset",
+"conf": "high",
+"note": "Words of dialogue spoken by each of the 12 biggest parts in Macbeth.",
+"id": "df7a2ea97",
+"theme": "A character’s share of the words spoken in Macbeth",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Books",
+"items": [
+{
+"n": "Macbeth",
+"v": 5289.0,
+"p": 38.42
+},
+{
+"n": "Lady Macbeth",
+"v": 1891.0,
+"p": 13.74
+},
+{
+"n": "Malcolm",
+"v": 1505.0,
+"p": 10.93
+},
+{
+"n": "Macduff",
+"v": 1156.0,
+"p": 8.4
+},
+{
+"n": "Ross",
+"v": 905.0,
+"p": 6.57
+},
+{
+"n": "Banquo",
+"v": 774.0,
+"p": 5.62
+},
+{
+"n": "Lennox",
+"v": 502.0,
+"p": 3.65
+},
+{
+"n": "Duncan",
+"v": 472.0,
+"p": 3.43
+},
+{
+"n": "First Witch",
+"v": 349.0,
+"p": 2.54
+},
+{
+"n": "Doctor",
+"v": 327.0,
+"p": 2.38
+},
+{
+"n": "Porter",
+"v": 305.0,
+"p": 2.22
+},
+{
+"n": "Lady Macduff",
+"v": 291.0,
+"p": 2.11
+}
+]
+},
+{
+"cat": "Books & words",
+"q": "A character’s share of the words spoken in Romeo and Juliet",
+"pool": "character",
+"structure": "partition",
+"unit": "",
+"total": 21804.0,
+"src": [
+{
+"name": "Shakespeare dialogue (Project Gutenberg texts), via TidyTuesday (2024-09-17)",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-17"
+}
+],
+"asOf": "1600s",
+"method": "dataset",
+"conf": "high",
+"note": "Words of dialogue spoken by each of the 12 biggest parts in Romeo and Juliet.",
+"id": "d1c44ec17",
+"theme": "A character’s share of the words spoken in Romeo and Juliet",
+"deck": "World",
+"w": 1,
+"broad": true,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Books",
+"items": [
+{
+"n": "Romeo",
+"v": 4665.0,
+"p": 21.4
+},
+{
+"n": "Juliet",
+"v": 4263.0,
+"p": 19.55
+},
+{
+"n": "Friar Laurence",
+"v": 2727.0,
+"p": 12.51
+},
+{
+"n": "Nurse",
+"v": 2205.0,
+"p": 10.11
+},
+{
+"n": "Capulet",
+"v": 2123.0,
+"p": 9.74
+},
+{
+"n": "Mercutio",
+"v": 2094.0,
+"p": 9.6
+},
+{
+"n": "Benvolio",
+"v": 1153.0,
+"p": 5.29
+},
+{
+"n": "Lady Capulet",
+"v": 872.0,
+"p": 4.0
+},
+{
+"n": "Prince",
+"v": 585.0,
+"p": 2.68
+},
+{
+"n": "Paris",
+"v": 539.0,
+"p": 2.47
+},
+{
+"n": "Montague",
+"v": 316.0,
+"p": 1.45
+},
+{
+"n": "Tybalt",
+"v": 262.0,
+"p": 1.2
+}
+]
+}
+]
 }
