@@ -1,0 +1,2556 @@
+[
+{
+"q": "A language’s share of Project Gutenberg’s non-English books",
+"cat": "Books & words",
+"pool": "language",
+"items": {
+"French": 4091.0,
+"Finnish": 3388.0,
+"German": 2365.0,
+"Dutch": 1186.0,
+"Italian": 1077.0,
+"Spanish": 909.0,
+"Portuguese": 671.0,
+"Hungarian": 616.0,
+"Chinese": 443.0,
+"Swedish": 244.0,
+"Greek": 219.0,
+"Esperanto": 125.0,
+"Latin": 116.0,
+"Danish": 81.0,
+"Catalan": 69.0,
+"Tagalog": 58.0
+},
+"total": 15658.0,
+"asOf": "2025",
+"note": "Books in the free Project Gutenberg library written in one language other than English.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s French books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"George Sand": 73.0,
+"Alexandre Dumas": 58.0,
+"Jules Verne": 45.0,
+"Guy de Maupassant": 43.0,
+"William Shakespeare": 42.0,
+"Jules Michelet": 35.0,
+"Émile Zola": 31.0,
+"Victor Hugo": 31.0,
+"Adolphe Thiers": 30.0,
+"Auguste Maquet": 29.0,
+"Alphonse de Lamartine": 28.0,
+"Paul Féval": 26.0
+},
+"total": 471.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most French-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s German books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Johann Wolfgang von Goethe": 49.0,
+"Friedrich Gerstäcker": 44.0,
+"William Shakespeare": 23.0,
+"Sigmund Freud": 23.0,
+"Hermann Hesse": 20.0,
+"Theodor Storm": 20.0,
+"Gotthold Ephraim Lessing": 18.0,
+"Jakob Wassermann": 18.0,
+"Kasimir Edschmid": 18.0,
+"Wilhelm Hauff": 16.0,
+"Franz Grillparzer": 16.0,
+"Josephine Siebe": 15.0
+},
+"total": 280.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most German-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s Spanish books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Benito Pérez Galdós": 57.0,
+"Vicente Blasco Ibáñez": 40.0,
+"Armando Palacio Valdés": 25.0,
+"Pío Baroja": 25.0,
+"Rubén Darío": 23.0,
+"Emilia Pardo Bazán": 18.0,
+"Juan Valera": 17.0,
+"José María de Pereda": 16.0,
+"Eduardo Zamacois": 10.0,
+"Ramón del Valle-Inclán": 9.0,
+"Marie Lebert": 9.0,
+"Manuel Fernández y González": 9.0
+},
+"total": 258.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most Spanish-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s Italian books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Anton Giulio Barrili": 29.0,
+"Francesco Domenico Guerrazzi": 27.0,
+"Roberto Bracco": 27.0,
+"Cesare Cantù": 22.0,
+"Gerolamo Rovetta": 18.0,
+"Salvatore Farina": 17.0,
+"Luigi Capuana": 16.0,
+"Edmondo De Amicis": 16.0,
+"Luigi Pirandello": 16.0,
+"Gabriele D'Annunzio": 16.0,
+"J.-C.-L. Simonde de Sismondi": 16.0,
+"Alexandre Dumas": 16.0
+},
+"total": 236.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most Italian-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s Portuguese books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Camilo Castelo Branco": 53.0,
+"Alberto Pimentel": 24.0,
+"Antero de Quental": 16.0,
+"Alexandre Herculano": 14.0,
+"Eça de Queirós": 13.0,
+"Jaime de Magalhães Lima": 12.0,
+"Machado de Assis": 12.0,
+"João Batista da Silva Leitão de Almeida Garrett Almeida Garrett": 9.0,
+"José de Almada Negreiros": 9.0,
+"Rui de Pina": 8.0,
+"Manuel Maria Barbosa du Bocage": 8.0,
+"S. de Magalhães Lima": 8.0
+},
+"total": 186.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most Portuguese-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s Dutch books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Kurt Matull": 68.0,
+"Theo von Blankensee": 68.0,
+"Felix Hageman": 29.0,
+"Jules Verne": 27.0,
+"Alfred Edmund Brehm": 27.0,
+"Cyriel Buysse": 16.0,
+"William Shakespeare": 14.0,
+"Hendrik Conscience": 13.0,
+"Louis Couperus": 13.0,
+"Joost van den Vondel": 11.0,
+"Henri Borel": 11.0,
+"Cornelis Johannes Kieviet": 9.0
+},
+"total": 306.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most Dutch-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s Finnish books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Jack London": 39.0,
+"Väinö Kataja": 37.0,
+"William Shakespeare": 36.0,
+"Zacharias Topelius": 34.0,
+"Maila Talvio": 34.0,
+"Juhani Aho": 31.0,
+"Maiju Lassila": 30.0,
+"Alexandre Dumas": 28.0,
+"Larin-Kyösti": 28.0,
+"Eino Leino": 27.0,
+"Pietari Päivärinta": 25.0,
+"Leo Tolstoy": 24.0
+},
+"total": 373.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most Finnish-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s Swedish books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"August Strindberg": 11.0,
+"Sigge Strömberg": 6.0,
+"Zacharias Topelius": 6.0,
+"J. O. Åberg": 6.0,
+"Albert Engström": 5.0,
+"Hjalmar Bergman": 4.0,
+"Ina Lange": 4.0,
+"Minna Canth": 4.0,
+"Euripides": 4.0,
+"Viktor Rydberg": 3.0,
+"Johan Ludvig Runeberg": 3.0,
+"Axel Lundegård": 3.0
+},
+"total": 59.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most Swedish-language books in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A topic’s share of Project Gutenberg’s English books",
+"cat": "Books & words",
+"pool": "topic",
+"items": {
+"Literature": 26546.0,
+"Fiction": 24385.0,
+"Culture": 14325.0,
+"History - General": 9096.0,
+"Children & Young Adult Reading": 8240.0,
+"History - American": 6656.0,
+"Travel & Geography": 5388.0,
+"Religion": 4693.0,
+"Science-Fiction & Fantasy": 3832.0,
+"Philosophy & Ethics": 3717.0,
+"Biographies": 3492.0,
+"Science - General": 3231.0,
+"History - Warfare": 3118.0,
+"History - European": 2944.0,
+"Encyclopedias": 2939.0,
+"History - British": 2877.0
+},
+"total": 125479.0,
+"asOf": "2025",
+"note": "Browsing topics in the Project Gutenberg library; a book can sit under more than one, so each listing counts.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s poetry",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Dante Alighieri": 34.0,
+"John Greenleaf Whittier": 30.0,
+"Jean de La Fontaine": 26.0,
+"Ella Wheeler Wilcox": 24.0,
+"James Whitcomb Riley": 21.0,
+"Madison Julius Cawein": 21.0,
+"William Shakespeare": 20.0,
+"Robert Louis Stevenson": 19.0,
+"Oliver Wendell Holmes": 19.0,
+"Algernon Charles Swinburne": 19.0,
+"Rudyard Kipling": 18.0,
+"Henry Wadsworth Longfellow": 15.0
+},
+"total": 266.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Poetry’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s crime and mystery books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Nicholas Carter": 59.0,
+"Fergus Hume": 55.0,
+"Arthur Conan Doyle": 53.0,
+"E. Phillips Oppenheim": 53.0,
+"William Le Queux": 51.0,
+"Anna Katharine Green": 41.0,
+"Roy J. Snell": 29.0,
+"Mildred A. Wirt": 27.0,
+"Carolyn Wells": 22.0,
+"Alexandre Dumas": 20.0,
+"Maurice Leblanc": 19.0,
+"Edgar Wallace": 19.0
+},
+"total": 448.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Crime’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s science fiction and fantasy",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Randall Garrett": 77.0,
+"Edgar Rice Burroughs": 65.0,
+"George O. Smith": 58.0,
+"Murray Leinster": 53.0,
+"Stephen Marlowe": 51.0,
+"L. Frank Baum": 43.0,
+"Robert Silverberg": 41.0,
+"H. G. Wells": 39.0,
+"Bryce Walton": 37.0,
+"H. Beam Piper": 36.0,
+"Nelson S. Bond": 36.0,
+"Jules Verne": 34.0
+},
+"total": 570.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Science-Fiction & Fantasy’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s humour books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"W. W. Jacobs": 92.0,
+"Mark Twain": 88.0,
+"P. G. Wodehouse": 54.0,
+"John Kendrick Bangs": 20.0,
+"William Makepeace Thackeray": 18.0,
+"Marietta Holley": 18.0,
+"Oliver Herford": 14.0,
+"Jerome K. Jerome": 13.0,
+"Jonathan Swift": 13.0,
+"Irvin S. Cobb": 13.0,
+"F. Anstey": 12.0,
+"Ellis Parker Butler": 11.0
+},
+"total": 366.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Humour’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s children’s books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"William Henry Giles Kingston": 106.0,
+"Horatio Alger": 96.0,
+"R. M. Ballantyne": 96.0,
+"Edward Stratemeyer": 96.0,
+"L. Frank Baum": 91.0,
+"G. A. Henty": 90.0,
+"Laura Lee Hope": 76.0,
+"George Manville Fenn": 73.0,
+"Oliver Optic": 67.0,
+"Howard Roger Garis": 66.0,
+"Ralph Henry Barbour": 61.0,
+"L. T. Meade": 52.0
+},
+"total": 970.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Children & Young Adult Reading’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s travel books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Mark Twain": 53.0,
+"William Henry Giles Kingston": 34.0,
+"Jules Verne": 32.0,
+"United States. National Park Service": 32.0,
+"Charles G. Harper": 29.0,
+"William Dean Howells": 21.0,
+"United States. Central Intelligence Agency": 20.0,
+"Richard Francis Burton": 19.0,
+"Gilbert Parker": 19.0,
+"Gordon Home": 19.0,
+"Louis Becke": 19.0,
+"Robert Kerr": 18.0
+},
+"total": 315.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Travel & Geography’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s British history books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Samuel Pepys": 84.0,
+"Richard Cannon": 45.0,
+"William Shakespeare": 41.0,
+"Edward Bulwer Lytton Lytton": 40.0,
+"Raphael Holinshed": 29.0,
+"Thomas Babington Macaulay Macaulay": 24.0,
+"Daniel Defoe": 17.0,
+"Walter Scott": 16.0,
+"Charlotte M. Yonge": 15.0,
+"Charles Dickens": 13.0,
+"Rudyard Kipling": 13.0,
+"Mark Twain": 13.0
+},
+"total": 350.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘History - British’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s biographies",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Giacomo Casanova": 38.0,
+"United States. Work Projects Administration": 33.0,
+"Mark Twain": 30.0,
+"Louis Antoine Fauvelet de Bourrienne": 17.0,
+"William Dean Howells": 14.0,
+"Robert Louis Stevenson": 13.0,
+"Louis Constant Wairy": 13.0,
+"Jean-Jacques Rousseau": 13.0,
+"Suetonius": 13.0,
+"Nathaniel Hawthorne": 13.0,
+"Elbert Hubbard": 12.0,
+"Ulysses S. Grant": 12.0
+},
+"total": 221.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Biographies’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s philosophy books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Plato": 32.0,
+"Edward Hoare": 31.0,
+"Friedrich Wilhelm Nietzsche": 28.0,
+"Robert Green Ingersoll": 28.0,
+"J. Church": 20.0,
+"James George Frazer": 18.0,
+"William Walker Atkinson": 18.0,
+"Alexander Maclaren": 17.0,
+"Charles Kingsley": 16.0,
+"Annie Besant": 16.0,
+"Effendi Shoghi": 16.0,
+"John Dewey": 15.0
+},
+"total": 255.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Philosophy & Ethics’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s plays and performing arts books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"William Shakespeare": 33.0,
+"John Galsworthy": 21.0,
+"Bernard Shaw": 11.0,
+"Arthur Wing Pinero": 11.0,
+"John Fletcher": 10.0,
+"Francis Beaumont": 8.0,
+"George M. Baker": 8.0,
+"August Strindberg": 7.0,
+"Molière": 7.0,
+"Oscar Wilde": 6.0,
+"Richard Wagner": 6.0,
+"Harold Brighouse": 6.0
+},
+"total": 134.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Performing Arts’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s cookery books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"American Thread Company": 11.0,
+"Maria Parloa": 7.0,
+"S. T. Rorer": 6.0,
+"Marion Harland": 6.0,
+"Eliza Leslie": 5.0,
+"Woman's Institute of Domestic Arts and Sciences": 5.0,
+"Royal Baking Powder Company": 5.0,
+"Caroline French Benton": 5.0,
+"Thomas J. Murrey": 5.0,
+"United States. Agricultural Research Service. Human Nutrition Research Division": 5.0,
+"Catharine Esther Beecher": 4.0,
+"Catherine Owen": 4.0
+},
+"total": 68.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Cooking & Drinking’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s sport and hobby books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Ralph Henry Barbour": 21.0,
+"Lester Chadwick": 18.0,
+"Burt L. Standish": 11.0,
+"Christy Mathewson": 6.0,
+"H. Irving Hancock": 4.0,
+"Lina Beard": 4.0,
+"Adelia B. Beard": 4.0,
+"Edward Stratemeyer": 4.0,
+"Robert Barnwell Roosevelt": 4.0,
+"Graham B. Forbes": 4.0,
+"Zane Grey": 3.0,
+"Jack London": 3.0
+},
+"total": 86.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Sports’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s music books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Roger McGuinn": 30.0,
+"Ludwig van Beethoven": 23.0,
+"Thomas Tapper": 13.0,
+"Richard Wagner": 9.0,
+"James Huneker": 9.0,
+"Herbert F. Peyser": 9.0,
+"George T. Ferris": 7.0,
+"Henry Edward Krehbiel": 6.0,
+"Wolfgang Amadeus Mozart": 6.0,
+"Joseph Haydn": 5.0,
+"Franz Liszt": 5.0,
+"John F. Runciman": 5.0
+},
+"total": 127.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Music’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s nature books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"E. Raymond Hall": 28.0,
+"Jean-Henri Fabre": 22.0,
+"John Burroughs": 19.0,
+"Henry Cranke Andrews": 17.0,
+"J. Knox Jones": 14.0,
+"William Edward Duellman": 14.0,
+"Charles G. D. Roberts": 13.0,
+"Richard Jefferies": 12.0,
+"Bradford Torrey": 11.0,
+"William Curtis": 11.0,
+"Georges Louis Leclerc Buffon": 10.0,
+"John Muir": 9.0
+},
+"total": 180.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Nature’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s art books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"John Ruskin": 30.0,
+"Estelle M. Hurll": 13.0,
+"Giorgio Vasari": 12.0,
+"Albert Frederick Calvert": 11.0,
+"Walter Crane": 10.0,
+"S. L. Bensusan": 8.0,
+"Flora L. Carpenter": 8.0,
+"Arthur Hayden": 8.0,
+"Charles Dana Gibson": 8.0,
+"Robert Seymour": 7.0,
+"Joseph Pennell": 7.0,
+"A. J. Finberg": 7.0
+},
+"total": 129.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Art & Photography’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s war history books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Richard Cannon": 46.0,
+"G. A. Henty": 30.0,
+"James Grant": 27.0,
+"Percy F. Westerman": 20.0,
+"Arthur Conan Doyle": 17.0,
+"Clair W. Hayes": 17.0,
+"H. G. Wells": 16.0,
+"Robert Sidney Bowen": 15.0,
+"A. T. Mahan": 14.0,
+"John McElroy": 13.0,
+"William Le Queux": 11.0,
+"Enguerrand de Monstrelet": 11.0
+},
+"total": 237.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘History - Warfare’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s science books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"Human Genome Project": 64.0,
+"Thomas Henry Huxley": 43.0,
+"Charles Darwin": 26.0,
+"Jean-Henri Fabre": 20.0,
+"John Burroughs": 17.0,
+"Alfred Russel Wallace": 15.0,
+"E. Raymond Hall": 15.0,
+"Henry Cranke Andrews": 12.0,
+"Ernst Haeckel": 11.0,
+"William Curtis": 10.0,
+"Georges Louis Leclerc Buffon": 10.0,
+"Ohio State University. Biological Club": 10.0
+},
+"total": 253.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Science - General’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of Project Gutenberg’s religion books",
+"cat": "Books & words",
+"pool": "author",
+"items": {
+"George MacDonald": 36.0,
+"Edward Hoare": 35.0,
+"Richard Francis Weymouth": 28.0,
+"Robert Green Ingersoll": 27.0,
+"J. Church": 23.0,
+"Alexander Maclaren": 20.0,
+"Martin Luther": 18.0,
+"James George Frazer": 18.0,
+"B. H. Roberts": 18.0,
+"John Bunyan": 17.0,
+"Charles Kingsley": 17.0,
+"Effendi Shoghi": 17.0
+},
+"total": 274.0,
+"asOf": "2025",
+"note": "Among the 12 authors with the most English-language books under ‘Religion’ in the Project Gutenberg library.",
+"src": [
+[
+"Project Gutenberg catalogue, via TidyTuesday (2025-06-03)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A character’s share of the words spoken in Hamlet",
+"cat": "Books & words",
+"pool": "character",
+"items": {
+"Hamlet": 11543.0,
+"King Claudius": 4053.0,
+"Lord Polonius": 2667.0,
+"Horatio": 2039.0,
+"Laertes": 1439.0,
+"Ophelia": 1178.0,
+"Queen Gertrude": 1050.0,
+"First Clown": 734.0,
+"Rosencrantz": 692.0,
+"Ghost": 677.0,
+"Marcellus": 415.0,
+"First Player": 365.0
+},
+"total": 26852.0,
+"asOf": "1600s",
+"note": "Words of dialogue spoken by each of the 12 biggest parts in Hamlet.",
+"src": [
+[
+"Shakespeare dialogue (Project Gutenberg texts), via TidyTuesday (2024-09-17)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-17"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A character’s share of the words spoken in Macbeth",
+"cat": "Books & words",
+"pool": "character",
+"items": {
+"Macbeth": 5289.0,
+"Lady Macbeth": 1891.0,
+"Malcolm": 1505.0,
+"Macduff": 1156.0,
+"Ross": 905.0,
+"Banquo": 774.0,
+"Lennox": 502.0,
+"Duncan": 472.0,
+"First Witch": 349.0,
+"Doctor": 327.0,
+"Porter": 305.0,
+"Lady Macduff": 291.0
+},
+"total": 13766.0,
+"asOf": "1600s",
+"note": "Words of dialogue spoken by each of the 12 biggest parts in Macbeth.",
+"src": [
+[
+"Shakespeare dialogue (Project Gutenberg texts), via TidyTuesday (2024-09-17)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-17"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A character’s share of the words spoken in Romeo and Juliet",
+"cat": "Books & words",
+"pool": "character",
+"items": {
+"Romeo": 4665.0,
+"Juliet": 4263.0,
+"Friar Laurence": 2727.0,
+"Nurse": 2205.0,
+"Capulet": 2123.0,
+"Mercutio": 2094.0,
+"Benvolio": 1153.0,
+"Lady Capulet": 872.0,
+"Prince": 585.0,
+"Paris": 539.0,
+"Montague": 316.0,
+"Tybalt": 262.0
+},
+"total": 21804.0,
+"asOf": "1600s",
+"note": "Words of dialogue spoken by each of the 12 biggest parts in Romeo and Juliet.",
+"src": [
+[
+"Shakespeare dialogue (Project Gutenberg texts), via TidyTuesday (2024-09-17)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-17"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Sherlock Holmes stories’ words",
+"cat": "Books & words",
+"pool": "book",
+"items": {
+"A Case of Identity": 6975.0,
+"A Scandal in Bohemia": 8531.0,
+"A Study In Scarlet": 43383.0,
+"His Last Bow": 6212.0,
+"Silver Blaze": 9575.0,
+"The \"Gloria Scott\"": 7838.0,
+"The Adventure of Black Peter": 8103.0,
+"The Adventure of Charles Augustus Milverton": 6705.0,
+"The Adventure of Wisteria Lodge": 11405.0,
+"The Adventure of the Abbey Grange": 9147.0,
+"The Adventure of the Beryl Coronet": 9680.0,
+"The Adventure of the Blue Carbuncle": 7811.0,
+"The Adventure of the Bruce-Partington Plans": 10674.0,
+"The Adventure of the Cardboard Box": 8637.0,
+"The Adventure of the Copper Beeches": 9949.0,
+"The Adventure of the Dancing Men": 9708.0,
+"The Adventure of the Devil's Foot": 9974.0,
+"The Adventure of the Dying Detective": 5775.0,
+"The Adventure of the Empty House": 8695.0,
+"The Adventure of the Engineer's Thumb": 8287.0,
+"The Adventure of the Golden Pince-Nez": 8927.0,
+"The Adventure of the Missing Three-Quarter": 8017.0,
+"The Adventure of the Noble Bachelor": 8106.0,
+"The Adventure of the Norwood Builder": 9219.0,
+"The Adventure of the Priory School": 11464.0,
+"The Adventure of the Red Circle": 7298.0,
+"The Adventure of the Second Stain": 9627.0,
+"The Adventure of the Six Napoleons": 8325.0,
+"The Adventure of the Solitary Cyclist": 7830.0,
+"The Adventure of the Speckled Band": 9807.0,
+"The Adventure of the Three Students": 6462.0,
+"The Boscombe Valley Mystery": 9618.0,
+"The Crooked Man": 7129.0,
+"The Disappearance of Lady Frances Carfax": 7671.0,
+"The Final Problem": 7157.0,
+"The Five Orange Pips": 7316.0,
+"The Greek Interpreter": 6999.0,
+"The Hound of the Baskervilles": 59175.0,
+"The Man with the Twisted Lip": 9198.0,
+"The Musgrave Ritual": 7571.0,
+"The Naval Treaty": 12606.0,
+"The Red-Headed League": 9101.0,
+"The Reigate Squires": 7199.0,
+"The Resident Patient": 6610.0,
+"The Sign of the Four": 43070.0,
+"The Stock-Broker's Clerk": 6785.0,
+"The Valley Of Fear": 57745.0,
+"The Yellow Face": 7500.0
+},
+"total": 574596.0,
+"asOf": "1887–1927",
+"note": "Words in each of the nine Sherlock Holmes books: four novels and five story collections.",
+"src": [
+[
+"The Complete Sherlock Holmes (Project Gutenberg), via TidyTuesday (2025-11-18)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-11-18"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A character’s share of name-checks in Sherlock Holmes",
+"cat": "Books & words",
+"pool": "character",
+"items": {
+"Holmes": 2500.0,
+"Watson": 814.0,
+"Lestrade": 243.0,
+"Mycroft": 56.0,
+"Moriarty": 53.0,
+"Mrs Hudson": 60.0,
+"Gregson": 74.0,
+"Irene Adler": 35.0,
+"Mary Morstan": 70.0,
+"Toby the dog": 26.0,
+"Wiggins": 10.0,
+"Hopkins": 78.0,
+"Moran": 32.0,
+"Baskerville": 116.0
+},
+"total": 4167.0,
+"asOf": "1887–1927",
+"note": "How often each name appears across all 60 Sherlock Holmes stories (‘Baskerville’ counts the whole family).",
+"src": [
+[
+"The Complete Sherlock Holmes (Project Gutenberg), via TidyTuesday (2025-11-18)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-11-18"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s languages",
+"cat": "Books & words",
+"pool": "country",
+"items": {
+"Papua New Guinea": 899.0,
+"Indonesia": 753.0,
+"Nigeria": 589.0,
+"India": 518.0,
+"China": 452.0,
+"Australia": 401.0,
+"Mexico": 339.0,
+"Brazil": 338.0,
+"United States": 321.0,
+"Cameroon": 317.0,
+"DR Congo": 245.0,
+"Philippines": 179.0,
+"Russia": 168.0,
+"Myanmar": 150.0,
+"Chad": 146.0,
+"Tanzania": 143.0,
+"Colombia": 136.0,
+"Peru": 131.0,
+"Malaysia": 131.0,
+"Nepal": 129.0
+},
+"total": 6485.0,
+"asOf": "2025",
+"note": "Languages spoken in each of the 20 countries with the most; a language spoken in two countries counts in both.",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Africa’s languages",
+"cat": "Books & words",
+"pool": "country",
+"items": {
+"Nigeria": 589.0,
+"Cameroon": 317.0,
+"DR Congo": 245.0,
+"Chad": 146.0,
+"Tanzania": 143.0,
+"Ivory Coast": 112.0,
+"Ethiopia": 105.0,
+"Sudan": 102.0,
+"Ghana": 96.0,
+"Central African Republic": 94.0,
+"South Sudan": 87.0,
+"Kenya": 84.0,
+"Burkina Faso": 83.0,
+"Mali": 79.0,
+"Congo": 70.0
+},
+"total": 2352.0,
+"asOf": "2025",
+"note": "Languages spoken in each of Africa’s 15 most language-rich countries; shared languages count in each.",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s languages",
+"cat": "Books & words",
+"pool": "country",
+"items": {
+"Indonesia": 753.0,
+"India": 518.0,
+"China": 452.0,
+"Philippines": 179.0,
+"Myanmar": 150.0,
+"Malaysia": 131.0,
+"Nepal": 129.0,
+"Vietnam": 120.0,
+"Laos": 106.0,
+"Iran": 96.0,
+"Pakistan": 86.0,
+"Thailand": 83.0,
+"Türkiye": 59.0,
+"Afghanistan": 54.0,
+"Bangladesh": 50.0
+},
+"total": 2966.0,
+"asOf": "2025",
+"note": "Languages spoken in each of Asia’s 15 most language-rich countries; shared languages count in each.",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the Americas’ languages",
+"cat": "Books & words",
+"pool": "country",
+"items": {
+"Mexico": 339.0,
+"Brazil": 338.0,
+"United States": 321.0,
+"Colombia": 136.0,
+"Peru": 131.0,
+"Canada": 102.0,
+"Bolivia": 68.0,
+"Venezuela": 64.0,
+"Guatemala": 64.0,
+"Argentina": 41.0,
+"Paraguay": 33.0,
+"Ecuador": 30.0,
+"Guyana": 26.0,
+"Suriname": 22.0,
+"Chile": 18.0
+},
+"total": 1733.0,
+"asOf": "2025",
+"note": "Languages spoken in each of the Americas’s 15 most language-rich countries; shared languages count in each.",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s languages",
+"cat": "Books & words",
+"pool": "country",
+"items": {
+"Russia": 168.0,
+"Italy": 57.0,
+"Germany": 38.0,
+"France": 37.0,
+"Ukraine": 32.0,
+"United Kingdom": 29.0,
+"Greece": 29.0,
+"Spain": 28.0,
+"Netherlands": 24.0,
+"Finland": 22.0,
+"Romania": 22.0,
+"Poland": 22.0,
+"Sweden": 21.0,
+"Bulgaria": 20.0,
+"Switzerland": 19.0
+},
+"total": 568.0,
+"asOf": "2025",
+"note": "Languages spoken in each of Europe’s 15 most language-rich countries; shared languages count in each.",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Oceania’s languages",
+"cat": "Books & words",
+"pool": "country",
+"items": {
+"Papua New Guinea": 899.0,
+"Australia": 401.0,
+"Vanuatu": 123.0,
+"Solomon Islands": 78.0,
+"New Caledonia": 38.0,
+"Micronesia": 18.0,
+"Fiji": 14.0,
+"New Zealand": 11.0,
+"French Polynesia": 10.0,
+"Cook Islands": 6.0,
+"Palau": 4.0,
+"Nauru": 4.0,
+"Northern Mariana Islands": 4.0,
+"Tonga": 4.0,
+"Samoa": 2.0
+},
+"total": 1616.0,
+"asOf": "2025",
+"note": "Languages spoken in each of Oceania’s 15 most language-rich countries; shared languages count in each.",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A language family’s share of the world’s languages",
+"cat": "Books & words",
+"pool": "language family",
+"items": {
+"Atlantic-Congo": 1409.0,
+"Austronesian": 1275.0,
+"Indo-European": 587.0,
+"Sino-Tibetan": 518.0,
+"Bookkeeping": 381.0,
+"Afro-Asiatic": 381.0,
+"Nuclear Trans New Guinea": 317.0,
+"Pama-Nyungan": 250.0,
+"Sign Language": 227.0,
+"Otomanguean": 181.0,
+"Austroasiatic": 158.0,
+"Unclassifiable": 120.0,
+"Tai-Kadai": 95.0,
+"Pidgin": 87.0,
+"Dravidian": 82.0
+},
+"total": 6068.0,
+"asOf": "2025",
+"note": "Languages in each of the 15 biggest language families (isolates and unclassified languages left out).",
+"src": [
+[
+"Glottolog languages of the world, via TidyTuesday (2025-12-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A letter’s share of English words’ first letters",
+"cat": "Books & words",
+"pool": "letter",
+"items": {
+"A": 25417.0,
+"B": 18413.0,
+"C": 32108.0,
+"D": 18733.0,
+"E": 14197.0,
+"F": 11893.0,
+"G": 10953.0,
+"H": 13743.0,
+"I": 13199.0,
+"Y": 1143.0,
+"J": 2840.0,
+"K": 3952.0,
+"L": 10002.0,
+"M": 19805.0,
+"N": 13459.0,
+"O": 12681.0,
+"P": 34860.0,
+"Q": 1793.0,
+"R": 16783.0,
+"S": 38764.0,
+"T": 18819.0,
+"U": 22766.0,
+"V": 5329.0,
+"W": 6559.0,
+"X": 507.0,
+"Z": 1387.0
+},
+"total": 370105.0,
+"asOf": "2025",
+"note": "Share of all words in a big English word list that start with each letter.",
+"src": [
+[
+"dwyl/english-words word list (about 370,000 English words)",
+"https://github.com/dwyl/english-words"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A letter’s share of English words’ last letters",
+"cat": "Books & words",
+"pool": "letter",
+"items": {
+"A": 16373.0,
+"H": 6069.0,
+"D": 30894.0,
+"G": 19493.0,
+"S": 75666.0,
+"L": 18323.0,
+"I": 3372.0,
+"M": 10399.0,
+"K": 3535.0,
+"F": 1172.0,
+"N": 25638.0,
+"C": 13690.0,
+"E": 56959.0,
+"U": 812.0,
+"B": 638.0,
+"Y": 36777.0,
+"T": 20779.0,
+"R": 20769.0,
+"O": 3577.0,
+"P": 2737.0,
+"V": 141.0,
+"W": 953.0,
+"X": 1027.0,
+"Z": 252.0,
+"J": 30.0,
+"Q": 30.0
+},
+"total": 370105.0,
+"asOf": "2025",
+"note": "Share of all words in a big English word list that end with each letter.",
+"src": [
+[
+"dwyl/english-words word list (about 370,000 English words)",
+"https://github.com/dwyl/english-words"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A letter’s share of the letters in English words",
+"cat": "Books & words",
+"pool": "letter",
+"items": {
+"A": 295792.0,
+"H": 92368.0,
+"E": 376455.0,
+"D": 113192.0,
+"I": 313008.0,
+"N": 251435.0,
+"G": 82627.0,
+"S": 250282.0,
+"L": 194915.0,
+"M": 105208.0,
+"R": 246143.0,
+"V": 33075.0,
+"K": 26814.0,
+"W": 22407.0,
+"O": 251596.0,
+"F": 39238.0,
+"C": 152980.0,
+"T": 230895.0,
+"U": 131495.0,
+"B": 63942.0,
+"Y": 70581.0,
+"X": 10493.0,
+"J": 5456.0,
+"P": 113663.0,
+"Z": 14757.0,
+"Q": 5883.0
+},
+"total": 3494700.0,
+"asOf": "2025",
+"note": "Share of all letters across a big English word list.",
+"src": [
+[
+"dwyl/english-words word list (about 370,000 English words)",
+"https://github.com/dwyl/english-words"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A degree subject’s share of Booker Prize nominees’ degrees",
+"cat": "Books & words",
+"pool": "degree subject",
+"items": {
+"unknown": 45.0,
+"English Literature": 34.0,
+"Creative Writing": 32.0,
+"none": 9.0,
+"Law": 5.0,
+"History": 4.0,
+"Literature": 4.0,
+"Philosophy": 4.0,
+"Theatre": 4.0,
+"Mathematics and Economics/English and Philosophy": 3.0,
+"Modern Languages": 3.0,
+"History and English": 3.0
+},
+"total": 150.0,
+"asOf": "1990–2022",
+"note": "Highest-degree subject of Booker Prize winners and shortlisted authors, 1990–2022, where known.",
+"src": [
+[
+"Selected British literary prizes 1990–2022 (Post45 Data Collective), via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-28"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A king’s share of English kings’ marriages",
+"cat": "History & people",
+"pool": "king",
+"items": {
+"Henry VIII": 6.0,
+"Edward the Elder": 3.0,
+"Æthelwulf": 2.0,
+"Edmund\nthe Magnificent": 2.0,
+"Edgar the Peaceful": 2.0,
+"Æthelred the Unready": 2.0,
+"Sweyn\nForkbeard": 2.0,
+"Cnut": 2.0,
+"Harold Godwinson": 2.0,
+"Henry I": 2.0,
+"John": 2.0,
+"Edward I": 2.0,
+"Richard II": 2.0,
+"Henry IV": 2.0,
+"James II": 2.0,
+"George IV": 2.0,
+"Æthelbald": 1.0,
+"Æthelberht": 1.0,
+"Æthelred": 1.0,
+"Alfred the Great": 1.0,
+"Æthelstan": 1.0,
+"Eadred": 1.0,
+"Eadwig": 1.0,
+"Edward the Martyr": 1.0,
+"Edmund\nIronside": 1.0,
+"Harold\nHarefoot": 1.0,
+"Harthacnut": 1.0,
+"Edward the Confessor": 1.0,
+"William I": 1.0,
+"William II": 1.0,
+"Stephen": 1.0,
+"Henry II": 1.0,
+"Henry the Young King": 1.0,
+"Richard I": 1.0,
+"Henry III": 1.0,
+"Edward II": 1.0,
+"Edward III": 1.0,
+"Henry V": 1.0,
+"Henry VI": 1.0,
+"Edward IV": 1.0,
+"Edward V": 1.0,
+"Richard III": 1.0,
+"Henry VII": 1.0,
+"Edward VI": 1.0,
+"Mary I": 1.0,
+"Elizabeth I": 1.0,
+"James I": 1.0,
+"Charles I": 1.0,
+"Charles II": 1.0,
+"Mary II": 1.0,
+"William III": 1.0,
+"Anne": 1.0,
+"George I": 1.0,
+"George II": 1.0,
+"George III": 1.0,
+"William IV": 1.0,
+"Victoria": 1.0,
+"Edward VII": 1.0,
+"George V": 1.0,
+"Edward VIII": 1.0,
+"George VI": 1.0,
+"Elizabeth II": 1.0
+},
+"total": 83.0,
+"asOf": "851–1840",
+"note": "Marriages of English and British monarchs since 851; each marriage counts once.",
+"src": [
+[
+"English monarchs and marriages, via TidyTuesday (2024-08-20)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-20"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the oldest people ever verified",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"United States": 66.0,
+"Japan": 46.0,
+"France": 9.0,
+"Italy": 9.0,
+"Spain": 9.0,
+"United Kingdom": 9.0,
+"Brazil": 6.0,
+"Canada": 5.0,
+"Portugal": 5.0,
+"Mexico": 4.0,
+"Colombia": 3.0,
+"Puerto Rico": 3.0,
+"Poland": 2.0,
+"Netherlands": 2.0,
+"Germany": 2.0,
+"China": 2.0,
+"Jamaica": 1.0,
+"Ecuador": 1.0,
+"Argentina": 1.0,
+"France (French Guiana)": 1.0,
+"France (Saint Barthélemy)": 1.0,
+"Cuba": 1.0,
+"Peru": 1.0,
+"Dominican Republic": 1.0,
+"Venezuela": 1.0,
+"Israel": 1.0,
+"Barbados": 1.0,
+"France (Martinique)": 1.0,
+"India": 1.0,
+"El Salvador": 1.0,
+"Romania": 1.0,
+"Norway": 1.0,
+"Australia": 1.0,
+"Chile": 1.0
+},
+"total": 200.0,
+"asOf": "2023",
+"note": "Where the 200 oldest verified people (100 men, 100 women) died or lived.",
+"src": [
+[
+"Verified oldest people (Gerontology Research Group / Wikipedia), via TidyTuesday (2023-05-30)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the oldest women ever verified",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"United States": 36.0,
+"Japan": 25.0,
+"France": 5.0,
+"Italy": 5.0,
+"Brazil": 5.0,
+"United Kingdom": 5.0,
+"Canada": 4.0,
+"Spain": 3.0,
+"Portugal": 2.0,
+"Jamaica": 1.0,
+"Ecuador": 1.0,
+"Poland": 1.0,
+"Argentina": 1.0,
+"Netherlands": 1.0,
+"Colombia": 1.0,
+"France (French Guiana)": 1.0,
+"Puerto Rico": 1.0,
+"France (Saint Barthélemy)": 1.0,
+"Cuba": 1.0
+},
+"total": 100.0,
+"asOf": "2023",
+"note": "Where the 100 oldest verified women died or lived.",
+"src": [
+[
+"Verified oldest people (Gerontology Research Group / Wikipedia), via TidyTuesday (2023-05-30)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the oldest men ever verified",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"United States": 30.0,
+"Japan": 21.0,
+"Spain": 6.0,
+"Mexico": 4.0,
+"United Kingdom": 4.0,
+"Italy": 4.0,
+"France": 4.0,
+"Portugal": 3.0,
+"Puerto Rico": 2.0,
+"Germany": 2.0,
+"Colombia": 2.0,
+"China": 2.0,
+"Peru": 1.0,
+"Dominican Republic": 1.0,
+"Venezuela": 1.0,
+"Israel": 1.0,
+"Barbados": 1.0,
+"Brazil": 1.0,
+"France (Martinique)": 1.0,
+"Poland": 1.0,
+"India": 1.0,
+"El Salvador": 1.0,
+"Netherlands": 1.0,
+"Romania": 1.0,
+"Norway": 1.0,
+"Australia": 1.0,
+"Chile": 1.0,
+"Canada": 1.0
+},
+"total": 100.0,
+"asOf": "2023",
+"note": "Where the 100 oldest verified men died or lived.",
+"src": [
+[
+"Verified oldest people (Gerontology Research Group / Wikipedia), via TidyTuesday (2023-05-30)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of World’s Fairs held",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"United States": 11.0,
+"France": 9.0,
+"Italy": 8.0,
+"Belgium": 7.0,
+"Spain": 4.0,
+"Japan": 4.0,
+"Sweden": 3.0,
+"Bulgaria": 3.0,
+"United Kingdom": 2.0,
+"Israel": 2.0,
+"West Germany": 2.0,
+"Canada": 2.0,
+"South Korea": 2.0,
+"Austria-Hungary": 1.0,
+"Colony of Victoria": 1.0,
+"Finland": 1.0,
+"Haiti": 1.0,
+"Hungary": 1.0,
+"Australia": 1.0,
+"Portugal": 1.0,
+"Germany": 1.0,
+"People's Republic of China": 1.0,
+"Kazakhstan": 1.0,
+"United Arab Emirates": 1.0
+},
+"total": 70.0,
+"asOf": "1851–2025",
+"note": "Every World Expo and specialised expo since the Great Exhibition of 1851.",
+"src": [
+[
+"World’s fairs (Wikipedia), via TidyTuesday (2024-08-13)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-13"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of World’s Fair visitors",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"Australia": 18.5,
+"Austria-Hungary": 7.25,
+"Belgium": 98.3,
+"Bulgaria": 1.0,
+"Canada": 72.41,
+"Colony of Victoria": 1.3,
+"France": 151.3,
+"Germany": 18.1,
+"Hungary": 1.9,
+"Italy": 46.0,
+"Japan": 110.02000000000001,
+"Kazakhstan": 4.1,
+"People's Republic of China": 73.08,
+"Portugal": 10.1,
+"South Korea": 22.7,
+"Spain": 55.55,
+"United Arab Emirates": 24.103,
+"United Kingdom": 12.0,
+"United States": 199.94,
+"West Germany": 4.2
+},
+"total": 931.8530000000001,
+"asOf": "1851–2025",
+"note": "Total visitors, in millions, to the expos each country has hosted since 1851.",
+"src": [
+[
+"World’s fairs (Wikipedia), via TidyTuesday (2024-08-13)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-13"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A century’s share of when the world’s castles were built",
+"cat": "History & people",
+"pool": "century",
+"items": {
+"13th century": 519.0,
+"16th century": 495.0,
+"19th century": 407.0,
+"17th century": 399.0,
+"18th century": 360.0,
+"14th century": 346.0,
+"12th century": 303.0,
+"15th century": 243.0,
+"11th century": 186.0,
+"20th century": 127.0,
+"10th century": 62.0,
+"9th century": 33.0,
+"7th century": 19.0,
+"8th century": 19.0
+},
+"total": 3518.0,
+"asOf": "2026",
+"note": "When the world’s castles, forts and palaces with a known build date were built.",
+"src": [
+[
+"World castles, fortresses and palaces (Wikidata), via TidyTuesday (2026-09-01)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-09-01"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of UK towns’ twins abroad",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"Germany": 74.0,
+"France": 36.0,
+"China": 29.0,
+"United States of America": 26.0,
+"Poland": 18.0,
+"Italy": 15.0,
+"Russia": 13.0,
+"Netherlands": 8.0,
+"Japan": 7.0,
+"Hungary": 7.0,
+"Romania": 6.0,
+"India": 5.0,
+"Mexico": 4.0,
+"Israel": 4.0,
+"Ireland": 4.0
+},
+"total": 256.0,
+"asOf": "2026",
+"note": "Where UK towns’ twin towns abroad are, among the 15 most common countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of France towns’ twins abroad",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"Germany": 70.0,
+"United States of America": 50.0,
+"United Kingdom": 36.0,
+"Italy": 33.0,
+"China": 30.0,
+"Israel": 28.0,
+"Morocco": 25.0,
+"Poland": 20.0,
+"Russia": 19.0,
+"Japan": 18.0,
+"Romania": 15.0,
+"Palestine": 13.0,
+"Algeria": 13.0,
+"Portugal": 10.0,
+"Brazil": 9.0
+},
+"total": 389.0,
+"asOf": "2026",
+"note": "Where France towns’ twin towns abroad are, among the 15 most common countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Germany towns’ twins abroad",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"Poland": 344.0,
+"United States of America": 150.0,
+"Hungary": 129.0,
+"Czechia": 98.0,
+"United Kingdom": 74.0,
+"France": 70.0,
+"Israel": 58.0,
+"China": 55.0,
+"Russia": 54.0,
+"Italy": 45.0,
+"Turkey": 44.0,
+"Belgium": 40.0,
+"Japan": 37.0,
+"Netherlands": 29.0,
+"Denmark": 26.0
+},
+"total": 1253.0,
+"asOf": "2026",
+"note": "Where Germany towns’ twin towns abroad are, among the 15 most common countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Italy towns’ twins abroad",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"United States of America": 48.0,
+"Germany": 45.0,
+"France": 33.0,
+"China": 29.0,
+"Russia": 26.0,
+"Poland": 25.0,
+"Argentina": 24.0,
+"Romania": 17.0,
+"Palestine": 17.0,
+"Greece": 16.0,
+"United Kingdom": 15.0,
+"Japan": 13.0,
+"Albania": 13.0,
+"Croatia": 13.0,
+"Hungary": 10.0
+},
+"total": 344.0,
+"asOf": "2026",
+"note": "Where Italy towns’ twin towns abroad are, among the 15 most common countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Poland towns’ twins abroad",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"Germany": 344.0,
+"Hungary": 92.0,
+"Czechia": 79.0,
+"Lithuania": 70.0,
+"Ukraine": 51.0,
+"United States of America": 37.0,
+"Russia": 28.0,
+"Latvia": 26.0,
+"Italy": 25.0,
+"China": 23.0,
+"Denmark": 21.0,
+"France": 20.0,
+"United Kingdom": 18.0,
+"Belarus": 17.0,
+"Slovakia": 15.0
+},
+"total": 866.0,
+"asOf": "2026",
+"note": "Where Poland towns’ twin towns abroad are, among the 15 most common countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Japan towns’ twins abroad",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"United States of America": 213.0,
+"China": 139.0,
+"South Korea": 56.0,
+"Germany": 37.0,
+"Canada": 31.0,
+"Brazil": 22.0,
+"Australia": 19.0,
+"France": 18.0,
+"Russia": 16.0,
+"Taiwan": 15.0,
+"New Zealand": 13.0,
+"Italy": 13.0,
+"Philippines": 8.0,
+"United Kingdom": 7.0,
+"Austria": 6.0
+},
+"total": 613.0,
+"asOf": "2026",
+"note": "Where Japan towns’ twin towns abroad are, among the 15 most common countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s town twinnings",
+"cat": "History & people",
+"pool": "country",
+"items": {
+"Germany": 2486.0,
+"United States of America": 1791.0,
+"Japan": 1223.0,
+"Poland": 1146.0,
+"China": 1093.0,
+"Russia": 772.0,
+"Hungary": 590.0,
+"Italy": 575.0,
+"France": 570.0,
+"Turkey": 479.0,
+"Mexico": 449.0,
+"Romania": 448.0,
+"Brazil": 370.0,
+"Israel": 369.0,
+"Czechia": 348.0,
+"United Kingdom": 347.0,
+"South Korea": 285.0,
+"Portugal": 241.0,
+"Lithuania": 240.0,
+"Argentina": 233.0
+},
+"total": 14055.0,
+"asOf": "2026",
+"note": "Twin-town links involving each of the 20 most-twinned countries; each link counts for both countries.",
+"src": [
+[
+"Twinned cities (Wikidata), via TidyTuesday (2026-05-12)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-05-12"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Oxford’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 59.47666666666667,
+"February": 46.736666666666665,
+"March": 43.04333333333333,
+"April": 48.61,
+"May": 56.74,
+"June": 49.54,
+"July": 52.78333333333333,
+"August": 61.57,
+"September": 51.78666666666666,
+"October": 73.28666666666666,
+"November": 71.53999999999999,
+"December": 66.33333333333333
+},
+"total": 681.4466666666666,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Oxford, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Oxford’s yearly sunshine",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 63.69666666666667,
+"February": 81.90333333333334,
+"March": 118.16000000000001,
+"April": 165.48999999999998,
+"May": 200.15666666666667,
+"June": 197.46,
+"July": 212.01333333333332,
+"August": 193.03333333333333,
+"September": 145.2,
+"October": 109.99666666666667,
+"November": 71.09666666666666,
+"December": 56.95666666666667
+},
+"total": 1615.1633333333334,
+"asOf": "1991–2020",
+"note": "Average monthly sunshine hours at the Met Office station at Oxford, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Armagh’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 72.67333333333333,
+"February": 58.75666666666667,
+"March": 59.64666666666667,
+"April": 55.81666666666667,
+"May": 58.093333333333334,
+"June": 63.04,
+"July": 69.48333333333333,
+"August": 78.61333333333333,
+"September": 65.06,
+"October": 80.96666666666667,
+"November": 81.83999999999999,
+"December": 81.10333333333332
+},
+"total": 825.0933333333334,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Armagh, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Braemar’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 99.72333333333333,
+"February": 71.53999999999999,
+"March": 66.36333333333333,
+"April": 58.53,
+"May": 59.172413793103445,
+"June": 59.44827586206897,
+"July": 70.92758620689655,
+"August": 71.39,
+"September": 67.83,
+"October": 105.08666666666666,
+"November": 102.57,
+"December": 94.42333333333333
+},
+"total": 927.0049425287356,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Braemar, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Heathrow’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 58.830000000000005,
+"February": 44.96333333333334,
+"March": 38.779999999999994,
+"April": 42.306666666666665,
+"May": 45.9,
+"June": 47.25333333333333,
+"July": 45.80333333333333,
+"August": 53.59,
+"September": 49.61333333333334,
+"October": 65.06666666666666,
+"November": 66.63666666666667,
+"December": 57.04333333333333
+},
+"total": 615.7866666666666,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Heathrow, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Heathrow’s yearly sunshine",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 59.05,
+"February": 75.93,
+"March": 119.62666666666668,
+"April": 169.26333333333332,
+"May": 197.03333333333333,
+"June": 196.64,
+"July": 205.71666666666667,
+"August": 192.41666666666666,
+"September": 149.69666666666666,
+"October": 110.53999999999999,
+"November": 68.26,
+"December": 53.17333333333333
+},
+"total": 1597.3466666666666,
+"asOf": "1991–2020",
+"note": "Average monthly sunshine hours at the Met Office station at Heathrow, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Cardiff’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 126.96666666666667,
+"February": 92.97333333333333,
+"March": 85.20333333333333,
+"April": 72.19,
+"May": 77.45666666666666,
+"June": 72.88333333333334,
+"July": 83.59333333333333,
+"August": 104.61,
+"September": 86.46666666666667,
+"October": 128.08,
+"November": 130.65333333333334,
+"December": 139.57666666666668
+},
+"total": 1200.6533333333334,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Cardiff, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Stornoway’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 144.78,
+"February": 112.07,
+"March": 104.51666666666667,
+"April": 74.15666666666667,
+"May": 69.08333333333333,
+"June": 64.83666666666666,
+"July": 74.66000000000001,
+"August": 88.13666666666667,
+"September": 104.23333333333333,
+"October": 132.63666666666666,
+"November": 127.77666666666667,
+"December": 139.34666666666666
+},
+"total": 1236.2333333333333,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Stornoway, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Stornoway’s yearly sunshine",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 31.651724137931033,
+"February": 57.419999999999995,
+"March": 100.68666666666667,
+"April": 147.27,
+"May": 193.06206896551726,
+"June": 149.48,
+"July": 126.66333333333334,
+"August": 123.47666666666667,
+"September": 102.14333333333335,
+"October": 73.86999999999999,
+"November": 42.47,
+"December": 25.55666666666667
+},
+"total": 1173.750459770115,
+"asOf": "1991–2020",
+"note": "Average monthly sunshine hours at the Met Office station at Stornoway, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Eastbourne’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 82.86333333333333,
+"February": 58.44666666666667,
+"March": 48.04333333333333,
+"April": 44.55333333333333,
+"May": 45.473333333333336,
+"June": 46.876666666666665,
+"July": 53.86,
+"August": 60.00666666666667,
+"September": 59.89666666666666,
+"October": 93.11999999999999,
+"November": 98.14,
+"December": 100.32666666666667
+},
+"total": 791.6066666666667,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Eastbourne, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Eastbourne’s yearly sunshine",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 69.68,
+"February": 90.4,
+"March": 134.32,
+"April": 202.53,
+"May": 235.61666666666667,
+"June": 238.60666666666665,
+"July": 252.13,
+"August": 232.67000000000002,
+"September": 172.41666666666666,
+"October": 121.38666666666667,
+"November": 77.5,
+"December": 61.526666666666664
+},
+"total": 1888.7833333333333,
+"asOf": "1991–2020",
+"note": "Average monthly sunshine hours at the Met Office station at Eastbourne, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Durham’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 53.06333333333334,
+"February": 45.54333333333333,
+"March": 41.059999999999995,
+"April": 51.22,
+"May": 44.46333333333334,
+"June": 61.09666666666667,
+"July": 60.9,
+"August": 66.52666666666667,
+"September": 56.78,
+"October": 63.013333333333335,
+"November": 76.32666666666667,
+"December": 60.92333333333333
+},
+"total": 680.9166666666666,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Durham, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Anglesey (Valley)’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 74.56,
+"February": 62.013333333333335,
+"March": 57.04,
+"April": 54.416666666666664,
+"May": 52.43,
+"June": 57.14333333333333,
+"July": 57.666666666666664,
+"August": 69.36333333333333,
+"September": 73.89,
+"October": 101.58,
+"November": 103.59666666666666,
+"December": 93.59666666666666
+},
+"total": 857.2966666666666,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Anglesey (Valley), 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Lerwick’s yearly rain",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 150.73,
+"February": 123.61666666666666,
+"March": 109.38333333333334,
+"April": 66.99666666666667,
+"May": 56.67333333333333,
+"June": 59.35666666666667,
+"July": 67.7,
+"August": 89.55666666666666,
+"September": 105.78,
+"October": 130.54666666666668,
+"November": 143.71,
+"December": 150.32999999999998
+},
+"total": 1254.38,
+"asOf": "1991–2020",
+"note": "Average monthly rainfall at the Met Office station at Lerwick, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A month’s share of Lerwick’s yearly sunshine",
+"cat": "Science & nature",
+"pool": "month",
+"items": {
+"January": 26.65,
+"February": 55.74666666666667,
+"March": 94.35666666666665,
+"April": 135.57666666666668,
+"May": 182.48333333333332,
+"June": 139.19,
+"July": 120.29666666666667,
+"August": 125.13000000000001,
+"September": 94.86,
+"October": 72.11333333333333,
+"November": 37.02333333333333,
+"December": 19.953333333333333
+},
+"total": 1103.38,
+"asOf": "1991–2020",
+"note": "Average monthly sunshine hours at the Met Office station at Lerwick, 1991–2020.",
+"src": [
+[
+"Met Office historic station data, via TidyTuesday (2025-10-21)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-10-21"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s mapped roundabouts",
+"cat": "Places & flags",
+"pool": "country",
+"items": {
+"United States": 12869.0,
+"Australia": 3714.0,
+"United Kingdom": 1772.0,
+"Sweden": 1552.0,
+"Canada": 1241.0,
+"New Zealand": 861.0,
+"Netherlands": 759.0,
+"Norway": 466.0,
+"Russia": 465.0,
+"France": 382.0,
+"Spain": 374.0,
+"Italy": 239.0,
+"Poland": 218.0,
+"Ireland": 210.0,
+"Finland": 194.0
+},
+"total": 25316.0,
+"asOf": "2025",
+"note": "Existing roundabouts in an international roundabouts database, among the 15 countries with the most.",
+"src": [
+[
+"Kittelson roundabouts database, via TidyTuesday (2025-12-16)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-16"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+}
+]

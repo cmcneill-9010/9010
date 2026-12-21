@@ -1,0 +1,284 @@
+[
+{
+"q": "A region’s share of England’s towns",
+"cat": "Places & flags",
+"pool": "region",
+"items": {
+"South East": 217.0,
+"North West": 171.0,
+"East of England": 150.0,
+"South West": 138.0,
+"East Midlands": 134.0,
+"Yorkshire and The Humber": 125.0,
+"West Midlands": 94.0,
+"North East": 71.0,
+"London": 2.0
+},
+"total": 1102.0,
+"asOf": "2011",
+"note": "Towns in each English region, from the ONS towns list (London’s boroughs are counted as one city, so it barely features).",
+"src": [
+[
+"ONS: educational attainment of young people in English towns, via TidyTuesday (2024-01-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-01-23"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of England’s seaside towns",
+"cat": "Places & flags",
+"pool": "region",
+"items": {
+"South East": 43.0,
+"South West": 41.0,
+"North West": 22.0,
+"North East": 17.0,
+"East of England": 16.0,
+"Yorkshire and The Humber": 12.0,
+"East Midlands": 2.0
+},
+"total": 153.0,
+"asOf": "2011",
+"note": "Coastal towns in each English region, from the ONS towns list.",
+"src": [
+[
+"ONS: educational attainment of young people in English towns, via TidyTuesday (2024-01-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-01-23"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of England’s large towns",
+"cat": "Places & flags",
+"pool": "region",
+"items": {
+"North West": 18.0,
+"South East": 17.0,
+"East of England": 16.0,
+"Yorkshire and The Humber": 10.0,
+"West Midlands": 9.0,
+"South West": 8.0,
+"North East": 7.0,
+"East Midlands": 4.0
+},
+"total": 89.0,
+"asOf": "2011",
+"note": "Large towns (75,000 to 150,000 people in 2011) in each English region, from the ONS towns list.",
+"src": [
+[
+"ONS: educational attainment of young people in English towns, via TidyTuesday (2024-01-23)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-01-23"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A first word’s share of Munro names",
+"cat": "Places & flags",
+"pool": "first word",
+"items": {
+"Beinn": 42.0,
+"Sgurr": 41.0,
+"Carn": 25.0,
+"Stob": 19.0,
+"Meall": 19.0,
+"Ben": 18.0,
+"An": 9.0,
+"A'": 7.0,
+"Creag": 6.0,
+"Mullach": 6.0,
+"Aonach": 5.0,
+"Sgorr": 4.0
+},
+"total": 201.0,
+"asOf": "2021",
+"note": "How often each word starts the names of Scotland’s 282 Munros, among the 12 most common (Ben, Sgùrr, Beinn, Stob and so on).",
+"src": [
+[
+"Database of British and Irish Hills: Scottish Munros, via TidyTuesday (2025-08-19)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-08-19"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A height band’s share of Scotland’s Munros",
+"cat": "Places & flags",
+"pool": "height band",
+"items": {
+"914–949 m": 68.0,
+"950–999 m": 78.0,
+"1,000–1,049 m": 57.0,
+"1,050–1,099 m": 30.0,
+"1,100–1,149 m": 26.0,
+"1,150–1,199 m": 13.0,
+"1,200 m and up": 10.0
+},
+"total": 282.0,
+"asOf": "2021",
+"note": "Scotland’s 282 Munros (mountains over 3,000 ft) grouped by height.",
+"src": [
+[
+"Database of British and Irish Hills: Scottish Munros, via TidyTuesday (2025-08-19)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-08-19"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of London Marathon wins",
+"cat": "Sport",
+"pool": "country",
+"items": {
+"United Kingdom": 44.0,
+"Kenya": 30.0,
+"United States": 11.0,
+"Switzerland": 10.0,
+"Ethiopia": 9.0,
+"Norway": 7.0,
+"Ireland": 6.0,
+"Mexico": 5.0,
+"Germany": 5.0,
+"Portugal": 4.0,
+"Canada": 4.0,
+"Italy": 4.0,
+"Japan": 3.0,
+"Denmark": 3.0,
+"Sweden": 3.0,
+"France": 3.0,
+"Australia": 3.0,
+"Morocco": 2.0,
+"Poland": 2.0,
+"Soviet Union": 1.0,
+"Spain": 1.0,
+"China": 1.0,
+"Belgium": 1.0,
+"Netherlands": 1.0
+},
+"total": 163.0,
+"asOf": "1981–2022",
+"note": "Winners of every London Marathon race (men, women and wheelchair races), 1981–2022.",
+"src": [
+[
+"London Marathon winners, via TidyTuesday (2023-04-25)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-04-25"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of London Marathon men’s and women’s wins",
+"cat": "Sport",
+"pool": "country",
+"items": {
+"Kenya": 30.0,
+"United Kingdom": 13.0,
+"Ethiopia": 9.0,
+"Norway": 7.0,
+"Germany": 5.0,
+"Portugal": 4.0,
+"United States": 3.0,
+"Mexico": 3.0,
+"Japan": 2.0,
+"Morocco": 2.0,
+"Poland": 2.0,
+"Denmark": 1.0,
+"Soviet Union": 1.0,
+"Spain": 1.0,
+"Ireland": 1.0,
+"China": 1.0
+},
+"total": 85.0,
+"asOf": "1981–2022",
+"note": "Winners of the men’s and women’s London Marathon, 1981–2022.",
+"src": [
+[
+"London Marathon winners, via TidyTuesday (2023-04-25)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-04-25"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A club’s share of all Women’s Super League goals",
+"cat": "Sport",
+"pool": "club",
+"items": {
+"Chelsea": 586.0,
+"Arsenal": 577.0,
+"Manchester City": 470.0,
+"Liverpool": 271.0,
+"Everton": 237.0,
+"Birmingham City": 221.0,
+"Manchester United": 211.0,
+"Reading": 188.0,
+"West Ham United": 131.0,
+"Brighton and Hove Albion": 124.0,
+"Tottenham Hotspur": 119.0,
+"Aston Villa": 102.0,
+"Bristol Academy": 91.0,
+"Bristol City": 82.0
+},
+"total": 3410.0,
+"asOf": "2011–2024",
+"note": "Goals scored in the top tier of English women’s football since the WSL began in 2011, among the 14 highest-scoring clubs.",
+"src": [
+[
+"English Women’s Football database, via TidyTuesday (2024-07-16)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-07-16"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A club’s share of all Women’s Super League points",
+"cat": "Sport",
+"pool": "club",
+"items": {
+"Arsenal": 521.0,
+"Chelsea": 507.0,
+"Manchester City": 439.0,
+"Birmingham City": 247.0,
+"Liverpool": 246.0,
+"Everton": 219.0,
+"Manchester United": 203.0,
+"Reading": 157.0,
+"Tottenham Hotspur": 121.0,
+"Brighton and Hove Albion": 117.0,
+"West Ham United": 117.0,
+"Aston Villa": 97.0,
+"Bristol Academy": 89.0,
+"Bristol City": 72.0
+},
+"total": 3152.0,
+"asOf": "2011–2024",
+"note": "League points won in the top tier of English women’s football since 2011, among the 14 clubs with the most.",
+"src": [
+[
+"English Women’s Football database, via TidyTuesday (2024-07-16)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-07-16"
+]
+],
+"deck": "UK",
+"structure": "partition",
+"w": 1
+}
+]
