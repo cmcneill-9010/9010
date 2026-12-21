@@ -1,0 +1,464 @@
+[
+ {
+  "q": "A Bond actor’s share of the worldwide box office of all 25 Eon Bond films",
+  "cat": "Film & TV",
+  "pool": "Bond actor",
+  "items": {
+   "Sean Connery": 632166665.0,
+   "George Lazenby": 82000000.0,
+   "Roger Moore": 1190527960.0,
+   "Timothy Dalton": 347367011.0,
+   "Pierce Brosnan": 1489607008.0,
+   "Daniel Craig": 3934646390.0
+  },
+  "total": 7676315034.0,
+  "asOf": "The Numbers, 2026",
+  "note": "Not adjusted for inflation.",
+  "src": [
+   [
+    "Box Office History for James Bond Movies, The Numbers",
+    "https://www.the-numbers.com/movies/franchise/james-bond"
+   ]
+  ],
+  "part": true,
+  "deck": "Person"
+ },
+ {
+  "q": "A programme’s share of the viewers of the 20 most-watched UK TV programmes ever",
+  "cat": "Film & TV",
+  "pool": "TV programme",
+  "items": {
+   "EastEnders": 153.33,
+   "Coronation Street": 48.25,
+   "Live Aid": 24.5,
+   "Only Fools and Horses": 24.35,
+   "Royal Variety Performance": 46.86,
+   "To the Manor Born": 23.95,
+   "Miss World": 23.76,
+   "Panorama": 22.78,
+   "This Is Your Life": 22.22,
+   "Sunday Night at the London Palladium": 21.89,
+   "The Benny Hill Show": 21.67,
+   "Dallas": 21.6,
+   "Eurovision Song Contest": 21.56
+  },
+  "total": 476.72,
+  "asOf": "BARB/Wikipedia, 2026",
+  "note": "Entertainment and drama broadcasts (sport and news excluded); EastEnders has six of the 20.",
+  "src": [
+   [
+    "List of most watched television broadcasts in the UK (Wikipedia)",
+    "https://en.wikipedia.org/wiki/List_of_most_watched_television_broadcasts_in_the_United_Kingdom"
+   ]
+  ],
+  "part": true,
+  "deck": "Object"
+ },
+ {
+  "q": "A decade’s share of the films and shows on Netflix (by release year)",
+  "cat": "Film & TV",
+  "pool": "decade",
+  "items": {
+   "2010s": 5711.0,
+   "2020s": 899.0,
+   "2000s": 728.0,
+   "1990s": 225.0,
+   "1980s": 106.0,
+   "1970s": 67.0
+  },
+  "total": 7787.0,
+  "asOf": "Netflix catalogue, 2021",
+  "note": "Older decades make up the small remainder.",
+  "src": [
+   [
+    "Netflix titles, via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-04-20"
+   ]
+  ],
+  "part": true,
+  "deck": "Object"
+ },
+ {
+  "q": "A genre’s share of the genre tags on monster movies",
+  "cat": "Film & TV",
+  "pool": "genre",
+  "items": {
+   "Horror": 211.0,
+   "Comedy": 163.0,
+   "Documentary": 127.0,
+   "Drama": 103.0,
+   "Adventure": 100.0,
+   "Sci-Fi": 98.0,
+   "Action": 88.0,
+   "Animation": 78.0,
+   "Fantasy": 64.0,
+   "Family": 57.0,
+   "Thriller": 45.0,
+   "Crime": 39.0
+  },
+  "total": 1285.0,
+  "asOf": "IMDb monster movies, 2024",
+  "note": "Films can carry several genres.",
+  "src": [
+   [
+    "Monster movies (IMDb), via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-10-29"
+   ]
+  ],
+  "part": true,
+  "deck": "Object"
+ },
+ {
+  "q": "A kingdom of life’s share of all living things on Earth by mass",
+  "cat": "Science & nature",
+  "pool": "life form",
+  "items": {
+   "Plants": 450.0,
+   "Bacteria": 70.0,
+   "Fungi": 12.0,
+   "Archaea": 7.0,
+   "Protists": 4.0,
+   "Animals": 2.0,
+   "Viruses": 0.2
+  },
+  "total": 545.2,
+  "asOf": "2018",
+  "note": "Gigatonnes of carbon.",
+  "src": [
+   [
+    "The biomass distribution on Earth, Bar-On et al., PNAS 2018",
+    "https://pmc.ncbi.nlm.nih.gov/articles/6016768"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "An animal group’s share of the mass of all animals on Earth",
+  "cat": "Science & nature",
+  "pool": "animal group",
+  "items": {
+   "Arthropods (insects, crustaceans, spiders)": 1.2,
+   "Fish": 0.7,
+   "Worms (annelids)": 0.2,
+   "Molluscs": 0.2,
+   "Livestock": 0.1,
+   "Jellyfish and corals (cnidarians)": 0.1,
+   "Humans": 0.06,
+   "Roundworms (nematodes)": 0.02,
+   "Wild mammals": 0.007,
+   "Wild birds": 0.002
+  },
+  "total": 2.589,
+  "asOf": "2018",
+  "note": "Gigatonnes of carbon; arthropods combine land and sea.",
+  "src": [
+   [
+    "The biomass distribution on Earth, Bar-On et al., PNAS 2018",
+    "https://pmc.ncbi.nlm.nih.gov/articles/6016768"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "A bird’s share of the birds counted in the RSPB Big Garden Birdwatch",
+  "cat": "UK",
+  "pool": "garden bird",
+  "items": {
+   "House Sparrow": 3.57,
+   "Blue Tit": 3.12,
+   "Starling": 2.23,
+   "Woodpigeon": 2.21,
+   "Blackbird": 1.68,
+   "Great Tit": 1.58,
+   "Robin": 1.5,
+   "Goldfinch": 1.38,
+   "Magpie": 1.32,
+   "Long-tailed Tit": 1.19,
+   "Jackdaw": 0.86,
+   "Feral Pigeon": 0.86,
+   "Chaffinch": 0.8,
+   "Coal Tit": 0.76,
+   "Collared Dove": 0.72,
+   "Dunnock": 0.71,
+   "Carrion Crow": 0.69,
+   "Greenfinch": 0.33,
+   "Wren": 0.27,
+   "Great Spotted Woodpecker": 0.11
+  },
+  "total": 25.89,
+  "asOf": "January 2026",
+  "note": "Average per garden for the top 20 species.",
+  "src": [
+   [
+    "RSPB Big Garden Birdwatch 2026 top 20, Vantage Point",
+    "https://vantagepointmag.co.uk/?p=84258"
+   ],
+   [
+    "RSPB results",
+    "https://www.rspb.org.uk/whats-happening/big-garden-birdwatch/results"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "A type of life’s share of all the species recorded in America’s busiest national parks",
+  "cat": "Science & nature",
+  "pool": "type of life",
+  "items": {
+   "Flowering plants, ferns and trees": 21422.0,
+   "Insect": 16235.0,
+   "Fungi": 5997.0,
+   "Spiders and scorpions": 4994.0,
+   "Bird": 4624.0,
+   "Mosses and liverworts": 1898.0,
+   "Other invertebrates": 1189.0,
+   "Mammal": 1107.0,
+   "Algae and water moulds": 1040.0,
+   "Fish": 633.0,
+   "Slugs and snails": 425.0,
+   "Reptile": 384.0,
+   "Bacteria": 376.0
+  },
+  "total": 61119.0,
+  "asOf": "US National Park Service, 2024",
+  "note": "The 15 most-visited national parks.",
+  "src": [
+   [
+    "NPSpecies, via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-10-08"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "A spider family’s share of all known spider species",
+  "cat": "Science & nature",
+  "pool": "spider family",
+  "items": {
+   "Jumping spiders": 6387.0,
+   "Money spiders": 4719.0,
+   "Orb weavers": 3084.0,
+   "Ground spiders": 2583.0,
+   "Cobweb spiders": 2538.0,
+   "Wolf spiders": 2440.0,
+   "Crab spiders": 2152.0,
+   "Goblin spiders": 1888.0,
+   "Daddy long-legs spiders": 1849.0,
+   "Funnel weavers": 1350.0,
+   "Huntsman spiders": 1298.0,
+   "Ant spiders": 1211.0
+  },
+  "total": 49785.0,
+  "asOf": "World Spider Catalog, 2021",
+  "note": "Around 50,000 species in 129 families.",
+  "src": [
+   [
+    "World Spider Catalog, via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-12-07"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "A threat’s share of what drove plant species extinct",
+  "cat": "Science & nature",
+  "pool": "threat",
+  "items": {
+   "Agriculture & Aquaculture": 227.0,
+   "Biological Resource Use": 153.0,
+   "Natural System Modifications": 103.0,
+   "Commercial Development": 86.0,
+   "Invasive Species": 81.0,
+   "Energy Production & Mining": 45.0,
+   "Climate Change": 34.0,
+   "Human Intrusions": 20.0,
+   "Geological Events": 18.0,
+   "Pollution": 14.0,
+   "Transportation Corridor": 11.0
+  },
+  "total": 899.0,
+  "asOf": "IUCN Red List, 2020",
+  "note": "500 extinct plant species; unknown causes count in the total.",
+  "src": [
+   [
+    "Extinct plants (IUCN), via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-18"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "A type of litter’s share of the items fished out of Baltimore harbour by its trash wheels",
+  "cat": "Science & nature",
+  "pool": "litter",
+  "items": {
+   "Cigarette butts": 13618298.0,
+   "Plastic bottles": 2201576.0,
+   "Crisp and sweet wrappers": 1900711.0,
+   "Polystyrene": 1425374.0,
+   "Plastic bags": 976127.0,
+   "Glass bottles": 15549.0,
+   "Sports balls": 8551.0
+  },
+  "total": 20146186.0,
+  "asOf": "2014–2023",
+  "note": "Counted items only (not by weight).",
+  "src": [
+   [
+    "Mr. Trash Wheel, via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-03-05"
+   ]
+  ],
+  "part": true,
+  "deck": "Nature"
+ },
+ {
+  "q": "A series’ share of the sales of the 29 best-selling book series",
+  "cat": "Books",
+  "pool": "book series",
+  "items": {
+   "Harry Potter": 600.0,
+   "Goosebumps": 400.0,
+   "Perry Mason": 300.0,
+   "Diary of a Wimpy Kid": 290.0,
+   "Berenstain Bears": 260.0,
+   "Choose Your Own Adventure": 250.0,
+   "Sweet Valley High": 250.0,
+   "The Railway Series (Thomas the Tank Engine)": 201.0,
+   "Noddy": 200.0,
+   "Nancy Drew": 200.0,
+   "San-Antonio": 200.0,
+   "Robert Langdon": 200.0,
+   "Geronimo Stilton": 180.0,
+   "Percy Jackson": 180.0,
+   "The Baby-sitters Club": 172.0,
+   "Twilight": 160.0,
+   "Star Wars": 160.0,
+   "American Girl": 160.0,
+   "Little Critter": 150.0,
+   "Peter Rabbit": 150.0,
+   "Fifty Shades": 150.0,
+   "Chicken Soup for the Soul": 130.0,
+   "Clifford the Big Red Dog": 129.0,
+   "Frank Merriwell": 125.0,
+   "Dirk Pitt": 120.0,
+   "Musashi": 120.0,
+   "The Chronicles of Narnia": 120.0,
+   "Mr. Men": 120.0,
+   "SAS": 120.0
+  },
+  "total": 5797.0,
+  "asOf": "Wikipedia, 2026",
+  "note": "Approximate copies sold, millions; series over 100 million.",
+  "src": [
+   [
+    "List of best-selling books (Wikipedia)",
+    "https://wikiwand.com/en/articles/List_of_book_series"
+   ]
+  ],
+  "part": true,
+  "deck": "Object"
+ },
+ {
+  "q": "A country’s share of all Booker Prize winners",
+  "cat": "Books",
+  "pool": "country",
+  "items": {
+   "United Kingdom": 31.0,
+   "Australia": 5.0,
+   "South Africa": 4.0,
+   "Ireland": 4.0,
+   "India": 3.0,
+   "Canada": 3.0,
+   "New Zealand": 2.0,
+   "Sri Lanka": 2.0,
+   "United States": 2.0,
+   "Trinidad and Tobago": 1.0,
+   "Nigeria": 1.0,
+   "Jamaica": 1.0
+  },
+  "total": 59.0,
+  "asOf": "1969–2024",
+  "note": "Joint winners each count; dual nationals counted by first-listed country.",
+  "src": [
+   [
+    "Booker Prize winners, KidzSearch (from Wikipedia)",
+    "https://wiki.kidzsearch.com/wiki/Booker_Prizes_Winners"
+   ]
+  ],
+  "part": true,
+  "deck": "World"
+ },
+ {
+  "q": "A book’s share of all the words in the Sherlock Holmes stories",
+  "cat": "Books",
+  "pool": "Sherlock Holmes book",
+  "items": {
+   "The Hound of the Baskervilles": 59175.0,
+   "The Valley Of Fear": 57745.0,
+   "A Study In Scarlet": 43383.0,
+   "The Sign of the Four": 43070.0,
+   "The Naval Treaty": 12606.0,
+   "The Adventure of the Priory School": 11464.0,
+   "The Adventure of Wisteria Lodge": 11405.0,
+   "The Adventure of the Bruce-Partington Plans": 10674.0,
+   "The Adventure of the Devil's Foot": 9974.0,
+   "The Adventure of the Copper Beeches": 9949.0,
+   "The Adventure of the Speckled Band": 9807.0,
+   "The Adventure of the Dancing Men": 9708.0,
+   "The Adventure of the Beryl Coronet": 9680.0,
+   "The Adventure of the Second Stain": 9627.0,
+   "The Boscombe Valley Mystery": 9618.0,
+   "Silver Blaze": 9575.0,
+   "The Adventure of the Norwood Builder": 9219.0,
+   "The Man with the Twisted Lip": 9198.0,
+   "The Adventure of the Abbey Grange": 9147.0,
+   "The Red-Headed League": 9101.0,
+   "The Adventure of the Golden Pince-Nez": 8927.0,
+   "The Adventure of the Empty House": 8695.0,
+   "The Adventure of the Cardboard Box": 8637.0,
+   "A Scandal in Bohemia": 8531.0,
+   "The Adventure of the Six Napoleons": 8325.0,
+   "The Adventure of the Engineer's Thumb": 8287.0,
+   "The Adventure of the Noble Bachelor": 8106.0,
+   "The Adventure of Black Peter": 8103.0,
+   "The Adventure of the Missing Three-Quarter": 8017.0,
+   "The \"Gloria Scott\"": 7838.0,
+   "The Adventure of the Solitary Cyclist": 7830.0,
+   "The Adventure of the Blue Carbuncle": 7811.0,
+   "The Disappearance of Lady Frances Carfax": 7671.0,
+   "The Musgrave Ritual": 7571.0,
+   "The Yellow Face": 7500.0,
+   "The Five Orange Pips": 7316.0,
+   "The Adventure of the Red Circle": 7298.0,
+   "The Reigate Squires": 7199.0,
+   "The Final Problem": 7157.0,
+   "The Crooked Man": 7129.0,
+   "The Greek Interpreter": 6999.0,
+   "A Case of Identity": 6975.0,
+   "The Stock-Broker's Clerk": 6785.0,
+   "The Adventure of Charles Augustus Milverton": 6705.0,
+   "The Resident Patient": 6610.0,
+   "The Adventure of the Three Students": 6462.0,
+   "His Last Bow": 6212.0,
+   "The Adventure of the Dying Detective": 5775.0
+  },
+  "total": 574596.0,
+  "asOf": "Conan Doyle’s complete canon",
+  "note": "Four novels and five story collections.",
+  "src": [
+   [
+    "The Complete Sherlock Holmes, via TidyTuesday",
+    "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-11-18"
+   ]
+  ],
+  "part": true,
+  "deck": "Object"
+ }
+]

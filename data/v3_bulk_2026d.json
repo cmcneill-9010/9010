@@ -1,0 +1,4509 @@
+[
+{
+"q": "A driver’s share of F1 race wins in the 1950s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Juan Fangio": 24.0,
+"Alberto Ascari": 13.0,
+"Stirling Moss": 12.0,
+"Tony Brooks": 6.0,
+"Nino Farina": 5.0,
+"Mike Hawthorn": 3.0,
+"Peter Collins": 3.0,
+"Jack Brabham": 2.0,
+"Maurice Trintignant": 2.0,
+"Bill Vukovich": 2.0,
+"José Froilán González": 2.0,
+"Rodger Ward": 1.0
+},
+"total": 87.0,
+"asOf": "1950s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A driver’s share of F1 race wins in the 1960s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Jim Clark": 25.0,
+"Graham Hill": 14.0,
+"Jackie Stewart": 11.0,
+"Jack Brabham": 11.0,
+"John Surtees": 6.0,
+"Denny Hulme": 5.0,
+"Dan Gurney": 4.0,
+"Stirling Moss": 4.0,
+"Jacky Ickx": 3.0,
+"Bruce McLaren": 3.0,
+"Phil Hill": 3.0,
+"Wolfgang von Trips": 2.0
+},
+"total": 100.0,
+"asOf": "1960s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A driver’s share of F1 race wins in the 1970s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Niki Lauda": 17.0,
+"Jackie Stewart": 16.0,
+"Emerson Fittipaldi": 14.0,
+"Mario Andretti": 12.0,
+"Jody Scheckter": 10.0,
+"Ronnie Peterson": 10.0,
+"James Hunt": 10.0,
+"Carlos Reutemann": 9.0,
+"Clay Regazzoni": 5.0,
+"Alan Jones": 5.0,
+"Jacky Ickx": 5.0,
+"Jochen Rindt": 5.0
+},
+"total": 144.0,
+"asOf": "1970s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A driver’s share of F1 race wins in the 1980s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Alain Prost": 39.0,
+"Ayrton Senna": 20.0,
+"Nelson Piquet": 20.0,
+"Nigel Mansell": 15.0,
+"Niki Lauda": 8.0,
+"René Arnoux": 7.0,
+"Alan Jones": 7.0,
+"Gerhard Berger": 5.0,
+"Michele Alboreto": 5.0,
+"Keke Rosberg": 5.0,
+"John Watson": 4.0,
+"Didier Pironi": 3.0
+},
+"total": 156.0,
+"asOf": "1980s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A driver’s share of F1 race wins in the 1990s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Michael Schumacher": 35.0,
+"Damon Hill": 22.0,
+"Ayrton Senna": 21.0,
+"Nigel Mansell": 16.0,
+"Mika Häkkinen": 14.0,
+"Alain Prost": 12.0,
+"Jacques Villeneuve": 11.0,
+"David Coulthard": 6.0,
+"Gerhard Berger": 5.0,
+"Eddie Irvine": 4.0,
+"Riccardo Patrese": 4.0,
+"Heinz-Harald Frentzen": 3.0
+},
+"total": 162.0,
+"asOf": "1990s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A driver’s share of F1 race wins in the 2000s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Michael Schumacher": 56.0,
+"Fernando Alonso": 21.0,
+"Kimi Räikkönen": 18.0,
+"Lewis Hamilton": 11.0,
+"Felipe Massa": 11.0,
+"Rubens Barrichello": 11.0,
+"Jenson Button": 7.0,
+"Juan Pablo Montoya": 7.0,
+"David Coulthard": 7.0,
+"Ralf Schumacher": 6.0,
+"Mika Häkkinen": 6.0,
+"Sebastian Vettel": 5.0
+},
+"total": 174.0,
+"asOf": "2000s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A driver’s share of F1 race wins in the 2010s",
+"cat": "Sport",
+"pool": "F1 driver",
+"items": {
+"Lewis Hamilton": 73.0,
+"Sebastian Vettel": 48.0,
+"Nico Rosberg": 23.0,
+"Fernando Alonso": 11.0,
+"Jenson Button": 8.0,
+"Max Verstappen": 8.0,
+"Mark Webber": 7.0,
+"Daniel Ricciardo": 7.0,
+"Valtteri Bottas": 7.0,
+"Kimi Räikkönen": 3.0,
+"Charles Leclerc": 2.0,
+"Pastor Maldonado": 1.0
+},
+"total": 198.0,
+"asOf": "2010s",
+"note": "Top 12 drivers; the rest count in the total.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of all the F1 grands prix ever held",
+"cat": "Sport",
+"pool": "country",
+"items": {
+"Italy": 100.0,
+"Germany": 79.0,
+"UK": 75.0,
+"USA": 70.0,
+"Monaco": 66.0,
+"Belgium": 65.0,
+"France": 61.0,
+"Spain": 57.0,
+"Canada": 50.0,
+"Brazil": 47.0,
+"Japan": 37.0,
+"Australia": 35.0,
+"Hungary": 35.0,
+"Austria": 34.0
+},
+"total": 1035.0,
+"asOf": "1950–2020",
+"note": "By circuit country.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A team’s share of all F1 pole positions",
+"cat": "Sport",
+"pool": "F1 team",
+"items": {
+"Ferrari": 233.0,
+"McLaren": 155.0,
+"Williams": 128.0,
+"Mercedes": 126.0,
+"Red Bull": 63.0,
+"Team Lotus": 61.0,
+"Renault": 51.0,
+"Lotus-Climax": 29.0,
+"Brabham": 26.0,
+"Lotus-Ford": 19.0,
+"Benetton": 15.0,
+"Tyrrell": 14.0,
+"Alfa Romeo": 13.0,
+"BRM": 11.0
+},
+"total": 1046.0,
+"asOf": "1950–2020",
+"note": "Top 14 teams.",
+"src": [
+[
+"Ergast F1 database via TidyTuesday",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-09-07"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2012 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"The Artist": 5.0,
+"Hugo": 5.0,
+"The Iron Lady": 2.0,
+"Beginners": 1.0,
+"The Help": 1.0,
+"Rango": 1.0,
+"Undefeated": 1.0,
+"Saving Face": 1.0,
+"The Girl with the Dragon Tattoo": 1.0,
+"A Separation": 1.0,
+"The Muppets": 1.0,
+"The Fantastic Flying Books of Mr. Morris Lessmore": 1.0,
+"The Shore": 1.0,
+"The Descendants": 1.0,
+"Midnight in Paris": 1.0
+},
+"total": 24.0,
+"asOf": "2012",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2013 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Life of Pi": 4.0,
+"Les Misérables": 3.0,
+"Argo": 3.0,
+"Lincoln": 2.0,
+"Django Unchained": 2.0,
+"Skyfall": 2.0,
+"Silver Linings Playbook": 1.0,
+"Brave": 1.0,
+"Anna Karenina": 1.0,
+"Searching for Sugar Man": 1.0,
+"Inocente": 1.0,
+"Amour": 1.0,
+"Paperman": 1.0,
+"Curfew": 1.0,
+"Zero Dark Thirty": 1.0
+},
+"total": 25.0,
+"asOf": "2013",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2014 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Gravity": 7.0,
+"Dallas Buyers Club": 3.0,
+"12 Years a Slave": 3.0,
+"Frozen": 2.0,
+"The Great Gatsby": 2.0,
+"Blue Jasmine": 1.0,
+"20 Feet from Stardom": 1.0,
+"The Lady in Number 6: Music Saved My Life": 1.0,
+"The Great Beauty": 1.0,
+"Mr. Hublot": 1.0,
+"Helium": 1.0,
+"Her": 1.0
+},
+"total": 24.0,
+"asOf": "2014",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2015 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Birdman or (The Unexpected Virtue of Ignorance)": 4.0,
+"The Grand Budapest Hotel": 4.0,
+"Whiplash": 3.0,
+"The Theory of Everything": 1.0,
+"Still Alice": 1.0,
+"Boyhood": 1.0,
+"Big Hero 6": 1.0,
+"CitizenFour": 1.0,
+"Crisis Hotline: Veterans Press 1": 1.0,
+"Ida": 1.0,
+"Selma": 1.0,
+"Feast": 1.0,
+"The Phone Call": 1.0,
+"American Sniper": 1.0,
+"Interstellar": 1.0,
+"The Imitation Game": 1.0
+},
+"total": 24.0,
+"asOf": "2015",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2016 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Mad Max: Fury Road": 6.0,
+"The Revenant": 3.0,
+"Spotlight": 2.0,
+"Bridge of Spies": 1.0,
+"Room": 1.0,
+"The Danish Girl": 1.0,
+"Inside Out": 1.0,
+"Amy": 1.0,
+"A Girl in the River: The Price of Forgiveness": 1.0,
+"Son of Saul": 1.0,
+"The Hateful Eight": 1.0,
+"Spectre": 1.0,
+"Bear Story": 1.0,
+"Stutterer": 1.0,
+"Ex Machina": 1.0,
+"The Big Short": 1.0
+},
+"total": 24.0,
+"asOf": "2016",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2017 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"La La Land": 6.0,
+"Moonlight": 3.0,
+"Manchester by the Sea": 2.0,
+"Hacksaw Ridge": 2.0,
+"Fences": 1.0,
+"Zootopia": 1.0,
+"Fantastic Beasts and Where to Find Them": 1.0,
+"O.J.: Made in America": 1.0,
+"The White Helmets": 1.0,
+"The Salesman": 1.0,
+"Suicide Squad": 1.0,
+"Piper": 1.0,
+"Sing": 1.0,
+"Arrival": 1.0,
+"The Jungle Book": 1.0
+},
+"total": 24.0,
+"asOf": "2017",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2018 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"The Shape of Water": 4.0,
+"Dunkirk": 3.0,
+"Darkest Hour": 2.0,
+"Three Billboards outside Ebbing, Missouri": 2.0,
+"Coco": 2.0,
+"Blade Runner 2049": 2.0,
+"I, Tonya": 1.0,
+"Phantom Thread": 1.0,
+"Icarus": 1.0,
+"Heaven Is a Traffic Jam on the 405": 1.0,
+"A Fantastic Woman": 1.0,
+"Dear Basketball": 1.0,
+"The Silent Child": 1.0,
+"Call Me by Your Name": 1.0,
+"Get Out": 1.0,
+"CARNE y ARENA": 1.0
+},
+"total": 25.0,
+"asOf": "2018",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2019 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Bohemian Rhapsody": 4.0,
+"Green Book": 3.0,
+"Roma": 3.0,
+"Black Panther": 3.0,
+"The Favourite": 1.0,
+"If Beale Street Could Talk": 1.0,
+"Spider-Man: Into the Spider-Verse": 1.0,
+"Free Solo": 1.0,
+"Period. End of Sentence.": 1.0,
+"Vice": 1.0,
+"A Star Is Born": 1.0,
+"Bao": 1.0,
+"Skin": 1.0,
+"First Man": 1.0,
+"BlacKkKlansman": 1.0
+},
+"total": 24.0,
+"asOf": "2019",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2020 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Parasite": 4.0,
+"1917": 3.0,
+"Joker": 2.0,
+"Once upon a Time...in Hollywood": 2.0,
+"Ford v Ferrari": 2.0,
+"Judy": 1.0,
+"Marriage Story": 1.0,
+"Toy Story 4": 1.0,
+"Little Women": 1.0,
+"American Factory": 1.0,
+"Learning to Skateboard in a Warzone (If You're a Girl)": 1.0,
+"Bombshell": 1.0,
+"Rocketman": 1.0,
+"Hair Love": 1.0,
+"The Neighbors' Window": 1.0,
+"Jojo Rabbit": 1.0
+},
+"total": 24.0,
+"asOf": "2020",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2021 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Nomadland": 3.0,
+"The Father": 2.0,
+"Judas and the Black Messiah": 2.0,
+"Soul": 2.0,
+"Mank": 2.0,
+"Ma Rainey's Black Bottom": 2.0,
+"Sound of Metal": 2.0,
+"Minari": 1.0,
+"My Octopus Teacher": 1.0,
+"Colette": 1.0,
+"Another Round": 1.0,
+"If Anything Happens I Love You": 1.0,
+"Two Distant Strangers": 1.0,
+"Tenet": 1.0,
+"Promising Young Woman": 1.0
+},
+"total": 23.0,
+"asOf": "2021",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2022 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Dune": 6.0,
+"CODA": 3.0,
+"The Eyes of Tammy Faye": 2.0,
+"King Richard": 1.0,
+"West Side Story": 1.0,
+"Encanto": 1.0,
+"Cruella": 1.0,
+"The Power of the Dog": 1.0,
+"Summer of Soul (...Or, When the Revolution Could Not Be Televised)": 1.0,
+"The Queen of Basketball": 1.0,
+"Drive My Car": 1.0,
+"No Time to Die": 1.0,
+"The Windshield Wiper": 1.0,
+"The Long Goodbye": 1.0,
+"Belfast": 1.0
+},
+"total": 23.0,
+"asOf": "2022",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2023 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Everything Everywhere All at Once": 7.0,
+"All Quiet on the Western Front": 4.0,
+"The Whale": 2.0,
+"Guillermo del Toro's Pinocchio": 1.0,
+"Black Panther: Wakanda Forever": 1.0,
+"Navalny": 1.0,
+"The Elephant Whisperers": 1.0,
+"RRR": 1.0,
+"The Boy, the Mole, the Fox and the Horse": 1.0,
+"An Irish Goodbye": 1.0,
+"Top Gun: Maverick": 1.0,
+"Avatar: The Way of Water": 1.0,
+"Women Talking": 1.0,
+"Welcome to Chechnya": 1.0
+},
+"total": 24.0,
+"asOf": "2023",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2024 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Oppenheimer": 7.0,
+"Poor Things": 4.0,
+"The Zone of Interest": 2.0,
+"The Holdovers": 1.0,
+"The Boy and the Heron": 1.0,
+"20 Days in Mariupol": 1.0,
+"The Last Repair Shop": 1.0,
+"Barbie": 1.0,
+"WAR IS OVER! Inspired by the Music of John & Yoko": 1.0,
+"The Wonderful Story of Henry Sugar": 1.0,
+"Godzilla Minus One": 1.0,
+"American Fiction": 1.0,
+"Anatomy of a Fall": 1.0
+},
+"total": 23.0,
+"asOf": "2024",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A film’s share of the Oscars handed out at the 2025 ceremony",
+"cat": "Film & TV",
+"pool": "film",
+"items": {
+"Anora": 5.0,
+"The Brutalist": 3.0,
+"Emilia Pérez": 2.0,
+"Wicked": 2.0,
+"Dune: Part Two": 2.0,
+"A Real Pain": 1.0,
+"Flow": 1.0,
+"In the Shadow of the Cypress": 1.0,
+"No Other Land": 1.0,
+"The Only Girl in the Orchestra": 1.0,
+"I'm Still Here": 1.0,
+"The Substance": 1.0,
+"I'm Not a Robot": 1.0,
+"Conclave": 1.0
+},
+"total": 23.0,
+"asOf": "2025",
+"note": "Competitive categories, films only.",
+"src": [
+[
+"Academy Awards database (DLu/oscar_data)",
+"https://github.com/DLu/oscar_data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the EU in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 7270889.0,
+"Belgium": 9463667.0,
+"Bulgaria": 8204168.0,
+"Cyprus": 617736.0,
+"Czechia": 9779358.0,
+"Germany": 75963695.0,
+"Denmark": 4759012.0,
+"Spain": 31954292.0,
+"Estonia": 1294566.0,
+"Finland": 4563732.0,
+"France": 49877725.0,
+"Greece": 8550333.0,
+"Croatia": 4280923.0,
+"Hungary": 10147935.0,
+"Ireland": 2877300.0,
+"Italy": 52112350.0,
+"Lithuania": 2971450.0,
+"Luxembourg": 331500.0,
+"Latvia": 2265919.0,
+"Malta": 318800.0,
+"Netherlands": 12294732.0,
+"Poland": 31444950.0,
+"Portugal": 8998595.0,
+"Romania": 19031576.0,
+"Slovakia": 4370983.0,
+"Slovenia": 1649160.0,
+"Sweden": 7733853.0
+},
+"total": 373129199.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the EU in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 7549433.0,
+"Belgium": 9859242.0,
+"Bulgaria": 8861535.0,
+"Cyprus": 683076.0,
+"Czechia": 10304193.0,
+"Germany": 78288576.0,
+"Denmark": 5123027.0,
+"Spain": 37491165.0,
+"Estonia": 1477219.0,
+"Finland": 4779535.0,
+"France": 55274184.0,
+"Greece": 9642505.0,
+"Croatia": 4599782.0,
+"Hungary": 10711122.0,
+"Ireland": 3412800.0,
+"Italy": 56433883.0,
+"Lithuania": 3413202.0,
+"Luxembourg": 364150.0,
+"Latvia": 2511701.0,
+"Malta": 316645.0,
+"Netherlands": 14149800.0,
+"Poland": 35574150.0,
+"Portugal": 9766312.0,
+"Romania": 22207282.0,
+"Slovakia": 4979815.0,
+"Slovenia": 1901315.0,
+"Sweden": 8310531.0
+},
+"total": 407986180.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the EU in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 8011566.0,
+"Belgium": 10251250.0,
+"Bulgaria": 8170172.0,
+"Cyprus": 947667.0,
+"Czechia": 10255063.0,
+"Germany": 82211508.0,
+"Denmark": 5339616.0,
+"Spain": 40567864.0,
+"Estonia": 1396985.0,
+"Finland": 5176209.0,
+"France": 60918661.0,
+"Greece": 10805808.0,
+"Croatia": 4468302.0,
+"Hungary": 10210971.0,
+"Ireland": 3805174.0,
+"Italy": 56942108.0,
+"Lithuania": 3499536.0,
+"Luxembourg": 436300.0,
+"Latvia": 2367550.0,
+"Malta": 390087.0,
+"Netherlands": 15925513.0,
+"Poland": 38258629.0,
+"Portugal": 10289898.0,
+"Romania": 22442971.0,
+"Slovakia": 5388720.0,
+"Slovenia": 1988925.0,
+"Sweden": 8872109.0
+},
+"total": 429339162.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the EU in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 8363404.0,
+"Belgium": 10895586.0,
+"Bulgaria": 7395599.0,
+"Cyprus": 1127816.0,
+"Czechia": 10474410.0,
+"Germany": 81776930.0,
+"Denmark": 5547683.0,
+"Spain": 46576897.0,
+"Estonia": 1331475.0,
+"Finland": 5363352.0,
+"France": 65026211.0,
+"Greece": 11121341.0,
+"Croatia": 4295427.0,
+"Hungary": 10000023.0,
+"Ireland": 4560155.0,
+"Italy": 59819407.0,
+"Lithuania": 3097282.0,
+"Luxembourg": 506953.0,
+"Latvia": 2097555.0,
+"Malta": 414508.0,
+"Netherlands": 16615394.0,
+"Poland": 38042794.0,
+"Portugal": 10573100.0,
+"Romania": 20246871.0,
+"Slovakia": 5391428.0,
+"Slovenia": 2048583.0,
+"Sweden": 9378126.0
+},
+"total": 442088310.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G7 in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Canada": 19678000.0,
+"Germany": 75963695.0,
+"France": 49877725.0,
+"United Kingdom": 54348050.0,
+"Italy": 52112350.0,
+"Japan": 97952000.0,
+"United States": 194303000.0
+},
+"total": 544234820.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G7 in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Canada": 24515667.0,
+"Germany": 78288576.0,
+"France": 55274184.0,
+"United Kingdom": 56314216.0,
+"Italy": 56433883.0,
+"Japan": 116807000.0,
+"United States": 227225000.0
+},
+"total": 614858526.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G7 in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Canada": 30685730.0,
+"Germany": 82211508.0,
+"France": 60918661.0,
+"United Kingdom": 58892514.0,
+"Italy": 56942108.0,
+"Japan": 126843000.0,
+"United States": 282162411.0
+},
+"total": 698655932.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G7 in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Canada": 34005902.0,
+"Germany": 81776930.0,
+"France": 65026211.0,
+"United Kingdom": 62766365.0,
+"Italy": 59819407.0,
+"Japan": 128070000.0,
+"United States": 309378227.0
+},
+"total": 740843042.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G20 countries in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Argentina": 22112629.0,
+"Australia": 11388000.0,
+"Brazil": 83817583.0,
+"Canada": 19678000.0,
+"China": 715185000.0,
+"Germany": 75963695.0,
+"France": 49877725.0,
+"United Kingdom": 54348050.0,
+"Indonesia": 101365130.0,
+"India": 490140146.0,
+"Italy": 52112350.0,
+"Japan": 97952000.0,
+"South Korea": 28704674.0,
+"Mexico": 43174477.0,
+"Russia": 126745000.0,
+"Saudi Arabia": 2928771.0,
+"Türkiye": 32345220.0,
+"United States": 194303000.0,
+"South Africa": 19089380.0
+},
+"total": 2221230830.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G20 countries in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Argentina": 28011596.0,
+"Australia": 14692000.0,
+"Brazil": 121207461.0,
+"Canada": 24515667.0,
+"China": 981235000.0,
+"Germany": 78288576.0,
+"France": 55274184.0,
+"United Kingdom": 56314216.0,
+"Indonesia": 148950540.0,
+"India": 687354025.0,
+"Italy": 56433883.0,
+"Japan": 116807000.0,
+"South Korea": 38123775.0,
+"Mexico": 67300334.0,
+"Russia": 139010000.0,
+"Saudi Arabia": 6047997.0,
+"Türkiye": 45408815.0,
+"United States": 227225000.0,
+"South Africa": 29518857.0
+},
+"total": 2921718926.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G20 countries in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Argentina": 37213984.0,
+"Australia": 19028802.0,
+"Brazil": 174018282.0,
+"Canada": 30685730.0,
+"China": 1262645000.0,
+"Germany": 82211508.0,
+"France": 60918661.0,
+"United Kingdom": 58892514.0,
+"Indonesia": 216077790.0,
+"India": 1057922733.0,
+"Italy": 56942108.0,
+"Japan": 126843000.0,
+"South Korea": 47008111.0,
+"Mexico": 98625552.0,
+"Russia": 146596869.0,
+"Saudi Arabia": 16177722.0,
+"Türkiye": 65425961.0,
+"United States": 282162411.0,
+"South Africa": 47159719.0
+},
+"total": 3886556457.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the G20 countries in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Argentina": 41288694.0,
+"Australia": 22031750.0,
+"Brazil": 193701929.0,
+"Canada": 34005902.0,
+"China": 1337705000.0,
+"Germany": 81776930.0,
+"France": 65026211.0,
+"United Kingdom": 62766365.0,
+"Indonesia": 246305322.0,
+"India": 1243481564.0,
+"Italy": 59819407.0,
+"Japan": 128070000.0,
+"South Korea": 49554112.0,
+"Mexico": 113623895.0,
+"Russia": 142849468.0,
+"Saudi Arabia": 23978487.0,
+"Türkiye": 73142150.0,
+"United States": 309378227.0,
+"South Africa": 52344051.0
+},
+"total": 4280849464.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the BRICS countries in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 167103.0,
+"Brazil": 83817583.0,
+"China": 715185000.0,
+"Egypt": 30629174.0,
+"Ethiopia": 24310612.0,
+"Indonesia": 101365130.0,
+"India": 490140146.0,
+"Iran": 25036978.0,
+"Russia": 126745000.0,
+"South Africa": 19089380.0
+},
+"total": 1616486106.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the BRICS countries in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 1015700.0,
+"Brazil": 121207461.0,
+"China": 981235000.0,
+"Egypt": 43950413.0,
+"Ethiopia": 34428514.0,
+"Indonesia": 148950540.0,
+"India": 687354025.0,
+"Iran": 39842324.0,
+"Russia": 139010000.0,
+"South Africa": 29518857.0
+},
+"total": 2226512834.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the BRICS countries in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 3493575.0,
+"Brazil": 174018282.0,
+"China": 1262645000.0,
+"Egypt": 73083284.0,
+"Ethiopia": 67411494.0,
+"Indonesia": 216077790.0,
+"India": 1057922733.0,
+"Iran": 66418659.0,
+"Russia": 146596869.0,
+"South Africa": 47159719.0
+},
+"total": 3114827405.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the BRICS countries in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 6869838.0,
+"Brazil": 193701929.0,
+"China": 1337705000.0,
+"Egypt": 89196072.0,
+"Ethiopia": 90538514.0,
+"Indonesia": 246305322.0,
+"India": 1243481564.0,
+"Iran": 77420842.0,
+"Russia": 142849468.0,
+"South Africa": 52344051.0
+},
+"total": 3480412600.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of ASEAN in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Brunei": 110838.0,
+"Indonesia": 101365130.0,
+"Cambodia": 6072289.0,
+"Laos": 2376200.0,
+"Myanmar": 24279431.0,
+"Malaysia": 9056408.0,
+"Philippines": 32625316.0,
+"Singapore": 1886900.0,
+"Thailand": 31149337.0,
+"Vietnam": 37129656.0
+},
+"total": 246051505.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of ASEAN in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Brunei": 186111.0,
+"Indonesia": 148950540.0,
+"Cambodia": 5199872.0,
+"Laos": 3292573.0,
+"Myanmar": 33227204.0,
+"Malaysia": 12983363.0,
+"Philippines": 48043740.0,
+"Singapore": 2413945.0,
+"Thailand": 45650022.0,
+"Vietnam": 52490101.0
+},
+"total": 352437471.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of ASEAN in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Brunei": 326424.0,
+"Indonesia": 216077790.0,
+"Cambodia": 12462336.0,
+"Laos": 5431212.0,
+"Myanmar": 45290841.0,
+"Malaysia": 22967816.0,
+"Philippines": 79625397.0,
+"Singapore": 4027887.0,
+"Thailand": 63007815.0,
+"Vietnam": 77154011.0
+},
+"total": 526371529.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of ASEAN in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Brunei": 392332.0,
+"Indonesia": 246305322.0,
+"Cambodia": 14500726.0,
+"Laos": 6334194.0,
+"Myanmar": 49024382.0,
+"Malaysia": 28655776.0,
+"Philippines": 96337125.0,
+"Singapore": 5076732.0,
+"Thailand": 68579447.0,
+"Vietnam": 87455152.0
+},
+"total": 602661188.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of NATO in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Albania": 1864791.0,
+"Belgium": 9463667.0,
+"Bulgaria": 8204168.0,
+"Canada": 19678000.0,
+"Czechia": 9779358.0,
+"Germany": 75963695.0,
+"Denmark": 4759012.0,
+"Spain": 31954292.0,
+"Estonia": 1294566.0,
+"Finland": 4563732.0,
+"France": 49877725.0,
+"United Kingdom": 54348050.0,
+"Greece": 8550333.0,
+"Croatia": 4280923.0,
+"Hungary": 10147935.0,
+"Iceland": 192286.0,
+"Italy": 52112350.0,
+"Lithuania": 2971450.0,
+"Luxembourg": 331500.0,
+"Latvia": 2265919.0,
+"North Macedonia": 1533466.0,
+"Montenegro": 526327.0,
+"Netherlands": 12294732.0,
+"Norway": 3723168.0,
+"Poland": 31444950.0,
+"Portugal": 8998595.0,
+"Romania": 19031576.0,
+"Slovakia": 4370983.0,
+"Slovenia": 1649160.0,
+"Sweden": 7733853.0,
+"Türkiye": 32345220.0,
+"United States": 194303000.0
+},
+"total": 670558782.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of NATO in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Albania": 2671997.0,
+"Belgium": 9859242.0,
+"Bulgaria": 8861535.0,
+"Canada": 24515667.0,
+"Czechia": 10304193.0,
+"Germany": 78288576.0,
+"Denmark": 5123027.0,
+"Spain": 37491165.0,
+"Estonia": 1477219.0,
+"Finland": 4779535.0,
+"France": 55274184.0,
+"United Kingdom": 56314216.0,
+"Greece": 9642505.0,
+"Croatia": 4599782.0,
+"Hungary": 10711122.0,
+"Iceland": 228138.0,
+"Italy": 56433883.0,
+"Lithuania": 3413202.0,
+"Luxembourg": 364150.0,
+"Latvia": 2511701.0,
+"North Macedonia": 1933038.0,
+"Montenegro": 572608.0,
+"Netherlands": 14149800.0,
+"Norway": 4085620.0,
+"Poland": 35574150.0,
+"Portugal": 9766312.0,
+"Romania": 22207282.0,
+"Slovakia": 4979815.0,
+"Slovenia": 1901315.0,
+"Sweden": 8310531.0,
+"Türkiye": 45408815.0,
+"United States": 227225000.0
+},
+"total": 758979325.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of NATO in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Albania": 3089027.0,
+"Belgium": 10251250.0,
+"Bulgaria": 8170172.0,
+"Canada": 30685730.0,
+"Czechia": 10255063.0,
+"Germany": 82211508.0,
+"Denmark": 5339616.0,
+"Spain": 40567864.0,
+"Estonia": 1396985.0,
+"Finland": 5176209.0,
+"France": 60918661.0,
+"United Kingdom": 58892514.0,
+"Greece": 10805808.0,
+"Croatia": 4468302.0,
+"Hungary": 10210971.0,
+"Iceland": 281205.0,
+"Italy": 56942108.0,
+"Lithuania": 3499536.0,
+"Luxembourg": 436300.0,
+"Latvia": 2367550.0,
+"North Macedonia": 2026350.0,
+"Montenegro": 604950.0,
+"Netherlands": 15925513.0,
+"Norway": 4490967.0,
+"Poland": 38258629.0,
+"Portugal": 10289898.0,
+"Romania": 22442971.0,
+"Slovakia": 5388720.0,
+"Slovenia": 1988925.0,
+"Sweden": 8872109.0,
+"Türkiye": 65425961.0,
+"United States": 282162411.0
+},
+"total": 863843783.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of NATO in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Albania": 2913021.0,
+"Belgium": 10895586.0,
+"Bulgaria": 7395599.0,
+"Canada": 34005902.0,
+"Czechia": 10474410.0,
+"Germany": 81776930.0,
+"Denmark": 5547683.0,
+"Spain": 46576897.0,
+"Estonia": 1331475.0,
+"Finland": 5363352.0,
+"France": 65026211.0,
+"United Kingdom": 62766365.0,
+"Greece": 11121341.0,
+"Croatia": 4295427.0,
+"Hungary": 10000023.0,
+"Iceland": 318041.0,
+"Italy": 59819407.0,
+"Lithuania": 3097282.0,
+"Luxembourg": 506953.0,
+"Latvia": 2097555.0,
+"North Macedonia": 1946298.0,
+"Montenegro": 619428.0,
+"Netherlands": 16615394.0,
+"Norway": 4889252.0,
+"Poland": 38042794.0,
+"Portugal": 10573100.0,
+"Romania": 20246871.0,
+"Slovakia": 5391428.0,
+"Slovenia": 2048583.0,
+"Sweden": 9378126.0,
+"Türkiye": 73142150.0,
+"United States": 309378227.0
+},
+"total": 917601111.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of OPEC in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 167103.0,
+"Republic of the Congo": 1207880.0,
+"Algeria": 12365976.0,
+"Gabon": 546308.0,
+"Equatorial Guinea": 298238.0,
+"Iran": 25036978.0,
+"Iraq": 8202140.0,
+"Kuwait": 521174.0,
+"Libya": 1804015.0,
+"Nigeria": 50086764.0,
+"Saudi Arabia": 2928771.0,
+"Venezuela": 9697790.0
+},
+"total": 112863137.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of OPEC in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 1015700.0,
+"Republic of the Congo": 1828985.0,
+"Algeria": 18607174.0,
+"Gabon": 748389.0,
+"Equatorial Guinea": 288644.0,
+"Iran": 39842324.0,
+"Iraq": 13591992.0,
+"Kuwait": 1504782.0,
+"Libya": 3424378.0,
+"Nigeria": 73764641.0,
+"Saudi Arabia": 6047997.0,
+"Venezuela": 15258218.0
+},
+"total": 175923224.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of OPEC in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 3493575.0,
+"Republic of the Congo": 3151345.0,
+"Algeria": 30903893.0,
+"Gabon": 1275572.0,
+"Equatorial Guinea": 703279.0,
+"Iran": 66418659.0,
+"Iraq": 24424056.0,
+"Kuwait": 1954709.0,
+"Libya": 5305021.0,
+"Nigeria": 126382494.0,
+"Saudi Arabia": 16177722.0,
+"Venezuela": 24526708.0
+},
+"total": 304717033.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of OPEC in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 6869838.0,
+"Republic of the Congo": 4462290.0,
+"Algeria": 36188236.0,
+"Gabon": 1719879.0,
+"Equatorial Guinea": 1189085.0,
+"Iran": 77420842.0,
+"Iraq": 31045366.0,
+"Kuwait": 2943372.0,
+"Libya": 6497839.0,
+"Nigeria": 166642886.0,
+"Saudi Arabia": 23978487.0,
+"Venezuela": 28813101.0
+},
+"total": 387771221.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the Arab League in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 167103.0,
+"Bahrain": 200866.0,
+"Comoros": 214967.0,
+"Djibouti": 109092.0,
+"Algeria": 12365976.0,
+"Egypt": 30629174.0,
+"Iraq": 8202140.0,
+"Jordan": 1099440.0,
+"Kuwait": 521174.0,
+"Lebanon": 2088831.0,
+"Libya": 1804015.0,
+"Morocco": 13239171.0,
+"Mauritania": 945838.0,
+"Oman": 585236.0,
+"Qatar": 64065.0,
+"Saudi Arabia": 2928771.0,
+"Sudan": 9858030.0,
+"Somalia, Fed. Rep.": 3277874.0,
+"Syria": 5435267.0,
+"Tunisia": 4561385.0,
+"Yemen": 6195593.0
+},
+"total": 104494008.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the Arab League in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 1015700.0,
+"Bahrain": 358978.0,
+"Comoros": 337721.0,
+"Djibouti": 325815.0,
+"Algeria": 18607174.0,
+"Egypt": 43950413.0,
+"Iraq": 13591992.0,
+"Jordan": 2234186.0,
+"Kuwait": 1504782.0,
+"Lebanon": 2944763.0,
+"Libya": 3424378.0,
+"Morocco": 19459943.0,
+"Mauritania": 1474043.0,
+"Oman": 1001248.0,
+"Qatar": 275913.0,
+"Saudi Arabia": 6047997.0,
+"Sudan": 17058905.0,
+"Somalia, Fed. Rep.": 5936154.0,
+"Syria": 8957663.0,
+"Tunisia": 6606195.0,
+"Yemen": 9543358.0
+},
+"total": 164657321.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the Arab League in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 3493575.0,
+"Bahrain": 637582.0,
+"Comoros": 536080.0,
+"Djibouti": 747318.0,
+"Algeria": 30903893.0,
+"Egypt": 73083284.0,
+"Iraq": 24424056.0,
+"Jordan": 5386945.0,
+"Kuwait": 1954709.0,
+"Lebanon": 4329340.0,
+"Libya": 5305021.0,
+"Morocco": 28423435.0,
+"Mauritania": 2613441.0,
+"Oman": 2282131.0,
+"West Bank and Gaza": 2922153.0,
+"Qatar": 644989.0,
+"Saudi Arabia": 16177722.0,
+"Sudan": 27816745.0,
+"Somalia, Fed. Rep.": 8838713.0,
+"Syria": 16637888.0,
+"Tunisia": 9764935.0,
+"Yemen": 19624141.0
+},
+"total": 286548096.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the Arab League in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Arab Emirates": 6869838.0,
+"Bahrain": 1228543.0,
+"Comoros": 654836.0,
+"Djibouti": 930251.0,
+"Algeria": 36188236.0,
+"Egypt": 89196072.0,
+"Iraq": 31045366.0,
+"Jordan": 7297043.0,
+"Kuwait": 2943372.0,
+"Lebanon": 5041288.0,
+"Libya": 6497839.0,
+"Morocco": 32467016.0,
+"Mauritania": 3390965.0,
+"Oman": 2757446.0,
+"West Bank and Gaza": 3786161.0,
+"Qatar": 1616832.0,
+"Saudi Arabia": 23978487.0,
+"Sudan": 35414399.0,
+"Somalia, Fed. Rep.": 12261756.0,
+"Syria": 22482421.0,
+"Tunisia": 10765980.0,
+"Yemen": 26754387.0
+},
+"total": 363568534.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the eurozone in 1965",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 7270889.0,
+"Belgium": 9463667.0,
+"Bulgaria": 8204168.0,
+"Cyprus": 617736.0,
+"Germany": 75963695.0,
+"Spain": 31954292.0,
+"Estonia": 1294566.0,
+"Finland": 4563732.0,
+"France": 49877725.0,
+"Greece": 8550333.0,
+"Croatia": 4280923.0,
+"Ireland": 2877300.0,
+"Italy": 52112350.0,
+"Lithuania": 2971450.0,
+"Luxembourg": 331500.0,
+"Latvia": 2265919.0,
+"Malta": 318800.0,
+"Netherlands": 12294732.0,
+"Portugal": 8998595.0,
+"Slovakia": 4370983.0,
+"Slovenia": 1649160.0
+},
+"total": 290232515.0,
+"asOf": "1965",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the eurozone in 1980",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 7549433.0,
+"Belgium": 9859242.0,
+"Bulgaria": 8861535.0,
+"Cyprus": 683076.0,
+"Germany": 78288576.0,
+"Spain": 37491165.0,
+"Estonia": 1477219.0,
+"Finland": 4779535.0,
+"France": 55274184.0,
+"Greece": 9642505.0,
+"Croatia": 4599782.0,
+"Ireland": 3412800.0,
+"Italy": 56433883.0,
+"Lithuania": 3413202.0,
+"Luxembourg": 364150.0,
+"Latvia": 2511701.0,
+"Malta": 316645.0,
+"Netherlands": 14149800.0,
+"Portugal": 9766312.0,
+"Slovakia": 4979815.0,
+"Slovenia": 1901315.0
+},
+"total": 315755875.0,
+"asOf": "1980",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the eurozone in 2000",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 8011566.0,
+"Belgium": 10251250.0,
+"Bulgaria": 8170172.0,
+"Cyprus": 947667.0,
+"Germany": 82211508.0,
+"Spain": 40567864.0,
+"Estonia": 1396985.0,
+"Finland": 5176209.0,
+"France": 60918661.0,
+"Greece": 10805808.0,
+"Croatia": 4468302.0,
+"Ireland": 3805174.0,
+"Italy": 56942108.0,
+"Lithuania": 3499536.0,
+"Luxembourg": 436300.0,
+"Latvia": 2367550.0,
+"Malta": 390087.0,
+"Netherlands": 15925513.0,
+"Portugal": 10289898.0,
+"Slovakia": 5388720.0,
+"Slovenia": 1988925.0
+},
+"total": 333959803.0,
+"asOf": "2000",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the population of the eurozone in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Austria": 8363404.0,
+"Belgium": 10895586.0,
+"Bulgaria": 7395599.0,
+"Cyprus": 1127816.0,
+"Germany": 81776930.0,
+"Spain": 46576897.0,
+"Estonia": 1331475.0,
+"Finland": 5363352.0,
+"France": 65026211.0,
+"Greece": 11121341.0,
+"Croatia": 4295427.0,
+"Ireland": 4560155.0,
+"Italy": 59819407.0,
+"Lithuania": 3097282.0,
+"Luxembourg": 506953.0,
+"Latvia": 2097555.0,
+"Malta": 414508.0,
+"Netherlands": 16615394.0,
+"Portugal": 10573100.0,
+"Slovakia": 5391428.0,
+"Slovenia": 2048583.0
+},
+"total": 348398403.0,
+"asOf": "2010",
+"note": "Today’s members, counted back in time.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 1965",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 1136869154.0,
+"Europe and Central Asia": 706683416.0,
+"Latin America and Caribbean": 250750949.0,
+"Middle East, North Africa and Pakistan": 180361095.0,
+"North America": 214028461.0,
+"South Asia": 572498343.0,
+"Sub-Saharan Africa": 257787921.0
+},
+"total": 3318979339.0,
+"asOf": "1965",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 1975",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 1439634332.0,
+"Europe and Central Asia": 768080678.0,
+"Latin America and Caribbean": 321203546.0,
+"Middle East, North Africa and Pakistan": 239405806.0,
+"North America": 239169404.0,
+"South Asia": 717092514.0,
+"Sub-Saharan Africa": 337373665.0
+},
+"total": 4061959945.0,
+"asOf": "1975",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 1985",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 1680467718.0,
+"Europe and Central Asia": 819874111.0,
+"Latin America and Caribbean": 400012327.0,
+"Middle East, North Africa and Pakistan": 327681501.0,
+"North America": 263821663.0,
+"South Asia": 906622025.0,
+"Sub-Saharan Africa": 452014893.0
+},
+"total": 4850494238.0,
+"asOf": "1985",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 1995",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 1941185229.0,
+"Europe and Central Asia": 859504754.0,
+"Latin America and Caribbean": 481309028.0,
+"Middle East, North Africa and Pakistan": 438968860.0,
+"North America": 295639837.0,
+"South Asia": 1123515559.0,
+"Sub-Saharan Africa": 596081868.0
+},
+"total": 5736205135.0,
+"asOf": "1995",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 2000",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 2050149617.0,
+"Europe and Central Asia": 865392479.0,
+"Latin America and Caribbean": 520272118.0,
+"Middle East, North Africa and Pakistan": 494850317.0,
+"North America": 312909691.0,
+"South Asia": 1237185482.0,
+"Sub-Saharan Africa": 680768792.0
+},
+"total": 6161528496.0,
+"asOf": "2000",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 2005",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 2134573057.0,
+"Europe and Central Asia": 875563919.0,
+"Latin America and Caribbean": 555120780.0,
+"Middle East, North Africa and Pakistan": 556210211.0,
+"North America": 327822042.0,
+"South Asia": 1346886384.0,
+"Sub-Saharan Africa": 779233636.0
+},
+"total": 6575410029.0,
+"asOf": "2005",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 2015",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 2300844269.0,
+"Europe and Central Asia": 907526485.0,
+"Latin America and Caribbean": 618868462.0,
+"Middle East, North Africa and Pakistan": 694232973.0,
+"North America": 357583083.0,
+"South Asia": 1537370078.0,
+"Sub-Saharan Africa": 1024659421.0
+},
+"total": 7441084771.0,
+"asOf": "2015",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A region’s share of the world’s population in 2020",
+"cat": "People & society",
+"pool": "world region",
+"items": {
+"East Asia and Pacific": 2369420882.0,
+"Europe and Central Asia": 923660463.0,
+"Latin America and Caribbean": 645498187.0,
+"Middle East, North Africa and Pakistan": 756405281.0,
+"North America": 369671124.0,
+"South Asia": 1621073417.0,
+"Sub-Saharan Africa": 1168133785.0
+},
+"total": 7853863139.0,
+"asOf": "2020",
+"note": "World Bank regions.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 1970",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Mexico": 50814953.0,
+"France": 52007169.0,
+"Italy": 53821850.0,
+"United Kingdom": 55663250.0,
+"Nigeria": 55893838.0,
+"Pakistan": 60166719.0,
+"Bangladesh": 69058894.0,
+"Germany": 78169289.0,
+"Brazil": 95375651.0,
+"Japan": 103403000.0,
+"Indonesia": 115657495.0,
+"Russia": 130404000.0,
+"United States": 205052000.0,
+"India": 545864268.0,
+"China": 818315000.0
+},
+"total": 3680493750.0,
+"asOf": "1970",
+"note": "World Bank; top 15.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 1990",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Egypt": 58396618.0,
+"Philippines": 62854666.0,
+"Vietnam": 65504552.0,
+"Germany": 79433029.0,
+"Mexico": 82820170.0,
+"Nigeria": 97120925.0,
+"Bangladesh": 111633717.0,
+"Pakistan": 116155576.0,
+"Japan": 123478000.0,
+"Russia": 147969406.0,
+"Brazil": 149143223.0,
+"Indonesia": 183501098.0,
+"United States": 249623000.0,
+"India": 864972221.0,
+"China": 1135185000.0
+},
+"total": 5298962018.0,
+"asOf": "1990",
+"note": "World Bank; top 15.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Vietnam": 87455152.0,
+"Egypt": 89196072.0,
+"Ethiopia": 90538514.0,
+"Philippines": 96337125.0,
+"Mexico": 113623895.0,
+"Japan": 128070000.0,
+"Russia": 142849468.0,
+"Bangladesh": 152201981.0,
+"Nigeria": 166642886.0,
+"Brazil": 193701929.0,
+"Pakistan": 199239047.0,
+"Indonesia": 246305322.0,
+"United States": 309378227.0,
+"India": 1243481564.0,
+"China": 1337705000.0
+},
+"total": 7000860073.0,
+"asOf": "2010",
+"note": "World Bank; top 15.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 2020",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Vietnam": 98079191.0,
+"Egypt": 109315124.0,
+"Philippines": 112081264.0,
+"Ethiopia": 118917671.0,
+"Japan": 126261000.0,
+"Mexico": 126799054.0,
+"Russia": 145245148.0,
+"Bangladesh": 166298024.0,
+"Brazil": 208660842.0,
+"Nigeria": 213996181.0,
+"Pakistan": 235001746.0,
+"Indonesia": 274814866.0,
+"United States": 331578104.0,
+"India": 1402617695.0,
+"China": 1411100000.0
+},
+"total": 7853863139.0,
+"asOf": "2020",
+"note": "World Bank; top 15.",
+"src": [
+[
+"World Bank via datasets/population",
+"https://github.com/datasets/population"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A subject area’s share of recent US college graduates who are women",
+"cat": "People & society",
+"pool": "subject area",
+"items": {
+"Law & Public Policy": 87978.0,
+"Physical Sciences": 90089.0,
+"Computers & Mathematics": 90283.0,
+"Industrial Arts & Consumer Services": 126011.0,
+"Engineering": 129276.0,
+"Arts": 222740.0,
+"Communications & Journalism": 260680.0,
+"Biology & Life Science": 268943.0,
+"Social Science": 273132.0,
+"Psychology & Social Work": 382892.0,
+"Health": 387713.0,
+"Humanities & Liberal Arts": 440622.0,
+"Education": 455603.0,
+"Business": 634524.0
+},
+"total": 3895228.0,
+"asOf": "2010–2012",
+"note": "American Community Survey.",
+"src": [
+[
+"FiveThirtyEight data",
+"https://github.com/fivethirtyeight/data/tree/master/college-majors"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A subject area’s share of recent US college graduates who are men",
+"cat": "People & society",
+"pool": "subject area",
+"items": {
+"Health": 75517.0,
+"Law & Public Policy": 91129.0,
+"Physical Sciences": 95390.0,
+"Psychology & Social Work": 98115.0,
+"Education": 103526.0,
+"Industrial Arts & Consumer Services": 103781.0,
+"Communications & Journalism": 131921.0,
+"Arts": 134390.0,
+"Biology & Life Science": 184919.0,
+"Computers & Mathematics": 208725.0,
+"Social Science": 256834.0,
+"Humanities & Liberal Arts": 272846.0,
+"Engineering": 408307.0,
+"Business": 667852.0
+},
+"total": 2876426.0,
+"asOf": "2010–2012",
+"note": "American Community Survey.",
+"src": [
+[
+"FiveThirtyEight data",
+"https://github.com/fivethirtyeight/data/tree/master/college-majors"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world economy in 1900",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Netherlands": 27283452000.0,
+"Austria": 27439962000.0,
+"Belgium": 39957893000.0,
+"Spain": 49682616000.0,
+"Indonesia": 51910100000.0,
+"Poland": 66825000000.0,
+"Japan": 93641721211.8,
+"Italy": 109905408000.0,
+"France": 186101232000.0,
+"Germany": 258778104000.0,
+"India": 271697500000.0,
+"United Kingdom": 312531070000.0,
+"China": 388800000000.0,
+"United States": 613998101539.2
+},
+"total": 3405759219906.19,
+"asOf": "1900",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 1900",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Romania": 11000000.0,
+"Mexico": 13607000.0,
+"Brazil": 17984000.0,
+"Spain": 18566000.0,
+"Poland": 24750000.0,
+"Italy": 33672000.0,
+"France": 40598000.0,
+"United Kingdom": 41155000.0,
+"Japan": 44103000.0,
+"Indonesia": 45100000.0,
+"Germany": 54388000.0,
+"United States": 76391000.0,
+"India": 284500000.0,
+"China": 400000000.0
+},
+"total": 1539644000.0,
+"asOf": "1900",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world economy in 1929",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Netherlands": 70567176000.0,
+"Argentina": 80691912000.0,
+"Canada": 83202570000.0,
+"Poland": 93986144000.0,
+"Spain": 96855330000.0,
+"Indonesia": 103854338000.0,
+"Italy": 197852941000.0,
+"Japan": 231794743254.8,
+"France": 309554840000.0,
+"India": 386396000000.0,
+"United Kingdom": 400634784000.0,
+"Germany": 418019723000.0,
+"China": 488734819000.0,
+"United States": 1461345494248.5
+},
+"total": 5166586129959.9,
+"asOf": "1929",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 1929",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Turkey": 14705000.0,
+"Mexico": 16875000.0,
+"Spain": 23210000.0,
+"Poland": 27856000.0,
+"Brazil": 32894000.0,
+"Italy": 40469000.0,
+"France": 41230000.0,
+"United Kingdom": 45672000.0,
+"Indonesia": 61019000.0,
+"Japan": 63244000.0,
+"Germany": 64739000.0,
+"United States": 122245000.0,
+"India": 333100000.0,
+"China": 487273000.0
+},
+"total": 1603083000.0,
+"asOf": "1929",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world economy in 1960",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Indonesia": 154784591340.87,
+"Mexico": 182206279115.0,
+"Argentina": 182678455749.0,
+"Brazil": 243618964380.0,
+"Canada": 254857905280.0,
+"Italy": 473363368000.0,
+"India": 520800000000.0,
+"France": 549318528000.0,
+"Japan": 597858267852.0,
+"Russia": 664792984581.0,
+"China": 705092990000.0,
+"United Kingdom": 721686160000.0,
+"Germany": 890210033058.0,
+"United States": 3262376247000.0
+},
+"total": 13245837922127.9,
+"asOf": "1960",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 1960",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Ukraine": 42644035.0,
+"France": 46584000.0,
+"Italy": 50197600.0,
+"Pakistan": 50386898.0,
+"United Kingdom": 52372000.0,
+"Bangladesh": 54592652.0,
+"Brazil": 71694810.0,
+"Germany": 72480869.0,
+"Japan": 94091638.0,
+"Indonesia": 95960688.99,
+"Russia": 119631633.0,
+"United States": 180671000.0,
+"India": 434000000.0,
+"China": 667070000.0
+},
+"total": 3020174000.0,
+"asOf": "1960",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world economy in 1980",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Indonesia": 439667534988.0,
+"Spain": 525136946880.0,
+"Canada": 634113647200.0,
+"Mexico": 678622118991.0,
+"Brazil": 1014791980000.0,
+"India": 1015105000000.0,
+"United Kingdom": 1160744168000.0,
+"Italy": 1183161685873.0,
+"France": 1297124070000.0,
+"Russia": 1696830113196.0,
+"Germany": 1761467946288.0,
+"China": 1893783550000.0,
+"Japan": 2500143641836.0,
+"United States": 6743208295893.0
+},
+"total": 31880978928558.4,
+"asOf": "1980",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 1980",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"United Kingdom": 56314000.0,
+"Italy": 56451247.0,
+"Mexico": 68347479.0,
+"Nigeria": 74821273.0,
+"Germany": 78297904.0,
+"Pakistan": 85219117.0,
+"Bangladesh": 87937333.0,
+"Japan": 116807309.0,
+"Brazil": 123020000.0,
+"Russia": 139038849.0,
+"Indonesia": 147489948.0,
+"United States": 227726463.0,
+"India": 679000000.0,
+"China": 981235000.0
+},
+"total": 4407728000.0,
+"asOf": "1980",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world economy in 2000",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Spain": 1108745393457.27,
+"Indonesia": 1138300077496.31,
+"Canada": 1138677097834.55,
+"Mexico": 1241194659983.68,
+"Russia": 1540482761936.89,
+"Brazil": 1734491269177.67,
+"Italy": 1863750496092.61,
+"United Kingdom": 1889457755739.39,
+"France": 2031949584571.12,
+"Germany": 2741356982555.64,
+"India": 2773211135906.04,
+"Japan": 4215551823735.38,
+"China": 5952682333616.4,
+"United States": 12973842114208.7
+},
+"total": 59866658423517.5,
+"asOf": "2000",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s population in 2000",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Vietnam": 79206932.51,
+"Philippines": 80936577.99,
+"Germany": 82157031.39,
+"Mexico": 98402892.46,
+"Nigeria": 125013928.5,
+"Japan": 126933131.2,
+"Bangladesh": 135211120.1,
+"Pakistan": 145759029.4,
+"Russia": 145977410.0,
+"Brazil": 176369373.4,
+"Indonesia": 211407564.3,
+"United States": 282737852.2,
+"India": 1007310211.0,
+"China": 1258400921.0
+},
+"total": 6038252000.0,
+"asOf": "2000",
+"note": "Maddison estimates; top 14.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s economy in 1820 (8 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 849594000.0,
+"Brazil": 3907569000.0,
+"Chile": 635304000.0,
+"Colombia": 1025100000.0,
+"Mexico": 6633109000.0,
+"Peru": 1099695000.0,
+"Uruguay": 109065000.0,
+"Venezuela": 695024000.0
+},
+"total": 14954460000.0,
+"asOf": "1820",
+"note": "Maddison estimates for 8 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s population in 1820 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 534000.0,
+"Bolivia": 1100000.0,
+"Brazil": 4507000.0,
+"Chile": 771000.0,
+"Colombia": 1206000.0,
+"Cuba": 605000.0,
+"Ecuador": 500000.0,
+"Mexico": 6587000.0,
+"Peru": 1317000.0,
+"Uruguay": 55000.0,
+"Venezuela": 718000.0
+},
+"total": 17900000.0,
+"asOf": "1820",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s economy in 1900 (10 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 21508019000.0,
+"Bolivia": 2479552000.0,
+"Brazil": 15718016000.0,
+"Chile": 10019174000.0,
+"Colombia": 4353822000.0,
+"Ecuador": 1537200000.0,
+"Mexico": 24791954000.0,
+"Peru": 3954432000.0,
+"Uruguay": 3099105000.0,
+"Venezuela": 4692532000.0
+},
+"total": 92153806000.0,
+"asOf": "1900",
+"note": "Maddison estimates for 10 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s population in 1900 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 4693000.0,
+"Bolivia": 1696000.0,
+"Brazil": 17984000.0,
+"Chile": 2959000.0,
+"Colombia": 3998000.0,
+"Cuba": 1658000.0,
+"Ecuador": 1400000.0,
+"Mexico": 13607000.0,
+"Peru": 3648000.0,
+"Uruguay": 915000.0,
+"Venezuela": 2542000.0
+},
+"total": 55100000.0,
+"asOf": "1900",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s economy in 1929 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 80691912000.0,
+"Bolivia": 5749620000.0,
+"Brazil": 48189710000.0,
+"Chile": 23863158000.0,
+"Colombia": 18762579000.0,
+"Cuba": 9381194000.0,
+"Ecuador": 3755744000.0,
+"Mexico": 40905000000.0,
+"Peru": 16409236000.0,
+"Uruguay": 8640680000.0,
+"Venezuela": 9587978000.0
+},
+"total": 265936811000.0,
+"asOf": "1929",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s population in 1929 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 11592000.0,
+"Bolivia": 2370000.0,
+"Brazil": 32894000.0,
+"Chile": 4202000.0,
+"Colombia": 7821000.0,
+"Cuba": 3742000.0,
+"Ecuador": 1928000.0,
+"Mexico": 16875000.0,
+"Peru": 5396000.0,
+"Uruguay": 1685000.0,
+"Venezuela": 3259000.0
+},
+"total": 91764000.0,
+"asOf": "1929",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s economy in 1960 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 182678455749.0,
+"Bolivia": 8791226880.0,
+"Brazil": 243618964380.0,
+"Chile": 51436251569.0,
+"Colombia": 63491853460.0,
+"Cuba": 21038838000.0,
+"Ecuador": 16113823444.0,
+"Mexico": 182206279115.0,
+"Peru": 47003423000.0,
+"Uruguay": 19344196067.0,
+"Venezuela": 91554348028.0
+},
+"total": 927277659692.0,
+"asOf": "1960",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s population in 1960 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 20616009.0,
+"Bolivia": 3434073.0,
+"Brazil": 71694810.0,
+"Chile": 7585349.0,
+"Colombia": 15952727.0,
+"Cuba": 7027000.0,
+"Ecuador": 4415956.0,
+"Mexico": 38578505.0,
+"Peru": 9931000.0,
+"Uruguay": 2530969.0,
+"Venezuela": 7556483.0
+},
+"total": 189322881.0,
+"asOf": "1960",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s economy in 1980 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 371076970920.0,
+"Bolivia": 22309321800.0,
+"Brazil": 1014791980000.0,
+"Chile": 100109711232.0,
+"Colombia": 180717966000.0,
+"Cuba": 39614688000.0,
+"Ecuador": 52132724418.0,
+"Mexico": 678622118991.0,
+"Peru": 117521549910.0,
+"Uruguay": 30899780000.0,
+"Venezuela": 240273570300.0
+},
+"total": 2848070381571.0,
+"asOf": "1980",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s population in 1980 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 28369799.0,
+"Bolivia": 5441298.0,
+"Brazil": 123020000.0,
+"Chile": 11093718.0,
+"Colombia": 26631000.0,
+"Cuba": 9648000.0,
+"Ecuador": 7920499.0,
+"Mexico": 68347479.0,
+"Peru": 17295298.0,
+"Uruguay": 2930000.0,
+"Venezuela": 14767890.0
+},
+"total": 315464981.0,
+"asOf": "1980",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s economy in 2000 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 536481027720.664,
+"Bolivia": 34202659680.9995,
+"Brazil": 1734491269177.67,
+"Chile": 232506467243.258,
+"Colombia": 330667819568.549,
+"Cuba": 44692111865.3,
+"Ecuador": 85978873242.634,
+"Mexico": 1241194659983.68,
+"Peru": 156021172119.996,
+"Uruguay": 42357431949.9909,
+"Venezuela": 330514182307.483
+},
+"total": 4769107674860.225,
+"asOf": "2000",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Latin America’s population in 2000 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Argentina": 37336151.93,
+"Bolivia": 8195101.0,
+"Brazil": 176369373.4,
+"Chile": 15284789.97,
+"Colombia": 38916784.53,
+"Cuba": 11147000.0,
+"Ecuador": 12445838.0,
+"Mexico": 98402892.46,
+"Peru": 25838830.26,
+"Uruguay": 3245764.333,
+"Venezuela": 23620626.22
+},
+"total": 450803152.103,
+"asOf": "2000",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s economy in 1820 (12 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"China": 336042000000.0,
+"Indonesia": 14825629000.0,
+"Iran": 5753120000.0,
+"Japan": 40827000000.0,
+"Malaysia": 275807000.0,
+"Myanmar": 2815318000.0,
+"Philippines": 2025856000.0,
+"South Korea": 7664199548.5,
+"Sri Lanka": 1063801000.0,
+"Thailand": 4240485000.0,
+"Turkey": 9812076000.0,
+"Vietnam": 5502840000.0
+},
+"total": 430848131548.5,
+"asOf": "1820",
+"note": "Maddison estimates for 12 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s population in 1820 (13 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"China": 381000000.0,
+"India": 209000000.0,
+"Indonesia": 17927000.0,
+"Iran": 6560000.0,
+"Japan": 31000000.0,
+"Malaysia": 287000.0,
+"Myanmar": 3506000.0,
+"Philippines": 2176000.0,
+"South Korea": 9395000.0,
+"Sri Lanka": 1213000.0,
+"Thailand": 4665000.0,
+"Turkey": 10074000.0,
+"Vietnam": 6551000.0
+},
+"total": 683354000.0,
+"asOf": "1820",
+"note": "Maddison estimates for 13 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s population in 1900 (10 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"China": 400000000.0,
+"India": 284500000.0,
+"Indonesia": 45100000.0,
+"Japan": 44103000.0,
+"Malaysia": 2232000.0,
+"Myanmar": 10174000.0,
+"Philippines": 7324000.0,
+"South Korea": 9896000.0,
+"Sri Lanka": 3912000.0,
+"Thailand": 7320000.0
+},
+"total": 814561000.0,
+"asOf": "1900",
+"note": "Maddison estimates for 10 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s economy in 1929 (10 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"China": 488734819000.0,
+"India": 386396000000.0,
+"Indonesia": 103854338000.0,
+"Japan": 231794743254.8,
+"Malaysia": 13898990892.8,
+"Philippines": 29028280000.0,
+"South Korea": 20517274738.8,
+"Sri Lanka": 12074970000.0,
+"Thailand": 15241312000.0,
+"Turkey": 22851570000.0
+},
+"total": 1324392297886.4,
+"asOf": "1929",
+"note": "Maddison estimates for 10 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s population in 1929 (11 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"China": 487273000.0,
+"India": 333100000.0,
+"Indonesia": 61019000.0,
+"Japan": 63244000.0,
+"Malaysia": 4316000.0,
+"Myanmar": 14364000.0,
+"Philippines": 12890000.0,
+"South Korea": 13716000.0,
+"Sri Lanka": 5669000.0,
+"Thailand": 12058000.0,
+"Turkey": 14705000.0
+},
+"total": 1022354000.0,
+"asOf": "1929",
+"note": "Maddison estimates for 11 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s economy in 1960 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Bangladesh": 47441014588.0,
+"China": 705092990000.0,
+"India": 520800000000.0,
+"Indonesia": 154784591340.87,
+"Iran": 74059070267.0,
+"Japan": 597858267852.0,
+"Malaysia": 20557094427.0,
+"Myanmar": 20532300556.0,
+"Pakistan": 51948891838.0,
+"Philippines": 67128593467.0,
+"South Korea": 38358210248.052,
+"Sri Lanka": 20461441296.0,
+"Thailand": 47266904500.0,
+"Turkey": 85808268002.0,
+"Vietnam": 40330103268.0
+},
+"total": 2492427741649.922,
+"asOf": "1960",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s population in 1960 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Bangladesh": 54592652.0,
+"China": 667070000.0,
+"India": 434000000.0,
+"Indonesia": 95960688.99,
+"Iran": 21547591.0,
+"Japan": 94091638.0,
+"Malaysia": 8428493.0,
+"Myanmar": 22839044.0,
+"Pakistan": 50386898.0,
+"Philippines": 28528939.0,
+"South Korea": 24784140.0,
+"Sri Lanka": 9913489.0,
+"Thailand": 27512750.0,
+"Turkey": 28217122.0,
+"Vietnam": 31656282.0
+},
+"total": 1599529726.99,
+"asOf": "1960",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s economy in 1980 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Bangladesh": 76945166375.0,
+"China": 1893783550000.0,
+"India": 1015105000000.0,
+"Indonesia": 439667534988.0,
+"Iran": 249697453176.0,
+"Japan": 2500143641836.0,
+"Malaysia": 80232407808.0,
+"Myanmar": 43641084960.0,
+"Pakistan": 157740585567.0,
+"Philippines": 192910469234.0,
+"South Korea": 231185464772.4,
+"Sri Lanka": 43918264490.0,
+"Thailand": 191441885244.0,
+"Turkey": 273441196110.0,
+"Vietnam": 64834248814.0
+},
+"total": 7454687953374.4,
+"asOf": "1980",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s population in 1980 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Bangladesh": 87937333.0,
+"China": 981235000.0,
+"India": 679000000.0,
+"Indonesia": 147489948.0,
+"Iran": 39421764.0,
+"Japan": 116807309.0,
+"Malaysia": 13764352.0,
+"Myanmar": 33061428.0,
+"Pakistan": 85219117.0,
+"Philippines": 50940182.0,
+"South Korea": 38124000.0,
+"Sri Lanka": 15055970.0,
+"Thailand": 47025764.0,
+"Turkey": 45047973.0,
+"Vietnam": 53715202.0
+},
+"total": 2433845342.0,
+"asOf": "1980",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s economy in 2000 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Bangladesh": 200830320626.835,
+"China": 5952682333616.4,
+"India": 2773211135906.04,
+"Indonesia": 1138300077496.31,
+"Iran": 600692164726.415,
+"Japan": 4215551823735.38,
+"Malaysia": 305415976532.364,
+"Myanmar": 84093543261.8021,
+"Pakistan": 459798549047.041,
+"Philippines": 326462616360.265,
+"South Korea": 1086261686640.0,
+"Sri Lanka": 109929503052.596,
+"Thailand": 595846881139.33,
+"Turkey": 807550859748.891,
+"Vietnam": 219648871274.573
+},
+"total": 18876276343164.242,
+"asOf": "2000",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Asia’s population in 2000 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Bangladesh": 135211120.1,
+"China": 1258400921.0,
+"India": 1007310211.0,
+"Indonesia": 211407564.3,
+"Iran": 65975595.93,
+"Japan": 126933131.2,
+"Malaysia": 22665880.69,
+"Myanmar": 45616378.71,
+"Pakistan": 145759029.4,
+"Philippines": 80936577.99,
+"South Korea": 47008000.0,
+"Sri Lanka": 18820019.19,
+"Thailand": 61892637.97,
+"Turkey": 67838567.16,
+"Vietnam": 79206932.51
+},
+"total": 3374982567.15,
+"asOf": "2000",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s economy in 1820 (15 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 6539229000.0,
+"Belgium": 8097372000.0,
+"Denmark": 2345805000.0,
+"Finland": 1534897000.0,
+"France": 56531250000.0,
+"Germany": 39150660000.0,
+"Ireland": 9927198000.0,
+"Italy": 53770528988.8,
+"Netherlands": 7012998000.0,
+"Norway": 1342480000.0,
+"Poland": 8528468000.0,
+"Portugal": 5490910181.4,
+"Spain": 19524800000.0,
+"Sweden": 3640795000.0,
+"United Kingdom": 70216134000.0
+},
+"total": 293653525170.2,
+"asOf": "1820",
+"note": "Maddison estimates for 15 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s economy in 1900 (18 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 27439962000.0,
+"Belgium": 39957893000.0,
+"Denmark": 12315849000.0,
+"Finland": 7035714000.0,
+"France": 186101232000.0,
+"Germany": 258778104000.0,
+"Greece": 9785064000.0,
+"Hungary": 19107487000.0,
+"Italy": 109905408000.0,
+"Netherlands": 27283452000.0,
+"Norway": 7245270000.0,
+"Poland": 66825000000.0,
+"Portugal": 11213300000.0,
+"Romania": 6765000000.0,
+"Spain": 49682616000.0,
+"Sweden": 16988440000.0,
+"Switzerland": 21818868060.0,
+"United Kingdom": 312531070000.0
+},
+"total": 1190779729060.0,
+"asOf": "1900",
+"note": "Maddison estimates for 18 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s economy in 1929 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 39290944000.0,
+"Belgium": 64705792000.0,
+"Bulgaria": 11638200000.0,
+"Denmark": 28457102000.0,
+"Finland": 14829344000.0,
+"France": 309554840000.0,
+"Germany": 418019723000.0,
+"Greece": 23424575000.0,
+"Hungary": 33877101000.0,
+"Ireland": 13219437000.0,
+"Italy": 197852941000.0,
+"Netherlands": 70567176000.0,
+"Norway": 15598895000.0,
+"Poland": 93986144000.0,
+"Portugal": 17194766000.0,
+"Romania": 9501312000.0,
+"Spain": 96855330000.0,
+"Sweden": 39587788000.0,
+"Switzerland": 39898390825.0,
+"United Kingdom": 400634784000.0
+},
+"total": 1938694584825.0,
+"asOf": "1929",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s population in 1929 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 6664000.0,
+"Belgium": 8032000.0,
+"Bulgaria": 5950000.0,
+"Denmark": 3518000.0,
+"Finland": 3424000.0,
+"France": 41230000.0,
+"Germany": 64739000.0,
+"Greece": 6275000.0,
+"Hungary": 8583000.0,
+"Ireland": 2937000.0,
+"Italy": 40469000.0,
+"Netherlands": 7782000.0,
+"Norway": 2795000.0,
+"Poland": 27856000.0,
+"Portugal": 6701000.0,
+"Romania": 13952000.0,
+"Spain": 23210000.0,
+"Sweden": 6113000.0,
+"Switzerland": 4022000.0,
+"United Kingdom": 45672000.0
+},
+"total": 329924000.0,
+"asOf": "1929",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s economy in 1960 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 73229917867.0,
+"Belgium": 101044314700.0,
+"Bulgaria": 36520350108.0,
+"Denmark": 64344726000.0,
+"Finland": 43990357600.0,
+"France": 549318528000.0,
+"Germany": 890210033058.0,
+"Greece": 41761936075.0,
+"Hungary": 58064105792.0,
+"Ireland": 19328400000.0,
+"Italy": 473363368000.0,
+"Netherlands": 151718574000.0,
+"Norway": 41123367437.0,
+"Poland": 151647940250.0,
+"Portugal": 42580930400.0,
+"Romania": 29537479470.0,
+"Spain": 154339658919.0,
+"Sweden": 103590520000.0,
+"Switzerland": 87713523102.8,
+"United Kingdom": 721686160000.0
+},
+"total": 3835114190778.8,
+"asOf": "1960",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s population in 1960 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 7047437.0,
+"Belgium": 9118700.0,
+"Bulgaria": 7867374.0,
+"Denmark": 4581000.0,
+"Finland": 4429600.0,
+"France": 46584000.0,
+"Germany": 72480869.0,
+"Greece": 8327405.0,
+"Hungary": 9983512.0,
+"Ireland": 2832000.0,
+"Italy": 50197600.0,
+"Netherlands": 11486000.0,
+"Norway": 3581239.0,
+"Poland": 29589842.0,
+"Portugal": 9036700.0,
+"Romania": 18403414.0,
+"Spain": 30641187.0,
+"Sweden": 7480000.0,
+"Switzerland": 5362000.0,
+"United Kingdom": 52372000.0
+},
+"total": 391401879.0,
+"asOf": "1960",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s economy in 1980 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 165574164556.0,
+"Belgium": 227067208000.0,
+"Bulgaria": 85198548752.0,
+"Denmark": 124346111344.0,
+"Finland": 98649602400.0,
+"France": 1297124070000.0,
+"Germany": 1761467946288.0,
+"Greece": 137887821500.0,
+"Hungary": 107668198344.0,
+"Ireland": 46301214000.0,
+"Italy": 1183161685873.0,
+"Netherlands": 331504751638.0,
+"Norway": 98181534220.0,
+"Poland": 325503268384.0,
+"Portugal": 125370951600.0,
+"Romania": 121316857352.0,
+"Spain": 525136946880.0,
+"Sweden": 197852790000.0,
+"Switzerland": 174991863239.216,
+"United Kingdom": 1160744168000.0
+},
+"total": 8295049702370.216,
+"asOf": "1980",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s population in 1980 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 7549433.0,
+"Belgium": 9846800.0,
+"Bulgaria": 8843528.0,
+"Denmark": 5123027.0,
+"Finland": 4779535.0,
+"France": 55110000.0,
+"Germany": 78297904.0,
+"Greece": 9642505.0,
+"Hungary": 10711122.0,
+"Ireland": 3401000.0,
+"Italy": 56451247.0,
+"Netherlands": 14143901.0,
+"Norway": 4085620.0,
+"Poland": 35578016.0,
+"Portugal": 9777800.0,
+"Romania": 22130036.0,
+"Spain": 37488360.0,
+"Sweden": 8310000.0,
+"Switzerland": 6385229.0,
+"United Kingdom": 56314000.0
+},
+"total": 443969063.0,
+"asOf": "1980",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s economy in 2000 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 280410159538.359,
+"Belgium": 345736757962.271,
+"Bulgaria": 70102822397.5692,
+"Denmark": 208358712201.749,
+"Finland": 169209076609.206,
+"France": 2031949584571.12,
+"Germany": 2741356982555.64,
+"Greece": 225054588692.163,
+"Hungary": 134035359475.635,
+"Ireland": 147422874007.042,
+"Italy": 1863750496092.61,
+"Netherlands": 603576153931.554,
+"Norway": 242722150724.918,
+"Poland": 492195498802.347,
+"Portugal": 239037764026.894,
+"Romania": 156815906056.664,
+"Spain": 1108745393457.27,
+"Sweden": 303455100276.629,
+"Switzerland": 316330335544.719,
+"United Kingdom": 1889457755739.39
+},
+"total": 13569723472663.75,
+"asOf": "2000",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of Europe’s population in 2000 (20 countries)",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Austria": 8058629.392,
+"Belgium": 10253236.01,
+"Bulgaria": 8334862.804,
+"Denmark": 5339631.58,
+"Finland": 5176209.019,
+"France": 60819184.54,
+"Germany": 82157031.39,
+"Greece": 10734606.58,
+"Hungary": 10208894.16,
+"Ireland": 3798922.054,
+"Italy": 56965847.41,
+"Netherlands": 15925513.03,
+"Norway": 4491530.852,
+"Poland": 38657638.29,
+"Portugal": 10227509.58,
+"Romania": 22118067.45,
+"Spain": 41072463.03,
+"Sweden": 8872280.558,
+"Switzerland": 7313809.539,
+"United Kingdom": 59145295.46
+},
+"total": 469671162.728,
+"asOf": "2000",
+"note": "Maddison estimates for 20 countries.",
+"src": [
+[
+"Maddison Project Database 2020 via Our World in Data",
+"https://github.com/owid/owid-datasets"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s people in 1875",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Poland": 18042263.0,
+"Ethiopia": 18076654.0,
+"Ukraine": 18611890.0,
+"Bangladesh": 24228546.0,
+"Italy": 28535657.0,
+"Indonesia": 28628960.0,
+"United Kingdom": 32953628.0,
+"Japan": 35706805.0,
+"France": 38464245.0,
+"Germany": 41822422.0,
+"United States": 44606685.0,
+"Russia": 51719402.0,
+"India": 253070405.0,
+"China": 361066568.0
+},
+"total": 1374940414.0,
+"asOf": "1875",
+"note": "Our World in Data population estimates; top 14.",
+"src": [
+[
+"Our World in Data CO₂ dataset (Global Carbon Project)",
+"https://github.com/owid/co2-data"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s people in 1925",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Poland": 25401234.0,
+"Bangladesh": 29200387.0,
+"Ukraine": 29584153.0,
+"Brazil": 30551576.0,
+"Italy": 38460652.0,
+"France": 39513139.0,
+"United Kingdom": 46259648.0,
+"Indonesia": 50240326.0,
+"Japan": 60339562.0,
+"Germany": 65030007.0,
+"Russia": 81361291.0,
+"United States": 111732111.0,
+"India": 313849318.0,
+"China": 473684764.0
+},
+"total": 1979027667.0,
+"asOf": "1925",
+"note": "Our World in Data population estimates; top 14.",
+"src": [
+[
+"Our World in Data CO₂ dataset (Global Carbon Project)",
+"https://github.com/owid/co2-data"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s people in 1975",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Italy": 55166046.0,
+"United Kingdom": 56220139.0,
+"Mexico": 58982403.0,
+"Nigeria": 63410821.0,
+"Pakistan": 69461179.0,
+"Bangladesh": 77854352.0,
+"Germany": 78701861.0,
+"Brazil": 107619567.0,
+"Japan": 113321197.0,
+"Indonesia": 131843848.0,
+"Russia": 134136098.0,
+"United States": 219129299.0,
+"India": 611309536.0,
+"China": 916116796.0
+},
+"total": 4070735279.0,
+"asOf": "1975",
+"note": "Our World in Data population estimates; top 14.",
+"src": [
+[
+"Our World in Data CO₂ dataset (Global Carbon Project)",
+"https://github.com/owid/co2-data"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the world’s people in 2000",
+"cat": "History & politics",
+"pool": "country",
+"items": {
+"Vietnam": 77154016.0,
+"Philippines": 79625401.0,
+"Germany": 81797255.0,
+"Mexico": 98625553.0,
+"Nigeria": 126382490.0,
+"Japan": 127027794.0,
+"Bangladesh": 134544303.0,
+"Russia": 146717784.0,
+"Pakistan": 154879124.0,
+"Brazil": 174018278.0,
+"Indonesia": 216077789.0,
+"United States": 281484126.0,
+"India": 1057922731.0,
+"China": 1269581174.0
+},
+"total": 6171702992.0,
+"asOf": "2000",
+"note": "Our World in Data population estimates; top 14.",
+"src": [
+[
+"Our World in Data CO₂ dataset (Global Carbon Project)",
+"https://github.com/owid/co2-data"
+]
+],
+"deck": "World",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 1991",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 29.599,
+"Gas": 23.19,
+"Oil": 38.967,
+"Nuclear": 7.666,
+"Hydro": 0.493,
+"Wind": 0.001,
+"Other renewables": 0.084
+},
+"total": 100.0,
+"asOf": "1991",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 1993",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 24.119,
+"Gas": 26.174,
+"Oil": 39.41,
+"Nuclear": 9.663,
+"Hydro": 0.465,
+"Wind": 0.023,
+"Other renewables": 0.146
+},
+"total": 100.0,
+"asOf": "1993",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 1995",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 21.676,
+"Gas": 28.988,
+"Oil": 38.879,
+"Nuclear": 9.705,
+"Hydro": 0.508,
+"Wind": 0.043,
+"Other renewables": 0.201
+},
+"total": 100.0,
+"asOf": "1995",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 1997",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 17.543,
+"Gas": 33.708,
+"Oil": 37.568,
+"Nuclear": 10.393,
+"Hydro": 0.466,
+"Wind": 0.071,
+"Other renewables": 0.251
+},
+"total": 100.0,
+"asOf": "1997",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 1999",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 15.155,
+"Gas": 37.189,
+"Oil": 36.557,
+"Nuclear": 10.039,
+"Hydro": 0.563,
+"Wind": 0.09,
+"Other renewables": 0.407
+},
+"total": 100.0,
+"asOf": "1999",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2001",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 16.851,
+"Gas": 37.554,
+"Oil": 35.284,
+"Nuclear": 9.267,
+"Hydro": 0.417,
+"Wind": 0.099,
+"Other renewables": 0.527
+},
+"total": 99.999,
+"asOf": "2001",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2003",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 16.645,
+"Gas": 37.489,
+"Oil": 35.595,
+"Nuclear": 9.077,
+"Hydro": 0.33,
+"Wind": 0.132,
+"Bioenergy": 0.007,
+"Other renewables": 0.718
+},
+"total": 99.993,
+"asOf": "2003",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2005",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 16.278,
+"Gas": 36.73,
+"Oil": 37.022,
+"Nuclear": 8.109,
+"Hydro": 0.489,
+"Wind": 0.289,
+"Solar": 0.001,
+"Bioenergy": 0.03,
+"Other renewables": 1.021
+},
+"total": 99.969,
+"asOf": "2005",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2007",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 17.429,
+"Gas": 36.676,
+"Oil": 37.106,
+"Nuclear": 6.451,
+"Hydro": 0.52,
+"Wind": 0.54,
+"Solar": 0.001,
+"Bioenergy": 0.155,
+"Other renewables": 0.966
+},
+"total": 99.84400000000001,
+"asOf": "2007",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2009",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 14.351,
+"Gas": 37.761,
+"Oil": 37.392,
+"Nuclear": 7.507,
+"Hydro": 0.568,
+"Wind": 1.008,
+"Solar": 0.002,
+"Bioenergy": 0.024,
+"Other renewables": 1.3619999999999999
+},
+"total": 99.97500000000001,
+"asOf": "2009",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2011",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 15.394,
+"Gas": 35.253,
+"Oil": 37.394,
+"Nuclear": 7.691,
+"Hydro": 0.635,
+"Wind": 1.78,
+"Solar": 0.027,
+"Bioenergy": 0.036,
+"Other renewables": 1.754
+},
+"total": 99.964,
+"asOf": "2011",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2013",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 18.295,
+"Gas": 32.106,
+"Oil": 35.347,
+"Nuclear": 7.596,
+"Hydro": 0.506,
+"Wind": 3.055,
+"Solar": 0.216,
+"Bioenergy": 0.498,
+"Other renewables": 1.882
+},
+"total": 99.501,
+"asOf": "2013",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2015",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 12.243,
+"Gas": 31.807,
+"Oil": 37.526,
+"Nuclear": 7.862,
+"Hydro": 0.704,
+"Wind": 4.501,
+"Solar": 0.842,
+"Bioenergy": 0.478,
+"Other renewables": 3.559
+},
+"total": 99.522,
+"asOf": "2015",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2017",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 5.112,
+"Gas": 35.012,
+"Oil": 39.565,
+"Nuclear": 7.87,
+"Hydro": 0.658,
+"Wind": 5.554,
+"Solar": 1.282,
+"Bioenergy": 0.485,
+"Other renewables": 3.9760000000000004
+},
+"total": 99.514,
+"asOf": "2017",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2019",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 3.17,
+"Gas": 35.817,
+"Oil": 38.933,
+"Nuclear": 6.396,
+"Hydro": 0.675,
+"Wind": 7.267,
+"Solar": 1.414,
+"Bioenergy": 0.932,
+"Other renewables": 4.4639999999999995
+},
+"total": 99.068,
+"asOf": "2019",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2021",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 3.257,
+"Gas": 38.996,
+"Oil": 34.511,
+"Nuclear": 5.754,
+"Hydro": 0.676,
+"Wind": 8.103,
+"Solar": 1.514,
+"Bioenergy": 0.853,
+"Other renewables": 5.482
+},
+"total": 99.146,
+"asOf": "2021",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An energy source’s share of all the energy the UK used in 2023",
+"cat": "UK",
+"pool": "energy source",
+"items": {
+"Coal": 2.673,
+"Gas": 33.326,
+"Oil": 38.838,
+"Nuclear": 5.187,
+"Hydro": 0.708,
+"Wind": 10.516,
+"Solar": 1.774,
+"Bioenergy": 1.397,
+"Other renewables": 4.185
+},
+"total": 98.604,
+"asOf": "2023",
+"note": "Primary energy (not just electricity).",
+"src": [
+[
+"Our World in Data energy dataset (Ember, Energy Institute)",
+"https://github.com/owid/energy-data"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+}
+]

@@ -16,14 +16,15 @@ This folder is a ready-to-publish static website. There is nothing to build or i
 3. Tick **Enforce HTTPS** once it becomes available.
 
 ## What works in this version
+- V4: about 2,180 sourced questions in 9 categories, a searchable question bank, packs, badges, achievements and prestige.
 - Same-phone play for 1 to 10 players, with the loser-picks-next rule, penalties, vetoes, binning bad questions, and a full question bank.
-- Players type each figure themselves; the **Look up** button opens a web search to help.
 - Installs to a phone home screen (Share → Add to Home Screen) and works offline.
 
 ## What is not in this version
-- Automatic checking of figures, Claude question rewriting, and online play on separate phones. These need a server and are planned for later.
+- The shared league table, play across separate phones, account-saved progress and Claude-written questions. These only work in the Claude version. Here, progress is saved on each phone.
 
 ## Files
 - `index.html` the whole game
+- `bank.json` the question bank
 - `manifest.webmanifest`, `sw.js`, `icons/` make it installable and offline
-- `data/question_bank_labelled.*` the labelled question list, for the next stage
+- `data/` the source logs behind each batch of questions

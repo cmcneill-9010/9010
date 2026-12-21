@@ -1,0 +1,954 @@
+[
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated fantasy books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"J.K. Rowling": 17026954.0,
+"Suzanne Collins": 9001364.0,
+"Stephenie Meyer": 7940265.0,
+"Rick Riordan": 5702541.0,
+"J.R.R. Tolkien": 5673913.0,
+"George R.R. Martin": 3842657.0,
+"Cassandra Clare": 3502501.0,
+"Stephen King": 3283508.0,
+"Neil Gaiman": 3258520.0,
+"Terry Pratchett": 2829976.0,
+"C.S. Lewis": 2623760.0,
+"Charlaine Harris": 2441535.0,
+"Christopher Paolini": 1838445.0,
+"Jim Butcher": 1769408.0,
+"Richelle Mead": 1736169.0
+},
+"total": 177577955.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every fantasy book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated fantasy books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Hunger Games": 4942365.0,
+"Harry Potter and the Philosopher's Stone": 4800065.0,
+"Twilight": 3916824.0,
+"The Hobbit": 2196809.0,
+"Catching Fire": 1988079.0,
+"Harry Potter and the Prisoner of Azkaban": 1969375.0,
+"Harry Potter and the Chamber of Secrets": 1906199.0,
+"Mockingjay": 1870748.0,
+"Harry Potter and the Goblet of Fire": 1868642.0,
+"Harry Potter and the Deathly Hallows": 1847395.0,
+"Harry Potter and the Order of the Phoenix": 1840548.0,
+"The Fellowship of the Ring": 1832541.0,
+"Harry Potter and the Half-Blood Prince": 1785676.0,
+"The Lovely Bones": 1661562.0,
+"The Lion, the Witch, and the Wardrobe": 1584884.0
+},
+"total": 36011712.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated young adult books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Suzanne Collins": 8960952.0,
+"Stephenie Meyer": 8660036.0,
+"Rick Riordan": 5845637.0,
+"Cassandra Clare": 4651041.0,
+"John Green": 4566894.0,
+"Veronica Roth": 4206539.0,
+"Jodi Picoult": 1920284.0,
+"Lois Lowry": 1850977.0,
+"Richelle Mead": 1768186.0,
+"P.C. Cast": 1707862.0,
+"Alice Sebold": 1692745.0,
+"James Dashner": 1517424.0,
+"Lemony Snicket": 1452458.0,
+"Kiera Cass": 1436714.0,
+"Markus Zusak": 1392308.0
+},
+"total": 142862908.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every young adult book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated young adult books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Hunger Games": 4942365.0,
+"Twilight": 3916824.0,
+"The Fault in Our Stars": 2478609.0,
+"Divergent": 2216814.0,
+"Catching Fire": 1988079.0,
+"Mockingjay": 1870748.0,
+"The Lovely Bones": 1661562.0,
+"The Lightning Thief": 1411114.0,
+"The Giver": 1345445.0,
+"The Book Thief": 1287798.0,
+"Jane Eyre": 1286135.0,
+"City of Bones": 1241799.0,
+"New Moon": 1199000.0,
+"Eclipse": 1176642.0,
+"Breaking Dawn": 1107709.0
+},
+"total": 29130643.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated dystopian books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Suzanne Collins": 8960952.0,
+"Veronica Roth": 4206539.0,
+"George Orwell": 2053394.0,
+"Lois Lowry": 1623903.0,
+"James Dashner": 1517424.0,
+"Kiera Cass": 1404440.0,
+"Aldous Huxley": 1108097.0,
+"Margaret Atwood": 1002151.0,
+"Scott Westerfeld": 921380.0,
+"Ally Condie": 828123.0,
+"Stephenie Meyer": 777560.0,
+"Cormac McCarthy": 555787.0,
+"Tahereh Mafi": 482169.0,
+"Anthony Burgess": 454391.0,
+"Rick Yancey": 414607.0
+},
+"total": 35076179.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every dystopian book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated dystopian books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Hunger Games": 4942365.0,
+"Divergent": 2216814.0,
+"1984": 2053394.0,
+"Catching Fire": 1988079.0,
+"Mockingjay": 1870748.0,
+"The Giver": 1345445.0,
+"Brave New World": 1079135.0,
+"Insurgent": 947338.0,
+"The Maze Runner": 777956.0,
+"The Host": 777560.0,
+"The Handmaid's Tale": 683564.0,
+"Allegiant": 663226.0,
+"The Road": 555787.0,
+"The Selection": 539091.0,
+"Matched": 530680.0
+},
+"total": 20971182.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated classic books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"William Shakespeare": 4772156.0,
+"George Orwell": 4221815.0,
+"Jane Austen": 3569508.0,
+"Harper Lee": 3505724.0,
+"C.S. Lewis": 3234339.0,
+"F. Scott Fitzgerald": 2989508.0,
+"John Steinbeck": 2816011.0,
+"Charles Dickens": 2394255.0,
+"J.D. Salinger": 2323744.0,
+"Anne Frank": 2035728.0,
+"Mark Twain": 1808499.0,
+"Shel Silverstein": 1732068.0,
+"Lois Lowry": 1687810.0,
+"William Golding": 1671484.0,
+"Kurt Vonnegut Jr.": 1648636.0
+},
+"total": 130718256.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every classic book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated classic books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"To Kill a Mockingbird": 3340896.0,
+"The Great Gatsby": 2773745.0,
+"Pride and Prejudice": 2191465.0,
+"The Catcher in the Rye": 2120637.0,
+"1984": 2053394.0,
+"The Diary of a Young Girl": 2024493.0,
+"Animal Farm": 1982987.0,
+"Romeo and Juliet": 1672889.0,
+"Lord of the Flies": 1671484.0,
+"The Lion, the Witch, and the Wardrobe": 1584884.0,
+"Of Mice and Men": 1518741.0,
+"The Alchemist": 1403995.0,
+"The Giver": 1345445.0,
+"Little Women": 1314293.0,
+"Jane Eyre": 1286135.0
+},
+"total": 28285483.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated romance books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Nicholas Sparks": 4501871.0,
+"Stephenie Meyer": 3811843.0,
+"E.L. James": 2884907.0,
+"John Green": 2555126.0,
+"Charlaine Harris": 2260963.0,
+"Nora Roberts": 2032662.0,
+"Sophie Kinsella": 1802873.0,
+"Richelle Mead": 1590035.0,
+"Diana Gabaldon": 1491232.0,
+"J.R. Ward": 1460675.0,
+"Kiera Cass": 1436714.0,
+"Audrey Niffenegger": 1308667.0,
+"Charlotte Brontë": 1300128.0,
+"Laurell K. Hamilton": 1291004.0,
+"Rainbow Rowell": 1282567.0
+},
+"total": 110948936.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every romance book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated romance books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Fault in Our Stars": 2478609.0,
+"Fifty Shades of Grey": 1436818.0,
+"The Time Traveler's Wife": 1308667.0,
+"Jane Eyre": 1286135.0,
+"New Moon": 1199000.0,
+"Eclipse": 1176642.0,
+"Water for Elephants": 1108839.0,
+"Breaking Dawn": 1107709.0,
+"The Notebook": 1076749.0,
+"Bridget Jones's Diary": 754498.0,
+"Me Before You": 741133.0,
+"The Devil Wears Prada": 679845.0,
+"Fifty Shades Darker": 623340.0,
+"Fifty Shades Freed": 610116.0,
+"Eleanor & Park": 579753.0
+},
+"total": 16167853.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated crime and mystery books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Dan Brown": 3775297.0,
+"John Grisham": 3483140.0,
+"James Patterson": 3158471.0,
+"Stieg Larsson": 3144794.0,
+"Janet Evanovich": 2586406.0,
+"Charlaine Harris": 2438980.0,
+"Gillian Flynn": 2422556.0,
+"Agatha Christie": 1902467.0,
+"Alice Sebold": 1692745.0,
+"Jodi Picoult": 1508063.0,
+"Lemony Snicket": 1471419.0,
+"Stephen King": 1352004.0,
+"Charlotte Brontë": 1286135.0,
+"Lee Child": 1269091.0,
+"Paula Hawkins": 1226485.0
+},
+"total": 78554373.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every crime and mystery book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated crime and mystery books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Angels & Demons": 2078754.0,
+"The Girl with the Dragon Tattoo": 1929834.0,
+"The Lovely Bones": 1661562.0,
+"Gone Girl": 1626519.0,
+"Jane Eyre": 1286135.0,
+"The Girl on the Train": 1226485.0,
+"The Curious Incident of the Dog in the Night-Time": 915790.0,
+"The Shining": 830881.0,
+"The Girl Who Played with Fire": 649253.0,
+"A Time to Kill": 608824.0,
+"Room": 556327.0,
+"The Girl Who Kicked the Hornet's Nest": 526791.0,
+"The Firm": 488355.0,
+"Deception Point": 479733.0,
+"The Goldfinch": 463847.0
+},
+"total": 15329090.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated thriller books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Dan Brown": 5332589.0,
+"John Grisham": 3401432.0,
+"Stieg Larsson": 2495541.0,
+"Stephen King": 2262802.0,
+"James Patterson": 2240233.0,
+"Michael Crichton": 1504322.0,
+"Lee Child": 1269091.0,
+"Paula Hawkins": 1226485.0,
+"Dean Koontz": 1077896.0,
+"David Baldacci": 968295.0,
+"Tom Clancy": 954081.0,
+"Gillian Flynn": 796037.0,
+"Robert Ludlum": 637658.0,
+"Thomas Harris": 635100.0,
+"Harlan Coben": 634915.0
+},
+"total": 43721660.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every thriller book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated thriller books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Angels & Demons": 2078754.0,
+"The Girl with the Dragon Tattoo": 1929834.0,
+"The Da Vinci Code": 1557292.0,
+"The Girl on the Train": 1226485.0,
+"The Shining": 830881.0,
+"Jurassic Park": 650483.0,
+"A Time to Kill": 608824.0,
+"Room": 556327.0,
+"The Girl Who Kicked the Hornet's Nest": 526791.0,
+"The Firm": 488355.0,
+"Deception Point": 479733.0,
+"Digital Fortress": 447503.0,
+"The Lost Symbol": 404982.0,
+"Fight Club": 388654.0,
+"Dark Places": 386607.0
+},
+"total": 12561505.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated historical fiction books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Khaled Hosseini": 2973276.0,
+"Kathryn Stockett": 1603545.0,
+"Diana Gabaldon": 1587554.0,
+"Arthur Golden": 1418172.0,
+"Markus Zusak": 1287798.0,
+"Ken Follett": 1219185.0,
+"Sara Gruen": 1163046.0,
+"Sue Monk Kidd": 1131167.0,
+"Philippa Gregory": 1077693.0,
+"Margaret Mitchell": 897303.0,
+"Jane Austen": 779382.0,
+"Laura Ingalls Wilder": 699193.0,
+"Barbara Kingsolver": 678226.0,
+"William Goldman": 658042.0,
+"Tracy Chevalier": 629279.0
+},
+"total": 62319033.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every historical fiction book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated historical fiction books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Kite Runner": 1878095.0,
+"The Help": 1603545.0,
+"Memoirs of a Geisha": 1418172.0,
+"The Book Thief": 1287798.0,
+"Water for Elephants": 1108839.0,
+"The Secret Life of Bees": 937393.0,
+"Gone with the Wind": 897303.0,
+"A Thousand Splendid Suns": 866065.0,
+"Sense and Sensibility": 779382.0,
+"The Princess Bride": 658042.0,
+"Outlander": 578842.0,
+"The Poisonwood Bible": 562787.0,
+"All the Light We Cannot See": 547827.0,
+"Anne of Green Gables": 533352.0,
+"The Memory Keeper's Daughter": 510582.0
+},
+"total": 14168024.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated science fiction books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"George Orwell": 2053394.0,
+"Douglas Adams": 1968270.0,
+"Kurt Vonnegut Jr.": 1771063.0,
+"Orson Scott Card": 1684267.0,
+"Michael Crichton": 1657565.0,
+"James Dashner": 1517424.0,
+"Ray Bradbury": 1502401.0,
+"Lois Lowry": 1345445.0,
+"Isaac Asimov": 1282196.0,
+"Aldous Huxley": 1218212.0,
+"Marissa Meyer": 1052918.0,
+"Scott Westerfeld": 1051690.0,
+"Margaret Atwood": 969875.0,
+"Frank Herbert": 880641.0,
+"Stephenie Meyer": 777560.0
+},
+"total": 49552288.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every science fiction book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated science fiction books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"1984": 2053394.0,
+"The Giver": 1345445.0,
+"Fahrenheit 451": 1176240.0,
+"Brave New World": 1079135.0,
+"The Hitchhiker's Guide to the Galaxy": 1006479.0,
+"Slaughterhouse-Five": 891762.0,
+"Ender's Game": 873417.0,
+"The Maze Runner": 777956.0,
+"The Host": 777560.0,
+"The Handmaid's Tale": 683564.0,
+"Jurassic Park": 650483.0,
+"A Wrinkle in Time": 650094.0,
+"The Road": 555787.0,
+"The Martian": 529702.0,
+"Dune": 525976.0
+},
+"total": 13576994.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated non-fiction books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Anne Frank": 2035728.0,
+"Malcolm Gladwell": 1400855.0,
+"David Sedaris": 1396324.0,
+"Elizabeth Gilbert": 1320468.0,
+"Mitch Albom": 1228912.0,
+"Jon Krakauer": 1156707.0,
+"Bill Bryson": 971238.0,
+"Jeannette Walls": 757345.0,
+"Walter Isaacson": 741691.0,
+"Elie Wiesel": 707879.0,
+"Steven D. Levitt": 676111.0,
+"Laura Hillenbrand": 645536.0,
+"Mark Cotta Vaz": 613616.0,
+"Tina Fey": 609260.0,
+"Erik Larson": 607923.0
+},
+"total": 69268931.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every non-fiction book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated non-fiction books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Diary of a Young Girl": 2024493.0,
+"Eat, Pray, Love": 1206597.0,
+"Night": 707879.0,
+"Into the Wild": 665377.0,
+"The Glass Castle": 637866.0,
+"Bossypants": 609260.0,
+"Tuesdays with Morrie": 584397.0,
+"Steve Jobs": 579256.0,
+"Freakonomics": 549301.0,
+"Unbroken": 528552.0,
+"Me Talk Pretty One Day": 514276.0,
+"The Tipping Point": 499066.0,
+"The Five People You Meet in Heaven": 474699.0,
+"The Shack": 438292.0,
+"Wild": 420903.0
+},
+"total": 10440214.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated memoir and biography books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Anne Frank": 2035728.0,
+"Elizabeth Gilbert": 1248107.0,
+"David Sedaris": 1170600.0,
+"Jeannette Walls": 757345.0,
+"Walter Isaacson": 724881.0,
+"Tina Fey": 609260.0,
+"Laura Hillenbrand": 528552.0,
+"Frank McCourt": 492677.0,
+"Augusten Burroughs": 490259.0,
+"Cheryl Strayed": 420903.0,
+"Mindy Kaling": 419860.0,
+"John Grogan": 379348.0,
+"Dave Pelzer": 356151.0,
+"Garth Stein": 354319.0,
+"David McCullough": 335250.0
+},
+"total": 27577252.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every memoir and biography book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated memoir and biography books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Diary of a Young Girl": 2024493.0,
+"Eat, Pray, Love": 1206597.0,
+"The Glass Castle": 637866.0,
+"Bossypants": 609260.0,
+"Steve Jobs": 579256.0,
+"Unbroken": 528552.0,
+"Me Talk Pretty One Day": 514276.0,
+"Wild": 420903.0,
+"Angela's Ashes": 419746.0,
+"Marley and Me": 379348.0,
+"The Art of Racing in the Rain": 354319.0,
+"A Child Called \"It\"": 321298.0,
+"Is Everyone Hanging Out Without Me?": 312931.0,
+"Running with Scissors": 306388.0,
+"I Know Why the Caged Bird Sings": 284448.0
+},
+"total": 8899681.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated children’s books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Shel Silverstein": 2195386.0,
+"Dr. Seuss": 2146312.0,
+"J.K. Rowling": 2044673.0,
+"Roald Dahl": 1774307.0,
+"Lois Lowry": 1700329.0,
+"C.S. Lewis": 1478220.0,
+"Lemony Snicket": 1452458.0,
+"E.B. White": 1230535.0,
+"Laura Ingalls Wilder": 900062.0,
+"Antoine de Saint-Exupéry": 859286.0,
+"Jeff Kinney": 852933.0,
+"L.M. Montgomery": 707855.0,
+"Maurice Sendak": 675949.0,
+"William Goldman": 658042.0,
+"Judy Blume": 466952.0
+},
+"total": 37600340.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every children’s book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated children’s books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Harry Potter and the Order of the Phoenix": 1840548.0,
+"The Giver": 1345445.0,
+"Charlotte's Web": 1084842.0,
+"Where the Sidewalk Ends": 1023781.0,
+"The Little Prince": 859286.0,
+"The Giving Tree": 708287.0,
+"The Princess Bride": 658042.0,
+"Where the Wild Things Are": 636061.0,
+"Anne of Green Gables": 533352.0,
+"Charlie and the Chocolate Factory": 494747.0,
+"Green Eggs and Ham": 461041.0,
+"The Chronicles of Narnia": 401676.0,
+"Bridge to Terabithia": 353474.0,
+"Number the Stars": 342365.0,
+"The Voyage of the Dawn Treader": 325264.0
+},
+"total": 11068211.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated comedy books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Douglas Adams": 1852445.0,
+"David Sedaris": 1396324.0,
+"Sophie Kinsella": 1159709.0,
+"Helen Fielding": 887335.0,
+"Jeff Kinney": 852933.0,
+"Lauren Weisberger": 679845.0,
+"Tina Fey": 609260.0,
+"Christopher Moore": 597003.0,
+"Kurt Vonnegut Jr.": 557318.0,
+"Roald Dahl": 553825.0,
+"Chuck Palahniuk": 515037.0,
+"Terry Pratchett": 513578.0,
+"Rebecca Wells": 497067.0,
+"Richelle Mead": 455151.0,
+"Bill Watterson": 448543.0
+},
+"total": 27126138.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every comedy book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated comedy books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Hitchhiker's Guide to the Galaxy": 1006479.0,
+"Bridget Jones's Diary": 754498.0,
+"The Devil Wears Prada": 679845.0,
+"Bossypants": 609260.0,
+"Confessions of a Shopaholic": 558004.0,
+"Me Talk Pretty One Day": 514276.0,
+"Divine Secrets of the Ya-Ya Sisterhood": 470508.0,
+"Matilda": 463491.0,
+"Vampire Academy": 455151.0,
+"The Art of Racing in the Rain": 354319.0,
+"The Nanny Diaries": 328073.0,
+"Is Everyone Hanging Out Without Me?": 312931.0,
+"The Rosie Project": 305509.0,
+"Yes Please": 274223.0,
+"Where'd You Go, Bernadette": 268153.0
+},
+"total": 7354720.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated horror books",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Stephen King": 7006854.0,
+"Dean Koontz": 1601459.0,
+"Anne Rice": 1315644.0,
+"Laurell K. Hamilton": 878071.0,
+"Bram Stoker": 689739.0,
+"Thomas Harris": 661073.0,
+"Edgar Allan Poe": 623846.0,
+"Cormac McCarthy": 589676.0,
+"Robert Kirkman": 499864.0,
+"Richelle Mead": 455151.0,
+"Max Brooks": 431986.0,
+"Joe Hill": 410497.0,
+"Neil Gaiman": 392519.0,
+"Richard Bachman": 386693.0,
+"Chuck Palahniuk": 359032.0
+},
+"total": 25601959.0,
+"asOf": "2017",
+"note": "Ratings across all editions for every horror book among Goodreads’ 10,000 most-rated, going by readers’ shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 15 most-rated horror books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Dracula": 689739.0,
+"The Road": 555787.0,
+"It": 479381.0,
+"The Stand": 469953.0,
+"Vampire Academy": 455151.0,
+"Interview with the Vampire": 393941.0,
+"Carrie": 377650.0,
+"The Silence of the Lambs": 366112.0,
+"Misery": 352203.0,
+"World War Z": 345149.0,
+"The Ocean at the End of the Lane": 336251.0,
+"11/22/63": 303057.0,
+"Pet Sematary": 293753.0,
+"'Salem's Lot": 246360.0,
+"Perfume": 222754.0
+},
+"total": 5887241.0,
+"asOf": "2017",
+"note": "Ratings across all editions; genre from readers’ Goodreads shelf tags.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając): Goodreads ratings and shelf tags",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+}
+]

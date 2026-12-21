@@ -1,0 +1,7350 @@
+{
+"reason": "Too specific: replaced by \"[sport]’s share of a country’s Olympic medals\"",
+"questions": [
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in judo",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 137.0,
+"items": [
+{
+"n": "Japan",
+"v": 39.0,
+"p": 28.47
+},
+{
+"n": "France",
+"v": 14.0,
+"p": 10.22
+},
+{
+"n": "South Korea",
+"v": 11.0,
+"p": 8.03
+},
+{
+"n": "China",
+"v": 8.0,
+"p": 5.84
+},
+{
+"n": "Cuba",
+"v": 6.0,
+"p": 4.38
+},
+{
+"n": "Soviet Union",
+"v": 5.0,
+"p": 3.65
+},
+{
+"n": "Russia",
+"v": 5.0,
+"p": 3.65
+},
+{
+"n": "Italy",
+"v": 4.0,
+"p": 2.92
+},
+{
+"n": "Brazil",
+"v": 4.0,
+"p": 2.92
+},
+{
+"n": "Netherlands",
+"v": 4.0,
+"p": 2.92
+},
+{
+"n": "Germany",
+"v": 3.0,
+"p": 2.19
+},
+{
+"n": "Spain",
+"v": 3.0,
+"p": 2.19
+},
+{
+"n": "Poland",
+"v": 3.0,
+"p": 2.19
+},
+{
+"n": "Georgia",
+"v": 3.0,
+"p": 2.19
+},
+{
+"n": "North Korea",
+"v": 2.0,
+"p": 1.46
+},
+{
+"n": "United States",
+"v": 2.0,
+"p": 1.46
+},
+{
+"n": "Unified Team",
+"v": 2.0,
+"p": 1.46
+},
+{
+"n": "Austria",
+"v": 2.0,
+"p": 1.46
+},
+{
+"n": "Slovenia",
+"v": 2.0,
+"p": 1.46
+},
+{
+"n": "Belgium",
+"v": 2.0,
+"p": 1.46
+},
+{
+"n": "Romania",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Kosovo",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Hungary",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "East Germany",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Belarus",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Azerbaijan",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Mongolia",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Türkiye",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "Switzerland",
+"v": 1.0,
+"p": 0.73
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 0.73
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d6ccc64ce",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in rowing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 260.0,
+"items": [
+{
+"n": "United States",
+"v": 33.0,
+"p": 12.69
+},
+{
+"n": "East Germany",
+"v": 33.0,
+"p": 12.69
+},
+{
+"n": "United Kingdom",
+"v": 31.0,
+"p": 11.92
+},
+{
+"n": "Germany",
+"v": 27.0,
+"p": 10.38
+},
+{
+"n": "Romania",
+"v": 19.0,
+"p": 7.31
+},
+{
+"n": "Italy",
+"v": 14.0,
+"p": 5.38
+},
+{
+"n": "Soviet Union",
+"v": 12.0,
+"p": 4.62
+},
+{
+"n": "Australia",
+"v": 11.0,
+"p": 4.23
+},
+{
+"n": "New Zealand",
+"v": 11.0,
+"p": 4.23
+},
+{
+"n": "Canada",
+"v": 9.0,
+"p": 3.46
+},
+{
+"n": "France",
+"v": 8.0,
+"p": 3.08
+},
+{
+"n": "Switzerland",
+"v": 7.0,
+"p": 2.69
+},
+{
+"n": "Denmark",
+"v": 7.0,
+"p": 2.69
+},
+{
+"n": "Netherlands",
+"v": 7.0,
+"p": 2.69
+},
+{
+"n": "West Germany",
+"v": 4.0,
+"p": 1.54
+},
+{
+"n": "Poland",
+"v": 4.0,
+"p": 1.54
+},
+{
+"n": "Bulgaria",
+"v": 3.0,
+"p": 1.15
+},
+{
+"n": "Norway",
+"v": 3.0,
+"p": 1.15
+},
+{
+"n": "Finland",
+"v": 3.0,
+"p": 1.15
+},
+{
+"n": "Czechoslovakia",
+"v": 2.0,
+"p": 0.77
+},
+{
+"n": "Belarus",
+"v": 2.0,
+"p": 0.77
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Yugoslavia",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "South Africa",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Slovenia",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Ukraine",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Russia",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Croatia",
+"v": 1.0,
+"p": 0.38
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 0.38
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dd6610b36",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in boxing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 252.0,
+"items": [
+{
+"n": "United States",
+"v": 50.0,
+"p": 19.84
+},
+{
+"n": "Cuba",
+"v": 37.0,
+"p": 14.68
+},
+{
+"n": "United Kingdom",
+"v": 18.0,
+"p": 7.14
+},
+{
+"n": "Italy",
+"v": 15.0,
+"p": 5.95
+},
+{
+"n": "Soviet Union",
+"v": 14.0,
+"p": 5.56
+},
+{
+"n": "Russia",
+"v": 10.0,
+"p": 3.97
+},
+{
+"n": "Hungary",
+"v": 10.0,
+"p": 3.97
+},
+{
+"n": "Poland",
+"v": 8.0,
+"p": 3.17
+},
+{
+"n": "Kazakhstan",
+"v": 7.0,
+"p": 2.78
+},
+{
+"n": "Argentina",
+"v": 7.0,
+"p": 2.78
+},
+{
+"n": "France",
+"v": 6.0,
+"p": 2.38
+},
+{
+"n": "South Africa",
+"v": 6.0,
+"p": 2.38
+},
+{
+"n": "East Germany",
+"v": 5.0,
+"p": 1.98
+},
+{
+"n": "Germany",
+"v": 5.0,
+"p": 1.98
+},
+{
+"n": "Uzbekistan",
+"v": 4.0,
+"p": 1.59
+},
+{
+"n": "Thailand",
+"v": 4.0,
+"p": 1.59
+},
+{
+"n": "Bulgaria",
+"v": 4.0,
+"p": 1.59
+},
+{
+"n": "Ukraine",
+"v": 4.0,
+"p": 1.59
+},
+{
+"n": "Canada",
+"v": 3.0,
+"p": 1.19
+},
+{
+"n": "Yugoslavia",
+"v": 3.0,
+"p": 1.19
+},
+{
+"n": "South Korea",
+"v": 3.0,
+"p": 1.19
+},
+{
+"n": "Czechoslovakia",
+"v": 3.0,
+"p": 1.19
+},
+{
+"n": "China",
+"v": 3.0,
+"p": 1.19
+},
+{
+"n": "Ireland",
+"v": 2.0,
+"p": 0.79
+},
+{
+"n": "North Korea",
+"v": 2.0,
+"p": 0.79
+},
+{
+"n": "Mexico",
+"v": 2.0,
+"p": 0.79
+},
+{
+"n": "Finland",
+"v": 2.0,
+"p": 0.79
+},
+{
+"n": "Japan",
+"v": 2.0,
+"p": 0.79
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Dominican Republic",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Mongolia",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Romania",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "New Zealand",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Denmark",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Venezuela",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Algeria",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Netherlands",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Norway",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Kenya",
+"v": 1.0,
+"p": 0.4
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d314cb399",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in tennis",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 71.0,
+"items": [
+{
+"n": "United States",
+"v": 21.0,
+"p": 29.58
+},
+{
+"n": "United Kingdom",
+"v": 18.0,
+"p": 25.35
+},
+{
+"n": "France",
+"v": 8.0,
+"p": 11.27
+},
+{
+"n": "Germany",
+"v": 3.0,
+"p": 4.23
+},
+{
+"n": "Russia",
+"v": 3.0,
+"p": 4.23
+},
+{
+"n": "South Africa",
+"v": 3.0,
+"p": 4.23
+},
+{
+"n": "Switzerland",
+"v": 2.0,
+"p": 2.82
+},
+{
+"n": "Chile",
+"v": 2.0,
+"p": 2.82
+},
+{
+"n": "Spain",
+"v": 2.0,
+"p": 2.82
+},
+{
+"n": "Belarus",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "Canada",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "Czechoslovakia",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "Puerto Rico",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 1.41
+},
+{
+"n": "Australia",
+"v": 1.0,
+"p": 1.41
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "d737021be",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in cycling",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 248.0,
+"items": [
+{
+"n": "France",
+"v": 42.0,
+"p": 16.94
+},
+{
+"n": "Italy",
+"v": 37.0,
+"p": 14.92
+},
+{
+"n": "United Kingdom",
+"v": 34.0,
+"p": 13.71
+},
+{
+"n": "Netherlands",
+"v": 18.0,
+"p": 7.26
+},
+{
+"n": "United States",
+"v": 16.0,
+"p": 6.45
+},
+{
+"n": "Germany",
+"v": 15.0,
+"p": 6.05
+},
+{
+"n": "Australia",
+"v": 14.0,
+"p": 5.65
+},
+{
+"n": "Soviet Union",
+"v": 11.0,
+"p": 4.44
+},
+{
+"n": "Denmark",
+"v": 7.0,
+"p": 2.82
+},
+{
+"n": "Belgium",
+"v": 7.0,
+"p": 2.82
+},
+{
+"n": "East Germany",
+"v": 6.0,
+"p": 2.42
+},
+{
+"n": "Switzerland",
+"v": 5.0,
+"p": 2.02
+},
+{
+"n": "Russia",
+"v": 5.0,
+"p": 2.02
+},
+{
+"n": "Spain",
+"v": 5.0,
+"p": 2.02
+},
+{
+"n": "Sweden",
+"v": 4.0,
+"p": 1.61
+},
+{
+"n": "West Germany",
+"v": 4.0,
+"p": 1.61
+},
+{
+"n": "Norway",
+"v": 2.0,
+"p": 0.81
+},
+{
+"n": "Czechoslovakia",
+"v": 2.0,
+"p": 0.81
+},
+{
+"n": "Colombia",
+"v": 2.0,
+"p": 0.81
+},
+{
+"n": "Latvia",
+"v": 2.0,
+"p": 0.81
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "South Africa",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Canada",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Estonia",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "New Zealand",
+"v": 1.0,
+"p": 0.4
+},
+{
+"n": "Kazakhstan",
+"v": 1.0,
+"p": 0.4
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dc0c4ae34",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in sailing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 180.0,
+"items": [
+{
+"n": "United Kingdom",
+"v": 28.0,
+"p": 15.56
+},
+{
+"n": "United States",
+"v": 19.0,
+"p": 10.56
+},
+{
+"n": "France",
+"v": 15.0,
+"p": 8.33
+},
+{
+"n": "Norway",
+"v": 14.0,
+"p": 7.78
+},
+{
+"n": "Spain",
+"v": 13.0,
+"p": 7.22
+},
+{
+"n": "Denmark",
+"v": 12.0,
+"p": 6.67
+},
+{
+"n": "Australia",
+"v": 11.0,
+"p": 6.11
+},
+{
+"n": "Sweden",
+"v": 10.0,
+"p": 5.56
+},
+{
+"n": "New Zealand",
+"v": 9.0,
+"p": 5.0
+},
+{
+"n": "Brazil",
+"v": 7.0,
+"p": 3.89
+},
+{
+"n": "Netherlands",
+"v": 7.0,
+"p": 3.89
+},
+{
+"n": "Germany",
+"v": 4.0,
+"p": 2.22
+},
+{
+"n": "Soviet Union",
+"v": 4.0,
+"p": 2.22
+},
+{
+"n": "Greece",
+"v": 3.0,
+"p": 1.67
+},
+{
+"n": "Italy",
+"v": 3.0,
+"p": 1.67
+},
+{
+"n": "Austria",
+"v": 3.0,
+"p": 1.67
+},
+{
+"n": "West Germany",
+"v": 2.0,
+"p": 1.11
+},
+{
+"n": "Belgium",
+"v": 2.0,
+"p": 1.11
+},
+{
+"n": "East Germany",
+"v": 2.0,
+"p": 1.11
+},
+{
+"n": "Finland",
+"v": 2.0,
+"p": 1.11
+},
+{
+"n": "China",
+"v": 2.0,
+"p": 1.11
+},
+{
+"n": "Ukraine",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Bahamas",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Switzerland",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Croatia",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Israel",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Hong Kong",
+"v": 1.0,
+"p": 0.56
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d0bf001d3",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in fencing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 220.0,
+"items": [
+{
+"n": "Italy",
+"v": 49.0,
+"p": 22.27
+},
+{
+"n": "France",
+"v": 45.0,
+"p": 20.45
+},
+{
+"n": "Hungary",
+"v": 37.0,
+"p": 16.82
+},
+{
+"n": "Soviet Union",
+"v": 18.0,
+"p": 8.18
+},
+{
+"n": "Russia",
+"v": 13.0,
+"p": 5.91
+},
+{
+"n": "Germany",
+"v": 8.0,
+"p": 3.64
+},
+{
+"n": "West Germany",
+"v": 7.0,
+"p": 3.18
+},
+{
+"n": "Belgium",
+"v": 5.0,
+"p": 2.27
+},
+{
+"n": "Cuba",
+"v": 5.0,
+"p": 2.27
+},
+{
+"n": "Romania",
+"v": 4.0,
+"p": 1.82
+},
+{
+"n": "Poland",
+"v": 4.0,
+"p": 1.82
+},
+{
+"n": "South Korea",
+"v": 4.0,
+"p": 1.82
+},
+{
+"n": "China",
+"v": 4.0,
+"p": 1.82
+},
+{
+"n": "United States",
+"v": 4.0,
+"p": 1.82
+},
+{
+"n": "Greece",
+"v": 3.0,
+"p": 1.36
+},
+{
+"n": "Sweden",
+"v": 2.0,
+"p": 0.91
+},
+{
+"n": "Ukraine",
+"v": 2.0,
+"p": 0.91
+},
+{
+"n": "Switzerland",
+"v": 1.0,
+"p": 0.45
+},
+{
+"n": "Unified Team",
+"v": 1.0,
+"p": 0.45
+},
+{
+"n": "Venezuela",
+"v": 1.0,
+"p": 0.45
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.45
+},
+{
+"n": "Denmark",
+"v": 1.0,
+"p": 0.45
+},
+{
+"n": "United Kingdom",
+"v": 1.0,
+"p": 0.45
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "de7e52c9c",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in archery",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 66.0,
+"items": [
+{
+"n": "South Korea",
+"v": 23.0,
+"p": 34.85
+},
+{
+"n": "United States",
+"v": 14.0,
+"p": 21.21
+},
+{
+"n": "Belgium",
+"v": 11.0,
+"p": 16.67
+},
+{
+"n": "France",
+"v": 7.0,
+"p": 10.61
+},
+{
+"n": "United Kingdom",
+"v": 2.0,
+"p": 3.03
+},
+{
+"n": "Italy",
+"v": 2.0,
+"p": 3.03
+},
+{
+"n": "Netherlands",
+"v": 1.0,
+"p": 1.52
+},
+{
+"n": "Australia",
+"v": 1.0,
+"p": 1.52
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 1.52
+},
+{
+"n": "Soviet Union",
+"v": 1.0,
+"p": 1.52
+},
+{
+"n": "Finland",
+"v": 1.0,
+"p": 1.52
+},
+{
+"n": "Ukraine",
+"v": 1.0,
+"p": 1.52
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 1.52
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "d947995a5",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in swimming",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 562.0,
+"items": [
+{
+"n": "United States",
+"v": 246.0,
+"p": 43.77
+},
+{
+"n": "Australia",
+"v": 60.0,
+"p": 10.68
+},
+{
+"n": "East Germany",
+"v": 38.0,
+"p": 6.76
+},
+{
+"n": "Hungary",
+"v": 29.0,
+"p": 5.16
+},
+{
+"n": "Japan",
+"v": 22.0,
+"p": 3.91
+},
+{
+"n": "Netherlands",
+"v": 22.0,
+"p": 3.91
+},
+{
+"n": "United Kingdom",
+"v": 17.0,
+"p": 3.02
+},
+{
+"n": "Germany",
+"v": 14.0,
+"p": 2.49
+},
+{
+"n": "China",
+"v": 13.0,
+"p": 2.31
+},
+{
+"n": "Soviet Union",
+"v": 12.0,
+"p": 2.14
+},
+{
+"n": "Sweden",
+"v": 9.0,
+"p": 1.6
+},
+{
+"n": "France",
+"v": 8.0,
+"p": 1.42
+},
+{
+"n": "Canada",
+"v": 8.0,
+"p": 1.42
+},
+{
+"n": "South Africa",
+"v": 6.0,
+"p": 1.07
+},
+{
+"n": "Unified Team",
+"v": 6.0,
+"p": 1.07
+},
+{
+"n": "Italy",
+"v": 5.0,
+"p": 0.89
+},
+{
+"n": "Russia",
+"v": 5.0,
+"p": 0.89
+},
+{
+"n": "Ukraine",
+"v": 4.0,
+"p": 0.71
+},
+{
+"n": "Denmark",
+"v": 3.0,
+"p": 0.53
+},
+{
+"n": "West Germany",
+"v": 3.0,
+"p": 0.53
+},
+{
+"n": "Romania",
+"v": 3.0,
+"p": 0.53
+},
+{
+"n": "Ireland",
+"v": 3.0,
+"p": 0.53
+},
+{
+"n": "Spain",
+"v": 2.0,
+"p": 0.36
+},
+{
+"n": "Australasia",
+"v": 2.0,
+"p": 0.36
+},
+{
+"n": "Zimbabwe",
+"v": 2.0,
+"p": 0.36
+},
+{
+"n": "New Zealand",
+"v": 2.0,
+"p": 0.36
+},
+{
+"n": "Tunisia",
+"v": 2.0,
+"p": 0.36
+},
+{
+"n": "Austria",
+"v": 2.0,
+"p": 0.36
+},
+{
+"n": "Kazakhstan",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Yugoslavia",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Bulgaria",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Lithuania",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Mexico",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Suriname",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "South Korea",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Costa Rica",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Singapore",
+"v": 1.0,
+"p": 0.18
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 0.18
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d7bc88af2",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in shooting",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 284.0,
+"items": [
+{
+"n": "United States",
+"v": 54.0,
+"p": 19.01
+},
+{
+"n": "China",
+"v": 22.0,
+"p": 7.75
+},
+{
+"n": "Soviet Union",
+"v": 17.0,
+"p": 5.99
+},
+{
+"n": "Italy",
+"v": 16.0,
+"p": 5.63
+},
+{
+"n": "United Kingdom",
+"v": 15.0,
+"p": 5.28
+},
+{
+"n": "Sweden",
+"v": 15.0,
+"p": 5.28
+},
+{
+"n": "Norway",
+"v": 13.0,
+"p": 4.58
+},
+{
+"n": "France",
+"v": 12.0,
+"p": 4.23
+},
+{
+"n": "Germany",
+"v": 11.0,
+"p": 3.87
+},
+{
+"n": "Switzerland",
+"v": 10.0,
+"p": 3.52
+},
+{
+"n": "Russia",
+"v": 7.0,
+"p": 2.46
+},
+{
+"n": "Hungary",
+"v": 7.0,
+"p": 2.46
+},
+{
+"n": "South Korea",
+"v": 7.0,
+"p": 2.46
+},
+{
+"n": "Romania",
+"v": 6.0,
+"p": 2.11
+},
+{
+"n": "Greece",
+"v": 6.0,
+"p": 2.11
+},
+{
+"n": "Australia",
+"v": 5.0,
+"p": 1.76
+},
+{
+"n": "Unified Team",
+"v": 5.0,
+"p": 1.76
+},
+{
+"n": "Ukraine",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "Bulgaria",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "Czechoslovakia",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "West Germany",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "Finland",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "Poland",
+"v": 4.0,
+"p": 1.41
+},
+{
+"n": "East Germany",
+"v": 3.0,
+"p": 1.06
+},
+{
+"n": "Denmark",
+"v": 3.0,
+"p": 1.06
+},
+{
+"n": "Croatia",
+"v": 2.0,
+"p": 0.7
+},
+{
+"n": "Czechia",
+"v": 2.0,
+"p": 0.7
+},
+{
+"n": "Yugoslavia",
+"v": 2.0,
+"p": 0.7
+},
+{
+"n": "Independent Olympians",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "United Arab Emirates",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "India",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Slovenia",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Lithuania",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Vietnam",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Serbia and Montenegro",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Japan",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "North Korea",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Belarus",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Azerbaijan",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Cuba",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 0.35
+},
+{
+"n": "Peru",
+"v": 1.0,
+"p": 0.35
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dd46484f1",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in canoeing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 226.0,
+"items": [
+{
+"n": "Germany",
+"v": 36.0,
+"p": 15.93
+},
+{
+"n": "Soviet Union",
+"v": 29.0,
+"p": 12.83
+},
+{
+"n": "Hungary",
+"v": 25.0,
+"p": 11.06
+},
+{
+"n": "Sweden",
+"v": 15.0,
+"p": 6.64
+},
+{
+"n": "East Germany",
+"v": 14.0,
+"p": 6.19
+},
+{
+"n": "Romania",
+"v": 10.0,
+"p": 4.42
+},
+{
+"n": "France",
+"v": 8.0,
+"p": 3.54
+},
+{
+"n": "Slovakia",
+"v": 8.0,
+"p": 3.54
+},
+{
+"n": "New Zealand",
+"v": 7.0,
+"p": 3.1
+},
+{
+"n": "Czechoslovakia",
+"v": 7.0,
+"p": 3.1
+},
+{
+"n": "Norway",
+"v": 6.0,
+"p": 2.65
+},
+{
+"n": "Italy",
+"v": 6.0,
+"p": 2.65
+},
+{
+"n": "United Kingdom",
+"v": 5.0,
+"p": 2.21
+},
+{
+"n": "United States",
+"v": 5.0,
+"p": 2.21
+},
+{
+"n": "Spain",
+"v": 5.0,
+"p": 2.21
+},
+{
+"n": "Finland",
+"v": 5.0,
+"p": 2.21
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 1.77
+},
+{
+"n": "Bulgaria",
+"v": 4.0,
+"p": 1.77
+},
+{
+"n": "Czechia",
+"v": 4.0,
+"p": 1.77
+},
+{
+"n": "Ukraine",
+"v": 3.0,
+"p": 1.33
+},
+{
+"n": "Australia",
+"v": 3.0,
+"p": 1.33
+},
+{
+"n": "Austria",
+"v": 3.0,
+"p": 1.33
+},
+{
+"n": "Denmark",
+"v": 3.0,
+"p": 1.33
+},
+{
+"n": "Belarus",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "Russia",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "West Germany",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "Yugoslavia",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "China",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "Unified Team",
+"v": 1.0,
+"p": 0.44
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d69ef8c8a",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in biathlon",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 74.0,
+"items": [
+{
+"n": "Germany",
+"v": 16.0,
+"p": 21.62
+},
+{
+"n": "Norway",
+"v": 15.0,
+"p": 20.27
+},
+{
+"n": "Russia",
+"v": 10.0,
+"p": 13.51
+},
+{
+"n": "Soviet Union",
+"v": 9.0,
+"p": 12.16
+},
+{
+"n": "France",
+"v": 6.0,
+"p": 8.11
+},
+{
+"n": "Belarus",
+"v": 3.0,
+"p": 4.05
+},
+{
+"n": "Sweden",
+"v": 3.0,
+"p": 4.05
+},
+{
+"n": "East Germany",
+"v": 3.0,
+"p": 4.05
+},
+{
+"n": "Canada",
+"v": 2.0,
+"p": 2.7
+},
+{
+"n": "Slovakia",
+"v": 2.0,
+"p": 2.7
+},
+{
+"n": "Unified Team",
+"v": 2.0,
+"p": 2.7
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 1.35
+},
+{
+"n": "Bulgaria",
+"v": 1.0,
+"p": 1.35
+},
+{
+"n": "Ukraine",
+"v": 1.0,
+"p": 1.35
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d972b7977",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in athletics",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 1000.0,
+"items": [
+{
+"n": "United States",
+"v": 344.0,
+"p": 34.4
+},
+{
+"n": "Soviet Union",
+"v": 64.0,
+"p": 6.4
+},
+{
+"n": "United Kingdom",
+"v": 59.0,
+"p": 5.9
+},
+{
+"n": "Finland",
+"v": 49.0,
+"p": 4.9
+},
+{
+"n": "East Germany",
+"v": 38.0,
+"p": 3.8
+},
+{
+"n": "Kenya",
+"v": 30.0,
+"p": 3.0
+},
+{
+"n": "Russia",
+"v": 26.0,
+"p": 2.6
+},
+{
+"n": "Poland",
+"v": 24.0,
+"p": 2.4
+},
+{
+"n": "Ethiopia",
+"v": 22.0,
+"p": 2.2
+},
+{
+"n": "Jamaica",
+"v": 22.0,
+"p": 2.2
+},
+{
+"n": "Germany",
+"v": 22.0,
+"p": 2.2
+},
+{
+"n": "Sweden",
+"v": 21.0,
+"p": 2.1
+},
+{
+"n": "Australia",
+"v": 21.0,
+"p": 2.1
+},
+{
+"n": "Italy",
+"v": 19.0,
+"p": 1.9
+},
+{
+"n": "Canada",
+"v": 15.0,
+"p": 1.5
+},
+{
+"n": "France",
+"v": 14.0,
+"p": 1.4
+},
+{
+"n": "West Germany",
+"v": 12.0,
+"p": 1.2
+},
+{
+"n": "Romania",
+"v": 11.0,
+"p": 1.1
+},
+{
+"n": "Hungary",
+"v": 11.0,
+"p": 1.1
+},
+{
+"n": "Czechoslovakia",
+"v": 11.0,
+"p": 1.1
+},
+{
+"n": "New Zealand",
+"v": 10.0,
+"p": 1.0
+},
+{
+"n": "Cuba",
+"v": 10.0,
+"p": 1.0
+},
+{
+"n": "South Africa",
+"v": 8.0,
+"p": 0.8
+},
+{
+"n": "China",
+"v": 8.0,
+"p": 0.8
+},
+{
+"n": "Greece",
+"v": 8.0,
+"p": 0.8
+},
+{
+"n": "Unified Team",
+"v": 7.0,
+"p": 0.7
+},
+{
+"n": "Norway",
+"v": 7.0,
+"p": 0.7
+},
+{
+"n": "Japan",
+"v": 7.0,
+"p": 0.7
+},
+{
+"n": "Morocco",
+"v": 6.0,
+"p": 0.6
+},
+{
+"n": "Netherlands",
+"v": 6.0,
+"p": 0.6
+},
+{
+"n": "Brazil",
+"v": 5.0,
+"p": 0.5
+},
+{
+"n": "Bahamas",
+"v": 5.0,
+"p": 0.5
+},
+{
+"n": "Bulgaria",
+"v": 5.0,
+"p": 0.5
+},
+{
+"n": "Czechia",
+"v": 5.0,
+"p": 0.5
+},
+{
+"n": "Algeria",
+"v": 4.0,
+"p": 0.4
+},
+{
+"n": "Ireland",
+"v": 4.0,
+"p": 0.4
+},
+{
+"n": "Portugal",
+"v": 4.0,
+"p": 0.4
+},
+{
+"n": "Belgium",
+"v": 4.0,
+"p": 0.4
+},
+{
+"n": "Belarus",
+"v": 4.0,
+"p": 0.4
+},
+{
+"n": "Lithuania",
+"v": 3.0,
+"p": 0.3
+},
+{
+"n": "Trinidad and Tobago",
+"v": 3.0,
+"p": 0.3
+},
+{
+"n": "Mexico",
+"v": 3.0,
+"p": 0.3
+},
+{
+"n": "Spain",
+"v": 3.0,
+"p": 0.3
+},
+{
+"n": "Croatia",
+"v": 3.0,
+"p": 0.3
+},
+{
+"n": "Nigeria",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Uganda",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Luxembourg",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Argentina",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Ukraine",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Estonia",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Cameroon",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Kazakhstan",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Dominican Republic",
+"v": 2.0,
+"p": 0.2
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Türkiye",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Tunisia",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "South Korea",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Colombia",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Grenada",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Bahrain",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Slovenia",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Mozambique",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Tajikistan",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Burundi",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Ecuador",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Panama",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Syria",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Slovakia",
+"v": 1.0,
+"p": 0.1
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d144f4907",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in wrestling",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 413.0,
+"items": [
+{
+"n": "Soviet Union",
+"v": 62.0,
+"p": 15.01
+},
+{
+"n": "United States",
+"v": 52.0,
+"p": 12.59
+},
+{
+"n": "Japan",
+"v": 32.0,
+"p": 7.75
+},
+{
+"n": "Türkiye",
+"v": 29.0,
+"p": 7.02
+},
+{
+"n": "Russia",
+"v": 29.0,
+"p": 7.02
+},
+{
+"n": "Sweden",
+"v": 28.0,
+"p": 6.78
+},
+{
+"n": "Finland",
+"v": 27.0,
+"p": 6.54
+},
+{
+"n": "Hungary",
+"v": 19.0,
+"p": 4.6
+},
+{
+"n": "Bulgaria",
+"v": 16.0,
+"p": 3.87
+},
+{
+"n": "South Korea",
+"v": 11.0,
+"p": 2.66
+},
+{
+"n": "Cuba",
+"v": 9.0,
+"p": 2.18
+},
+{
+"n": "Iran",
+"v": 9.0,
+"p": 2.18
+},
+{
+"n": "Romania",
+"v": 7.0,
+"p": 1.69
+},
+{
+"n": "Italy",
+"v": 7.0,
+"p": 1.69
+},
+{
+"n": "Unified Team",
+"v": 6.0,
+"p": 1.45
+},
+{
+"n": "Germany",
+"v": 5.0,
+"p": 1.21
+},
+{
+"n": "Estonia",
+"v": 5.0,
+"p": 1.21
+},
+{
+"n": "Poland",
+"v": 5.0,
+"p": 1.21
+},
+{
+"n": "Azerbaijan",
+"v": 4.0,
+"p": 0.97
+},
+{
+"n": "France",
+"v": 4.0,
+"p": 0.97
+},
+{
+"n": "Uzbekistan",
+"v": 4.0,
+"p": 0.97
+},
+{
+"n": "Norway",
+"v": 4.0,
+"p": 0.97
+},
+{
+"n": "Switzerland",
+"v": 4.0,
+"p": 0.97
+},
+{
+"n": "Yugoslavia",
+"v": 4.0,
+"p": 0.97
+},
+{
+"n": "United Kingdom",
+"v": 3.0,
+"p": 0.73
+},
+{
+"n": "Canada",
+"v": 3.0,
+"p": 0.73
+},
+{
+"n": "Georgia",
+"v": 3.0,
+"p": 0.73
+},
+{
+"n": "North Korea",
+"v": 3.0,
+"p": 0.73
+},
+{
+"n": "Ukraine",
+"v": 3.0,
+"p": 0.73
+},
+{
+"n": "Armenia",
+"v": 2.0,
+"p": 0.48
+},
+{
+"n": "Egypt",
+"v": 2.0,
+"p": 0.48
+},
+{
+"n": "Denmark",
+"v": 2.0,
+"p": 0.48
+},
+{
+"n": "East Germany",
+"v": 2.0,
+"p": 0.48
+},
+{
+"n": "China",
+"v": 2.0,
+"p": 0.48
+},
+{
+"n": "Czechoslovakia",
+"v": 1.0,
+"p": 0.24
+},
+{
+"n": "Kazakhstan",
+"v": 1.0,
+"p": 0.24
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 0.24
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 0.24
+},
+{
+"n": "Serbia",
+"v": 1.0,
+"p": 0.24
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.24
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d5bef34e8",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in gymnastics",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 337.0,
+"items": [
+{
+"n": "Soviet Union",
+"v": 71.0,
+"p": 21.07
+},
+{
+"n": "United States",
+"v": 35.0,
+"p": 10.39
+},
+{
+"n": "Japan",
+"v": 31.0,
+"p": 9.2
+},
+{
+"n": "China",
+"v": 26.0,
+"p": 7.72
+},
+{
+"n": "Romania",
+"v": 24.0,
+"p": 7.12
+},
+{
+"n": "Switzerland",
+"v": 16.0,
+"p": 4.75
+},
+{
+"n": "Hungary",
+"v": 15.0,
+"p": 4.45
+},
+{
+"n": "Italy",
+"v": 14.0,
+"p": 4.15
+},
+{
+"n": "Germany",
+"v": 14.0,
+"p": 4.15
+},
+{
+"n": "Czechoslovakia",
+"v": 12.0,
+"p": 3.56
+},
+{
+"n": "Russia",
+"v": 10.0,
+"p": 2.97
+},
+{
+"n": "Unified Team",
+"v": 9.0,
+"p": 2.67
+},
+{
+"n": "Finland",
+"v": 6.0,
+"p": 1.78
+},
+{
+"n": "Greece",
+"v": 6.0,
+"p": 1.78
+},
+{
+"n": "East Germany",
+"v": 6.0,
+"p": 1.78
+},
+{
+"n": "Sweden",
+"v": 5.0,
+"p": 1.48
+},
+{
+"n": "Yugoslavia",
+"v": 5.0,
+"p": 1.48
+},
+{
+"n": "Ukraine",
+"v": 5.0,
+"p": 1.48
+},
+{
+"n": "France",
+"v": 5.0,
+"p": 1.48
+},
+{
+"n": "Netherlands",
+"v": 3.0,
+"p": 0.89
+},
+{
+"n": "North Korea",
+"v": 3.0,
+"p": 0.89
+},
+{
+"n": "Norway",
+"v": 2.0,
+"p": 0.59
+},
+{
+"n": "Spain",
+"v": 2.0,
+"p": 0.59
+},
+{
+"n": "Bulgaria",
+"v": 2.0,
+"p": 0.59
+},
+{
+"n": "Austria",
+"v": 2.0,
+"p": 0.59
+},
+{
+"n": "United Kingdom",
+"v": 2.0,
+"p": 0.59
+},
+{
+"n": "Denmark",
+"v": 1.0,
+"p": 0.3
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 0.3
+},
+{
+"n": "Canada",
+"v": 1.0,
+"p": 0.3
+},
+{
+"n": "Latvia",
+"v": 1.0,
+"p": 0.3
+},
+{
+"n": "South Korea",
+"v": 1.0,
+"p": 0.3
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 0.3
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d79aa3dbd",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in weightlifting",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 217.0,
+"items": [
+{
+"n": "Soviet Union",
+"v": 39.0,
+"p": 17.97
+},
+{
+"n": "China",
+"v": 34.0,
+"p": 15.67
+},
+{
+"n": "United States",
+"v": 16.0,
+"p": 7.37
+},
+{
+"n": "Bulgaria",
+"v": 12.0,
+"p": 5.53
+},
+{
+"n": "France",
+"v": 9.0,
+"p": 4.15
+},
+{
+"n": "Türkiye",
+"v": 8.0,
+"p": 3.69
+},
+{
+"n": "Greece",
+"v": 7.0,
+"p": 3.23
+},
+{
+"n": "Iran",
+"v": 7.0,
+"p": 3.23
+},
+{
+"n": "Kazakhstan",
+"v": 6.0,
+"p": 2.76
+},
+{
+"n": "Germany",
+"v": 6.0,
+"p": 2.76
+},
+{
+"n": "Poland",
+"v": 5.0,
+"p": 2.3
+},
+{
+"n": "Italy",
+"v": 5.0,
+"p": 2.3
+},
+{
+"n": "Unified Team",
+"v": 5.0,
+"p": 2.3
+},
+{
+"n": "Egypt",
+"v": 5.0,
+"p": 2.3
+},
+{
+"n": "Thailand",
+"v": 5.0,
+"p": 2.3
+},
+{
+"n": "North Korea",
+"v": 5.0,
+"p": 2.3
+},
+{
+"n": "Austria",
+"v": 4.0,
+"p": 1.84
+},
+{
+"n": "Russia",
+"v": 3.0,
+"p": 1.38
+},
+{
+"n": "South Korea",
+"v": 3.0,
+"p": 1.38
+},
+{
+"n": "Ukraine",
+"v": 3.0,
+"p": 1.38
+},
+{
+"n": "Czechoslovakia",
+"v": 3.0,
+"p": 1.38
+},
+{
+"n": "Georgia",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "Hungary",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "Romania",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "Colombia",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "Cuba",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "West Germany",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "Japan",
+"v": 2.0,
+"p": 0.92
+},
+{
+"n": "Belarus",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "United Kingdom",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Chinese Taipei",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Norway",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Denmark",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Mexico",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Finland",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "East Germany",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Australia",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Estonia",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Uzbekistan",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Croatia",
+"v": 1.0,
+"p": 0.46
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dfebdeff1",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in alpine skiing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 143.0,
+"items": [
+{
+"n": "Austria",
+"v": 34.0,
+"p": 23.78
+},
+{
+"n": "Switzerland",
+"v": 20.0,
+"p": 13.99
+},
+{
+"n": "United States",
+"v": 16.0,
+"p": 11.19
+},
+{
+"n": "France",
+"v": 15.0,
+"p": 10.49
+},
+{
+"n": "Germany",
+"v": 14.0,
+"p": 9.79
+},
+{
+"n": "Italy",
+"v": 13.0,
+"p": 9.09
+},
+{
+"n": "Norway",
+"v": 10.0,
+"p": 6.99
+},
+{
+"n": "Sweden",
+"v": 5.0,
+"p": 3.5
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 2.8
+},
+{
+"n": "Croatia",
+"v": 4.0,
+"p": 2.8
+},
+{
+"n": "West Germany",
+"v": 3.0,
+"p": 2.1
+},
+{
+"n": "Slovenia",
+"v": 2.0,
+"p": 1.4
+},
+{
+"n": "Liechtenstein",
+"v": 2.0,
+"p": 1.4
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 0.7
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d73f90e2f",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in speed skating",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 175.0,
+"items": [
+{
+"n": "Netherlands",
+"v": 35.0,
+"p": 20.0
+},
+{
+"n": "United States",
+"v": 29.0,
+"p": 16.57
+},
+{
+"n": "Norway",
+"v": 25.0,
+"p": 14.29
+},
+{
+"n": "Soviet Union",
+"v": 23.0,
+"p": 13.14
+},
+{
+"n": "Germany",
+"v": 14.0,
+"p": 8.0
+},
+{
+"n": "Canada",
+"v": 8.0,
+"p": 4.57
+},
+{
+"n": "East Germany",
+"v": 8.0,
+"p": 4.57
+},
+{
+"n": "Sweden",
+"v": 7.0,
+"p": 4.0
+},
+{
+"n": "Finland",
+"v": 7.0,
+"p": 4.0
+},
+{
+"n": "South Korea",
+"v": 4.0,
+"p": 2.29
+},
+{
+"n": "Russia",
+"v": 3.0,
+"p": 1.71
+},
+{
+"n": "West Germany",
+"v": 3.0,
+"p": 1.71
+},
+{
+"n": "Czechia",
+"v": 3.0,
+"p": 1.71
+},
+{
+"n": "Italy",
+"v": 2.0,
+"p": 1.14
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 0.57
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.57
+},
+{
+"n": "Japan",
+"v": 1.0,
+"p": 0.57
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 0.57
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "df4a5e7b2",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in equestrianism",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 147.0,
+"items": [
+{
+"n": "Germany",
+"v": 30.0,
+"p": 20.41
+},
+{
+"n": "Sweden",
+"v": 17.0,
+"p": 11.56
+},
+{
+"n": "France",
+"v": 15.0,
+"p": 10.2
+},
+{
+"n": "United Kingdom",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "United States",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "West Germany",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "Netherlands",
+"v": 10.0,
+"p": 6.8
+},
+{
+"n": "Italy",
+"v": 7.0,
+"p": 4.76
+},
+{
+"n": "Soviet Union",
+"v": 6.0,
+"p": 4.08
+},
+{
+"n": "Australia",
+"v": 6.0,
+"p": 4.08
+},
+{
+"n": "Belgium",
+"v": 5.0,
+"p": 3.4
+},
+{
+"n": "Switzerland",
+"v": 5.0,
+"p": 3.4
+},
+{
+"n": "New Zealand",
+"v": 3.0,
+"p": 2.04
+},
+{
+"n": "Canada",
+"v": 2.0,
+"p": 1.36
+},
+{
+"n": "Mexico",
+"v": 2.0,
+"p": 1.36
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Japan",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Czechoslovakia",
+"v": 1.0,
+"p": 0.68
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "deca37922",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in figure skating",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 79.0,
+"items": [
+{
+"n": "United States",
+"v": 15.0,
+"p": 18.99
+},
+{
+"n": "Russia",
+"v": 14.0,
+"p": 17.72
+},
+{
+"n": "Soviet Union",
+"v": 10.0,
+"p": 12.66
+},
+{
+"n": "Austria",
+"v": 7.0,
+"p": 8.86
+},
+{
+"n": "United Kingdom",
+"v": 4.0,
+"p": 5.06
+},
+{
+"n": "Canada",
+"v": 4.0,
+"p": 5.06
+},
+{
+"n": "France",
+"v": 3.0,
+"p": 3.8
+},
+{
+"n": "Germany",
+"v": 3.0,
+"p": 3.8
+},
+{
+"n": "Unified Team",
+"v": 3.0,
+"p": 3.8
+},
+{
+"n": "Norway",
+"v": 3.0,
+"p": 3.8
+},
+{
+"n": "East Germany",
+"v": 3.0,
+"p": 3.8
+},
+{
+"n": "Japan",
+"v": 2.0,
+"p": 2.53
+},
+{
+"n": "Sweden",
+"v": 2.0,
+"p": 2.53
+},
+{
+"n": "Ukraine",
+"v": 1.0,
+"p": 1.27
+},
+{
+"n": "Belgium",
+"v": 1.0,
+"p": 1.27
+},
+{
+"n": "Netherlands",
+"v": 1.0,
+"p": 1.27
+},
+{
+"n": "South Korea",
+"v": 1.0,
+"p": 1.27
+},
+{
+"n": "Czechoslovakia",
+"v": 1.0,
+"p": 1.27
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 1.27
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "df7268414",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in art competitions",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 45.0,
+"items": [
+{
+"n": "Germany",
+"v": 8.0,
+"p": 17.78
+},
+{
+"n": "Italy",
+"v": 5.0,
+"p": 11.11
+},
+{
+"n": "France",
+"v": 4.0,
+"p": 8.89
+},
+{
+"n": "United States",
+"v": 4.0,
+"p": 8.89
+},
+{
+"n": "Austria",
+"v": 3.0,
+"p": 6.67
+},
+{
+"n": "United Kingdom",
+"v": 3.0,
+"p": 6.67
+},
+{
+"n": "Finland",
+"v": 3.0,
+"p": 6.67
+},
+{
+"n": "Poland",
+"v": 3.0,
+"p": 6.67
+},
+{
+"n": "Belgium",
+"v": 2.0,
+"p": 4.44
+},
+{
+"n": "Switzerland",
+"v": 2.0,
+"p": 4.44
+},
+{
+"n": "Netherlands",
+"v": 2.0,
+"p": 4.44
+},
+{
+"n": "Luxembourg",
+"v": 2.0,
+"p": 4.44
+},
+{
+"n": "Sweden",
+"v": 2.0,
+"p": 4.44
+},
+{
+"n": "Greece",
+"v": 1.0,
+"p": 2.22
+},
+{
+"n": "Hungary",
+"v": 1.0,
+"p": 2.22
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "da3912f29",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in freestyle skiing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 34.0,
+"items": [
+{
+"n": "United States",
+"v": 8.0,
+"p": 23.53
+},
+{
+"n": "Canada",
+"v": 8.0,
+"p": 23.53
+},
+{
+"n": "Australia",
+"v": 3.0,
+"p": 8.82
+},
+{
+"n": "Belarus",
+"v": 3.0,
+"p": 8.82
+},
+{
+"n": "Switzerland",
+"v": 3.0,
+"p": 8.82
+},
+{
+"n": "France",
+"v": 2.0,
+"p": 5.88
+},
+{
+"n": "Norway",
+"v": 2.0,
+"p": 5.88
+},
+{
+"n": "Uzbekistan",
+"v": 1.0,
+"p": 2.94
+},
+{
+"n": "China",
+"v": 1.0,
+"p": 2.94
+},
+{
+"n": "Finland",
+"v": 1.0,
+"p": 2.94
+},
+{
+"n": "Japan",
+"v": 1.0,
+"p": 2.94
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 2.94
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "d9395f2d7",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in equestrian events",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 147.0,
+"items": [
+{
+"n": "Germany",
+"v": 30.0,
+"p": 20.41
+},
+{
+"n": "Sweden",
+"v": 17.0,
+"p": 11.56
+},
+{
+"n": "France",
+"v": 15.0,
+"p": 10.2
+},
+{
+"n": "United Kingdom",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "United States",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "West Germany",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "Netherlands",
+"v": 10.0,
+"p": 6.8
+},
+{
+"n": "Italy",
+"v": 7.0,
+"p": 4.76
+},
+{
+"n": "Soviet Union",
+"v": 6.0,
+"p": 4.08
+},
+{
+"n": "Australia",
+"v": 6.0,
+"p": 4.08
+},
+{
+"n": "Belgium",
+"v": 5.0,
+"p": 3.4
+},
+{
+"n": "Switzerland",
+"v": 5.0,
+"p": 3.4
+},
+{
+"n": "New Zealand",
+"v": 3.0,
+"p": 2.04
+},
+{
+"n": "Canada",
+"v": 2.0,
+"p": 1.36
+},
+{
+"n": "Mexico",
+"v": 2.0,
+"p": 1.36
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Poland",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Japan",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Brazil",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Czechoslovakia",
+"v": 1.0,
+"p": 0.68
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d5929aa4f",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in modern pentathlon",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 40.0,
+"items": [
+{
+"n": "Hungary",
+"v": 9.0,
+"p": 22.5
+},
+{
+"n": "Sweden",
+"v": 9.0,
+"p": 22.5
+},
+{
+"n": "Soviet Union",
+"v": 5.0,
+"p": 12.5
+},
+{
+"n": "Russia",
+"v": 4.0,
+"p": 10.0
+},
+{
+"n": "Poland",
+"v": 3.0,
+"p": 7.5
+},
+{
+"n": "United Kingdom",
+"v": 2.0,
+"p": 5.0
+},
+{
+"n": "Italy",
+"v": 2.0,
+"p": 5.0
+},
+{
+"n": "Germany",
+"v": 2.0,
+"p": 5.0
+},
+{
+"n": "Lithuania",
+"v": 1.0,
+"p": 2.5
+},
+{
+"n": "Australia",
+"v": 1.0,
+"p": 2.5
+},
+{
+"n": "Kazakhstan",
+"v": 1.0,
+"p": 2.5
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 2.5
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "dff8df726",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in cross country skiing",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 151.0,
+"items": [
+{
+"n": "Norway",
+"v": 33.0,
+"p": 21.85
+},
+{
+"n": "Sweden",
+"v": 29.0,
+"p": 19.21
+},
+{
+"n": "Soviet Union",
+"v": 25.0,
+"p": 16.56
+},
+{
+"n": "Finland",
+"v": 20.0,
+"p": 13.25
+},
+{
+"n": "Russia",
+"v": 14.0,
+"p": 9.27
+},
+{
+"n": "Italy",
+"v": 9.0,
+"p": 5.96
+},
+{
+"n": "Estonia",
+"v": 4.0,
+"p": 2.65
+},
+{
+"n": "Switzerland",
+"v": 3.0,
+"p": 1.99
+},
+{
+"n": "Unified Team",
+"v": 3.0,
+"p": 1.99
+},
+{
+"n": "East Germany",
+"v": 2.0,
+"p": 1.32
+},
+{
+"n": "Germany",
+"v": 2.0,
+"p": 1.32
+},
+{
+"n": "Canada",
+"v": 2.0,
+"p": 1.32
+},
+{
+"n": "Poland",
+"v": 2.0,
+"p": 1.32
+},
+{
+"n": "Austria",
+"v": 1.0,
+"p": 0.66
+},
+{
+"n": "Czechia",
+"v": 1.0,
+"p": 0.66
+},
+{
+"n": "Kazakhstan",
+"v": 1.0,
+"p": 0.66
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "da4ba96b1",
+"theme": "olympic-country-of-sport",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A country’s share of all Olympic gold medals in hockey",
+"pool": "country",
+"structure": "partition",
+"unit": "",
+"total": 33.0,
+"items": [
+{
+"n": "India",
+"v": 8.0,
+"p": 24.24
+},
+{
+"n": "Netherlands",
+"v": 5.0,
+"p": 15.15
+},
+{
+"n": "Australia",
+"v": 4.0,
+"p": 12.12
+},
+{
+"n": "United Kingdom",
+"v": 4.0,
+"p": 12.12
+},
+{
+"n": "Germany",
+"v": 4.0,
+"p": 12.12
+},
+{
+"n": "Pakistan",
+"v": 3.0,
+"p": 9.09
+},
+{
+"n": "New Zealand",
+"v": 1.0,
+"p": 3.03
+},
+{
+"n": "Spain",
+"v": 1.0,
+"p": 3.03
+},
+{
+"n": "West Germany",
+"v": 1.0,
+"p": 3.03
+},
+{
+"n": "Argentina",
+"v": 1.0,
+"p": 3.03
+},
+{
+"n": "Zimbabwe",
+"v": 1.0,
+"p": 3.03
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-country-of-sport",
+"id": "d1c61b358",
+"deck": "World",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Team GB’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 278.0,
+"items": [
+{
+"n": "Athletics",
+"v": 59.0,
+"p": 21.22
+},
+{
+"n": "Cycling",
+"v": 34.0,
+"p": 12.23
+},
+{
+"n": "Rowing",
+"v": 31.0,
+"p": 11.15
+},
+{
+"n": "Sailing",
+"v": 28.0,
+"p": 10.07
+},
+{
+"n": "Boxing",
+"v": 18.0,
+"p": 6.47
+},
+{
+"n": "Tennis",
+"v": 18.0,
+"p": 6.47
+},
+{
+"n": "Swimming",
+"v": 17.0,
+"p": 6.12
+},
+{
+"n": "Shooting",
+"v": 15.0,
+"p": 5.4
+},
+{
+"n": "Equestrianism",
+"v": 11.0,
+"p": 3.96
+},
+{
+"n": "Canoeing",
+"v": 5.0,
+"p": 1.8
+},
+{
+"n": "Hockey",
+"v": 4.0,
+"p": 1.44
+},
+{
+"n": "Water Polo",
+"v": 4.0,
+"p": 1.44
+},
+{
+"n": "Wrestling",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Football",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Polo",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Art Competitions",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Racquets",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Tug-Of-War",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Triathlon",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Modern Pentathlon",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Archery",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Motorboating",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Taekwondo",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Gymnastics",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Cricket",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Weightlifting",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Diving",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Golf",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Fencing",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Figure Skating",
+"v": 1.0,
+"p": 0.36
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d5e29e007",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Italy’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 219.0,
+"items": [
+{
+"n": "Fencing",
+"v": 49.0,
+"p": 22.37
+},
+{
+"n": "Cycling",
+"v": 37.0,
+"p": 16.89
+},
+{
+"n": "Athletics",
+"v": 19.0,
+"p": 8.68
+},
+{
+"n": "Shooting",
+"v": 16.0,
+"p": 7.31
+},
+{
+"n": "Boxing",
+"v": 15.0,
+"p": 6.85
+},
+{
+"n": "Rowing",
+"v": 14.0,
+"p": 6.39
+},
+{
+"n": "Gymnastics",
+"v": 14.0,
+"p": 6.39
+},
+{
+"n": "Equestrianism",
+"v": 7.0,
+"p": 3.2
+},
+{
+"n": "Wrestling",
+"v": 7.0,
+"p": 3.2
+},
+{
+"n": "Canoeing",
+"v": 6.0,
+"p": 2.74
+},
+{
+"n": "Art Competitions",
+"v": 5.0,
+"p": 2.28
+},
+{
+"n": "Weightlifting",
+"v": 5.0,
+"p": 2.28
+},
+{
+"n": "Swimming",
+"v": 5.0,
+"p": 2.28
+},
+{
+"n": "Water Polo",
+"v": 4.0,
+"p": 1.83
+},
+{
+"n": "Judo",
+"v": 4.0,
+"p": 1.83
+},
+{
+"n": "Sailing",
+"v": 3.0,
+"p": 1.37
+},
+{
+"n": "Diving",
+"v": 3.0,
+"p": 1.37
+},
+{
+"n": "Modern Pentathlon",
+"v": 2.0,
+"p": 0.91
+},
+{
+"n": "Archery",
+"v": 2.0,
+"p": 0.91
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 0.46
+},
+{
+"n": "Taekwondo",
+"v": 1.0,
+"p": 0.46
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dd7e68c99",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Spain’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 44.0,
+"items": [
+{
+"n": "Sailing",
+"v": 13.0,
+"p": 29.55
+},
+{
+"n": "Canoeing",
+"v": 5.0,
+"p": 11.36
+},
+{
+"n": "Cycling",
+"v": 5.0,
+"p": 11.36
+},
+{
+"n": "Athletics",
+"v": 3.0,
+"p": 6.82
+},
+{
+"n": "Judo",
+"v": 3.0,
+"p": 6.82
+},
+{
+"n": "Swimming",
+"v": 2.0,
+"p": 4.55
+},
+{
+"n": "Gymnastics",
+"v": 2.0,
+"p": 4.55
+},
+{
+"n": "Tennis",
+"v": 2.0,
+"p": 4.55
+},
+{
+"n": "Water Polo",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Equestrianism",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Rhythmic Gymnastics",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Hockey",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Basque Pelota",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Taekwondo",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Archery",
+"v": 1.0,
+"p": 2.27
+},
+{
+"n": "Badminton",
+"v": 1.0,
+"p": 2.27
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d02f4125d",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of France’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 233.0,
+"items": [
+{
+"n": "Fencing",
+"v": 45.0,
+"p": 19.31
+},
+{
+"n": "Cycling",
+"v": 42.0,
+"p": 18.03
+},
+{
+"n": "Sailing",
+"v": 15.0,
+"p": 6.44
+},
+{
+"n": "Equestrianism",
+"v": 15.0,
+"p": 6.44
+},
+{
+"n": "Judo",
+"v": 14.0,
+"p": 6.01
+},
+{
+"n": "Athletics",
+"v": 14.0,
+"p": 6.01
+},
+{
+"n": "Shooting",
+"v": 12.0,
+"p": 5.15
+},
+{
+"n": "Weightlifting",
+"v": 9.0,
+"p": 3.86
+},
+{
+"n": "Canoeing",
+"v": 8.0,
+"p": 3.43
+},
+{
+"n": "Swimming",
+"v": 8.0,
+"p": 3.43
+},
+{
+"n": "Rowing",
+"v": 8.0,
+"p": 3.43
+},
+{
+"n": "Tennis",
+"v": 8.0,
+"p": 3.43
+},
+{
+"n": "Archery",
+"v": 7.0,
+"p": 3.0
+},
+{
+"n": "Boxing",
+"v": 6.0,
+"p": 2.58
+},
+{
+"n": "Gymnastics",
+"v": 5.0,
+"p": 2.15
+},
+{
+"n": "Art Competitions",
+"v": 4.0,
+"p": 1.72
+},
+{
+"n": "Wrestling",
+"v": 4.0,
+"p": 1.72
+},
+{
+"n": "Croquet",
+"v": 3.0,
+"p": 1.29
+},
+{
+"n": "Handball",
+"v": 2.0,
+"p": 0.86
+},
+{
+"n": "Rugby",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Water Polo",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Motorboating",
+"v": 1.0,
+"p": 0.43
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d44ae22e3",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Sweden’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 150.0,
+"items": [
+{
+"n": "Wrestling",
+"v": 28.0,
+"p": 18.67
+},
+{
+"n": "Athletics",
+"v": 21.0,
+"p": 14.0
+},
+{
+"n": "Equestrianism",
+"v": 17.0,
+"p": 11.33
+},
+{
+"n": "Canoeing",
+"v": 15.0,
+"p": 10.0
+},
+{
+"n": "Shooting",
+"v": 15.0,
+"p": 10.0
+},
+{
+"n": "Sailing",
+"v": 10.0,
+"p": 6.67
+},
+{
+"n": "Swimming",
+"v": 9.0,
+"p": 6.0
+},
+{
+"n": "Modern Pentathlon",
+"v": 9.0,
+"p": 6.0
+},
+{
+"n": "Diving",
+"v": 6.0,
+"p": 4.0
+},
+{
+"n": "Gymnastics",
+"v": 5.0,
+"p": 3.33
+},
+{
+"n": "Cycling",
+"v": 4.0,
+"p": 2.67
+},
+{
+"n": "Figure Skating",
+"v": 3.0,
+"p": 2.0
+},
+{
+"n": "Tug-Of-War",
+"v": 2.0,
+"p": 1.33
+},
+{
+"n": "Fencing",
+"v": 2.0,
+"p": 1.33
+},
+{
+"n": "Art Competitions",
+"v": 2.0,
+"p": 1.33
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 0.67
+},
+{
+"n": "Table Tennis",
+"v": 1.0,
+"p": 0.67
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d8698bad0",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Germany’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 233.0,
+"items": [
+{
+"n": "Canoeing",
+"v": 36.0,
+"p": 15.45
+},
+{
+"n": "Equestrianism",
+"v": 30.0,
+"p": 12.88
+},
+{
+"n": "Rowing",
+"v": 27.0,
+"p": 11.59
+},
+{
+"n": "Athletics",
+"v": 22.0,
+"p": 9.44
+},
+{
+"n": "Cycling",
+"v": 15.0,
+"p": 6.44
+},
+{
+"n": "Gymnastics",
+"v": 14.0,
+"p": 6.01
+},
+{
+"n": "Swimming",
+"v": 14.0,
+"p": 6.01
+},
+{
+"n": "Shooting",
+"v": 11.0,
+"p": 4.72
+},
+{
+"n": "Art Competitions",
+"v": 8.0,
+"p": 3.43
+},
+{
+"n": "Fencing",
+"v": 8.0,
+"p": 3.43
+},
+{
+"n": "Diving",
+"v": 6.0,
+"p": 2.58
+},
+{
+"n": "Weightlifting",
+"v": 6.0,
+"p": 2.58
+},
+{
+"n": "Boxing",
+"v": 5.0,
+"p": 2.15
+},
+{
+"n": "Wrestling",
+"v": 5.0,
+"p": 2.15
+},
+{
+"n": "Hockey",
+"v": 4.0,
+"p": 1.72
+},
+{
+"n": "Sailing",
+"v": 4.0,
+"p": 1.72
+},
+{
+"n": "Tennis",
+"v": 3.0,
+"p": 1.29
+},
+{
+"n": "Judo",
+"v": 3.0,
+"p": 1.29
+},
+{
+"n": "Beach Volleyball",
+"v": 2.0,
+"p": 0.86
+},
+{
+"n": "Modern Pentathlon",
+"v": 2.0,
+"p": 0.86
+},
+{
+"n": "Water Polo",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Handball",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Tug-Of-War",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Figure Skating",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Trampolining",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Triathlon",
+"v": 1.0,
+"p": 0.43
+},
+{
+"n": "Alpinism",
+"v": 1.0,
+"p": 0.43
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d64321317",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of East Germany’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 153.0,
+"items": [
+{
+"n": "Swimming",
+"v": 38.0,
+"p": 24.84
+},
+{
+"n": "Athletics",
+"v": 38.0,
+"p": 24.84
+},
+{
+"n": "Rowing",
+"v": 33.0,
+"p": 21.57
+},
+{
+"n": "Canoeing",
+"v": 14.0,
+"p": 9.15
+},
+{
+"n": "Cycling",
+"v": 6.0,
+"p": 3.92
+},
+{
+"n": "Gymnastics",
+"v": 6.0,
+"p": 3.92
+},
+{
+"n": "Boxing",
+"v": 5.0,
+"p": 3.27
+},
+{
+"n": "Shooting",
+"v": 3.0,
+"p": 1.96
+},
+{
+"n": "Sailing",
+"v": 2.0,
+"p": 1.31
+},
+{
+"n": "Diving",
+"v": 2.0,
+"p": 1.31
+},
+{
+"n": "Wrestling",
+"v": 2.0,
+"p": 1.31
+},
+{
+"n": "Handball",
+"v": 1.0,
+"p": 0.65
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 0.65
+},
+{
+"n": "Weightlifting",
+"v": 1.0,
+"p": 0.65
+},
+{
+"n": "Judo",
+"v": 1.0,
+"p": 0.65
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "dfb8e2730",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of the Netherlands’ Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 88.0,
+"items": [
+{
+"n": "Swimming",
+"v": 22.0,
+"p": 25.0
+},
+{
+"n": "Cycling",
+"v": 18.0,
+"p": 20.45
+},
+{
+"n": "Equestrianism",
+"v": 10.0,
+"p": 11.36
+},
+{
+"n": "Rowing",
+"v": 7.0,
+"p": 7.95
+},
+{
+"n": "Sailing",
+"v": 7.0,
+"p": 7.95
+},
+{
+"n": "Athletics",
+"v": 6.0,
+"p": 6.82
+},
+{
+"n": "Hockey",
+"v": 5.0,
+"p": 5.68
+},
+{
+"n": "Judo",
+"v": 4.0,
+"p": 4.55
+},
+{
+"n": "Gymnastics",
+"v": 3.0,
+"p": 3.41
+},
+{
+"n": "Art Competitions",
+"v": 2.0,
+"p": 2.27
+},
+{
+"n": "Volleyball",
+"v": 1.0,
+"p": 1.14
+},
+{
+"n": "Water Polo",
+"v": 1.0,
+"p": 1.14
+},
+{
+"n": "Archery",
+"v": 1.0,
+"p": 1.14
+},
+{
+"n": "Boxing",
+"v": 1.0,
+"p": 1.14
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d26314d9d",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Germany’s Winter Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 86.0,
+"items": [
+{
+"n": "Luge",
+"v": 17.0,
+"p": 19.77
+},
+{
+"n": "Biathlon",
+"v": 16.0,
+"p": 18.6
+},
+{
+"n": "Speed Skating",
+"v": 14.0,
+"p": 16.28
+},
+{
+"n": "Alpine Skiing",
+"v": 14.0,
+"p": 16.28
+},
+{
+"n": "Bobsleigh",
+"v": 10.0,
+"p": 11.63
+},
+{
+"n": "Ski Jumping",
+"v": 6.0,
+"p": 6.98
+},
+{
+"n": "Figure Skating",
+"v": 3.0,
+"p": 3.49
+},
+{
+"n": "Nordic Combined",
+"v": 3.0,
+"p": 3.49
+},
+{
+"n": "Cross Country Skiing",
+"v": 2.0,
+"p": 2.33
+},
+{
+"n": "Snowboarding",
+"v": 1.0,
+"p": 1.16
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dc91867f1",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of China’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 227.0,
+"items": [
+{
+"n": "Diving",
+"v": 40.0,
+"p": 17.62
+},
+{
+"n": "Weightlifting",
+"v": 34.0,
+"p": 14.98
+},
+{
+"n": "Table Tennis",
+"v": 28.0,
+"p": 12.33
+},
+{
+"n": "Gymnastics",
+"v": 26.0,
+"p": 11.45
+},
+{
+"n": "Shooting",
+"v": 22.0,
+"p": 9.69
+},
+{
+"n": "Badminton",
+"v": 18.0,
+"p": 7.93
+},
+{
+"n": "Swimming",
+"v": 13.0,
+"p": 5.73
+},
+{
+"n": "Athletics",
+"v": 8.0,
+"p": 3.52
+},
+{
+"n": "Judo",
+"v": 8.0,
+"p": 3.52
+},
+{
+"n": "Taekwondo",
+"v": 7.0,
+"p": 3.08
+},
+{
+"n": "Fencing",
+"v": 4.0,
+"p": 1.76
+},
+{
+"n": "Volleyball",
+"v": 3.0,
+"p": 1.32
+},
+{
+"n": "Trampolining",
+"v": 3.0,
+"p": 1.32
+},
+{
+"n": "Boxing",
+"v": 3.0,
+"p": 1.32
+},
+{
+"n": "Canoeing",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "Wrestling",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "Sailing",
+"v": 2.0,
+"p": 0.88
+},
+{
+"n": "Cycling",
+"v": 1.0,
+"p": 0.44
+},
+{
+"n": "Rowing",
+"v": 1.0,
+"p": 0.44
+},
+{
+"n": "Tennis",
+"v": 1.0,
+"p": 0.44
+},
+{
+"n": "Archery",
+"v": 1.0,
+"p": 0.44
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d0db6eec8",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Canada’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 64.0,
+"items": [
+{
+"n": "Athletics",
+"v": 15.0,
+"p": 23.44
+},
+{
+"n": "Rowing",
+"v": 9.0,
+"p": 14.06
+},
+{
+"n": "Swimming",
+"v": 8.0,
+"p": 12.5
+},
+{
+"n": "Canoeing",
+"v": 4.0,
+"p": 6.25
+},
+{
+"n": "Shooting",
+"v": 4.0,
+"p": 6.25
+},
+{
+"n": "Synchronized Swimming",
+"v": 3.0,
+"p": 4.69
+},
+{
+"n": "Boxing",
+"v": 3.0,
+"p": 4.69
+},
+{
+"n": "Wrestling",
+"v": 3.0,
+"p": 4.69
+},
+{
+"n": "Lacrosse",
+"v": 2.0,
+"p": 3.12
+},
+{
+"n": "Equestrianism",
+"v": 2.0,
+"p": 3.12
+},
+{
+"n": "Trampolining",
+"v": 2.0,
+"p": 3.12
+},
+{
+"n": "Ice Hockey",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Diving",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Rhythmic Gymnastics",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Tennis",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Golf",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Cycling",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Gymnastics",
+"v": 1.0,
+"p": 1.56
+},
+{
+"n": "Triathlon",
+"v": 1.0,
+"p": 1.56
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dd8e5ec60",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Canada’s Winter Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 62.0,
+"items": [
+{
+"n": "Ice Hockey",
+"v": 12.0,
+"p": 19.35
+},
+{
+"n": "Short Track Speed Skating",
+"v": 8.0,
+"p": 12.9
+},
+{
+"n": "Freestyle Skiing",
+"v": 8.0,
+"p": 12.9
+},
+{
+"n": "Speed Skating",
+"v": 8.0,
+"p": 12.9
+},
+{
+"n": "Curling",
+"v": 5.0,
+"p": 8.06
+},
+{
+"n": "Bobsleigh",
+"v": 4.0,
+"p": 6.45
+},
+{
+"n": "Alpine Skiing",
+"v": 4.0,
+"p": 6.45
+},
+{
+"n": "Figure Skating",
+"v": 4.0,
+"p": 6.45
+},
+{
+"n": "Snowboarding",
+"v": 3.0,
+"p": 4.84
+},
+{
+"n": "Biathlon",
+"v": 2.0,
+"p": 3.23
+},
+{
+"n": "Cross Country Skiing",
+"v": 2.0,
+"p": 3.23
+},
+{
+"n": "Skeleton",
+"v": 2.0,
+"p": 3.23
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dc66f40ab",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of the UK’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 278.0,
+"items": [
+{
+"n": "Athletics",
+"v": 59.0,
+"p": 21.22
+},
+{
+"n": "Cycling",
+"v": 34.0,
+"p": 12.23
+},
+{
+"n": "Rowing",
+"v": 31.0,
+"p": 11.15
+},
+{
+"n": "Sailing",
+"v": 28.0,
+"p": 10.07
+},
+{
+"n": "Boxing",
+"v": 18.0,
+"p": 6.47
+},
+{
+"n": "Tennis",
+"v": 18.0,
+"p": 6.47
+},
+{
+"n": "Swimming",
+"v": 17.0,
+"p": 6.12
+},
+{
+"n": "Shooting",
+"v": 15.0,
+"p": 5.4
+},
+{
+"n": "Equestrianism",
+"v": 11.0,
+"p": 3.96
+},
+{
+"n": "Canoeing",
+"v": 5.0,
+"p": 1.8
+},
+{
+"n": "Hockey",
+"v": 4.0,
+"p": 1.44
+},
+{
+"n": "Water Polo",
+"v": 4.0,
+"p": 1.44
+},
+{
+"n": "Wrestling",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Football",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Polo",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Art Competitions",
+"v": 3.0,
+"p": 1.08
+},
+{
+"n": "Racquets",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Tug-Of-War",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Triathlon",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Modern Pentathlon",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Archery",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Motorboating",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Taekwondo",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Gymnastics",
+"v": 2.0,
+"p": 0.72
+},
+{
+"n": "Cricket",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Weightlifting",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Diving",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Golf",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Fencing",
+"v": 1.0,
+"p": 0.36
+},
+{
+"n": "Figure Skating",
+"v": 1.0,
+"p": 0.36
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "d833b1b84",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Russia’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 153.0,
+"items": [
+{
+"n": "Wrestling",
+"v": 29.0,
+"p": 18.95
+},
+{
+"n": "Athletics",
+"v": 26.0,
+"p": 16.99
+},
+{
+"n": "Fencing",
+"v": 13.0,
+"p": 8.5
+},
+{
+"n": "Rhythmic Gymnastics",
+"v": 10.0,
+"p": 6.54
+},
+{
+"n": "Synchronized Swimming",
+"v": 10.0,
+"p": 6.54
+},
+{
+"n": "Boxing",
+"v": 10.0,
+"p": 6.54
+},
+{
+"n": "Gymnastics",
+"v": 10.0,
+"p": 6.54
+},
+{
+"n": "Shooting",
+"v": 7.0,
+"p": 4.58
+},
+{
+"n": "Judo",
+"v": 5.0,
+"p": 3.27
+},
+{
+"n": "Cycling",
+"v": 5.0,
+"p": 3.27
+},
+{
+"n": "Swimming",
+"v": 5.0,
+"p": 3.27
+},
+{
+"n": "Diving",
+"v": 4.0,
+"p": 2.61
+},
+{
+"n": "Modern Pentathlon",
+"v": 4.0,
+"p": 2.61
+},
+{
+"n": "Weightlifting",
+"v": 3.0,
+"p": 1.96
+},
+{
+"n": "Tennis",
+"v": 3.0,
+"p": 1.96
+},
+{
+"n": "Handball",
+"v": 2.0,
+"p": 1.31
+},
+{
+"n": "Canoeing",
+"v": 2.0,
+"p": 1.31
+},
+{
+"n": "Trampolining",
+"v": 2.0,
+"p": 1.31
+},
+{
+"n": "Volleyball",
+"v": 1.0,
+"p": 0.65
+},
+{
+"n": "Rowing",
+"v": 1.0,
+"p": 0.65
+},
+{
+"n": "Figure Skating",
+"v": 1.0,
+"p": 0.65
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "d14362efa",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Poland’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 69.0,
+"items": [
+{
+"n": "Athletics",
+"v": 24.0,
+"p": 34.78
+},
+{
+"n": "Boxing",
+"v": 8.0,
+"p": 11.59
+},
+{
+"n": "Weightlifting",
+"v": 5.0,
+"p": 7.25
+},
+{
+"n": "Wrestling",
+"v": 5.0,
+"p": 7.25
+},
+{
+"n": "Fencing",
+"v": 4.0,
+"p": 5.8
+},
+{
+"n": "Rowing",
+"v": 4.0,
+"p": 5.8
+},
+{
+"n": "Shooting",
+"v": 4.0,
+"p": 5.8
+},
+{
+"n": "Modern Pentathlon",
+"v": 3.0,
+"p": 4.35
+},
+{
+"n": "Art Competitions",
+"v": 3.0,
+"p": 4.35
+},
+{
+"n": "Judo",
+"v": 3.0,
+"p": 4.35
+},
+{
+"n": "Football",
+"v": 1.0,
+"p": 1.45
+},
+{
+"n": "Volleyball",
+"v": 1.0,
+"p": 1.45
+},
+{
+"n": "Gymnastics",
+"v": 1.0,
+"p": 1.45
+},
+{
+"n": "Swimming",
+"v": 1.0,
+"p": 1.45
+},
+{
+"n": "Equestrianism",
+"v": 1.0,
+"p": 1.45
+},
+{
+"n": "Sailing",
+"v": 1.0,
+"p": 1.45
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "d343f7c4e",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of the USA’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 1035.0,
+"items": [
+{
+"n": "Athletics",
+"v": 344.0,
+"p": 33.24
+},
+{
+"n": "Swimming",
+"v": 246.0,
+"p": 23.77
+},
+{
+"n": "Shooting",
+"v": 54.0,
+"p": 5.22
+},
+{
+"n": "Wrestling",
+"v": 52.0,
+"p": 5.02
+},
+{
+"n": "Boxing",
+"v": 50.0,
+"p": 4.83
+},
+{
+"n": "Diving",
+"v": 48.0,
+"p": 4.64
+},
+{
+"n": "Gymnastics",
+"v": 35.0,
+"p": 3.38
+},
+{
+"n": "Rowing",
+"v": 33.0,
+"p": 3.19
+},
+{
+"n": "Basketball",
+"v": 23.0,
+"p": 2.22
+},
+{
+"n": "Tennis",
+"v": 21.0,
+"p": 2.03
+},
+{
+"n": "Sailing",
+"v": 19.0,
+"p": 1.84
+},
+{
+"n": "Weightlifting",
+"v": 16.0,
+"p": 1.55
+},
+{
+"n": "Cycling",
+"v": 16.0,
+"p": 1.55
+},
+{
+"n": "Archery",
+"v": 14.0,
+"p": 1.35
+},
+{
+"n": "Equestrianism",
+"v": 11.0,
+"p": 1.06
+},
+{
+"n": "Beach Volleyball",
+"v": 6.0,
+"p": 0.58
+},
+{
+"n": "Synchronized Swimming",
+"v": 5.0,
+"p": 0.48
+},
+{
+"n": "Canoeing",
+"v": 5.0,
+"p": 0.48
+},
+{
+"n": "Football",
+"v": 4.0,
+"p": 0.39
+},
+{
+"n": "Art Competitions",
+"v": 4.0,
+"p": 0.39
+},
+{
+"n": "Fencing",
+"v": 4.0,
+"p": 0.39
+},
+{
+"n": "Golf",
+"v": 3.0,
+"p": 0.29
+},
+{
+"n": "Softball",
+"v": 3.0,
+"p": 0.29
+},
+{
+"n": "Water Polo",
+"v": 3.0,
+"p": 0.29
+},
+{
+"n": "Volleyball",
+"v": 3.0,
+"p": 0.29
+},
+{
+"n": "Rugby",
+"v": 3.0,
+"p": 0.29
+},
+{
+"n": "Judo",
+"v": 2.0,
+"p": 0.19
+},
+{
+"n": "Taekwondo",
+"v": 2.0,
+"p": 0.19
+},
+{
+"n": "Baseball",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Tug-Of-War",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Jeu De Paume",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Roque",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Triathlon",
+"v": 1.0,
+"p": 0.1
+},
+{
+"n": "Polo",
+"v": 1.0,
+"p": 0.1
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d6b31e9b9",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Hungary’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 178.0,
+"items": [
+{
+"n": "Fencing",
+"v": 37.0,
+"p": 20.79
+},
+{
+"n": "Swimming",
+"v": 29.0,
+"p": 16.29
+},
+{
+"n": "Canoeing",
+"v": 25.0,
+"p": 14.04
+},
+{
+"n": "Wrestling",
+"v": 19.0,
+"p": 10.67
+},
+{
+"n": "Gymnastics",
+"v": 15.0,
+"p": 8.43
+},
+{
+"n": "Athletics",
+"v": 11.0,
+"p": 6.18
+},
+{
+"n": "Boxing",
+"v": 10.0,
+"p": 5.62
+},
+{
+"n": "Water Polo",
+"v": 9.0,
+"p": 5.06
+},
+{
+"n": "Modern Pentathlon",
+"v": 9.0,
+"p": 5.06
+},
+{
+"n": "Shooting",
+"v": 7.0,
+"p": 3.93
+},
+{
+"n": "Football",
+"v": 3.0,
+"p": 1.69
+},
+{
+"n": "Weightlifting",
+"v": 2.0,
+"p": 1.12
+},
+{
+"n": "Judo",
+"v": 1.0,
+"p": 0.56
+},
+{
+"n": "Art Competitions",
+"v": 1.0,
+"p": 0.56
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d6e115601",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Finland’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 104.0,
+"items": [
+{
+"n": "Athletics",
+"v": 49.0,
+"p": 47.12
+},
+{
+"n": "Wrestling",
+"v": 27.0,
+"p": 25.96
+},
+{
+"n": "Gymnastics",
+"v": 6.0,
+"p": 5.77
+},
+{
+"n": "Canoeing",
+"v": 5.0,
+"p": 4.81
+},
+{
+"n": "Shooting",
+"v": 4.0,
+"p": 3.85
+},
+{
+"n": "Art Competitions",
+"v": 3.0,
+"p": 2.88
+},
+{
+"n": "Rowing",
+"v": 3.0,
+"p": 2.88
+},
+{
+"n": "Boxing",
+"v": 2.0,
+"p": 1.92
+},
+{
+"n": "Sailing",
+"v": 2.0,
+"p": 1.92
+},
+{
+"n": "Figure Skating",
+"v": 1.0,
+"p": 0.96
+},
+{
+"n": "Weightlifting",
+"v": 1.0,
+"p": 0.96
+},
+{
+"n": "Archery",
+"v": 1.0,
+"p": 0.96
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "dd3caee1f",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Australia’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 147.0,
+"items": [
+{
+"n": "Swimming",
+"v": 60.0,
+"p": 40.82
+},
+{
+"n": "Athletics",
+"v": 21.0,
+"p": 14.29
+},
+{
+"n": "Cycling",
+"v": 14.0,
+"p": 9.52
+},
+{
+"n": "Sailing",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "Rowing",
+"v": 11.0,
+"p": 7.48
+},
+{
+"n": "Equestrianism",
+"v": 6.0,
+"p": 4.08
+},
+{
+"n": "Shooting",
+"v": 5.0,
+"p": 3.4
+},
+{
+"n": "Hockey",
+"v": 4.0,
+"p": 2.72
+},
+{
+"n": "Canoeing",
+"v": 3.0,
+"p": 2.04
+},
+{
+"n": "Diving",
+"v": 3.0,
+"p": 2.04
+},
+{
+"n": "Rugby Sevens",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Taekwondo",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Water Polo",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Beach Volleyball",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Modern Pentathlon",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Archery",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Weightlifting",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Triathlon",
+"v": 1.0,
+"p": 0.68
+},
+{
+"n": "Tennis",
+"v": 1.0,
+"p": 0.68
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "dfbe73251",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of South Korea’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 90.0,
+"items": [
+{
+"n": "Archery",
+"v": 23.0,
+"p": 25.56
+},
+{
+"n": "Taekwondo",
+"v": 12.0,
+"p": 13.33
+},
+{
+"n": "Judo",
+"v": 11.0,
+"p": 12.22
+},
+{
+"n": "Wrestling",
+"v": 11.0,
+"p": 12.22
+},
+{
+"n": "Shooting",
+"v": 7.0,
+"p": 7.78
+},
+{
+"n": "Badminton",
+"v": 6.0,
+"p": 6.67
+},
+{
+"n": "Fencing",
+"v": 4.0,
+"p": 4.44
+},
+{
+"n": "Table Tennis",
+"v": 3.0,
+"p": 3.33
+},
+{
+"n": "Weightlifting",
+"v": 3.0,
+"p": 3.33
+},
+{
+"n": "Boxing",
+"v": 3.0,
+"p": 3.33
+},
+{
+"n": "Handball",
+"v": 2.0,
+"p": 2.22
+},
+{
+"n": "Baseball",
+"v": 1.0,
+"p": 1.11
+},
+{
+"n": "Athletics",
+"v": 1.0,
+"p": 1.11
+},
+{
+"n": "Golf",
+"v": 1.0,
+"p": 1.11
+},
+{
+"n": "Swimming",
+"v": 1.0,
+"p": 1.11
+},
+{
+"n": "Gymnastics",
+"v": 1.0,
+"p": 1.11
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d6f61bf1a",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Switzerland’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 58.0,
+"items": [
+{
+"n": "Gymnastics",
+"v": 16.0,
+"p": 27.59
+},
+{
+"n": "Shooting",
+"v": 10.0,
+"p": 17.24
+},
+{
+"n": "Rowing",
+"v": 7.0,
+"p": 12.07
+},
+{
+"n": "Cycling",
+"v": 5.0,
+"p": 8.62
+},
+{
+"n": "Equestrianism",
+"v": 5.0,
+"p": 8.62
+},
+{
+"n": "Wrestling",
+"v": 4.0,
+"p": 6.9
+},
+{
+"n": "Art Competitions",
+"v": 2.0,
+"p": 3.45
+},
+{
+"n": "Tennis",
+"v": 2.0,
+"p": 3.45
+},
+{
+"n": "Triathlon",
+"v": 2.0,
+"p": 3.45
+},
+{
+"n": "Sailing",
+"v": 1.0,
+"p": 1.72
+},
+{
+"n": "Alpinism",
+"v": 1.0,
+"p": 1.72
+},
+{
+"n": "Fencing",
+"v": 1.0,
+"p": 1.72
+},
+{
+"n": "Judo",
+"v": 1.0,
+"p": 1.72
+},
+{
+"n": "Aeronautics",
+"v": 1.0,
+"p": 1.72
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "da6f30849",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Soviet Union’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 394.0,
+"items": [
+{
+"n": "Gymnastics",
+"v": 71.0,
+"p": 18.02
+},
+{
+"n": "Athletics",
+"v": 64.0,
+"p": 16.24
+},
+{
+"n": "Wrestling",
+"v": 62.0,
+"p": 15.74
+},
+{
+"n": "Weightlifting",
+"v": 39.0,
+"p": 9.9
+},
+{
+"n": "Canoeing",
+"v": 29.0,
+"p": 7.36
+},
+{
+"n": "Fencing",
+"v": 18.0,
+"p": 4.57
+},
+{
+"n": "Shooting",
+"v": 17.0,
+"p": 4.31
+},
+{
+"n": "Boxing",
+"v": 14.0,
+"p": 3.55
+},
+{
+"n": "Rowing",
+"v": 12.0,
+"p": 3.05
+},
+{
+"n": "Swimming",
+"v": 12.0,
+"p": 3.05
+},
+{
+"n": "Cycling",
+"v": 11.0,
+"p": 2.79
+},
+{
+"n": "Volleyball",
+"v": 7.0,
+"p": 1.78
+},
+{
+"n": "Equestrianism",
+"v": 6.0,
+"p": 1.52
+},
+{
+"n": "Judo",
+"v": 5.0,
+"p": 1.27
+},
+{
+"n": "Modern Pentathlon",
+"v": 5.0,
+"p": 1.27
+},
+{
+"n": "Handball",
+"v": 4.0,
+"p": 1.02
+},
+{
+"n": "Basketball",
+"v": 4.0,
+"p": 1.02
+},
+{
+"n": "Sailing",
+"v": 4.0,
+"p": 1.02
+},
+{
+"n": "Diving",
+"v": 4.0,
+"p": 1.02
+},
+{
+"n": "Water Polo",
+"v": 2.0,
+"p": 0.51
+},
+{
+"n": "Football",
+"v": 2.0,
+"p": 0.51
+},
+{
+"n": "Rhythmic Gymnastics",
+"v": 1.0,
+"p": 0.25
+},
+{
+"n": "Archery",
+"v": 1.0,
+"p": 0.25
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "d8a9c6ac3",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Romania’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 88.0,
+"items": [
+{
+"n": "Gymnastics",
+"v": 24.0,
+"p": 27.27
+},
+{
+"n": "Rowing",
+"v": 19.0,
+"p": 21.59
+},
+{
+"n": "Athletics",
+"v": 11.0,
+"p": 12.5
+},
+{
+"n": "Canoeing",
+"v": 10.0,
+"p": 11.36
+},
+{
+"n": "Wrestling",
+"v": 7.0,
+"p": 7.95
+},
+{
+"n": "Shooting",
+"v": 6.0,
+"p": 6.82
+},
+{
+"n": "Fencing",
+"v": 4.0,
+"p": 4.55
+},
+{
+"n": "Swimming",
+"v": 3.0,
+"p": 3.41
+},
+{
+"n": "Weightlifting",
+"v": 2.0,
+"p": 2.27
+},
+{
+"n": "Judo",
+"v": 1.0,
+"p": 1.14
+},
+{
+"n": "Boxing",
+"v": 1.0,
+"p": 1.14
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "d295af8ab",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of New Zealand’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 47.0,
+"items": [
+{
+"n": "Rowing",
+"v": 11.0,
+"p": 23.4
+},
+{
+"n": "Athletics",
+"v": 10.0,
+"p": 21.28
+},
+{
+"n": "Sailing",
+"v": 9.0,
+"p": 19.15
+},
+{
+"n": "Canoeing",
+"v": 7.0,
+"p": 14.89
+},
+{
+"n": "Equestrianism",
+"v": 3.0,
+"p": 6.38
+},
+{
+"n": "Swimming",
+"v": 2.0,
+"p": 4.26
+},
+{
+"n": "Hockey",
+"v": 1.0,
+"p": 2.13
+},
+{
+"n": "Triathlon",
+"v": 1.0,
+"p": 2.13
+},
+{
+"n": "Water Polo",
+"v": 1.0,
+"p": 2.13
+},
+{
+"n": "Boxing",
+"v": 1.0,
+"p": 2.13
+},
+{
+"n": "Cycling",
+"v": 1.0,
+"p": 2.13
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "de556ba14",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "medium",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of Cuba’s Summer Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 77.0,
+"items": [
+{
+"n": "Boxing",
+"v": 37.0,
+"p": 48.05
+},
+{
+"n": "Athletics",
+"v": 10.0,
+"p": 12.99
+},
+{
+"n": "Wrestling",
+"v": 9.0,
+"p": 11.69
+},
+{
+"n": "Judo",
+"v": 6.0,
+"p": 7.79
+},
+{
+"n": "Fencing",
+"v": 5.0,
+"p": 6.49
+},
+{
+"n": "Volleyball",
+"v": 3.0,
+"p": 3.9
+},
+{
+"n": "Baseball",
+"v": 3.0,
+"p": 3.9
+},
+{
+"n": "Weightlifting",
+"v": 2.0,
+"p": 2.6
+},
+{
+"n": "Taekwondo",
+"v": 1.0,
+"p": 1.3
+},
+{
+"n": "Shooting",
+"v": 1.0,
+"p": 1.3
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1896–2016",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"theme": "olympic-sport-of-country",
+"id": "dc4fb4719",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+},
+{
+"cat": "Sport",
+"q": "A sport’s share of the USA’s Winter Olympic gold medals",
+"pool": "sport",
+"structure": "partition",
+"unit": "",
+"total": 96.0,
+"items": [
+{
+"n": "Speed Skating",
+"v": 29.0,
+"p": 30.21
+},
+{
+"n": "Alpine Skiing",
+"v": 16.0,
+"p": 16.67
+},
+{
+"n": "Figure Skating",
+"v": 15.0,
+"p": 15.62
+},
+{
+"n": "Snowboarding",
+"v": 10.0,
+"p": 10.42
+},
+{
+"n": "Freestyle Skiing",
+"v": 8.0,
+"p": 8.33
+},
+{
+"n": "Bobsleigh",
+"v": 7.0,
+"p": 7.29
+},
+{
+"n": "Short Track Speed Skating",
+"v": 4.0,
+"p": 4.17
+},
+{
+"n": "Ice Hockey",
+"v": 3.0,
+"p": 3.12
+},
+{
+"n": "Skeleton",
+"v": 3.0,
+"p": 3.12
+},
+{
+"n": "Nordic Combined",
+"v": 1.0,
+"p": 1.04
+}
+],
+"src": [
+{
+"name": "Olympic results 1896–2016 (Sports Reference/Olympedia) via TidyTuesday",
+"url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-08-06",
+"licence": "CC0"
+}
+],
+"asOf": "1924–2014",
+"method": "dataset",
+"conf": "high",
+"note": "",
+"id": "d79b6a6aa",
+"theme": "olympic-sport-of-country",
+"deck": "Action",
+"w": 1,
+"broad": false,
+"diff": "easy",
+"style": "A",
+"sample": "n/a (records or official statistics)",
+"sub": "Olympics"
+}
+]
+}

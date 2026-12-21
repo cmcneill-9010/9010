@@ -1,0 +1,1776 @@
+{
+ "reason": "Duplicate of a newer or fuller question, found while tightening wording",
+ "questions": [
+  {
+   "cat": "Sport",
+   "q": "A player’s share of all men’s Grand Slam singles titles in the Open era (1968–2019)",
+   "pool": "tennis player",
+   "structure": "partition",
+   "unit": "",
+   "total": 208.0,
+   "src": [
+    {
+     "name": "Grand Slam champions (Wikipedia) via TidyTuesday",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
+    }
+   ],
+   "asOf": "1968–2019",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Through the 2019 US Open.",
+   "id": "d1d6c6266",
+   "theme": "A player’s share of all men’s Grand Slam singles titles in the Open era (1968–2019)",
+   "deck": "Object",
+   "w": 1,
+   "broad": false,
+   "items": [
+    {
+     "n": "Roger Federer",
+     "v": 20.0,
+     "p": 9.62
+    },
+    {
+     "n": "Rafael Nadal",
+     "v": 17.0,
+     "p": 8.17
+    },
+    {
+     "n": "Novak Djokovic",
+     "v": 15.0,
+     "p": 7.21
+    },
+    {
+     "n": "Pete Sampras",
+     "v": 14.0,
+     "p": 6.73
+    },
+    {
+     "n": "Björn Borg",
+     "v": 12.0,
+     "p": 5.77
+    },
+    {
+     "n": "Jimmy Connors",
+     "v": 8.0,
+     "p": 3.85
+    },
+    {
+     "n": "Ivan Lendl",
+     "v": 8.0,
+     "p": 3.85
+    },
+    {
+     "n": "Andre Agassi",
+     "v": 8.0,
+     "p": 3.85
+    },
+    {
+     "n": "John McEnroe",
+     "v": 7.0,
+     "p": 3.37
+    },
+    {
+     "n": "Mats Wilander",
+     "v": 7.0,
+     "p": 3.37
+    },
+    {
+     "n": "Guillermo Vilas",
+     "v": 6.0,
+     "p": 2.88
+    },
+    {
+     "n": "Stefan Edberg",
+     "v": 6.0,
+     "p": 2.88
+    },
+    {
+     "n": "Boris Becker",
+     "v": 6.0,
+     "p": 2.88
+    },
+    {
+     "n": "Rod Laver",
+     "v": 5.0,
+     "p": 2.4
+    },
+    {
+     "n": "John Newcombe",
+     "v": 5.0,
+     "p": 2.4
+    },
+    {
+     "n": "Ken Rosewall",
+     "v": 4.0,
+     "p": 1.92
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Sport"
+  },
+  {
+   "cat": "Sport",
+   "q": "A player’s share of the men’s singles titles at Wimbledon in the Open era (1968–2019)",
+   "pool": "tennis player",
+   "structure": "partition",
+   "unit": "",
+   "total": 52.0,
+   "src": [
+    {
+     "name": "Grand Slam champions (Wikipedia) via TidyTuesday",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
+    }
+   ],
+   "asOf": "1968–2019",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Through 2019.",
+   "id": "d4370916e",
+   "theme": "A player’s share of the men’s singles titles at Wimbledon in the Open era (1968–2019)",
+   "deck": "Object",
+   "w": 1,
+   "broad": false,
+   "items": [
+    {
+     "n": "Roger Federer",
+     "v": 8.0,
+     "p": 15.38
+    },
+    {
+     "n": "Pete Sampras",
+     "v": 7.0,
+     "p": 13.46
+    },
+    {
+     "n": "Björn Borg",
+     "v": 6.0,
+     "p": 11.54
+    },
+    {
+     "n": "Novak Djokovic",
+     "v": 4.0,
+     "p": 7.69
+    },
+    {
+     "n": "John McEnroe",
+     "v": 3.0,
+     "p": 5.77
+    },
+    {
+     "n": "Boris Becker",
+     "v": 3.0,
+     "p": 5.77
+    },
+    {
+     "n": "Rod Laver",
+     "v": 2.0,
+     "p": 3.85
+    },
+    {
+     "n": "John Newcombe",
+     "v": 2.0,
+     "p": 3.85
+    },
+    {
+     "n": "Jimmy Connors",
+     "v": 2.0,
+     "p": 3.85
+    },
+    {
+     "n": "Stefan Edberg",
+     "v": 2.0,
+     "p": 3.85
+    },
+    {
+     "n": "Rafael Nadal",
+     "v": 2.0,
+     "p": 3.85
+    },
+    {
+     "n": "Andy Murray",
+     "v": 2.0,
+     "p": 3.85
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Sport"
+  },
+  {
+   "cat": "Sport",
+   "q": "A player’s share of all women’s Grand Slam singles titles in the Open era (1968–2019)",
+   "pool": "tennis player",
+   "structure": "partition",
+   "unit": "",
+   "total": 208.0,
+   "src": [
+    {
+     "name": "Grand Slam champions (Wikipedia) via TidyTuesday",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-04-09"
+    }
+   ],
+   "asOf": "1968–2019",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Through the 2019 US Open.",
+   "id": "d745501df",
+   "theme": "A player’s share of all women’s Grand Slam singles titles in the Open era (1968–2019)",
+   "deck": "Object",
+   "w": 1,
+   "broad": false,
+   "items": [
+    {
+     "n": "Serena Williams",
+     "v": 23.0,
+     "p": 11.06
+    },
+    {
+     "n": "Steffi Graf",
+     "v": 22.0,
+     "p": 10.58
+    },
+    {
+     "n": "Chris Evert",
+     "v": 19.0,
+     "p": 9.13
+    },
+    {
+     "n": "Martina Navratilova",
+     "v": 18.0,
+     "p": 8.65
+    },
+    {
+     "n": "Margaret Court",
+     "v": 11.0,
+     "p": 5.29
+    },
+    {
+     "n": "Billie Jean King",
+     "v": 9.0,
+     "p": 4.33
+    },
+    {
+     "n": "Monica Seles",
+     "v": 9.0,
+     "p": 4.33
+    },
+    {
+     "n": "Evonne Goolagong Cawley",
+     "v": 7.0,
+     "p": 3.37
+    },
+    {
+     "n": "Venus Williams",
+     "v": 7.0,
+     "p": 3.37
+    },
+    {
+     "n": "Justine Henin",
+     "v": 7.0,
+     "p": 3.37
+    },
+    {
+     "n": "Martina Hingis",
+     "v": 5.0,
+     "p": 2.4
+    },
+    {
+     "n": "Maria Sharapova",
+     "v": 5.0,
+     "p": 2.4
+    },
+    {
+     "n": "Virginia Wade",
+     "v": 4.0,
+     "p": 1.92
+    },
+    {
+     "n": "Hana Mandlíková",
+     "v": 4.0,
+     "p": 1.92
+    },
+    {
+     "n": "Arantxa Sánchez Vicario",
+     "v": 4.0,
+     "p": 1.92
+    },
+    {
+     "n": "Kim Clijsters",
+     "v": 4.0,
+     "p": 1.92
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Sport"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of South America",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 435299309.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "df9f0790d",
+   "theme": "A country’s share of the population of South America",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Brazil",
+     "v": 211998573.0,
+     "p": 48.7
+    },
+    {
+     "n": "Colombia",
+     "v": 52886363.0,
+     "p": 12.15
+    },
+    {
+     "n": "Argentina",
+     "v": 45696159.0,
+     "p": 10.5
+    },
+    {
+     "n": "Peru",
+     "v": 34217848.0,
+     "p": 7.86
+    },
+    {
+     "n": "Venezuela",
+     "v": 28405543.0,
+     "p": 6.53
+    },
+    {
+     "n": "Chile",
+     "v": 19764771.0,
+     "p": 4.54
+    },
+    {
+     "n": "Ecuador",
+     "v": 18135478.0,
+     "p": 4.17
+    },
+    {
+     "n": "Bolivia",
+     "v": 12413315.0,
+     "p": 2.85
+    },
+    {
+     "n": "Paraguay",
+     "v": 6929153.0,
+     "p": 1.59
+    },
+    {
+     "n": "Uruguay",
+     "v": 3386588.0,
+     "p": 0.78
+    },
+    {
+     "n": "Guyana",
+     "v": 831087.0,
+     "p": 0.19
+    },
+    {
+     "n": "Suriname",
+     "v": 634431.0,
+     "p": 0.15
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Money & work",
+   "q": "A country’s share of the GDP of South America",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 4321442182254.6465,
+   "src": [
+    {
+     "name": "World Bank via datasets/gdp",
+     "url": "https://github.com/datasets/gdp"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Current US dollars.",
+   "id": "d0d58cf7d",
+   "theme": "A country’s share of the GDP of South America",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Brazil",
+     "v": 2185821610689.31,
+     "p": 50.58
+    },
+    {
+     "n": "Argentina",
+     "v": 638876440535.089,
+     "p": 14.78
+    },
+    {
+     "n": "Colombia",
+     "v": 420504033177.61,
+     "p": 9.73
+    },
+    {
+     "n": "Chile",
+     "v": 329260633698.726,
+     "p": 7.62
+    },
+    {
+     "n": "Peru",
+     "v": 291751523018.903,
+     "p": 6.75
+    },
+    {
+     "n": "Ecuador",
+     "v": 123802374000.0,
+     "p": 2.86
+    },
+    {
+     "n": "Venezuela",
+     "v": 120566112397.063,
+     "p": 2.79
+    },
+    {
+     "n": "Uruguay",
+     "v": 82322859144.2816,
+     "p": 1.9
+    },
+    {
+     "n": "Bolivia",
+     "v": 54881327452.9667,
+     "p": 1.27
+    },
+    {
+     "n": "Paraguay",
+     "v": 44738819362.3269,
+     "p": 1.04
+    },
+    {
+     "n": "Guyana",
+     "v": 24662709832.1343,
+     "p": 0.57
+    },
+    {
+     "n": "Suriname",
+     "v": 4253738946.2357,
+     "p": 0.1
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Money & business"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of Western Europe",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 275457707.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "db7182858",
+   "theme": "A country’s share of the population of Western Europe",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Germany",
+     "v": 83516593.0,
+     "p": 30.32
+    },
+    {
+     "n": "United Kingdom",
+     "v": 69281000.0,
+     "p": 25.15
+    },
+    {
+     "n": "France",
+     "v": 68551653.0,
+     "p": 24.89
+    },
+    {
+     "n": "Netherlands",
+     "v": 17993485.0,
+     "p": 6.53
+    },
+    {
+     "n": "Belgium",
+     "v": 11858610.0,
+     "p": 4.31
+    },
+    {
+     "n": "Austria",
+     "v": 9177982.0,
+     "p": 3.33
+    },
+    {
+     "n": "Switzerland",
+     "v": 9005582.0,
+     "p": 3.27
+    },
+    {
+     "n": "Ireland",
+     "v": 5395790.0,
+     "p": 1.96
+    },
+    {
+     "n": "Luxembourg",
+     "v": 677012.0,
+     "p": 0.25
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of West Africa",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 455137412.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "dc3b73b10",
+   "theme": "A country’s share of the population of West Africa",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Nigeria",
+     "v": 232679478.0,
+     "p": 51.12
+    },
+    {
+     "n": "Ghana",
+     "v": 34427414.0,
+     "p": 7.56
+    },
+    {
+     "n": "Côte d’Ivoire",
+     "v": 31934230.0,
+     "p": 7.02
+    },
+    {
+     "n": "Niger",
+     "v": 27032412.0,
+     "p": 5.94
+    },
+    {
+     "n": "Mali",
+     "v": 24478595.0,
+     "p": 5.38
+    },
+    {
+     "n": "Burkina Faso",
+     "v": 23548781.0,
+     "p": 5.17
+    },
+    {
+     "n": "Senegal",
+     "v": 18501984.0,
+     "p": 4.07
+    },
+    {
+     "n": "Guinea",
+     "v": 14754785.0,
+     "p": 3.24
+    },
+    {
+     "n": "Benin",
+     "v": 14462724.0,
+     "p": 3.18
+    },
+    {
+     "n": "Sierra Leone",
+     "v": 8642022.0,
+     "p": 1.9
+    },
+    {
+     "n": "Togo",
+     "v": 8406558.0,
+     "p": 1.85
+    },
+    {
+     "n": "Liberia",
+     "v": 5612817.0,
+     "p": 1.23
+    },
+    {
+     "n": "Mauritania",
+     "v": 5169395.0,
+     "p": 1.14
+    },
+    {
+     "n": "Gambia",
+     "v": 2759988.0,
+     "p": 0.61
+    },
+    {
+     "n": "Guinea-Bissau",
+     "v": 2201352.0,
+     "p": 0.48
+    },
+    {
+     "n": "Cape Verde",
+     "v": 524877.0,
+     "p": 0.12
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Money & work",
+   "q": "A country’s share of the GDP of West Africa",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 634445871131.868,
+   "src": [
+    {
+     "name": "World Bank via datasets/gdp",
+     "url": "https://github.com/datasets/gdp"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Current US dollars.",
+   "id": "d30bac172",
+   "theme": "A country’s share of the GDP of West Africa",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Nigeria",
+     "v": 252261880140.271,
+     "p": 39.76
+    },
+    {
+     "n": "Côte d’Ivoire",
+     "v": 87113179149.284,
+     "p": 13.73
+    },
+    {
+     "n": "Ghana",
+     "v": 83288585604.0268,
+     "p": 13.13
+    },
+    {
+     "n": "Guinea",
+     "v": 38517218038.6305,
+     "p": 6.07
+    },
+    {
+     "n": "Senegal",
+     "v": 37513090437.1258,
+     "p": 5.91
+    },
+    {
+     "n": "Mali",
+     "v": 26815093732.2845,
+     "p": 4.23
+    },
+    {
+     "n": "Benin",
+     "v": 25457375807.4253,
+     "p": 4.01
+    },
+    {
+     "n": "Burkina Faso",
+     "v": 23136514855.7646,
+     "p": 3.65
+    },
+    {
+     "n": "Niger",
+     "v": 19729786046.7618,
+     "p": 3.11
+    },
+    {
+     "n": "Mauritania",
+     "v": 10813496067.9459,
+     "p": 1.7
+    },
+    {
+     "n": "Togo",
+     "v": 10643440332.2445,
+     "p": 1.68
+    },
+    {
+     "n": "Sierra Leone",
+     "v": 6971127234.0724,
+     "p": 1.1
+    },
+    {
+     "n": "Liberia",
+     "v": 4779300900.0,
+     "p": 0.75
+    },
+    {
+     "n": "Cape Verde",
+     "v": 2713721857.3915,
+     "p": 0.43
+    },
+    {
+     "n": "Gambia",
+     "v": 2496254572.605,
+     "p": 0.39
+    },
+    {
+     "n": "Guinea-Bissau",
+     "v": 2195806356.0345,
+     "p": 0.35
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Money & business"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of East Africa",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 366324872.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "d0555d00d",
+   "theme": "A country’s share of the population of East Africa",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Ethiopia",
+     "v": 132059767.0,
+     "p": 36.05
+    },
+    {
+     "n": "Tanzania",
+     "v": 68560157.0,
+     "p": 18.72
+    },
+    {
+     "n": "Kenya",
+     "v": 56432944.0,
+     "p": 15.41
+    },
+    {
+     "n": "Uganda",
+     "v": 50015092.0,
+     "p": 13.65
+    },
+    {
+     "n": "Somalia, Fed. Rep.",
+     "v": 19009151.0,
+     "p": 5.19
+    },
+    {
+     "n": "Rwanda",
+     "v": 14256567.0,
+     "p": 3.89
+    },
+    {
+     "n": "Burundi",
+     "v": 14047786.0,
+     "p": 3.83
+    },
+    {
+     "n": "South Sudan",
+     "v": 11943408.0,
+     "p": 3.26
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of South Asia",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 1971301188.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "de6c9065b",
+   "theme": "A country’s share of the population of South Asia",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "India",
+     "v": 1450935791.0,
+     "p": 73.6
+    },
+    {
+     "n": "Pakistan",
+     "v": 251269164.0,
+     "p": 12.75
+    },
+    {
+     "n": "Bangladesh",
+     "v": 173562364.0,
+     "p": 8.8
+    },
+    {
+     "n": "Afghanistan",
+     "v": 42647492.0,
+     "p": 2.16
+    },
+    {
+     "n": "Nepal",
+     "v": 29651054.0,
+     "p": 1.5
+    },
+    {
+     "n": "Sri Lanka",
+     "v": 21916000.0,
+     "p": 1.11
+    },
+    {
+     "n": "Bhutan",
+     "v": 791524.0,
+     "p": 0.04
+    },
+    {
+     "n": "Maldives",
+     "v": 527799.0,
+     "p": 0.03
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Money & work",
+   "q": "A country’s share of the GDP of South Asia",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 4753710619885.961,
+   "src": [
+    {
+     "name": "World Bank via datasets/gdp",
+     "url": "https://github.com/datasets/gdp"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Current US dollars.",
+   "id": "d80e619ca",
+   "theme": "A country’s share of the GDP of South Asia",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "India",
+     "v": 3759774813082.04,
+     "p": 79.09
+    },
+    {
+     "n": "Bangladesh",
+     "v": 450119432068.852,
+     "p": 9.47
+    },
+    {
+     "n": "Pakistan",
+     "v": 372725338569.397,
+     "p": 7.84
+    },
+    {
+     "n": "Sri Lanka",
+     "v": 99616111265.6074,
+     "p": 2.1
+    },
+    {
+     "n": "Nepal",
+     "v": 43298911699.9284,
+     "p": 0.91
+    },
+    {
+     "n": "Afghanistan",
+     "v": 17778508875.7396,
+     "p": 0.37
+    },
+    {
+     "n": "Maldives",
+     "v": 7041654461.87,
+     "p": 0.15
+    },
+    {
+     "n": "Bhutan",
+     "v": 3355849862.5263,
+     "p": 0.07
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Money & business"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of Oceania",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 45706419.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "d65e153cd",
+   "theme": "A country’s share of the population of Oceania",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Australia",
+     "v": 27194286.0,
+     "p": 59.5
+    },
+    {
+     "n": "Papua New Guinea",
+     "v": 10576502.0,
+     "p": 23.14
+    },
+    {
+     "n": "New Zealand",
+     "v": 5290000.0,
+     "p": 11.57
+    },
+    {
+     "n": "Fiji",
+     "v": 928784.0,
+     "p": 2.03
+    },
+    {
+     "n": "Solomon Islands",
+     "v": 819198.0,
+     "p": 1.79
+    },
+    {
+     "n": "Vanuatu",
+     "v": 327777.0,
+     "p": 0.72
+    },
+    {
+     "n": "Samoa",
+     "v": 218019.0,
+     "p": 0.48
+    },
+    {
+     "n": "Kiribati",
+     "v": 134518.0,
+     "p": 0.29
+    },
+    {
+     "n": "Micronesia",
+     "v": 113160.0,
+     "p": 0.25
+    },
+    {
+     "n": "Tonga",
+     "v": 104175.0,
+     "p": 0.23
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Places & flags",
+   "q": "A country’s share of the population of the Caribbean",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 39675542.0,
+   "src": [
+    {
+     "name": "World Bank via datasets/population",
+     "url": "https://github.com/datasets/population"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "World Bank estimate.",
+   "id": "df1360057",
+   "theme": "A country’s share of the population of the Caribbean",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Haiti",
+     "v": 11772557.0,
+     "p": 29.67
+    },
+    {
+     "n": "Dominican Republic",
+     "v": 11427557.0,
+     "p": 28.8
+    },
+    {
+     "n": "Cuba",
+     "v": 10979783.0,
+     "p": 27.67
+    },
+    {
+     "n": "Jamaica",
+     "v": 2839175.0,
+     "p": 7.16
+    },
+    {
+     "n": "Trinidad and Tobago",
+     "v": 1368333.0,
+     "p": 3.45
+    },
+    {
+     "n": "Bahamas",
+     "v": 401283.0,
+     "p": 1.01
+    },
+    {
+     "n": "Barbados",
+     "v": 282467.0,
+     "p": 0.71
+    },
+    {
+     "n": "St. Lucia",
+     "v": 179744.0,
+     "p": 0.45
+    },
+    {
+     "n": "Grenada",
+     "v": 117207.0,
+     "p": 0.3
+    },
+    {
+     "n": "St. Vincent and the Grenadines",
+     "v": 100616.0,
+     "p": 0.25
+    },
+    {
+     "n": "Antigua and Barbuda",
+     "v": 93772.0,
+     "p": 0.24
+    },
+    {
+     "n": "Dominica",
+     "v": 66205.0,
+     "p": 0.17
+    },
+    {
+     "n": "St. Kitts and Nevis",
+     "v": 46843.0,
+     "p": 0.12
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Geography"
+  },
+  {
+   "cat": "Money & work",
+   "q": "A country’s share of the GDP of the Caribbean",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 229223818530.3683,
+   "src": [
+    {
+     "name": "World Bank via datasets/gdp",
+     "url": "https://github.com/datasets/gdp"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Current US dollars.",
+   "id": "d57d11b08",
+   "theme": "A country’s share of the GDP of the Caribbean",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Dominican Republic",
+     "v": 124282245638.568,
+     "p": 54.22
+    },
+    {
+     "n": "Trinidad and Tobago",
+     "v": 25923270465.1062,
+     "p": 11.31
+    },
+    {
+     "n": "Haiti",
+     "v": 24255657481.2502,
+     "p": 10.58
+    },
+    {
+     "n": "Jamaica",
+     "v": 22014429050.9995,
+     "p": 9.6
+    },
+    {
+     "n": "Bahamas",
+     "v": 16042700000.0,
+     "p": 7.0
+    },
+    {
+     "n": "Barbados",
+     "v": 7597571450.0,
+     "p": 3.31
+    },
+    {
+     "n": "St. Lucia",
+     "v": 2605148148.1481,
+     "p": 1.14
+    },
+    {
+     "n": "Antigua and Barbuda",
+     "v": 2162366666.6667,
+     "p": 0.94
+    },
+    {
+     "n": "Grenada",
+     "v": 1402681481.4815,
+     "p": 0.61
+    },
+    {
+     "n": "St. Kitts and Nevis",
+     "v": 1122388888.8889,
+     "p": 0.49
+    },
+    {
+     "n": "St. Vincent and the Grenadines",
+     "v": 1126477777.7778,
+     "p": 0.49
+    },
+    {
+     "n": "Dominica",
+     "v": 688881481.4815,
+     "p": 0.3
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Money & business"
+  },
+  {
+   "cat": "Food & drink",
+   "q": "A country’s share of the cocoa beans in reviewed craft chocolate bars",
+   "pool": "bean origin",
+   "structure": "partition",
+   "unit": "",
+   "total": 2530.0,
+   "src": [
+    {
+     "name": "Flavors of Cacao via TidyTuesday",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-01-18"
+    }
+   ],
+   "asOf": "2006–2021",
+   "method": "dataset",
+   "conf": "high",
+   "note": "2,500 bars.",
+   "id": "dd89c30fa",
+   "theme": "A country’s share of the cocoa beans in reviewed craft chocolate bars",
+   "deck": "Object",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Venezuela",
+     "v": 253.0,
+     "p": 10.0
+    },
+    {
+     "n": "Peru",
+     "v": 244.0,
+     "p": 9.64
+    },
+    {
+     "n": "Dominican Republic",
+     "v": 226.0,
+     "p": 8.93
+    },
+    {
+     "n": "Ecuador",
+     "v": 219.0,
+     "p": 8.66
+    },
+    {
+     "n": "Madagascar",
+     "v": 177.0,
+     "p": 7.0
+    },
+    {
+     "n": "Blend",
+     "v": 156.0,
+     "p": 6.17
+    },
+    {
+     "n": "Nicaragua",
+     "v": 100.0,
+     "p": 3.95
+    },
+    {
+     "n": "Bolivia",
+     "v": 80.0,
+     "p": 3.16
+    },
+    {
+     "n": "Tanzania",
+     "v": 79.0,
+     "p": 3.12
+    },
+    {
+     "n": "Colombia",
+     "v": 79.0,
+     "p": 3.12
+    },
+    {
+     "n": "Brazil",
+     "v": 78.0,
+     "p": 3.08
+    },
+    {
+     "n": "Belize",
+     "v": 76.0,
+     "p": 3.0
+    },
+    {
+     "n": "Vietnam",
+     "v": 73.0,
+     "p": 2.89
+    },
+    {
+     "n": "Guatemala",
+     "v": 62.0,
+     "p": 2.45
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Food & drink"
+  },
+  {
+   "cat": "Science & nature",
+   "q": "A country’s share of the world’s CO₂ emissions",
+   "pool": "country",
+   "structure": "partition",
+   "unit": "",
+   "total": 38647.414,
+   "src": [
+    {
+     "name": "Our World in Data CO₂ dataset (Global Carbon Project)",
+     "url": "https://github.com/owid/co2-data"
+    }
+   ],
+   "asOf": "2024",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Fossil fuels and industry; top 14.",
+   "id": "dfce897f4",
+   "theme": "A country’s share of the world’s CO₂ emissions",
+   "deck": "World",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "China",
+     "v": 12401.106,
+     "p": 32.09
+    },
+    {
+     "n": "United States",
+     "v": 4911.72,
+     "p": 12.71
+    },
+    {
+     "n": "India",
+     "v": 3175.552,
+     "p": 8.22
+    },
+    {
+     "n": "Russia",
+     "v": 1788.47,
+     "p": 4.63
+    },
+    {
+     "n": "Japan",
+     "v": 969.621,
+     "p": 2.51
+    },
+    {
+     "n": "Iran",
+     "v": 842.602,
+     "p": 2.18
+    },
+    {
+     "n": "Indonesia",
+     "v": 791.918,
+     "p": 2.05
+    },
+    {
+     "n": "Saudi Arabia",
+     "v": 630.765,
+     "p": 1.63
+    },
+    {
+     "n": "South Korea",
+     "v": 584.773,
+     "p": 1.51
+    },
+    {
+     "n": "Germany",
+     "v": 573.925,
+     "p": 1.49
+    },
+    {
+     "n": "Canada",
+     "v": 540.0,
+     "p": 1.4
+    },
+    {
+     "n": "Brazil",
+     "v": 490.744,
+     "p": 1.27
+    },
+    {
+     "n": "Mexico",
+     "v": 471.448,
+     "p": 1.22
+    },
+    {
+     "n": "Türkiye",
+     "v": 467.814,
+     "p": 1.21
+    }
+   ],
+   "diff": "medium",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Science & nature"
+  },
+  {
+   "cat": "TV, film & music",
+   "q": "A film’s share of the worldwide takings of the 2000s’ ten biggest films (in this dataset)",
+   "pool": "film",
+   "structure": "partition",
+   "unit": "",
+   "total": 8045394278.0,
+   "src": [
+    {
+     "name": "The Numbers via FiveThirtyEight (TidyTuesday)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2018/2018-10-23"
+    }
+   ],
+   "asOf": "2000s",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Films with a known budget; not inflation-adjusted.",
+   "id": "d56630dea",
+   "theme": "A film’s share of the worldwide takings of the 2000s’ ten biggest films (in this dataset)",
+   "deck": "Object",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Shrek 2",
+     "v": 937008132.0,
+     "p": 11.65
+    },
+    {
+     "n": "Finding Nemo",
+     "v": 936429370.0,
+     "p": 11.64
+    },
+    {
+     "n": "Harry Potter and the Goblet of Fire",
+     "v": 896911078.0,
+     "p": 11.15
+    },
+    {
+     "n": "Ice Age: Dawn of the Dinosaurs",
+     "v": 859701857.0,
+     "p": 10.69
+    },
+    {
+     "n": "Spider-Man",
+     "v": 821706375.0,
+     "p": 10.21
+    },
+    {
+     "n": "Shrek the Third",
+     "v": 807330936.0,
+     "p": 10.03
+    },
+    {
+     "n": "The Matrix Reloaded",
+     "v": 738576929.0,
+     "p": 9.18
+    },
+    {
+     "n": "Transformers",
+     "v": 708272592.0,
+     "p": 8.8
+    },
+    {
+     "n": "The Twilight Saga: New Moon",
+     "v": 687557727.0,
+     "p": 8.55
+    },
+    {
+     "n": "Ice Age: The Meltdown",
+     "v": 651899282.0,
+     "p": 8.1
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Film & TV"
+  },
+  {
+   "cat": "TV, film & music",
+   "q": "A film’s share of the worldwide takings of the 2010s’ ten biggest films (in this dataset)",
+   "pool": "film",
+   "structure": "partition",
+   "unit": "",
+   "total": 9911384764.0,
+   "src": [
+    {
+     "name": "The Numbers via FiveThirtyEight (TidyTuesday)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2018/2018-10-23"
+    }
+   ],
+   "asOf": "2010s",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Films with a known budget; not inflation-adjusted.",
+   "id": "d1e394d32",
+   "theme": "A film’s share of the worldwide takings of the 2010s’ ten biggest films (in this dataset)",
+   "deck": "Object",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "Jurassic World: Fallen Kingdom",
+     "v": 1304866322.0,
+     "p": 13.17
+    },
+    {
+     "n": "Minions",
+     "v": 1162781621.0,
+     "p": 11.73
+    },
+    {
+     "n": "Despicable Me 3",
+     "v": 1034520868.0,
+     "p": 10.44
+    },
+    {
+     "n": "Zootopia",
+     "v": 1019706594.0,
+     "p": 10.29
+    },
+    {
+     "n": "Despicable Me 2",
+     "v": 975216835.0,
+     "p": 9.84
+    },
+    {
+     "n": "Jumanji: Welcome to the Jungle",
+     "v": 961758540.0,
+     "p": 9.7
+    },
+    {
+     "n": "The Secret Life of Pets",
+     "v": 886767422.0,
+     "p": 8.95
+    },
+    {
+     "n": "Ice Age: Continental Drift",
+     "v": 879765137.0,
+     "p": 8.88
+    },
+    {
+     "n": "The Hunger Games: Catching Fire",
+     "v": 864868047.0,
+     "p": 8.73
+    },
+    {
+     "n": "Wonder Woman",
+     "v": 821133378.0,
+     "p": 8.28
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Film & TV"
+  },
+  {
+   "cat": "Books & words",
+   "q": "An author’s share of all weeks on the New York Times fiction best-seller list, among the 12 authors with the most",
+   "pool": "author",
+   "structure": "partition",
+   "unit": "",
+   "total": null,
+   "items": [
+    {
+     "n": "Danielle Steel",
+     "v": 957.0,
+     "p": 14.95
+    },
+    {
+     "n": "Stephen King",
+     "v": 892.0,
+     "p": 13.93
+    },
+    {
+     "n": "John Grisham",
+     "v": 789.0,
+     "p": 12.32
+    },
+    {
+     "n": "Taylor Caldwell",
+     "v": 524.0,
+     "p": 8.18
+    },
+    {
+     "n": "James A. Michener",
+     "v": 477.0,
+     "p": 7.45
+    },
+    {
+     "n": "Robert Ludlum",
+     "v": 406.0,
+     "p": 6.34
+    },
+    {
+     "n": "Leon Uris",
+     "v": 405.0,
+     "p": 6.33
+    },
+    {
+     "n": "Mary Higgins Clark",
+     "v": 403.0,
+     "p": 6.29
+    },
+    {
+     "n": "David Baldacci",
+     "v": 396.0,
+     "p": 6.19
+    },
+    {
+     "n": "Nicholas Sparks",
+     "v": 390.0,
+     "p": 6.09
+    },
+    {
+     "n": "Tom Clancy",
+     "v": 388.0,
+     "p": 6.06
+    },
+    {
+     "n": "Herman Wouk",
+     "v": 375.0,
+     "p": 5.86
+    }
+   ],
+   "src": [
+    {
+     "name": "New York Times fiction best sellers (Post45 Data Collective) via TidyTuesday",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-05-10",
+     "licence": ""
+    }
+   ],
+   "asOf": "1931–2020",
+   "method": "dataset",
+   "conf": "high",
+   "note": "",
+   "theme": "An author’s share of all weeks on the New York Times fiction best-seller list, among the 12 authors with the most",
+   "deck": "Person",
+   "w": 1,
+   "id": "d2f068610",
+   "broad": false,
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "Books"
+  },
+  {
+   "cat": "History & people",
+   "q": "A type of password’s share of the 500 most common passwords",
+   "pool": "password type",
+   "structure": "partition",
+   "unit": "",
+   "total": 500.0,
+   "src": [
+    {
+     "name": "Information is Beautiful via TidyTuesday",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-01-14"
+    }
+   ],
+   "asOf": "2019",
+   "method": "dataset",
+   "conf": "high",
+   "note": "Information is Beautiful.",
+   "id": "db4fdf2bf",
+   "theme": "A type of password’s share of the 500 most common passwords",
+   "deck": "Object",
+   "w": 1,
+   "broad": true,
+   "items": [
+    {
+     "n": "name",
+     "v": 183.0,
+     "p": 36.6
+    },
+    {
+     "n": "cool-macho",
+     "v": 79.0,
+     "p": 15.8
+    },
+    {
+     "n": "simple-alphanumeric",
+     "v": 61.0,
+     "p": 12.2
+    },
+    {
+     "n": "fluffy",
+     "v": 44.0,
+     "p": 8.8
+    },
+    {
+     "n": "sport",
+     "v": 37.0,
+     "p": 7.4
+    },
+    {
+     "n": "nerdy-pop",
+     "v": 30.0,
+     "p": 6.0
+    },
+    {
+     "n": "animal",
+     "v": 29.0,
+     "p": 5.8
+    },
+    {
+     "n": "password-related",
+     "v": 15.0,
+     "p": 3.0
+    },
+    {
+     "n": "food",
+     "v": 11.0,
+     "p": 2.2
+    },
+    {
+     "n": "rebellious-rude",
+     "v": 11.0,
+     "p": 2.2
+    }
+   ],
+   "diff": "easy",
+   "style": "A",
+   "sample": "n/a (records or official statistics)",
+   "sub": "People & society"
+  }
+ ]
+}

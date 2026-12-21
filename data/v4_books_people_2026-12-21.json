@@ -1,0 +1,3526 @@
+[
+{
+"q": "A book’s share of the Goodreads ratings for Charles Dickens’ 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"A Tale of Two Cities": 677713.0,
+"Great Expectations": 507187.0,
+"A Christmas Carol": 441396.0,
+"Oliver Twist": 253163.0,
+"David Copperfield": 164400.0,
+"Bleak House": 75694.0,
+"A Christmas Carol, The Chimes and The Cricket on the Hearth": 48945.0,
+"Hard Times": 42170.0,
+"Little Dorrit": 36523.0,
+"Nicholas Nickleby": 33384.0,
+"A Christmas Carol and Other Christmas Writings": 32002.0,
+"Our Mutual Friend": 20659.0
+},
+"total": 2333236.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Charles Dickens’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Roald Dahl’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Charlie and the Chocolate Factory": 494747.0,
+"Matilda": 463491.0,
+"James and the Giant Peach": 289737.0,
+"The BFG": 264369.0,
+"The Witches": 234145.0,
+"The Twits": 90334.0,
+"Fantastic Mr. Fox": 75149.0,
+"Charlie and the Great Glass Elevator": 70177.0,
+"George's Marvellous Medicine": 57553.0,
+"Danny the Champion of the World": 45049.0,
+"Boy: Tales of Childhood": 43021.0,
+"Esio Trot": 25196.0
+},
+"total": 2152968.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Roald Dahl’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Agatha Christie’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"And Then There Were None": 456680.0,
+"Murder on the Orient Express": 173662.0,
+"The Mysterious Affair at Styles": 148617.0,
+"Murder at the Vicarage": 100137.0,
+"The Murder of Roger Ackroyd": 84540.0,
+"Death on the Nile": 73537.0,
+"The Man in the Brown Suit": 58728.0,
+"The A.B.C. Murders": 57370.0,
+"The Body in the Library": 42578.0,
+"Evil Under the Sun": 32094.0,
+"A Murder Is Announced": 30212.0,
+"Poirot Investiga": 29408.0
+},
+"total": 1287563.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Agatha Christie’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Terry Pratchett’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Good Omens": 326373.0,
+"The Color of Magic": 225614.0,
+"Mort": 141887.0,
+"Guards! Guards!": 119069.0,
+"Equal Rites": 102658.0,
+"The Light Fantastic": 88768.0,
+"Going Postal": 82064.0,
+"Small Gods": 81526.0,
+"Night Watch": 79117.0,
+"The Wee Free Men": 71650.0,
+"Wyrd Sisters": 69520.0,
+"Reaper Man": 62795.0
+},
+"total": 1451041.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Terry Pratchett’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Neil Gaiman’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"American Gods": 518343.0,
+"Coraline": 343630.0,
+"The Ocean at the End of the Lane": 336251.0,
+"The Graveyard Book": 325451.0,
+"Neverwhere": 301740.0,
+"Stardust": 277184.0,
+"Anansi Boys": 153465.0,
+"Preludes & Nocturnes": 138525.0,
+"Dream Country": 73932.0,
+"The Doll's House": 62308.0,
+"The Sandman: Overture": 53412.0,
+"Smoke and Mirrors": 52735.0
+},
+"total": 2636976.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Neil Gaiman’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Ian McEwan’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Atonement": 365658.0,
+"On Chesil Beach": 50781.0,
+"Saturday": 49409.0,
+"The Children Act": 43775.0,
+"Sweet Tooth": 40143.0,
+"Amsterdam": 34352.0,
+"Enduring Love": 30399.0,
+"Nutshell": 20869.0,
+"Solar": 20041.0,
+"The Cement Garden": 18301.0,
+"The Comfort of Strangers": 10431.0
+},
+"total": 684159.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Ian McEwan’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Philip Pullman’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Golden Compass": 994914.0,
+"The Subtle Knife": 270785.0,
+"The Amber Spyglass": 217610.0,
+"His Dark Materials": 102040.0,
+"The Ruby in the Smoke": 19279.0,
+"Fairy Tales from the Brothers Grimm": 18829.0,
+"Lyra's Oxford": 14684.0
+},
+"total": 1638141.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Philip Pullman’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Margaret Atwood’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Handmaid's Tale": 683564.0,
+"Oryx and Crake": 167177.0,
+"The Blind Assassin": 111284.0,
+"The Year of the Flood": 77159.0,
+"Alias Grace": 60149.0,
+"Cat's Eye": 45091.0,
+"MaddAddam": 41975.0,
+"The Heart Goes Last": 32276.0,
+"The Robber Bride": 31921.0,
+"The Penelopiad": 25698.0,
+"The Edible Woman": 23191.0,
+"Surfacing": 16896.0
+},
+"total": 1316381.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Margaret Atwood’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Ken Follett’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Pillars of the Earth": 495893.0,
+"Fall of Giants": 190478.0,
+"World Without End": 145292.0,
+"Eye of the Needle": 99971.0,
+"Winter of the World": 88328.0,
+"Edge of Eternity": 52737.0,
+"A Dangerous Fortune": 24291.0,
+"Whiteout": 22042.0,
+"Jackdaws": 20382.0,
+"The Key to Rebecca": 19927.0,
+"The Third Twin": 17990.0,
+"The Man From St. Petersburg": 16436.0
+},
+"total": 1193767.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Ken Follett’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Dan Brown’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Angels & Demons": 2078754.0,
+"The Da Vinci Code": 1557292.0,
+"Deception Point": 479733.0,
+"Digital Fortress": 447503.0,
+"The Lost Symbol": 404982.0,
+"Inferno": 345560.0,
+"Angels and Demons / The Da Vinci Code": 18765.0
+},
+"total": 5332589.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Dan Brown’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Arthur Conan Doyle’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"A Study in Scarlet": 220115.0,
+"The Adventures of Sherlock Holmes": 184991.0,
+"The Hound of the Baskervilles": 178563.0,
+"The Complete Sherlock Holmes": 126558.0,
+"The Sign of Four": 72378.0,
+"The Complete Sherlock Holmes, Vol 2": 71825.0,
+"The Memoirs of Sherlock Holmes": 65984.0,
+"The Lost World": 44585.0,
+"The Return of Sherlock Holmes": 37400.0,
+"His Last Bow: 8 Stories": 22141.0,
+"The Valley of Fear": 21503.0,
+"Sherlock Holmes": 18082.0
+},
+"total": 1064125.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Arthur Conan Doyle’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Fyodor Dostoyevsky’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Crime and Punishment": 444675.0,
+"The Brothers Karamazov": 178135.0,
+"The Idiot": 91393.0,
+"Notes from Underground, White Nights, The Dream of a Ridiculous Man, and Selections from The House of the Dead": 66960.0,
+"Notes from Underground": 33812.0,
+"The Gambler": 32540.0,
+"Demons": 25745.0,
+"White Nights": 23285.0,
+"The House of the Dead": 12384.0
+},
+"total": 908929.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Fyodor Dostoyevsky’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Douglas Adams’ most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Hitchhiker's Guide to the Galaxy": 1006479.0,
+"The Ultimate Hitchhiker's Guide to the Galaxy": 238420.0,
+"The Restaurant at the End of the Universe": 172365.0,
+"Life, the Universe and Everything": 145992.0,
+"So Long, and Thanks for All the Fish": 109535.0,
+"Dirk Gently's Holistic Detective Agency": 96230.0,
+"Mostly Harmless": 83424.0,
+"The Long Dark Tea-Time of the Soul": 63769.0,
+"The Salmon of Doubt": 22414.0,
+"Last Chance to See": 15440.0
+},
+"total": 1954068.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Douglas Adams’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Nick Hornby’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"High Fidelity": 150929.0,
+"About a Boy": 112161.0,
+"A Long Way Down": 67676.0,
+"How to Be Good": 44660.0,
+"Juliet, Naked": 34667.0,
+"Fever Pitch": 28121.0,
+"Funny Girl": 21589.0,
+"Slam": 20196.0,
+"Songbook": 11085.0
+},
+"total": 491084.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Nick Hornby’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Jojo Moyes’ most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Me Before You": 741133.0,
+"After You": 175532.0,
+"One Plus One": 105933.0,
+"The Girl You Left Behind": 98231.0,
+"The Last Letter from Your Lover": 52899.0,
+"The Ship of Brides": 16875.0,
+"Silver Bay": 12033.0
+},
+"total": 1202636.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Jojo Moyes’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Sophie Kinsella’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Confessions of a Shopaholic": 558004.0,
+"Can You Keep a Secret?": 293801.0,
+"The Undomestic Goddess": 209361.0,
+"Remember Me?": 182581.0,
+"I've Got Your Number": 154513.0,
+"Twenties Girl": 126192.0,
+"Shopaholic & Baby": 103621.0,
+"Shopaholic Takes Manhattan": 100718.0,
+"Shopaholic Ties the Knot": 93578.0,
+"Shopaholic and Sister": 73740.0,
+"Wedding Night": 59482.0,
+"Mini Shopaholic": 45244.0
+},
+"total": 2000835.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Sophie Kinsella’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Lee Child’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Killing Floor": 182703.0,
+"Die Trying": 73664.0,
+"One Shot": 71439.0,
+"Tripwire": 67495.0,
+"Without Fail": 63467.0,
+"Gone Tomorrow": 59755.0,
+"Running Blind": 57089.0,
+"The Affair": 56437.0,
+"Worth Dying For": 56320.0,
+"61 Hours": 51841.0,
+"The Enemy": 51036.0,
+"Bad Luck and Trouble": 50323.0
+},
+"total": 841569.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Lee Child’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Anthony Horowitz’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Stormbreaker": 72339.0,
+"Scorpia": 45902.0,
+"Point Blank": 42482.0,
+"Skeleton Key": 39330.0,
+"Eagle Strike": 38844.0,
+"Ark Angel": 35573.0,
+"Snakehead": 34398.0,
+"The House of Silk": 29174.0,
+"Crocodile Tears": 24561.0,
+"Scorpia Rising": 24512.0,
+"Raven's Gate": 20257.0,
+"Evil Star": 14255.0
+},
+"total": 421627.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Anthony Horowitz’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Enid Blyton’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Magic Faraway Tree": 27511.0,
+"Five on a Treasure Island": 18381.0,
+"The Enchanted Wood": 17697.0,
+"The Faraway Tree Stories": 13026.0,
+"The Folk of the Faraway Tree": 12578.0,
+"Five Go to Smuggler's Top": 12094.0,
+"Five Run Away Together": 12064.0,
+"First Term at Malory Towers": 11994.0,
+"Five Go Adventuring Again": 11833.0
+},
+"total": 137178.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Enid Blyton’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Bernard Cornwell’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Last Kingdom": 46911.0,
+"The Winter King": 27374.0,
+"The Pale Horseman": 27061.0,
+"Lords of the North": 24501.0,
+"Sword Song": 20580.0,
+"The Archer's Tale": 19367.0,
+"The Burning Land": 18871.0,
+"Azincourt": 17864.0,
+"Excalibur": 15034.0,
+"Sharpe's Tiger": 14602.0,
+"Death of Kings": 13999.0,
+"Enemy of God": 12740.0
+},
+"total": 258904.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Bernard Cornwell’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Philippa Gregory’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Other Boleyn Girl": 399223.0,
+"The Constant Princess": 130800.0,
+"The White Queen": 130446.0,
+"The Queen's Fool": 74843.0,
+"The Boleyn Inheritance": 71070.0,
+"The Red Queen": 49044.0,
+"The Virgin's Lover": 43438.0,
+"The Lady of the Rivers": 38053.0,
+"The Other Queen": 35390.0,
+"The Kingmaker's Daughter": 28940.0,
+"The White Princess": 26092.0,
+"Wideacre": 18758.0
+},
+"total": 1046097.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Philippa Gregory’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Haruki Murakami’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Norwegian Wood": 217817.0,
+"Kafka on the Shore": 195365.0,
+"The Wind-Up Bird Chronicle": 159705.0,
+"1Q84": 138691.0,
+"Colorless Tsukuru Tazaki and His Years of Pilgrimage": 86134.0,
+"Hard-Boiled Wonderland and the End of the World": 77432.0,
+"After Dark": 76692.0,
+"Sputnik Sweetheart": 75465.0,
+"A Wild Sheep Chase": 63449.0,
+"What I Talk About When I Talk About Running": 61740.0,
+"South of the Border, West of the Sun": 60117.0,
+"Dance Dance Dance": 48885.0
+},
+"total": 1261492.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Haruki Murakami’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Paulo Coelho’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Alchemist": 1403995.0,
+"Veronika Decides to Die": 132191.0,
+"Eleven Minutes": 116141.0,
+"By the River Piedra I Sat Down and Wept": 70825.0,
+"The Witch Of Portobello": 58074.0,
+"The Zahir": 56047.0,
+"Brida": 54117.0,
+"The Devil and Miss Prym": 49075.0,
+"The Pilgrimage": 35504.0,
+"Adultery": 32317.0,
+"The Fifth Mountain": 30977.0,
+"Aleph": 26206.0
+},
+"total": 2065469.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Paulo Coelho’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Gabriel García Márquez’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"One Hundred Years of Solitude": 575667.0,
+"Love in the Time of Cholera": 323461.0,
+"Chronicle of a Death Foretold": 81653.0,
+"Memories of My Melancholy Whores": 50285.0,
+"Of Love and Other Demons": 40858.0,
+"El coronel no tiene quien le escriba": 19250.0,
+"The Autumn of the Patriarch": 13673.0,
+"The General in His Labyrinth": 13356.0,
+"Strange Pilgrims": 11691.0,
+"The Story of a Shipwrecked Sailor": 11279.0,
+"No One Writes to the Colonel and Other Stories": 10918.0,
+"Innocent Erendira and Other Stories": 10216.0
+},
+"total": 1162307.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Gabriel García Márquez’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Ernest Hemingway’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Old Man and the Sea": 574328.0,
+"The Sun Also Rises": 303117.0,
+"A Farewell to Arms": 207523.0,
+"For Whom the Bell Tolls": 206219.0,
+"A Moveable Feast": 90690.0,
+"The Complete Short Stories": 30304.0,
+"The Snows of Kilimanjaro and Other Stories": 27093.0,
+"To Have and Have Not": 18970.0,
+"In Our Time": 16010.0,
+"The Garden of Eden": 13852.0,
+"Islands in the Stream": 10717.0
+},
+"total": 1498823.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Ernest Hemingway’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Michael Crichton’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Jurassic Park": 650483.0,
+"The Andromeda Strain": 178917.0,
+"Timeline": 158413.0,
+"Prey": 136307.0,
+"Sphere": 135005.0,
+"Congo": 134422.0,
+"The Lost World": 92767.0,
+"State of Fear": 70300.0,
+"Airframe": 63420.0,
+"Disclosure": 60056.0,
+"Next": 56632.0,
+"Rising Sun": 41025.0
+},
+"total": 1777747.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Michael Crichton’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Jodi Picoult’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"My Sister's Keeper": 887880.0,
+"Nineteen Minutes": 251693.0,
+"The Pact": 235359.0,
+"Plain Truth": 138814.0,
+"The Storyteller": 125264.0,
+"House Rules": 119767.0,
+"The Tenth Circle": 103155.0,
+"Small Great Things": 97404.0,
+"Handle with Care": 95952.0,
+"Leaving Time": 94584.0,
+"Change of Heart": 90401.0,
+"Vanishing Acts": 82770.0
+},
+"total": 2323043.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Jodi Picoult’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for James Patterson’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Along Came a Spider": 318031.0,
+"Kiss the Girls": 279116.0,
+"1st to Die": 242428.0,
+"The Angel Experiment": 183035.0,
+"Suzanne's Diary for Nicholas": 124164.0,
+"School's Out—Forever": 96823.0,
+"Saving the World and Other Extreme Sports": 80114.0,
+"Sam's Letters to Jennifer": 79471.0,
+"2nd Chance": 75300.0,
+"The Beach House": 70371.0,
+"4th of July": 60809.0,
+"Max": 60734.0
+},
+"total": 1670396.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among James Patterson’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Lemony Snicket’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Bad Beginning": 295024.0,
+"The Reptile Room": 141121.0,
+"The Wide Window": 124211.0,
+"The Miserable Mill": 109009.0,
+"The Austere Academy": 103396.0,
+"The Ersatz Elevator": 96706.0,
+"The Vile Village": 95791.0,
+"The Carnivorous Carnival": 86894.0,
+"The Slippery Slope": 84253.0,
+"The Grim Grotto": 76000.0,
+"The Hostile Hospital": 73955.0,
+"The Penultimate Peril": 69718.0
+},
+"total": 1356078.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Lemony Snicket’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Dr. Seuss’ 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Green Eggs and Ham": 461041.0,
+"The Cat in the Hat": 317182.0,
+"Oh, The Places You'll Go!": 260002.0,
+"How the Grinch Stole Christmas!": 256127.0,
+"The Lorax": 230363.0,
+"One Fish, Two Fish, Red Fish, Blue Fish": 122653.0,
+"Horton Hears a Who!": 83229.0,
+"The Sneetches and Other Stories": 55199.0,
+"The Cat in the Hat and Other Dr. Seuss Favorites": 46312.0,
+"Fox in Socks": 44084.0,
+"Mr. Brown Can Moo! Can You?": 43269.0,
+"Hop On Pop": 40069.0
+},
+"total": 1959530.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Dr. Seuss’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Anne Rice’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Interview with the Vampire": 393941.0,
+"The Vampire Lestat": 150967.0,
+"The Queen of the Damned": 117289.0,
+"The Witching Hour": 87921.0,
+"The Tale of the Body Thief": 71768.0,
+"Memnoch the Devil": 67388.0,
+"The Vampire Armand": 57566.0,
+"Lasher": 49919.0,
+"Taltos": 44430.0,
+"The Mummy": 38317.0,
+"Pandora": 37086.0,
+"Merrick": 34850.0
+},
+"total": 1151442.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Anne Rice’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Isaac Asimov’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Foundation": 297588.0,
+"I, Robot": 210219.0,
+"Foundation and Empire": 116241.0,
+"Second Foundation": 105839.0,
+"The Foundation Trilogy": 75211.0,
+"The Caves of Steel": 58121.0,
+"Foundation's Edge": 51866.0,
+"Prelude to Foundation": 45586.0,
+"Foundation and Earth": 42930.0,
+"The Gods Themselves": 39537.0,
+"Forward the Foundation": 34420.0,
+"The Naked Sun": 31536.0
+},
+"total": 1109094.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Isaac Asimov’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Bill Bryson’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"A Walk in the Woods": 264449.0,
+"A Short History of Nearly Everything": 206367.0,
+"Notes from a Small Island": 72421.0,
+"In a Sunburned Country": 66668.0,
+"At Home": 61053.0,
+"I'm a Stranger Here Myself": 49430.0,
+"The Life and Times of the Thunderbolt Kid": 46658.0,
+"Neither Here nor There": 45390.0,
+"The Lost Continent": 42202.0,
+"One Summer: America, 1927": 32545.0,
+"Shakespeare": 29299.0,
+"The Mother Tongue": 26951.0
+},
+"total": 943433.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Bill Bryson’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Ian Fleming’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Casino Royale": 46774.0,
+"From Russia With Love": 22430.0,
+"Live and Let Die": 17626.0,
+"Goldfinger": 15321.0,
+"Moonraker": 14685.0,
+"Doctor No": 13460.0,
+"On Her Majesty's Secret Service": 13203.0,
+"Diamonds Are Forever": 12359.0
+},
+"total": 155858.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Ian Fleming’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Brandon Sanderson’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Final Empire": 238993.0,
+"The Well of Ascension": 171402.0,
+"The Way of Kings": 164477.0,
+"The Hero of Ages": 161085.0,
+"Words of Radiance": 108176.0,
+"Elantris": 105780.0,
+"Steelheart": 102116.0,
+"The Alloy of Law": 84897.0,
+"Warbreaker": 65488.0,
+"Firefight": 50765.0,
+"Shadows of Self": 40479.0,
+"The Emperor's Soul": 39282.0
+},
+"total": 1332940.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Brandon Sanderson’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Robin Hobb’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Assassin's Apprentice": 162482.0,
+"Royal Assassin": 102563.0,
+"Assassin's Quest": 82699.0,
+"Fool's Errand": 56491.0,
+"Fool's Fate": 48391.0,
+"Golden Fool": 48376.0,
+"Ship of Magic": 43191.0,
+"Ship of Destiny": 38169.0,
+"The Mad Ship": 34918.0,
+"Fool's Assassin": 26014.0,
+"The Dragon Keeper": 23753.0,
+"Dragon Haven": 19418.0
+},
+"total": 686465.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Robin Hobb’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Terry Goodkind’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Wizard's First Rule": 188159.0,
+"Stone of Tears": 89987.0,
+"Blood of the Fold": 64653.0,
+"Temple of the Winds": 62708.0,
+"Faith of the Fallen": 56403.0,
+"Soul of the Fire": 51496.0,
+"The Pillars of Creation": 45832.0,
+"Naked Empire": 42066.0,
+"Chainfire": 40856.0,
+"Confessor": 40294.0,
+"Phantom": 37945.0,
+"Debt of Bones": 24194.0
+},
+"total": 744593.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Terry Goodkind’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Diana Gabaldon’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Outlander": 578842.0,
+"Dragonfly in Amber": 210989.0,
+"Voyager": 184208.0,
+"Drums of Autumn": 145728.0,
+"The Fiery Cross": 120438.0,
+"A Breath of Snow and Ashes": 102765.0,
+"An Echo in the Bone": 85495.0,
+"Written in My Own Heart's Blood": 62767.0,
+"Lord John and the Private Matter": 32182.0,
+"The Scottish Prisoner": 21447.0,
+"Lord John and the Brotherhood of the Blade": 17164.0,
+"A Leaf on the Wind of All Hallows": 14414.0
+},
+"total": 1576439.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Diana Gabaldon’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Mitch Albom’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Tuesdays with Morrie": 584397.0,
+"The Five People You Meet in Heaven": 474699.0,
+"For One More Day": 106720.0,
+"The Time Keeper": 79810.0,
+"Have a Little Faith": 63096.0,
+"The First Phone Call from Heaven": 43318.0,
+"The Magic Strings of Frankie Presto": 18828.0
+},
+"total": 1370868.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Mitch Albom’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Jeffrey Archer’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Kane and Abel": 79184.0,
+"Only Time Will Tell": 54311.0,
+"The Sins of the Father": 37091.0,
+"Not a Penny More, Not a Penny Less": 31207.0,
+"The Prodigal Daughter": 27363.0,
+"Best Kept Secret": 26496.0,
+"A Prisoner of Birth": 25192.0,
+"Be Careful What You Wish For": 20765.0,
+"A Matter of Honor": 18434.0,
+"Mightier Than the Sword": 16529.0,
+"Cometh the Hour": 16257.0,
+"As the Crow Flies": 16020.0
+},
+"total": 368849.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Jeffrey Archer’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Alexander McCall Smith’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The No. 1 Ladies' Detective Agency": 189258.0,
+"Tears of the Giraffe": 40316.0,
+"Morality for Beautiful Girls": 32422.0,
+"The Kalahari Typing School for Men": 30378.0,
+"The Full Cupboard of Life": 24766.0,
+"In the Company of Cheerful Ladies": 22324.0,
+"Blue Shoes and Happiness": 21851.0,
+"The Good Husband of Zebra Drive": 20218.0,
+"The Miracle at Speedy Motors": 18599.0,
+"Tea Time for the Traditionally Built": 16847.0,
+"44 Scotland Street": 16768.0,
+"The Sunday Philosophy Club": 16388.0
+},
+"total": 450135.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Alexander McCall Smith’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Marian Keyes’ most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Watermelon": 59134.0,
+"Sushi for Beginners": 57897.0,
+"Rachel's Holiday": 51428.0,
+"Anybody Out There?": 47676.0,
+"Lucy Sullivan Is Getting Married": 39904.0,
+"The Other Side of the Story": 34440.0,
+"Last Chance Saloon": 34161.0,
+"This Charming Man": 30202.0,
+"Angels": 27576.0,
+"The Brightest Star in the Sky": 19749.0,
+"The Woman Who Stole My Life": 13675.0
+},
+"total": 415842.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Marian Keyes’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Maeve Binchy’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Tara Road": 63312.0,
+"Circle of Friends": 47875.0,
+"Evening Class": 34551.0,
+"A Week in Winter": 32533.0,
+"Scarlet Feather": 22198.0,
+"Quentins": 19579.0,
+"Minding Frankie": 18971.0,
+"The Copper Beech": 17989.0,
+"The Glass Lake": 17841.0,
+"Light a Penny Candle": 14547.0,
+"Nights of Rain and Stars": 14137.0,
+"Whitethorn Woods": 11652.0
+},
+"total": 315185.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Maeve Binchy’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Cecelia Ahern’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"P.S. I Love You": 283413.0,
+"Love, Rosie": 78558.0,
+"Thanks for the Memories": 34851.0,
+"If You Could See Me Now": 32562.0,
+"The Book of Tomorrow": 28726.0,
+"A Place Called Here": 26438.0,
+"The Gift": 18442.0,
+"The Time of My Life": 14662.0,
+"One Hundred Names": 13925.0,
+"How to Fall in Love": 13026.0
+},
+"total": 544603.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Cecelia Ahern’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Robert Louis Stevenson’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Treasure Island": 310515.0,
+"The Strange Case of Dr. Jekyll and Mr. Hyde": 259652.0,
+"The Strange Case of Dr. Jekyll and Mr. Hyde and Other Tales of Terror": 80649.0,
+"Kidnapped": 48520.0,
+"The Strange Case of Dr. Jekyll and Mr. Hyde and Other Stories": 25784.0,
+"A Child's Garden of Verses": 21600.0,
+"The Black Arrow": 13696.0
+},
+"total": 760416.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Robert Louis Stevenson’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Janet Evanovich’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"One for the Money": 403315.0,
+"Two for the Dough": 127548.0,
+"Three to Get Deadly": 118305.0,
+"Four to Score": 111633.0,
+"Hot Six": 103204.0,
+"High Five": 101162.0,
+"Seven Up": 98706.0,
+"Hard Eight": 97450.0,
+"To the Nines": 93412.0,
+"Eleven on Top": 88853.0,
+"Ten Big Ones": 80895.0,
+"Twelve Sharp": 79373.0
+},
+"total": 1503856.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Janet Evanovich’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Charlaine Harris’ 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Dead Until Dark": 444824.0,
+"Dead to the World": 210205.0,
+"Living Dead in Dallas": 209338.0,
+"Club Dead": 197558.0,
+"Dead as a Doornail": 179156.0,
+"All Together Dead": 173654.0,
+"Definitely Dead": 172955.0,
+"From Dead to Worse": 161814.0,
+"Dead and Gone": 156932.0,
+"Dead in the Family": 138027.0,
+"Dead Reckoning": 106041.0,
+"Deadlocked": 82602.0
+},
+"total": 2233106.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Charlaine Harris’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Richelle Mead’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Vampire Academy": 455151.0,
+"Shadow Kiss": 278963.0,
+"Frostbite": 270065.0,
+"Blood Promise": 244376.0,
+"Spirit Bound": 235076.0,
+"Last Sacrifice": 217652.0,
+"Bloodlines": 146134.0,
+"The Golden Lily": 91787.0,
+"The Indigo Spell": 77721.0,
+"The Fiery Heart": 53804.0,
+"Succubus Blues": 47172.0,
+"Silver Shadows": 42572.0
+},
+"total": 2160473.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Richelle Mead’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Shel Silverstein’s most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Where the Sidewalk Ends": 1023781.0,
+"The Giving Tree": 708287.0,
+"A Light in the Attic": 304514.0,
+"Falling Up": 114990.0,
+"The Missing Piece": 22049.0,
+"Every Thing on It": 11630.0,
+"The Missing Piece Meets the Big O": 10135.0
+},
+"total": 2195386.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Shel Silverstein’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Nora Roberts’ 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Vision in White": 107747.0,
+"The Next Always": 63081.0,
+"Blue Dahlia": 60144.0,
+"Born in Fire": 59283.0,
+"Dance Upon the Air": 54488.0,
+"Jewels of the Sun": 52743.0,
+"Key of Light": 50290.0,
+"Sea Swept": 50100.0,
+"The Witness": 49415.0,
+"Bed of Roses": 48488.0,
+"Happy Ever After": 45829.0,
+"Morrigan's Cross": 45161.0
+},
+"total": 686769.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Nora Roberts’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Kurt Vonnegut Jr.’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Slaughterhouse-Five": 891762.0,
+"Cat's Cradle": 274153.0,
+"Breakfast of Champions": 187177.0,
+"The Sirens of Titan": 83867.0,
+"Mother Night": 57090.0,
+"Galápagos": 54131.0,
+"God Bless You, Mr. Rosewater": 45412.0,
+"Welcome to the Monkey House": 42825.0,
+"Player Piano": 36724.0,
+"A Man Without a Country": 32094.0,
+"Slapstick, or Lonesome No More!": 29477.0,
+"Bluebeard": 28764.0
+},
+"total": 1763476.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Kurt Vonnegut Jr.’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Orson Scott Card’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Ender's Game": 873417.0,
+"Speaker for the Dead": 182764.0,
+"Ender's Shadow": 125744.0,
+"Xenocide": 115183.0,
+"Children of the Mind": 81375.0,
+"Shadow of the Hegemon": 62261.0,
+"Shadow Puppets": 46456.0,
+"Shadow of the Giant": 41690.0,
+"Ender in Exile": 38419.0,
+"Earth Unaware": 29693.0,
+"Seventh Son": 29331.0,
+"Enchantment": 23158.0
+},
+"total": 1649491.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Orson Scott Card’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Jim Butcher’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Storm Front": 219442.0,
+"Fool Moon": 122158.0,
+"Grave Peril": 106419.0,
+"Summer Knight": 98512.0,
+"Death Masks": 90864.0,
+"Blood Rites": 86375.0,
+"Dead Beat": 84049.0,
+"Proven Guilty": 80690.0,
+"White Night": 80439.0,
+"Small Favor": 76253.0,
+"Furies of Calderon": 74537.0,
+"Changes": 72481.0
+},
+"total": 1192219.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Jim Butcher’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Robert Jordan’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Eye of the World": 272983.0,
+"The Great Hunt": 172500.0,
+"The Dragon Reborn": 164783.0,
+"The Shadow Rising": 130562.0,
+"The Fires of Heaven": 104317.0,
+"The Gathering Storm": 100343.0,
+"Towers of Midnight": 98092.0,
+"Lord of Chaos": 97883.0,
+"A Crown of Swords": 93771.0,
+"The Path of Daggers": 82129.0,
+"Winter's Heart": 77514.0,
+"Knife of Dreams": 77436.0
+},
+"total": 1472313.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Robert Jordan’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for P.C. Cast’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Marked": 371020.0,
+"Betrayed": 213261.0,
+"Untamed": 198350.0,
+"Chosen": 188550.0,
+"Hunted": 146051.0,
+"Tempted": 137910.0,
+"Burned": 129493.0,
+"Awakened": 107548.0,
+"Destined": 63949.0,
+"Hidden": 42232.0,
+"Marked / Betrayed / Chosen / Untamed": 22440.0,
+"Revealed": 21187.0
+},
+"total": 1641991.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among P.C. Cast’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Dean Koontz’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Odd Thomas": 213895.0,
+"Watchers": 113984.0,
+"Intensity": 61292.0,
+"Forever Odd": 59864.0,
+"Phantoms": 58299.0,
+"Brother Odd": 52377.0,
+"Velocity": 51074.0,
+"Lightning": 47213.0,
+"The Husband": 38254.0,
+"False Memory": 38019.0,
+"Odd Hours": 36362.0,
+"Strangers": 36258.0
+},
+"total": 806891.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Dean Koontz’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for J.R. Ward’s 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Dark Lover": 238633.0,
+"Lover Eternal": 146205.0,
+"Lover Awakened": 142754.0,
+"Lover Revealed": 106471.0,
+"Lover Unbound": 104818.0,
+"Lover Enshrined": 93405.0,
+"Lover Avenged": 92514.0,
+"Lover Mine": 90079.0,
+"Lover Unleashed": 73613.0,
+"Lover Reborn": 64189.0,
+"Lover at Last": 51967.0,
+"Covet": 41959.0
+},
+"total": 1246607.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among J.R. Ward’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Kiera Cass’ most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Selection": 539091.0,
+"The Elite": 269816.0,
+"The One": 237039.0,
+"The Heir": 126852.0,
+"The Crown": 72531.0,
+"The Prince": 55572.0,
+"The Guard": 34837.0,
+"The Siren": 32274.0,
+"The Selection Stories": 25596.0,
+"The Queen": 24726.0,
+"Happily Ever After": 18380.0
+},
+"total": 1436714.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Kiera Cass’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for David Sedaris’ most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Me Talk Pretty One Day": 514276.0,
+"Naked": 204766.0,
+"Dress Your Family in Corduroy and Denim": 204247.0,
+"When You Are Engulfed in Flames": 156976.0,
+"Holidays on Ice": 90898.0,
+"Let's Explore Diabetes with Owls": 90335.0,
+"Squirrel Seeks Chipmunk": 50577.0,
+"Barrel Fever": 45740.0,
+"SantaLand Diaries": 38509.0
+},
+"total": 1396324.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among David Sedaris’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for Sarah J. Maas’ 12 most-rated books",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Throne of Glass": 327865.0,
+"A Court of Thorns and Roses": 188723.0,
+"Crown of Midnight": 184381.0,
+"Heir of Fire": 142858.0,
+"A Court of Mist and Fury": 126491.0,
+"Queen of Shadows": 114854.0,
+"Empire of Storms": 74241.0,
+"A Court of Wings and Ruin": 68830.0,
+"The Assassin's Blade": 62872.0,
+"The Assassin and the Pirate Lord": 21820.0,
+"The Assassin and the Desert": 19932.0,
+"The Assassin and the Empire": 17997.0
+},
+"total": 1350864.0,
+"asOf": "2017",
+"note": "Ratings counted across all editions, among Sarah J. Maas’s books in Goodreads’ 10,000 most-rated.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated books first published before 1900",
+"cat": "Books",
+"pool": "author",
+"items": {
+"William Shakespeare": 4759300.0,
+"Jane Austen": 4371603.0,
+"Charles Dickens": 2379183.0,
+"Mark Twain": 1808499.0,
+"Louisa May Alcott": 1461006.0,
+"Charlotte Brontë": 1372216.0,
+"Oscar Wilde": 1001711.0,
+"Emily Brontë": 1001135.0,
+"Alexandre Dumas": 910672.0,
+"Fyodor Dostoyevsky": 908929.0,
+"Mary Wollstonecraft Shelley": 883563.0,
+"Robert Louis Stevenson": 760416.0,
+"Edgar Allan Poe": 756651.0,
+"Leo Tolstoy": 746685.0,
+"Victor Hugo": 693553.0,
+"Bram Stoker": 689739.0,
+"Arthur Conan Doyle": 684321.0,
+"H.G. Wells": 651447.0,
+"Lewis Carroll": 588914.0,
+"Nathaniel Hawthorne": 587961.0
+},
+"total": 37523529.0,
+"asOf": "2017",
+"note": "Ratings across all editions; the 10,000 most-rated books on Goodreads.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated books first published 1900–1959",
+"cat": "Books",
+"pool": "author",
+"items": {
+"J.R.R. Tolkien": 5508442.0,
+"George Orwell": 4247696.0,
+"C.S. Lewis": 4231243.0,
+"F. Scott Fitzgerald": 2989508.0,
+"John Steinbeck": 2733063.0,
+"J.D. Salinger": 2278344.0,
+"Anne Frank": 2024493.0,
+"Agatha Christie": 1733159.0,
+"William Golding": 1671484.0,
+"Ray Bradbury": 1430515.0,
+"Ernest Hemingway": 1383564.0,
+"Aldous Huxley": 1229117.0,
+"E.B. White": 1175316.0,
+"L.M. Montgomery": 1121500.0,
+"Isaac Asimov": 952259.0,
+"Frances Hodgson Burnett": 908082.0,
+"Laura Ingalls Wilder": 900062.0,
+"Margaret Mitchell": 897303.0,
+"Antoine de Saint-Exupéry": 859286.0,
+"Dr. Seuss": 755918.0
+},
+"total": 64347200.0,
+"asOf": "2017",
+"note": "Ratings across all editions; the 10,000 most-rated books on Goodreads.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated books first published 1960–1989",
+"cat": "Books",
+"pool": "author",
+"items": {
+"Stephen King": 5151878.0,
+"Harper Lee": 3340896.0,
+"Roald Dahl": 2212602.0,
+"Shel Silverstein": 2068766.0,
+"Kurt Vonnegut Jr.": 1660842.0,
+"Douglas Adams": 1624012.0,
+"Paulo Coelho": 1456453.0,
+"Orson Scott Card": 1135363.0,
+"Dr. Seuss": 1107347.0,
+"Gabriel García Márquez": 1059473.0,
+"Madeleine L'Engle": 892114.0,
+"Frank Herbert": 880641.0,
+"Terry Pratchett": 859308.0,
+"Margaret Atwood": 768742.0,
+"Anne Rice": 757613.0,
+"S.E. Hinton": 719464.0,
+"Maurice Sendak": 675949.0,
+"William Goldman": 674481.0,
+"Ken Follett": 643958.0,
+"John Irving": 631836.0
+},
+"total": 79996852.0,
+"asOf": "2017",
+"note": "Ratings across all editions; the 10,000 most-rated books on Goodreads.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "An author’s share of the Goodreads ratings for the most-rated books first published in the 1990s",
+"cat": "Books",
+"pool": "author",
+"items": {
+"J.K. Rowling": 8924606.0,
+"George R.R. Martin": 2085944.0,
+"John Grisham": 1867951.0,
+"Nicholas Sparks": 1828331.0,
+"Stephen King": 1805823.0,
+"Arthur Golden": 1418172.0,
+"Lois Lowry": 1345445.0,
+"Philip Pullman": 1265699.0,
+"Terry Pratchett": 1194652.0,
+"Robert Jordan": 1155435.0,
+"Diana Gabaldon": 1119767.0,
+"Neil Gaiman": 1099822.0,
+"Michael Crichton": 1066164.0,
+"Jon Krakauer": 982044.0,
+"Stephen Chbosky": 954905.0,
+"Janet Evanovich": 861963.0,
+"James Patterson": 849067.0,
+"Helen Fielding": 836097.0,
+"Louis Sachar": 781138.0,
+"Barbara Kingsolver": 664028.0
+},
+"total": 79395944.0,
+"asOf": "2017",
+"note": "Ratings across all editions; the 10,000 most-rated books on Goodreads.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 1997",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Harry Potter and the Philosopher's Stone": 4800065.0,
+"Memoirs of a Geisha": 1418172.0,
+"Tuesdays with Morrie": 584397.0,
+"The Red Tent": 449217.0,
+"Ella Enchanted": 345749.0,
+"Into Thin Air": 301593.0,
+"The Subtle Knife": 270785.0,
+"A Walk in the Woods": 264449.0,
+"Naked": 204766.0,
+"Cold Mountain": 190137.0,
+"Guns, Germs, and Steel": 185443.0,
+"Killing Floor": 182703.0
+},
+"total": 9197476.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2000",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Angels & Demons": 2078754.0,
+"Harry Potter and the Goblet of Fire": 1868642.0,
+"Confessions of a Shopaholic": 558004.0,
+"A Storm of Swords": 527644.0,
+"Me Talk Pretty One Day": 514276.0,
+"The Tipping Point": 499066.0,
+"Stargirl": 245315.0,
+"Storm Front": 219442.0,
+"The Amber Spyglass": 217610.0,
+"The Princess Diaries": 200671.0,
+"Because of Winn-Dixie": 159075.0,
+"The Amazing Adventures of Kavalier & Clay": 156603.0
+},
+"total": 7245102.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2003",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Kite Runner": 1878095.0,
+"Harry Potter and the Order of the Phoenix": 1840548.0,
+"The Da Vinci Code": 1557292.0,
+"The Time Traveler's Wife": 1308667.0,
+"The Curious Incident of the Dog in the Night-Time": 915790.0,
+"The Devil Wears Prada": 679845.0,
+"The Five People You Meet in Heaven": 474699.0,
+"The Devil in the White City": 350607.0,
+"Inkheart": 301414.0,
+"Can You Keep a Secret?": 293801.0,
+"P.S. I Love You": 283413.0,
+"Odd Thomas": 213895.0
+},
+"total": 10098066.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2005",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Twilight": 3916824.0,
+"The Girl with the Dragon Tattoo": 1929834.0,
+"Harry Potter and the Half-Blood Prince": 1785676.0,
+"The Lightning Thief": 1411114.0,
+"The Book Thief": 1287798.0,
+"Looking for Alaska": 831285.0,
+"The Glass Castle": 637866.0,
+"Freakonomics": 549301.0,
+"The Memory Keeper's Daughter": 510582.0,
+"A Feast for Crows": 481130.0,
+"Uglies": 464589.0,
+"Marley and Me": 379348.0
+},
+"total": 14185347.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2008",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Hunger Games": 4942365.0,
+"Breaking Dawn": 1107709.0,
+"The Host": 777560.0,
+"Paper Towns": 655271.0,
+"City of Ashes": 586008.0,
+"The Battle of the Labyrinth": 537708.0,
+"The Last Song": 438429.0,
+"The Guernsey Literary and Potato Peel Pie Society": 423672.0,
+"Outliers": 369126.0,
+"The Graveyard Book": 325451.0,
+"Graceling": 296630.0,
+"The Lucky One": 281323.0
+},
+"total": 10741252.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2010",
+"cat": "Books",
+"pool": "book",
+"items": {
+"Mockingjay": 1870748.0,
+"Room": 556327.0,
+"Matched": 530680.0,
+"Unbroken": 528552.0,
+"Clockwork Angel": 515759.0,
+"The Lost Hero": 489495.0,
+"The Immortal Life of Henrietta Lacks": 404440.0,
+"The Scorch Trials": 346307.0,
+"Anna and the French Kiss": 285344.0,
+"Safe Haven": 274974.0,
+"I Am Number Four": 270195.0,
+"Will Grayson, Will Grayson": 254305.0
+},
+"total": 6327126.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2012",
+"cat": "Books",
+"pool": "book",
+"items": {
+"The Fault in Our Stars": 2478609.0,
+"Gone Girl": 1626519.0,
+"Insurgent": 947338.0,
+"Me Before You": 741133.0,
+"Fifty Shades Freed": 610116.0,
+"The Selection": 539091.0,
+"The Martian": 529702.0,
+"Cinder": 454146.0,
+"Wild": 420903.0,
+"Bared to You": 386136.0,
+"Wonder": 377791.0,
+"City of Lost Souls": 327869.0
+},
+"total": 9439353.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A book’s share of the Goodreads ratings for the 12 most-rated books first published in 2014",
+"cat": "Books",
+"pool": "book",
+"items": {
+"All the Light We Cannot See": 547827.0,
+"Big Little Lies": 371433.0,
+"We Were Liars": 298780.0,
+"Yes Please": 274223.0,
+"The One": 237039.0,
+"City of Heavenly Fire": 203325.0,
+"The Invention of Wings": 193774.0,
+"Station Eleven": 189380.0,
+"Cress": 177466.0,
+"I'll Give You the Sun": 153584.0,
+"To All the Boys I've Loved Before": 151311.0,
+"Mr. Mercedes": 148491.0
+},
+"total": 2946633.0,
+"asOf": "2017",
+"note": "Ratings across all editions, from Goodreads’ 10,000 most-rated books.",
+"src": [
+[
+"goodbooks-10k (Zygmunt Zając), Goodreads ratings",
+"https://github.com/zygmuntz/goodbooks-10k"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A language’s share of Project Gutenberg’s books that aren’t in English",
+"cat": "Books",
+"pool": "language",
+"items": {
+"Latin": 116.0,
+"Spanish": 909.0,
+"French": 4091.0,
+"Italian": 1077.0,
+"Japanese": 22.0,
+"German": 2365.0,
+"Swedish": 244.0,
+"Danish": 81.0,
+"Welsh": 12.0,
+"Portuguese": 671.0,
+"Dutch": 1186.0,
+"Greek": 219.0,
+"Chinese": 443.0,
+"Hebrew": 7.0,
+"Russian": 9.0,
+"Polish": 32.0,
+"Finnish": 3388.0,
+"Esperanto": 125.0,
+"Norwegian": 24.0,
+"Czech": 13.0,
+"Tagalog": 58.0,
+"Catalan": 69.0,
+"Icelandic": 8.0,
+"Interlingua": 1.0,
+"Irish": 5.0,
+"Afrikaans": 17.0,
+"Middle English": 3.0,
+"Hungarian": 616.0
+},
+"total": 15887.0,
+"asOf": "2025",
+"note": "Single-language books only.",
+"src": [
+[
+"Project Gutenberg metadata (gutenbergr, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-06-03"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of John Grisham’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"The Pelican Brief": 49.0,
+"The Client": 48.0,
+"The Firm": 47.0,
+"Skipping Christmas": 35.0,
+"The Brethren": 31.0,
+"The Partner": 30.0,
+"The Testament": 30.0,
+"The Chamber": 27.0,
+"The Street Lawyer": 27.0,
+"The Rainmaker": 26.0,
+"The King of Torts": 23.0,
+"The Runaway Jury": 23.0
+},
+"total": 789.0,
+"asOf": "2020",
+"note": "Weeks for John Grisham’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Nicholas Sparks’ weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"The Notebook": 56.0,
+"Message in a Bottle": 29.0,
+"A Walk to Remember": 22.0,
+"The Last Song": 22.0,
+"Two by Two": 21.0,
+"A Bend in the Road": 20.0,
+"See Me": 18.0,
+"At First Sight": 18.0,
+"The Best of Me": 17.0,
+"The Choice": 17.0,
+"True Believer": 17.0,
+"Every Breath": 16.0
+},
+"total": 390.0,
+"asOf": "2020",
+"note": "Weeks for Nicholas Sparks’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Tom Clancy’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Red Storm Rising": 50.0,
+"Clear and Present Danger": 44.0,
+"The Cardinal of the Kremlin": 41.0,
+"Patriot Games": 38.0,
+"Without Remorse": 32.0,
+"The Hunt for Red October": 29.0,
+"The Sum of All Fears": 29.0,
+"Debt of Honor": 25.0,
+"Rainbow Six": 25.0,
+"Executive Orders": 24.0,
+"The Bear and the Dragon": 21.0,
+"Red Rabbit": 17.0
+},
+"total": 388.0,
+"asOf": "2020",
+"note": "Weeks for Tom Clancy’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of John le Carré’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"The Spy Who Came in from the Cold": 56.0,
+"Tinker, Tailor, Soldier, Spy": 40.0,
+"The Little Drummer Girl": 34.0,
+"A Small Town in Germany": 28.0,
+"Smiley's People": 28.0,
+"A Perfect Spy": 24.0,
+"The Honorable Schoolboy": 21.0,
+"The Russia House": 21.0,
+"The Night Manager": 13.0,
+"The Honourable Schoolboy": 12.0,
+"The Secret Pilgrim": 12.0,
+"Our Game": 9.0
+},
+"total": 344.0,
+"asOf": "2020",
+"note": "Weeks for John le Carré’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Ken Follett’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Triple": 34.0,
+"The Key to Rebecca": 30.0,
+"World Without End": 26.0,
+"Lie Down with Lions": 24.0,
+"The Man from St. Petersburg": 23.0,
+"Night Over Water": 19.0,
+"Eye of the Needle": 17.0,
+"Edge of Eternity": 15.0,
+"A Column of Fire": 15.0,
+"Fall of Giants": 14.0,
+"Winter of the World": 14.0,
+"A Dangerous Fortune": 14.0
+},
+"total": 325.0,
+"asOf": "2020",
+"note": "Weeks for Ken Follett’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Daphne du Maurier’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"My Cousin Rachel": 36.0,
+"Mary Anne": 34.0,
+"The Scapegoat": 31.0,
+"The House on the Strand": 30.0,
+"The King's General": 28.0,
+"Kiss Me Again, Stranger": 24.0,
+"The Glass Blowers": 24.0,
+"The Parasites": 21.0,
+"Hungry Hill": 15.0,
+"The Flight of the Falcon": 14.0,
+"Frenchman's Creek": 10.0,
+"The Breaking Point": 7.0
+},
+"total": 275.0,
+"asOf": "2020",
+"note": "Weeks for Daphne du Maurier’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Michael Crichton’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"The Andromeda Strain": 30.0,
+"The Lost World": 24.0,
+"The Great Train Robbery": 23.0,
+"Disclosure": 22.0,
+"Rising Sun": 21.0,
+"The Terminal Man": 19.0,
+"Airframe": 17.0,
+"Timeline": 17.0,
+"Prey": 15.0,
+"Jurassic Park": 14.0,
+"Sphere": 13.0,
+"State of Fear": 13.0
+},
+"total": 266.0,
+"asOf": "2020",
+"note": "Weeks for Michael Crichton’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Frederick Forsyth’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"The Odessa File": 48.0,
+"The Day of the Jackal": 36.0,
+"The Dogs of War": 35.0,
+"The Devil's Alternative": 29.0,
+"The Fourth Protocol": 29.0,
+"The Negotiator": 18.0,
+"The Fist of God": 10.0,
+"The Deceiver": 8.0,
+"The Afghan": 5.0,
+"No Comebacks": 4.0,
+"The Cobra": 4.0,
+"Icon": 2.0
+},
+"total": 233.0,
+"asOf": "2020",
+"note": "Weeks for Frederick Forsyth’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Jeffrey Archer’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Kane & Abel": 29.0,
+"The Prodigal Daughter": 22.0,
+"First Among Equals": 18.0,
+"As the Crow Flies": 18.0,
+"A Matter of Honor": 17.0,
+"Honor Among Thieves": 8.0,
+"Sons of Fortune": 8.0,
+"The Fourth Estate": 8.0,
+"The Eleventh Commandment": 6.0,
+"Be Careful What You Wish for": 6.0,
+"A Prisoner of Birth": 5.0,
+"Best Kept Secret": 5.0
+},
+"total": 176.0,
+"asOf": "2020",
+"note": "Weeks for Jeffrey Archer’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Kurt Vonnegut’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Jailbird": 31.0,
+"Breakfast of Champions": 28.0,
+"Slapstick": 24.0,
+"Galapagos": 17.0,
+"Slaughterhouse Five": 16.0,
+"Deadeye Dick": 14.0,
+"Bluebeard": 11.0,
+"Hocus Pocus": 7.0,
+"Timequake": 5.0
+},
+"total": 153.0,
+"asOf": "2020",
+"note": "Weeks for Kurt Vonnegut’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Jodi Picoult’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Small Great Things": 23.0,
+"Nineteen Minutes": 13.0,
+"Leaving Time": 12.0,
+"Handle with Care": 10.0,
+"House Rules": 9.0,
+"Sing You Home": 9.0,
+"A Spark of Light": 8.0,
+"The Book of Two Ways": 8.0,
+"The Storyteller": 8.0,
+"Change of Heart": 8.0,
+"Lone Wolf": 7.0,
+"The Tenth Circle": 7.0
+},
+"total": 128.0,
+"asOf": "2020",
+"note": "Weeks for Jodi Picoult’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Agatha Christie’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Curtain": 33.0,
+"Sleeping Murder": 26.0,
+"Passenger to Frankfurt": 25.0,
+"Postern of Fate": 14.0,
+"Nemesis": 11.0,
+"Elephants Can Remember": 10.0,
+"Murder in the Calais Coach": 3.0,
+"Mr. Parker Pyne, Detective": 2.0,
+"Death in the Air": 1.0,
+"By the Pricking of My Thumbs": 1.0
+},
+"total": 126.0,
+"asOf": "2020",
+"note": "Weeks for Agatha Christie’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Lee Child’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"The Midnight Line": 12.0,
+"Night School": 11.0,
+"Past Tense": 11.0,
+"Blue Moon": 11.0,
+"Personal": 10.0,
+"Make Me": 7.0,
+"Never Go Back": 7.0,
+"The Affair": 7.0,
+"A Wanted Man": 6.0,
+"No Middle Name": 6.0,
+"61 Hours": 6.0,
+"Gone Tomorrow": 5.0
+},
+"total": 122.0,
+"asOf": "2020",
+"note": "Weeks for Lee Child’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A novel’s share of Maeve Binchy’s weeks on the New York Times fiction bestseller list",
+"cat": "Books",
+"pool": "novel",
+"items": {
+"Tara Road": 23.0,
+"Circle of Friends": 12.0,
+"Evening Class": 12.0,
+"The Glass Lake": 11.0,
+"A Week in Winter": 9.0,
+"Scarlet Feather": 9.0,
+"Whitethorn Woods": 8.0,
+"Heart and Soul": 6.0,
+"Quentins": 6.0,
+"Chestnut Street": 5.0,
+"Nights of Rain and Stars": 4.0,
+"This Year It Will Be Different": 4.0
+},
+"total": 114.0,
+"asOf": "2020",
+"note": "Weeks for Maeve Binchy’s 12 longest-charting novels, out of all their weeks on the list.",
+"src": [
+[
+"Post45 Data Collective, NYT Hardcover Fiction Bestsellers 1931–2020",
+"https://data.post45.org/our-data/"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country of origin’s share of the world’s refugees in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Afghanistan": 3054699.0,
+"Iraq": 1683576.0,
+"Somalia": 770141.0,
+"DR Congo": 476691.0,
+"Myanmar": 415662.0,
+"Colombia": 395579.0,
+"Sudan": 387265.0,
+"Viet Nam": 338707.0,
+"Eritrea": 222457.0,
+"China": 184601.0,
+"Serbia and Kosovo: S/RES/1244 (1999)": 183284.0,
+"Central African Republic": 164902.0,
+"Turkey": 146785.0,
+"Sri Lanka": 141064.0,
+"Angola": 134851.0,
+"Western Sahara": 116411.0,
+"Rwanda": 115519.0,
+"Russia": 111944.0,
+"Palestinian": 93312.0,
+"Burundi": 84053.0
+},
+"total": 10381720.0,
+"asOf": "2010",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country they fled.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A host country’s share of the world’s refugees in 2010",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Pakistan": 1900619.0,
+"Iran": 1073363.0,
+"Syria": 1005471.0,
+"Germany": 594250.0,
+"Jordan": 450908.0,
+"Kenya": 402891.0,
+"Chad": 347931.0,
+"China": 300984.0,
+"United States": 264505.0,
+"United Kingdom": 238133.0,
+"Bangladesh": 229256.0,
+"Venezuela": 201544.0,
+"France": 200687.0,
+"Yemen": 190088.0,
+"India": 184814.0,
+"Sudan": 178305.0,
+"DR Congo": 166333.0,
+"Canada": 165544.0,
+"Ethiopia": 154288.0,
+"Uganda": 135799.0
+},
+"total": 10381720.0,
+"asOf": "2010",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country hosting them.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country of origin’s share of the world’s refugees in 2014",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Syria": 3887490.0,
+"Afghanistan": 2596259.0,
+"Somalia": 1106430.0,
+"Sudan": 665956.0,
+"South Sudan": 616206.0,
+"DR Congo": 516765.0,
+"Myanmar": 479006.0,
+"Central African Republic": 412028.0,
+"Iraq": 369960.0,
+"Eritrea": 363081.0,
+"Colombia": 360291.0,
+"Pakistan": 335947.0,
+"Viet Nam": 313420.0,
+"Ukraine": 237617.0,
+"China": 210793.0,
+"Mali": 139249.0,
+"Sri Lanka": 121991.0,
+"Western Sahara": 116478.0,
+"Palestinian": 97207.0,
+"Nigeria": 90936.0
+},
+"total": 14283151.0,
+"asOf": "2014",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country they fled.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A host country’s share of the world’s refugees in 2014",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Turkey": 1587365.0,
+"Pakistan": 1505521.0,
+"Lebanon": 1154029.0,
+"Iran": 982025.0,
+"Ethiopia": 659520.0,
+"Jordan": 654131.0,
+"Kenya": 551351.0,
+"Chad": 452897.0,
+"Uganda": 385503.0,
+"China": 301052.0,
+"Afghanistan": 300421.0,
+"Sudan": 277818.0,
+"Iraq": 271137.0,
+"United States": 267214.0,
+"Cameroon": 264122.0,
+"Yemen": 257637.0,
+"France": 252248.0,
+"South Sudan": 248152.0,
+"Egypt": 236085.0,
+"Russia": 235732.0
+},
+"total": 14283151.0,
+"asOf": "2014",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country hosting them.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country of origin’s share of the world’s refugees in 2018",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Syria": 6654374.0,
+"Afghanistan": 2681267.0,
+"South Sudan": 2285301.0,
+"Myanmar": 1145149.0,
+"Somalia": 949637.0,
+"Sudan": 724787.0,
+"DR Congo": 720302.0,
+"Central African Republic": 590858.0,
+"Eritrea": 507260.0,
+"Burundi": 387850.0,
+"Iraq": 372332.0,
+"Viet Nam": 334464.0,
+"Nigeria": 276834.0,
+"Rwanda": 247469.0,
+"China": 212039.0,
+"Mali": 158267.0,
+"Colombia": 138583.0,
+"Pakistan": 132248.0,
+"Iran": 129941.0,
+"Western Sahara": 116790.0
+},
+"total": 20143013.0,
+"asOf": "2018",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country they fled.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A host country’s share of the world’s refugees in 2018",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Turkey": 3681688.0,
+"Pakistan": 1404008.0,
+"Uganda": 1165646.0,
+"Sudan": 1078280.0,
+"Germany": 1063835.0,
+"Iran": 979435.0,
+"Lebanon": 949653.0,
+"Bangladesh": 906640.0,
+"Ethiopia": 903226.0,
+"Jordan": 715298.0,
+"DR Congo": 529065.0,
+"Chad": 451203.0,
+"Kenya": 421243.0,
+"Cameroon": 380327.0,
+"France": 368345.0,
+"China": 321758.0,
+"United States": 313242.0,
+"South Sudan": 291838.0,
+"Iraq": 283018.0,
+"Tanzania": 278322.0
+},
+"total": 20143013.0,
+"asOf": "2018",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country hosting them.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country of origin’s share of the world’s refugees in 2022",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Syria": 6547818.0,
+"Ukraine": 5679880.0,
+"Afghanistan": 5661675.0,
+"South Sudan": 2294983.0,
+"Myanmar": 1253111.0,
+"DR Congo": 931903.0,
+"Sudan": 836756.0,
+"Somalia": 790513.0,
+"Central African Republic": 748327.0,
+"Eritrea": 508291.0,
+"Nigeria": 391074.0,
+"Burundi": 320536.0,
+"Iraq": 288261.0,
+"Rwanda": 249685.0,
+"Venezuela": 234376.0,
+"Mali": 226720.0,
+"China": 161234.0,
+"Ethiopia": 149245.0,
+"Sri Lanka": 148082.0,
+"Cameroon": 147359.0
+},
+"total": 29312331.0,
+"asOf": "2022",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country they fled.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A host country’s share of the world’s refugees in 2022",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Turkey": 3568259.0,
+"Iran": 3425091.0,
+"Germany": 2075445.0,
+"Pakistan": 1743785.0,
+"Uganda": 1463523.0,
+"Russia": 1277672.0,
+"Sudan": 1097128.0,
+"Poland": 971129.0,
+"Bangladesh": 952384.0,
+"Ethiopia": 879598.0,
+"Lebanon": 818861.0,
+"Jordan": 697761.0,
+"France": 612934.0,
+"Chad": 592764.0,
+"DR Congo": 520544.0,
+"Kenya": 504473.0,
+"Cameroon": 473887.0,
+"Czechia": 435212.0,
+"United States": 363059.0,
+"United Kingdom": 328989.0
+},
+"total": 29312331.0,
+"asOf": "2022",
+"note": "Refugees under UNHCR’s mandate at the end of the year, by the country hosting them.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the refugees hosted in Europe in 2014",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"France": 252248.0,
+"Russia": 235732.0,
+"Germany": 216956.0,
+"Sweden": 142197.0,
+"United Kingdom": 117226.0,
+"Italy": 93712.0,
+"Switzerland": 62596.0,
+"Austria": 60724.0,
+"Norway": 47025.0,
+"Belgium": 29170.0,
+"Denmark": 17767.0,
+"Poland": 15730.0,
+"Finland": 11783.0,
+"Bulgaria": 11026.0,
+"Greece": 10292.0,
+"Bosnia and Herzegovina": 6883.0,
+"Montenegro": 6455.0,
+"Malta": 6095.0,
+"Ireland": 5832.0,
+"Spain": 5797.0
+},
+"total": 1379005.0,
+"asOf": "2014",
+"note": "Refugees under UNHCR’s mandate at the end of the year; Countries in Europe, Russia included, Turkey not.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the people waiting on an asylum claim in Europe in 2014",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Germany": 226147.0,
+"Sweden": 56748.0,
+"France": 55826.0,
+"Italy": 45730.0,
+"United Kingdom": 36354.0,
+"Greece": 31898.0,
+"Austria": 22745.0,
+"Switzerland": 20805.0,
+"Hungary": 15664.0,
+"Belgium": 9943.0,
+"Spain": 7508.0,
+"Norway": 7148.0,
+"Bulgaria": 6735.0,
+"Ukraine": 5889.0,
+"Ireland": 4576.0,
+"Denmark": 4268.0,
+"Russia": 3051.0,
+"Poland": 2675.0,
+"Cyprus": 2436.0,
+"Finland": 1734.0
+},
+"total": 573985.0,
+"asOf": "2014",
+"note": "Asylum seekers with pending claims at the end of the year (UNHCR).",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the refugees hosted in Europe in 2018",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Germany": 1063835.0,
+"France": 368345.0,
+"Sweden": 248210.0,
+"Italy": 189227.0,
+"Austria": 128779.0,
+"United Kingdom": 126708.0,
+"Switzerland": 104011.0,
+"Russia": 77382.0,
+"Greece": 61446.0,
+"Norway": 57004.0,
+"Belgium": 42158.0,
+"Denmark": 36623.0,
+"Finland": 22287.0,
+"Spain": 20437.0,
+"Bulgaria": 19906.0,
+"Poland": 12495.0,
+"Cyprus": 11002.0,
+"Malta": 8579.0,
+"Hungary": 6019.0,
+"Ireland": 6012.0
+},
+"total": 2638599.0,
+"asOf": "2018",
+"note": "Refugees under UNHCR’s mandate at the end of the year; Countries in Europe, Russia included, Turkey not.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the people waiting on an asylum claim in Europe in 2018",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Germany": 369239.0,
+"Italy": 105606.0,
+"France": 89055.0,
+"Spain": 78685.0,
+"Greece": 76057.0,
+"United Kingdom": 45234.0,
+"Sweden": 37892.0,
+"Austria": 37347.0,
+"Belgium": 19550.0,
+"Switzerland": 14776.0,
+"Cyprus": 10267.0,
+"Ireland": 7159.0,
+"Ukraine": 6389.0,
+"Finland": 3264.0,
+"Poland": 3059.0,
+"Denmark": 2675.0,
+"Norway": 2246.0,
+"Czechia": 1910.0,
+"Malta": 1860.0,
+"Bulgaria": 1560.0
+},
+"total": 921278.0,
+"asOf": "2018",
+"note": "Asylum seekers with pending claims at the end of the year (UNHCR).",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the refugees hosted in Europe in 2022",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Germany": 2075445.0,
+"Russia": 1277672.0,
+"Poland": 971129.0,
+"France": 612934.0,
+"Czechia": 435212.0,
+"United Kingdom": 328989.0,
+"Spain": 317751.0,
+"Italy": 296181.0,
+"Sweden": 277726.0,
+"Austria": 258613.0,
+"Switzerland": 182474.0,
+"Bulgaria": 176297.0,
+"Greece": 160761.0,
+"Belgium": 151408.0,
+"Romania": 105621.0,
+"Moldova": 105374.0,
+"Slovakia": 96563.0,
+"Ireland": 81256.0,
+"Norway": 75311.0,
+"Finland": 69553.0
+},
+"total": 8512400.0,
+"asOf": "2022",
+"note": "Refugees under UNHCR’s mandate at the end of the year; Countries in Europe, Russia included, Turkey not.",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the people waiting on an asylum claim in Europe in 2022",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Germany": 261019.0,
+"United Kingdom": 167289.0,
+"Spain": 134580.0,
+"Italy": 79979.0,
+"France": 75047.0,
+"Austria": 53087.0,
+"Belgium": 41810.0,
+"Cyprus": 36497.0,
+"Greece": 22139.0,
+"Ireland": 15108.0,
+"Switzerland": 14904.0,
+"Sweden": 14469.0,
+"Bulgaria": 11165.0,
+"Finland": 6046.0,
+"Moldova": 3620.0,
+"Norway": 3313.0,
+"Poland": 3020.0,
+"Denmark": 2776.0,
+"Luxembourg": 2615.0,
+"Malta": 2070.0
+},
+"total": 960320.0,
+"asOf": "2022",
+"note": "Asylum seekers with pending claims at the end of the year (UNHCR).",
+"src": [
+[
+"UNHCR refugee data finder (refugees R package, TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-08-22"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A former ruler’s share of the countries that celebrate an independence day",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"United Kingdom": 51.0,
+"Ottoman Empire": 7.0,
+"France": 26.0,
+"Portugal": 7.0,
+"Spain": 21.0,
+"Soviet Union": 17.0,
+"Pakistan": 1.0,
+"Nazi Germany": 1.0,
+"United Netherlands": 1.0,
+"Socialist Federal Republic of Yugoslavia": 1.0,
+"Belgium": 3.0,
+"Yugoslavia": 3.0,
+"Austria-Hungary": 1.0,
+"Czechoslovakia": 1.0,
+"Ethiopia": 1.0,
+"Soviet Union[55]": 1.0,
+"Denmark": 2.0,
+"Japan": 3.0,
+"American Colonization Society": 1.0,
+"Italy": 1.0,
+"United States": 1.0,
+"Qing China[65][66]": 1.0,
+"South Africa": 1.0,
+"Sweden": 1.0,
+"Israel": 1.0,
+"Colombia": 1.0,
+"Spanish Empire[72]": 1.0,
+"New Zealand": 1.0,
+"Malaysia": 1.0,
+"Sudan": 1.0,
+"Netherlands": 1.0,
+"Soviet Union[80]": 1.0,
+"Kingdom of Great Britain": 1.0,
+"United Provinces of the Rio de la Plata": 1.0
+},
+"total": 164.0,
+"asOf": "2021",
+"note": "Each country’s national independence day, by the state it broke away from; joint cases left out.",
+"src": [
+[
+"Wikipedia list of national independence days (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-07-06"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A shape’s share of the UFO sightings reported in the US",
+"cat": "People & society",
+"pool": "shape",
+"items": {
+"Light": 17295.0,
+"Circle": 8554.0,
+"Triangle": 8280.0,
+"Fireball": 6744.0,
+"Disk": 4806.0,
+"Sphere": 4771.0,
+"Oval": 3823.0,
+"Orb": 3616.0,
+"Formation": 3125.0,
+"Changing": 2258.0,
+"Cigar": 2198.0,
+"Rectangle": 1610.0,
+"Flash": 1483.0,
+"Cylinder": 1459.0,
+"Diamond": 1239.0,
+"Chevron": 1171.0,
+"Teardrop": 756.0,
+"Egg": 735.0
+},
+"total": 86331.0,
+"asOf": "2023",
+"note": "Reports to the National UFO Reporting Center; unknown and ‘other’ shapes left out of the answers but counted.",
+"src": [
+[
+"National UFO Reporting Center (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-06-20"
+]
+],
+"deck": "Halloween",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A state’s share of America’s listed haunted places",
+"cat": "People & society",
+"pool": "state",
+"items": {
+"California": 1070.0,
+"Texas": 696.0,
+"Pennsylvania": 649.0,
+"Michigan": 529.0,
+"Ohio": 477.0,
+"New York": 459.0,
+"Illinois": 395.0,
+"Kentucky": 370.0,
+"Indiana": 351.0,
+"Massachusetts": 342.0,
+"Florida": 328.0,
+"Missouri": 314.0,
+"Georgia": 289.0,
+"Wisconsin": 274.0,
+"Alabama": 224.0,
+"Tennessee": 221.0,
+"Washington": 218.0,
+"Oklahoma": 211.0,
+"North Carolina": 211.0,
+"New Jersey": 194.0
+},
+"total": 10992.0,
+"asOf": "2023",
+"note": "Places in the Shadowlands Haunted Places Index.",
+"src": [
+[
+"Shadowlands Haunted Places Index (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-10-10"
+]
+],
+"deck": "Halloween",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the 100 oldest women ever verified",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"France": 5.0,
+"Japan": 25.0,
+"United States": 36.0,
+"Canada": 4.0,
+"Jamaica": 1.0,
+"Italy": 5.0,
+"Brazil": 5.0,
+"Ecuador": 1.0,
+"Spain": 3.0,
+"Poland": 1.0,
+"United Kingdom": 5.0,
+"Portugal": 2.0,
+"Argentina": 1.0,
+"Netherlands": 1.0,
+"Colombia": 1.0,
+"France (French Guiana)": 1.0,
+"Puerto Rico": 1.0,
+"France (Saint Barthélemy)": 1.0,
+"Cuba": 1.0
+},
+"total": 100.0,
+"asOf": "2023",
+"note": "Where they died or, if still alive, where they live.",
+"src": [
+[
+"Wikipedia lists of the oldest people (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A country’s share of the 100 oldest men ever verified",
+"cat": "People & society",
+"pool": "country",
+"items": {
+"Japan": 21.0,
+"United States": 30.0,
+"Puerto Rico": 2.0,
+"Peru": 1.0,
+"Dominican Republic": 1.0,
+"Spain": 6.0,
+"Germany": 2.0,
+"Venezuela": 1.0,
+"Israel": 1.0,
+"Barbados": 1.0,
+"Mexico": 4.0,
+"Colombia": 2.0,
+"United Kingdom": 4.0,
+"Italy": 4.0,
+"Brazil": 1.0,
+"France (Martinique)": 1.0,
+"China": 2.0,
+"France": 4.0,
+"Portugal": 3.0,
+"Poland": 1.0,
+"India": 1.0,
+"El Salvador": 1.0,
+"Netherlands": 1.0,
+"Romania": 1.0,
+"Norway": 1.0,
+"Australia": 1.0,
+"Chile": 1.0,
+"Canada": 1.0
+},
+"total": 100.0,
+"asOf": "2023",
+"note": "Where they died or, if still alive, where they live.",
+"src": [
+[
+"Wikipedia lists of the oldest people (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-05-30"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A gift’s share of the Valentine’s gifts Americans aged 18–24 plan to give",
+"cat": "People & society",
+"pool": "gift",
+"items": {
+"Sweets": 70.0,
+"Flowers": 50.0,
+"Jewellery": 33.0,
+"Greeting cards": 33.0,
+"An evening out": 41.0,
+"Clothes": 33.0,
+"Gift cards": 23.0
+},
+"total": 283.0,
+"asOf": "2022",
+"note": "Share of each age group planning to give each gift, scaled so the gifts add up to 100%.",
+"src": [
+[
+"National Retail Federation Valentine’s Day survey (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-02-13"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A gift’s share of the Valentine’s gifts Americans aged 35–44 plan to give",
+"cat": "People & society",
+"pool": "gift",
+"items": {
+"Sweets": 58.0,
+"Flowers": 41.0,
+"Jewellery": 29.0,
+"Greeting cards": 42.0,
+"An evening out": 30.0,
+"Clothes": 26.0,
+"Gift cards": 22.0
+},
+"total": 248.0,
+"asOf": "2022",
+"note": "Share of each age group planning to give each gift, scaled so the gifts add up to 100%.",
+"src": [
+[
+"National Retail Federation Valentine’s Day survey (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-02-13"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+},
+{
+"q": "A gift’s share of the Valentine’s gifts Americans aged 65+ plan to give",
+"cat": "People & society",
+"pool": "gift",
+"items": {
+"Sweets": 42.0,
+"Flowers": 25.0,
+"Jewellery": 8.0,
+"Greeting cards": 44.0,
+"An evening out": 24.0,
+"Clothes": 12.0,
+"Gift cards": 20.0
+},
+"total": 175.0,
+"asOf": "2022",
+"note": "Share of each age group planning to give each gift, scaled so the gifts add up to 100%.",
+"src": [
+[
+"National Retail Federation Valentine’s Day survey (TidyTuesday)",
+"https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-02-13"
+]
+],
+"deck": "Object",
+"structure": "partition",
+"w": 1
+}
+]
