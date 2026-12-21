@@ -1121,7 +1121,7 @@ setTimeout(()=>{try{const _rv=A.rvnext;A.rvnext=function(){const r=_rv.apply(thi
 /* Dracula's last stand: in Dracula mode the final round is always a garlic question */
 function dracFinal(){return DRAC&&S.limit&&(S.rounds||[]).length+1===S.limit}
 const GARLICQ=["fd042a23e3"];
-function garlicCand(){if(!DQ)return null;const ids=GARLICQ.filter(id=>DIX[id]);if(!ids.length)return null;let n=0;try{n=+(localStorage.getItem(K+"-garlicn")||0)}catch(e){}const q=DIX[ids[n%ids.length]];return{q:q.q,pool:q.pool,cat:q.cat,did:q.id,n:(q.items||[]).length,src:(q.src&&q.src[0]&&q.src[0].url)||"",broad:!!q.broad,deck:q.deck||"",feud:q.method==="protoqa"}}
+function garlicCand(){if(!DQ)return null;const ids=GARLICQ.filter(id=>DIX[id]);if(!ids.length)return null;let n=0;try{n=+(localStorage.getItem(K+"-garlicn")||0)}catch(e){}const q=DIX[ids[n%ids.length]];return{q:"Survey: something Draculas are scared of",pool:q.pool,cat:q.cat,did:q.id,n:(q.items||[]).length,src:(q.src&&q.src[0]&&q.src[0].url)||"",broad:!!q.broad,deck:q.deck||"",feud:q.method==="protoqa"}}
 try{const _pk=pick;pick=function(cat,mode){if(dracFinal()){const g=garlicCand();if(g)return g}return _pk.apply(this,arguments)}}catch(e){}
 setTimeout(()=>{try{const _u=A.use;A.use=function(){const fin=dracFinal()&&UI.cand&&GARLICQ.includes(UI.cand.did);const r=_u.apply(this,arguments);if(fin){try{localStorage.setItem(K+"-garlicn",String((+(localStorage.getItem(K+"-garlicn")||0))+1))}catch(e){}setTimeout(()=>dracPop("Last round… I smell something dangerous."),400)}return r}}catch(e){}},0);
 
