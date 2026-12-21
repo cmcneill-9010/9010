@@ -1073,20 +1073,20 @@ setTimeout(()=>{try{const _st=A.start;A.start=function(){const r=_st.apply(this,
 let DRAC=false;try{DRAC=localStorage.getItem(K+"-drac")==="1"}catch(e){}
 const DPAL={K:"#141018",W:"#9bd88a",S:"#6fae5f",C:"#e98a9c",R:"#c3142e",D:"#6e0a1a",E:"#ff2b3d",F:"#ffffff",G:"#e2b84a",M:"#3a0610",H:"#ff3b2f",T:"#ff6f91"};
 const DMAP=["..H..........H..","..HH.KKKKKK.HH..","...HKKKKKKKKH...","..KKKKKWWKKKKK..","..KKWWWWWWWWKK..","..KWWEEWWWKKWK..","..KWWWWWWWWWWK..","..KCWWWSSWWWCK..","...WMFMMMMFMW...","...WMMMTTMMMW...","....WWWTTWWW....","RR..KKWWWWKK..RR","RRRKKKKRRKKKKRRR",".RRKKKKGKKKKKRRT","..KKKKKKKKKKKK.T","..KKKKKKKKKKKKTT","...KK......KK..."];
-function dracGrid(){const p={sk:"#e4d8f2",sk2:"#c6b6de",hr:"#1a1626",cp:"#1c1a2a",ln:"#d0243c",ey:"#1a1626",w:"#fff",md:"#f2c14e",ck:"#ff9ab8",lp:"#e2185a",ol:"#0a0810"},N=18,G=Array.from({length:N},()=>Array(N).fill(null)),f=(x,y,c)=>{x++;y++;if(x>=0&&x<N&&y>=0&&y<N&&c)G[y][x]=c};
-for(let y=11;y<16;y++){const w=4+(y-11);for(let x=8-w;x<8+w;x++)f(x,y,p.cp)}
-for(let y=8;y<12;y++){const k=11-y;f(2+k,y,p.ln);f(3+k,y,p.ln);f(13-k,y,p.ln);f(12-k,y,p.ln)}
-for(let y=2;y<11;y++){const w=y<3||y>9?3:4;for(let x=8-w;x<8+w;x++)f(x,y,x>=8+w-1?p.sk2:p.sk)}
-f(3,4,p.sk);f(12,4,p.sk2);f(2,3,p.sk);f(13,3,p.sk2);
-for(let x=4;x<12;x++){f(x,1,p.hr);f(x,2,p.hr)}for(let x=5;x<11;x++)f(x,0,p.hr);[4,5,6,9,10,11].forEach(x=>f(x,3,p.hr));f(7,3,p.hr);f(8,3,p.hr);f(7,4,p.hr);f(8,4,p.hr);f(4,4,p.hr);f(11,4,p.hr);
-f(4,5,p.ey);f(5,6,p.ey);f(6,6,p.ey);f(11,5,p.ey);f(9,6,p.ey);f(10,6,p.ey);f(5,7,p.ey);f(10,7,p.ey);
-f(4,7,p.ck);f(11,7,p.ck);
-f(7,8,p.lp);f(8,8,p.lp);f(7,9,p.lp);f(8,9,p.lp);f(6,9,p.w);f(9,9,p.w);
-f(13,6,p.lp);f(14,5,p.lp);f(12,7,"#ff5a8a");
-f(7,12,p.md);f(8,12,p.md);
-f(13,9,"#9a9aa8");f(14,9,"#c8c8d4");f(13,10,"#9a9aa8");f(14,10,"#9a9aa8");f(13,11,"#333");f(13,12,"#333");f(13,13,"#333");f(12,12,p.sk);f(12,13,p.sk);
+function dracGrid(){const p={sk:"#ccddff",sk2:"#99aadd",hr:"#001122",hr2:"#223355",cp:"#112233",cp2:"#223344",ln:"#3388dd",ln2:"#225599",ol:"#000011",md:"#ffcc44",ey:"#001122"},N=26,G=Array.from({length:N},()=>Array(N).fill(null)),f=(x,y,c)=>{x++;y++;if(x>=0&&x<N&&y>=0&&y<N&&c)G[y][x]=c};
+for(let y=15;y<24;y++){const w=6+Math.floor((y-15)*.8);for(let x=12-w;x<12+w;x++)f(x,y,x>12+w*.3?p.cp2:p.cp)}
+for(let y=11;y<18;y++){const k=17-y;f(3+k,y,p.ln2);f(4+k,y,p.ln);f(5+k,y,p.ln);f(20-k,y,p.ln2);f(19-k,y,p.ln);f(18-k,y,p.ln)}
+for(let y=16;y<20;y++){const w=Math.max(0,3-(y-16));for(let x=12-w;x<12+w;x++)f(x,y,"#ffeedd")}
+for(let y=3;y<16;y++){const t=(y-9)/6.5,w=Math.round(7*Math.sqrt(Math.max(0,1-t*t)));for(let x=12-w;x<12+w;x++)f(x,y,x>=12+w-2?p.sk2:p.sk)}
+for(let y=6;y<10;y++){f(4,y,p.sk);f(19,y,p.sk2)}f(3,5,p.sk);f(2,4,p.sk);f(20,5,p.sk2);f(21,4,p.sk2);
+for(let x=5;x<19;x++){f(x,2,p.hr);f(x,3,p.hr);f(x,4,p.hr)}for(let x=7;x<17;x++)f(x,1,p.hr);for(let x=9;x<15;x++)f(x,0,p.hr);
+for(let y=5;y<8;y++)for(let x=9;x<15;x++)if(Math.abs(x-11.5)<=3-(y-5))f(x,y,p.hr);f(5,5,p.hr);f(18,5,p.hr);f(5,6,p.hr);f(18,6,p.hr);
+f(9,1,p.hr2);f(10,1,p.hr2);f(7,2,p.hr2);f(14,1,p.hr2);
+const o=p.ey,W="#ffffff";f(6,8,o);f(7,9,o);f(8,9,o);f(9,9,o);f(17,8,o);f(16,9,o);f(15,9,o);f(14,9,o);f(8,10,"#dd2222");f(15,10,"#dd2222");for(let x=9;x<15;x++)f(x,13,o);f(8,12,o);f(15,12,o);f(9,14,W);f(14,14,W);
+for(let y=18;y<21;y++){f(11,y,p.md);f(12,y,p.md)}f(11,18,"#ffffee");
+[[1,2],[2,3],[3,2],[2,2],[0,1],[4,1],[1,1],[3,1]].forEach(([x,y])=>f(x,y,"#000000"));f(2,2,"#ff3333");
 const O=G.map(r=>r.slice());for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!G[y][x]&&[[1,0],[-1,0],[0,1],[0,-1]].some(([a,b])=>G[y+b]&&G[y+b][x+a]))O[y][x]=p.ol;return O}
-let DGRID=null;function dracSvg(){DGRID=DGRID||dracGrid();let r="";DGRID.forEach((row,y)=>row.forEach((c,x)=>{if(c)r+=`<rect x="${x}" y="${y}" width="1.04" height="1.04" fill="${c}" style="--dx:${(Math.random()*40-20).toFixed(1)}px;--dy:${(Math.random()*30+10).toFixed(1)}px;--dl:${(Math.random()*.6).toFixed(2)}s"/>`}));return`<svg viewBox="0 0 18 18" width="96" height="96" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
+let DGRID=null;function dracSvg(){DGRID=DGRID||dracGrid();let r="";DGRID.forEach((row,y)=>row.forEach((c,x)=>{if(c)r+=`<rect x="${x}" y="${y}" width="1.04" height="1.04" fill="${c}" style="--dx:${(Math.random()*40-20).toFixed(1)}px;--dy:${(Math.random()*30+10).toFixed(1)}px;--dl:${(Math.random()*.6).toFixed(2)}s"/>`}));return`<svg viewBox="0 0 26 26" width="100" height="100" shape-rendering="crispEdges" aria-hidden="true">${r}</svg>`}
 const DLINES=[a=>`${a}? That answer sucked!`,a=>`You just got spooked!`,a=>`Woopsie poopsie, I just went bat mode!`,a=>`${a}? You absolute muppet.`,a=>`${a}? Bless. Did you come up with that all by yourself?`,a=>`${a}? Numpty behaviour.`,a=>`${a}? The audacity. The sheer audacity.`,a=>`${a}? Put it back where you found it, plonker.`,a=>`${a}? Mate. MATE.`,a=>`Pffbbbt! ${a}? Behave.`,a=>`${a}? Fangs for nothing.`,a=>`Coffin up those points.`,a=>`${a}? Ooh, you’ve gone and done it now.`,a=>`${a}. Bless your little cotton socks.`,a=>`Oh sure, ${a}. And I’m a vegetarian.`,a=>`${a}? That’s a right moody answer, that.`];
 const DHECK=["You just got spooked!","That answer sucked!","Woopsie poopsie, I just went bat mode!","Who dressed you? Asking for a friend. The friend is me. I’m horrified.","Ooh, someone’s got a juicy neck. Not you, obviously.","Cape: swished. Fangs: polished. You: a mess.","Shh… I’m being mysterious. Look at me being mysterious.","Wanna see a trick? *flips* You’re welcome.","BOO! Hahaha, your face! Oh wait, that’s just your face.","Nyeh nyeh nyeh!","Hehehe, I licked the question bank.","I’ve licked all the biscuits. Sorry, not sorry.","Who keeps opening the curtains?!","Night shift again. Story of my afterlife."];
 const DGOOD=[a=>`${a}? Who told you? WHO TOLD YOU?`,a=>`${a}. Don’t let it go to your head, it’s empty enough.`];
