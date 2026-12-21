@@ -366,7 +366,7 @@ function stepBar(st){const l=["Question","Answers","Results"],k=["pick","ans","r
 function viewPick(c){const o=order(),who=S.players[o[0]],cand=UI.cand;if(c.w&&c.w.stage!=="idea"&&c.w.stage!=="locked")return[`${head()}${stepBar("pick")}<div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div><h2 style="margin:0 0 4px">${esc(who)} writes one</h2>${wyoHtml(c)}`,""];
 const fe=UI.err?`<div class="err">${esc(UI.err)}</div>`:"";
 return[`${head()}${stepBar("pick")}<div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div><h2 style="margin:0 0 12px">${esc(who)} picks</h2>
-<select data-f="cat" aria-label="Category">${catOpts()}</select><div style="height:12px"></div>
+<select data-f="cat" aria-label="Category">${catOpts()}</select>${themePick()}<div style="height:12px"></div>
 ${cand?qCard(cand):`<div class="card mute">No questions left here. Pick another category or write your own.</div>`}${fe}
 ${S.hardUsed||!djOk()?"":`<div class="mute" style="font-size:14px;margin:0 0 6px">Final round. ${esc(djWho())} is last, so it’s their call:</div><button class="ghost ${UI.hard?"hot":""}" data-act="hard" style="width:100%;margin-bottom:10px">${UI.hard?"⚡ Double Jeopardy on: everyone’s points count double. Tap to cancel":"⚡ Call Double Jeopardy"}</button>`}<div class="row"><button class="ghost" data-act="shuffle">🔀 Another</button><button class="ghost danger" data-act="bin" ${cand?"":"disabled"}>🗑 Bin it</button></div>
 </div>${UI.hard?`<p class="mute" style="font-size:14px;margin-top:10px">Double Jeopardy questions come from the hard pile. Tap Another to change it.</p>`:`${wyoHtml(c)}`}`,
@@ -857,7 +857,7 @@ const how=`<div class="paper"><h3>How it works</h3><ol><li><em>1</em><span>Read 
 <h2>Example</h2><div class="qp" style="padding:14px 18px"><div class="q" style="font-size:22px">A country’s share of the world’s land</div></div>${ex}<p class="mute" style="text-align:center">Lowest total wins.</p>`;
 const hero=`<div class="hero" style="position:relative"><button class="skbtn" data-act="skinsheet" aria-label="Customise"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4" cy="10" r="2"/><circle cx="10" cy="10" r="2"/><circle cx="16" cy="10" r="2"/></svg></button>${ROUND(132)}<div class="logo" style="margin-top:6px">90<i>/</i>10</div><div class="bar" style="max-width:200px;margin:10px auto 0"><b></b></div><p>90% is the easy part.<br>We’re here for the other 10.</p></div>`;
 const live=S.cur||S.rounds.length?`<div class="card" style="border-color:var(--gold)"><b>Game on</b><div class="mute" style="font-size:14px">Round ${Math.min(S.rounds.length+1,S.limit||99)}${S.limit?" of "+S.limit:""} · ${S.players.map(esc).join(", ")}</div></div>`:"";
-return[hero+live+homeSearch()+(veteran?homeDash()+how:how+homeDash()),has?dock(D("cont","Continue game"),D("new","New game","ghost")):D("new","New game")]}
+return[hero+live+`<button class="ghost" data-act="bankscr" style="width:100%;margin:6px 0 2px">📚 Browse the question bank</button>`+(veteran?homeDash()+how:how+homeDash()),has?dock(D("cont","Continue game"),D("new","New game","ghost")):D("new","New game")]}
 
 // rematch, quick reveal, tidier menu
 let QR=false;try{QR=localStorage.getItem(K+"-qr")==="1"}catch(e){}
@@ -996,6 +996,8 @@ A.regadd=el=>{const nm=el.dataset.n||"";if(!nm)return;let i=S.names.findIndex(x=
 A.wquick=()=>{const c=S.cur,w=c&&c.w;if(!w)return;w.q=String(w.q).trim();w.pool=String(w.pool).trim()||"answer";if(w.q.length<12){UI.err="The question needs a few more words.";render();return}const bad=BANNED.find(([re])=>re.test(w.q));if(bad){UI.err=bad[1];render();return}
  const q=w.q,pool=w.pool;S.cur.w=null;UI.err="";UI.cand={q,pool,cat:"Written in play",n:0};A.use();if(S.cur){S.cur.open=true;S.cur.cat="Written in play"}save();render();window.scrollTo(0,0)};
 A.wask=()=>{const raw=String(UI.own||"").trim();if(raw.length<12){UI.err="Type the question first (a few words at least).";render();return}const bad=BANNED.find(([re])=>re.test(raw));if(bad){UI.err=bad[1];render();return}UI.err="";UI.own="";UI.cand={q:raw,pool:"answer",cat:"Written in play",n:0};A.use();if(S.cur){S.cur.open=true;S.cur.cat="Written in play"}save();render();window.scrollTo(0,0)};
+
+function themePick(){const t=UI.hs||"",L=t?hsMatch(t):[];return`<details ${t?"open":""} style="margin:10px 0 0"><summary class="mute" style="font-size:14px;cursor:pointer">🔎 Play a theme</summary><div class="row" style="gap:6px;margin-top:8px"><input id="hsrch" value="${esc(t)}" placeholder="Beatles, rugby, wine, Scotland…" enterkeyhint="search" style="flex:1;min-width:0"><button class="ghost sm" data-act="hsgo">Search</button></div>${t?(L.length?`<button class="go sm" data-act="hsplay" style="width:100%;margin-top:8px">▶ Use these ${L.length} question${L.length===1?"":"s"}</button>`:`<div class="mute" style="font-size:13px;margin-top:6px">Nothing about “${esc(t)}”. Try another word.</div>`):""}</details>`}
 
 /* ---------- V4: write your own ---------- */
 const UKRE=/\b(UK|Britain|British|Brits?|England|English|Scotland|Scottish|Wales|Welsh|Northern Ireland|London|Premier League|FA Cup|League Cup|Wimbledon|BBC|ITV|Great Britain|Six Nations|Birdwatch)\b/;function isUK(q){return (q.sub||q.cat)==="UK"||UKRE.test(q.q)}
