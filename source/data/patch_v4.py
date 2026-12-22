@@ -218,8 +218,35 @@ body.sk-nye{background:radial-gradient(120% 55% at 50% -4%,#2a2a2a,#050505 62%) 
 @media (prefers-reduced-motion:reduce){#skin .f,#skin .fly{animation:none;display:none}}''',1)
 _a=s.index('function catOpts(){');_b=s.index('\n',_a)
 s=s[:_a]+open('/home/claude/data/catopts.js').read().strip()+s[_b:]
+
+# ---- 22 Dec: nonsense / blank / ruled-out answers score 20 or the round's worst real answer + 5, whichever is higher
+_R=[('function MK0(c){return S.players.map(','function MK0(c){const R=S.players.map(',1),
+('dq:!!e.dq}})}\nfunction adjFor','dq:!!e.dq}});const okd=R.filter(x=>!x.pen&&x.diff!==null).map(x=>x.diff);const pv=okd.length?Math.max(PEN,Math.max(...okd)+5):PEN;R.forEach(x=>{if(x.pen)x.diff=pv});return R}\nfunction adjFor',1),
+('${x.dq?"Out +"+fmt(PEN+adj):x.pen?"+"+fmt(PEN+adj):','${x.dq?"Out +"+fmt(x.diff+adj):x.pen?"+"+fmt(x.diff+adj):',1),
+('${x.dq?"Out +"+PEN:x.pen?"+"+PEN:','${x.dq?"Out +"+fmt(x.diff):x.pen?"+"+fmt(x.diff):',1),
+('<div class="big">${x.pen?"+"+PEN:','<div class="big">${x.pen?"+"+fmt(x.diff):',1),
+('Anything left blank scores +${PEN}.','Anything left blank scores 20, or the worst real answer +5 if that’s more.',1),
+('Pick again, or keep it and take +${PEN}.','Pick again, or keep it and take 20 (or the worst real answer +5 if that’s more).',1),
+('>Keep it: +${PEN}</button>','>Keep it: +20 or more</button>',1),
+('so it scores +${PEN}.`','so it scores 20, or the worst real answer +5 if that’s more.`',1),
+('Answers that aren’t in your table score +${PEN}.','Answers that aren’t in your table score 20, or the worst real answer +5 if that’s more.',1),
+('so it scores +"+PEN+"."','so it scores 20, or the worst real answer +5 if that’s more."',1)]
+for _a,_b,_c in _R:
+    assert s.count(_a)==_c,('pen rule',_a[:60],s.count(_a)); s=s.replace(_a,_b)
 # morning-fixes branch (22 Dec): room fixes, typo suggestions, downloads, teams names
 import json as _j
 for _A,_B in _j.load(open('/home/claude/data/morning_fixes_hunks.json')):
     assert s.count(_A)==1,('morning fix anchor',_A[:80]); s=s.replace(_A,_B)
+
+# ---- 22 Dec: Supabase pinned, "Connecting…", guests see final standings
+_R2=[('@supabase/supabase-js@2/dist','@supabase/supabase-js@2.45.4/dist',1),
+('A.host=async()=>{if(RM){try{RM.leave()}catch(e){}RM=null}let r=await getRoom();','A.host=async()=>{if(RM){try{RM.leave()}catch(e){}RM=null}UI.err="";toast("Connecting…");let r=await getRoom();',1),
+('if(!code||!nm){UI.err="Enter the room code and your name.";render();return}\nlet r=await getRoom();','if(!code||!nm){UI.err="Enter the room code and your name.";render();return}\nUI.err="";toast("Connecting…");let r=await getRoom();',1),
+('S.screen="final";save();render();confetti();leagueRecord()','S.screen="final";save();render();confetti();leagueRecord();roomFinal()',1),
+('A.final=()=>{UI.sheet="";S.screen="final";save();render();','A.final=()=>{UI.sheet="";S.screen="final";save();render();roomFinal();',1),
+('RM.on("result",m=>{PS={phase:"r",res:m.data};S.screen="player";render()});','RM.on("result",m=>{PS={phase:"r",res:m.data};S.screen="player";render()});RM.on("final",m=>{PS={phase:"f",t:((m.data||{}).t)||[]};S.screen="player";render()});',1),
+('else{const rows=p.res.rows,bb=bestD(rows)','else if(p.phase==="f"){const t=p.t||[];h+=`<h2 style="margin-top:0">Final standings</h2>${t.length?`<div class="card" style="text-align:center"><div class="lab">Winner</div><b style="font:700 26px var(--ft)">🏆 ${esc(t[0].name)}</b></div>`:""}`+t.map((x,i)=>`<div class="card res ${i===0?"win":""}"><div><b>${i+1}. ${esc(x.name)}</b><div class="mute">${x.wins||0} round${x.wins===1?"":"s"} won</div></div><div class="big">${fmt(x.total)}</div></div>`).join("")+`<p class="mute">Lowest total wins. Thanks for playing.</p>`}\nelse{const rows=p.res.rows,bb=bestD(rows)',1),
+('function viewPlayer(){','function roomFinal(){try{if(RM&&IS_HOST)RM.emit("final",{t:totals().map(x=>({name:x.name,total:x.total,wins:x.wins}))}).catch(()=>{})}catch(e){}}\nfunction viewPlayer(){',1)]
+for _a,_b,_c in _R2:
+    assert s.count(_a)==_c,('supa',_a[:60],s.count(_a)); s=s.replace(_a,_b)
 open(p,'w').write(s); print('patched',len(s))
