@@ -1369,7 +1369,7 @@ A.askyes=()=>{const a=UI.ask;UI.sheet="";UI.ask=null;if(a&&a.fn)a.fn();else rend
 A.new=()=>{if(S.rounds.length&&!UI.okNew){ask("Start a new game? Current scores will be cleared.","Start new game",()=>{UI.okNew=true;A.new();UI.okNew=false});return}S.rounds=[];S.cur=null;S.players=[];UI.sheet="";S.screen="setup";save();render()};
 A.reset=A.new;
 A.cnt=el=>{const d=+el.dataset.d;if(d>0&&S.names.length<10)S.names.push("");if(d<0&&S.names.length>1)S.names.pop();save();render()};
-A.start=()=>{S.players=S.names.map((x,i)=>x.trim()||"Player "+(i+1));S.rounds=[];S.asked=[];newRound();render()};
+A.start=()=>{S.players=S.names.map((x,i)=>x.trim()||(S.teams?"Team ":"Player ")+(i+1));S.rounds=[];S.asked=[];newRound();render()};
 A.shuffle=()=>{if(S.cur&&UI.cand)S.asked.push(UI.cand.q);setCand();UI.err="";render()};
 async function shareBin(q,cat){try{const db=await claude.use("db");if(db)await db.doc("bins/"+qid(q)).set({q:String(q).slice(0,200),cat:cat||"",at:Date.now()});BINS.add(qid(q))}catch(e){}}
 A.bin=()=>{const k=UI.cand;if(!k)return;if(k.did)vset(k.did,"bin");shareBin(k.q,k.cat);upsert(k.q,k.cat,k.pool,"discarded");setCand();UI.err="";render();toast("Binned. It won’t come back. Restore it from the menu under Question bank.")};
