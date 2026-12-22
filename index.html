@@ -1,6 +1,6 @@
 <!doctype html>
-<!-- 90/10 © 2026 Cameron. All rights reserved. Not to be copied, modified or redistributed without permission. -->
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" href="bank.json" as="fetch" crossorigin="anonymous"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1c0609"><meta name="description" content="90/10: the party guessing game. Closest to ten percent wins."><meta name="copyright" content="© 2026 Cameron. All rights reserved."><link rel="icon" type="image/png" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="90/10"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><script src="config.js"></script>
+<!-- 90/10 © 2026 C. McNeill. All rights reserved. Not to be copied, modified or redistributed without permission. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="preload" href="bank.json" as="fetch" crossorigin="anonymous"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1c0609"><meta name="description" content="90/10: the party guessing game. Closest to ten percent wins."><meta name="copyright" content="© 2026 C. McNeill. All rights reserved."><link rel="icon" type="image/png" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="90/10"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><script src="config.js"></script>
 <title>90/10 v3</title><meta name="claude:search" content="A party guessing game for 1 to 10 players: each names an answer to a share question and whoever is closest to 10% wins the round. Dark ruby and gold design with a pint badge, pie charts of the answers with sources, and a screen for reviewing the question bank.">
 <style>
 :root{--ink:#f3ead7;--mute:#c9b8a0;--gold:#cfa84f;--gold2:#e8cd82;--red:#ff8f86;--ok:#9ad49a;--paper:#f3ead7;--pt:#2a1a12;--card:rgba(255,255,255,.055);--line:rgba(232,205,130,.2);--edge:rgba(232,205,130,.5);--btn:#2e1118;--ft:"Times New Roman",Times,"Liberation Serif",Georgia,serif;--fb:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Liberation Serif",serif}
@@ -1055,7 +1055,7 @@ function viewPlayerTurn(p){const A2=p.ans||p.order.map(n=>({name:n,a:""})),turn=
 document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target&&e.target.id==="pa"&&PS&&PS.order){e.preventDefault();A.psend()}});
 
 /* ---------- Ownership notice ---------- */
-const OWNER="Cameron";
+const OWNER="C. McNeill";
 function ownerLine(){return`<p class="mute" style="font-size:12px;text-align:center;margin:18px 0 4px;line-height:1.5">90/10 © 2026 ${OWNER}. All rights reserved.<br>The game, its design and its question bank may not be copied or reused without permission.</p>`}
 /* ---------- Game report: collected automatically, sent once when the game ends ---------- */
 function fbUrl(){try{const u=window.NINETY_FEEDBACK_URL;return(!window.claude&&u&&/^https:\/\/script\.google\.com\//.test(u))?u:null}catch(e){return null}}

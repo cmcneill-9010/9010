@@ -1,6 +1,6 @@
 # 90/10
 
-© 2026 Cameron. All rights reserved. See LICENSE: the code is visible here but may not be copied or reused without permission.
+© 2026 C. McNeill. All rights reserved. See LICENSE: the code is visible here but may not be copied or reused without permission.
 
 The party guessing game. Closest to ten percent wins.
 
