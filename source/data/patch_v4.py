@@ -255,9 +255,8 @@ _R3=[('function fbOn(){return!!window.claude||!!fbUrl()}','function fbOn(){retur
 ('const u=fbUrl();if(!u)return false;await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}','const u=fbUrl();if(u){await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}const c=accCfg();if(!c)return false;const row={};["at","version","bank","game","players","rounds","stars","note","binned","flagged","written","questions","scores"].forEach(k=>{row[k]=flat[k]===undefined||flat[k]===null?null:String(flat[k])});const r=await fetch(c.supabaseUrl+"/rest/v1/game_reports",{method:"POST",headers:{apikey:c.anonKey,Authorization:"Bearer "+c.anonKey,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(row)});return r.ok}',1)]
 for _a,_b,_c in _R3:
     assert s.count(_a)==_c,('fb',_a[:60],s.count(_a)); s=s.replace(_a,_b)
-_R4=[('<div class="row" style="gap:6px;flex-wrap:wrap"><a class="lnk" href="https://www.google.com','<div class="lnkg"><a class="lnk" href="https://www.google.com',2),
-('text-decoration:none;font-size:15px}','text-decoration:none;font-size:15px}.lnkg{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lnkg .lnk,.lnkg button{padding:0 8px;font-size:14px;line-height:1.2;text-align:center;min-width:0}',1),
-('<div class="card"><div class="lab">The figures</div>','<div class="card"><div class="lab">Find the figures online</div><p class="mute" style="font-size:13px;margin:0 0 8px">${gq?"Each link searches for your question.":"Write the question first, then these search for it."}</p>',1)]
+_R4=[('<div class="row" style="gap:6px;flex-wrap:wrap"><a class="lnk" href="https://www.google.com','<div class="lnkg"><a class="lnk" href="https://www.google.com',1),
+('text-decoration:none;font-size:15px}','text-decoration:none;font-size:15px}.lnkg{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lnkg .lnk,.lnkg button{padding:0 8px;font-size:14px;line-height:1.2;text-align:center;min-width:0}',1),]
 for _a,_b,_c in _R4:
     _n=s.count(_a);assert _n==_c,(_a[:60],_n);s=s.replace(_a,_b)
 
