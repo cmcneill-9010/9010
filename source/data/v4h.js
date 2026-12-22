@@ -157,7 +157,7 @@ function viewPlayerTurn(p){const A2=p.ans||p.order.map(n=>({name:n,a:""})),turn=
 document.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target&&e.target.id==="pa"&&PS&&PS.order){e.preventDefault();A.psend()}});
 
 /* ---------- Ownership notice ---------- */
-const OWNER="Cameron";
+const OWNER="C. McNeill";
 function ownerLine(){return`<p class="mute" style="font-size:12px;text-align:center;margin:18px 0 4px;line-height:1.5">90/10 © 2026 ${OWNER}. All rights reserved.<br>The game, its design and its question bank may not be copied or reused without permission.</p>`}
 /* ---------- Game report: collected automatically, sent once when the game ends ---------- */
 function fbUrl(){try{const u=window.NINETY_FEEDBACK_URL;return(!window.claude&&u&&/^https:\/\/script\.google\.com\//.test(u))?u:null}catch(e){return null}}

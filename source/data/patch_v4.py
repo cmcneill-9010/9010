@@ -218,4 +218,8 @@ body.sk-nye{background:radial-gradient(120% 55% at 50% -4%,#2a2a2a,#050505 62%) 
 @media (prefers-reduced-motion:reduce){#skin .f,#skin .fly{animation:none;display:none}}''',1)
 _a=s.index('function catOpts(){');_b=s.index('\n',_a)
 s=s[:_a]+open('/home/claude/data/catopts.js').read().strip()+s[_b:]
+# morning-fixes branch (22 Dec): room fixes, typo suggestions, downloads, teams names
+import json as _j
+for _A,_B in _j.load(open('/home/claude/data/morning_fixes_hunks.json')):
+    assert s.count(_A)==1,('morning fix anchor',_A[:80]); s=s.replace(_A,_B)
 open(p,'w').write(s); print('patched',len(s))
