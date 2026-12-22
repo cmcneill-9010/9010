@@ -1221,8 +1221,8 @@ const FLX={"Kosovo":"XK","England":"GB-ENG","Scotland":"GB-SCT","Wales":"GB-WLS"
 function iso2Of(n){if(!n)return"";if(FLX[n])return FLX[n];const L=(DATA&&DATA.aliases&&DATA.aliases[n])||[];const c=L.find(a=>/^[A-Z]{2}$/.test(a));if(c)return c;if(DATA&&DATA.aliases){const z=nz(n);for(const k in DATA.aliases){if(nz(k)===z||(DATA.aliases[k]||[]).some(a=>nz(a)===z)){const cc=(DATA.aliases[k]||[]).find(a=>/^[A-Z]{2}$/.test(a));if(cc)return cc}}}return""}
 function flagEm(cc){if(!cc)return"";if(cc.startsWith("GB-")){const t={"GB-ENG":"🏴󠁧󠁢󠁥󠁮󠁧󠁿","GB-SCT":"🏴󠁧󠁢󠁳󠁣󠁴󠁿","GB-WLS":"🏴󠁧󠁢󠁷󠁬󠁳󠁿"};return t[cc]||""}return String.fromCodePoint(...[...cc.toUpperCase()].map(ch=>0x1F1E6+ch.charCodeAt(0)-65))}
 const FEC=new Map();function fE(c,name){try{if(!c||!/flag/i.test(c.q||"")||!name)return"";const q=c.did&&DIX[c.did];if(q&&q.pool&&!/country|nation|territor/i.test(q.pool))return"";if(!FEC.has(name))FEC.set(name,flagEm(iso2Of(name)));const f=FEC.get(name);return f?f+" ":""}catch(e){return""}}
-A.endm=()=>{try{if((S.rounds||[]).length)autoReport()}catch(e){}S.rounds=[];S.cur=null;UI.sheet="";S.screen="home";save();render();window.scrollTo(0,0);toast("Match over. Results sent. See you next time!")};
-setTimeout(()=>{try{const _ag=A.again;A.again=function(){try{if((S.rounds||[]).length)autoReport()}catch(e){}const r=_ag.apply(this,arguments);try{toast("Results sent. Rematch on!")}catch(e){}return r}}catch(e){}},0);
+A.endm=()=>{try{if((S.rounds||[]).length)autoReport()}catch(e){}S.rounds=[];S.cur=null;UI.sheet="";S.screen="home";save();render();window.scrollTo(0,0);toast(fbOn()?"Match over. Results sent. See you next time!":"Match over. See you next time!")};
+setTimeout(()=>{try{const _ag=A.again;A.again=function(){try{if((S.rounds||[]).length)autoReport()}catch(e){}const r=_ag.apply(this,arguments);try{toast(fbOn()?"Results sent. Rematch on!":"Rematch on!")}catch(e){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
