@@ -354,6 +354,67 @@
     "Castles, roundabouts, Olympics, Hot 100 and Netflix sources: already well covered in bank.json",
     "No new Sport question this run; Sport is still the thinnest category in the batch"
    ]
+  },
+  {
+   "time": "2026-12-22 05:10 PST",
+   "sources": [
+    {
+     "name": "TidyTuesday 2020-04-07 Tour de France (tdf_stages)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-07"
+    },
+    {
+     "name": "TidyTuesday 2019-06-04 Ramen ratings (The Ramen Rater) – re-used bank source, new angle (five-star reviews by country)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-04"
+    },
+    {
+     "name": "GRCh38 chromosome sizes (igvteam/igv.js)",
+     "url": "https://github.com/igvteam/igv.js/blob/master/test/data/genomes/hg38.chrom.sizes"
+    },
+    {
+     "name": "datasets/airport-codes (OurAirports): seaplane bases and balloon ports",
+     "url": "https://github.com/datasets/airport-codes"
+    },
+    {
+     "name": "TidyTuesday 2025-03-18 Palm trees (PalmTraits 1.0)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-03-18"
+    },
+    {
+     "name": "TidyTuesday 2025-08-19 Scottish Munros",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-08-19"
+    },
+    {
+     "name": "TidyTuesday 2025-09-23 FIDE chess ratings (September 2025 list)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-23"
+    },
+    {
+     "name": "TidyTuesday 2025-12-30 Christmas novels (Project Gutenberg)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-30"
+    },
+    {
+     "name": "TidyTuesday 2025-12-23 Languages of the world (Glottolog 5.2.1)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+    }
+   ],
+   "added": 12,
+   "by_cat": {
+    "Sport": 1,
+    "Food & drink": 1,
+    "Science & nature": 2,
+    "Travel & transport": 2,
+    "Books & words": 3,
+    "Games & play": 3
+   },
+   "skipped": [
+    "Doctor Who (TidyTuesday 2023-11-28): writers, directors and Doctors all had nothing within 2 points of 10% (Eccleston 7.4% of episodes, Gatiss 4.8% of writing credits)",
+    "Tour de France stage types: only five meaningful categories once inconsistent labels are merged",
+    "xkcd colour survey: the cleaned answers only cover five colour names",
+    "San Francisco street trees: worked (cherries and plums 8.5%) but judged too niche for a UK-leaning audience",
+    "Ramen by reviewed country and ramen styles: brands already in bank.json; styles had only five real answers",
+    "Christmas novels by author and language endangerment levels: too few items or nothing near 10%",
+    "Language family share and macro-areas: family share already in bank.json",
+    "Kept Games & play to three chess questions this run because Pokémon and gaming already make up a third of the batch",
+    "Noticed for the final run: pending ov-7289ce4d (merchant ships) duplicates bank d0ae9dcf7"
+   ]
   }
  ],
  "questions": [
@@ -10165,6 +10226,969 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "04:10"
+  },
+  {
+   "id": "ov-20a21cc3",
+   "cat": "Sport",
+   "sub": "Cycling",
+   "q": "A country’s share of Tour de France stage wins",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 2184,
+   "items": [
+    {
+     "n": "France",
+     "v": 691,
+     "p": 31.64
+    },
+    {
+     "n": "Belgium",
+     "v": 460,
+     "p": 21.06
+    },
+    {
+     "n": "Italy",
+     "v": 262,
+     "p": 12.0
+    },
+    {
+     "n": "Netherlands",
+     "v": 157,
+     "p": 7.19
+    },
+    {
+     "n": "Spain",
+     "v": 125,
+     "p": 5.72
+    },
+    {
+     "n": "Germany",
+     "v": 85,
+     "p": 3.89
+    },
+    {
+     "n": "Luxembourg",
+     "v": 70,
+     "p": 3.21
+    },
+    {
+     "n": "United Kingdom",
+     "v": 67,
+     "p": 3.07
+    },
+    {
+     "n": "Switzerland",
+     "v": 57,
+     "p": 2.61
+    },
+    {
+     "n": "United States",
+     "v": 38,
+     "p": 1.74
+    },
+    {
+     "n": "Australia",
+     "v": 29,
+     "p": 1.33
+    },
+    {
+     "n": "Denmark",
+     "v": 18,
+     "p": 0.82
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2020-04-07 Tour de France (tdf_stages, from Alastair Rushworth’s tdf package)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-07"
+    }
+   ],
+   "asOf": "1903–2017 (2,184 stages won by individual riders; team time trials left out; West Germany counted with Germany)",
+   "note": "Rider nationality for every Tour de France stage won by an individual from 1903 to 2017. France and Belgium won more than half between them; Luxembourg (3.2%) has won more stages than Britain (3.1%).",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-282cac02",
+   "cat": "Food & drink",
+   "sub": "Instant noodles",
+   "q": "A country’s share of five-star instant noodles",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 528,
+   "items": [
+    {
+     "n": "Japan",
+     "v": 105,
+     "p": 19.89
+    },
+    {
+     "n": "Taiwan",
+     "v": 86,
+     "p": 16.29
+    },
+    {
+     "n": "Malaysia",
+     "v": 66,
+     "p": 12.5
+    },
+    {
+     "n": "South Korea",
+     "v": 53,
+     "p": 10.04
+    },
+    {
+     "n": "United States",
+     "v": 45,
+     "p": 8.52
+    },
+    {
+     "n": "Singapore",
+     "v": 43,
+     "p": 8.14
+    },
+    {
+     "n": "Indonesia",
+     "v": 35,
+     "p": 6.63
+    },
+    {
+     "n": "Hong Kong",
+     "v": 27,
+     "p": 5.11
+    },
+    {
+     "n": "Thailand",
+     "v": 22,
+     "p": 4.17
+    },
+    {
+     "n": "China",
+     "v": 18,
+     "p": 3.41
+    },
+    {
+     "n": "Australia",
+     "v": 4,
+     "p": 0.76
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2019-06-04 Ramen ratings (The Ramen Rater)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-04"
+    }
+   ],
+   "asOf": "3,180 reviews to 2019; 528 noodles scored the full five stars",
+   "note": "Where the noodles that got a perfect 5/5 from The Ramen Rater were made, out of 528 five-star reviews up to 2019. Taiwan (16.3%) and Malaysia (12.5%) punch far above their size; China has only 3.4%.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-9a33abbf",
+   "cat": "Science & nature",
+   "sub": "The human body",
+   "q": "A chromosome’s share of the human genome",
+   "pool": "Chromosome",
+   "structure": "partition",
+   "total": 3088269832,
+   "items": [
+    {
+     "n": "Chromosome 1",
+     "v": 248956422,
+     "p": 8.06
+    },
+    {
+     "n": "Chromosome 2",
+     "v": 242193529,
+     "p": 7.84
+    },
+    {
+     "n": "Chromosome 3",
+     "v": 198295559,
+     "p": 6.42
+    },
+    {
+     "n": "Chromosome 4",
+     "v": 190214555,
+     "p": 6.16
+    },
+    {
+     "n": "Chromosome 5",
+     "v": 181538259,
+     "p": 5.88
+    },
+    {
+     "n": "Chromosome 6",
+     "v": 170805979,
+     "p": 5.53
+    },
+    {
+     "n": "Chromosome 7",
+     "v": 159345973,
+     "p": 5.16
+    },
+    {
+     "n": "Chromosome X",
+     "v": 156040895,
+     "p": 5.05
+    },
+    {
+     "n": "Chromosome 8",
+     "v": 145138636,
+     "p": 4.7
+    },
+    {
+     "n": "Chromosome 9",
+     "v": 138394717,
+     "p": 4.48
+    },
+    {
+     "n": "Chromosome 11",
+     "v": 135086622,
+     "p": 4.37
+    },
+    {
+     "n": "Chromosome 10",
+     "v": 133797422,
+     "p": 4.33
+    },
+    {
+     "n": "Chromosome 12",
+     "v": 133275309,
+     "p": 4.32
+    },
+    {
+     "n": "Chromosome Y",
+     "v": 57227415,
+     "p": 1.85
+    },
+    {
+     "n": "Chromosome 21",
+     "v": 46709983,
+     "p": 1.51
+    }
+   ],
+   "src": [
+    {
+     "name": "GRCh38 (hg38) chromosome sizes, igvteam/igv.js",
+     "url": "https://github.com/igvteam/igv.js/blob/master/test/data/genomes/hg38.chrom.sizes"
+    }
+   ],
+   "asOf": "GRCh38 reference genome (2013): chromosomes 1–22, X and Y, 3.09 billion DNA letters",
+   "note": "Each chromosome’s share of the DNA letters in one set of human chromosomes 1–22 plus X and Y, from the GRCh38 reference. Chromosome 1 is the biggest at 8.1%; chromosome 21 (1.5%) is smaller than 22 despite its number.",
+   "deck": "Life",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-7d5e602a",
+   "cat": "Travel & transport",
+   "sub": "Aviation",
+   "q": "A state’s share of US seaplane bases",
+   "pool": "State",
+   "structure": "partition",
+   "total": 681,
+   "items": [
+    {
+     "n": "Alaska",
+     "v": 151,
+     "p": 22.17
+    },
+    {
+     "n": "Minnesota",
+     "v": 86,
+     "p": 12.63
+    },
+    {
+     "n": "Florida",
+     "v": 85,
+     "p": 12.48
+    },
+    {
+     "n": "Maine",
+     "v": 55,
+     "p": 8.08
+    },
+    {
+     "n": "Indiana",
+     "v": 33,
+     "p": 4.85
+    },
+    {
+     "n": "Wisconsin",
+     "v": 26,
+     "p": 3.82
+    },
+    {
+     "n": "Washington",
+     "v": 22,
+     "p": 3.23
+    },
+    {
+     "n": "New Hampshire",
+     "v": 20,
+     "p": 2.94
+    },
+    {
+     "n": "New York",
+     "v": 19,
+     "p": 2.79
+    },
+    {
+     "n": "Massachusetts",
+     "v": 19,
+     "p": 2.79
+    },
+    {
+     "n": "Louisiana",
+     "v": 18,
+     "p": 2.64
+    },
+    {
+     "n": "Michigan",
+     "v": 14,
+     "p": 2.06
+    }
+   ],
+   "src": [
+    {
+     "name": "datasets/airport-codes (OurAirports)",
+     "url": "https://github.com/datasets/airport-codes"
+    }
+   ],
+   "asOf": "OurAirports list as mirrored in datasets/airport-codes, 2026 (681 US seaplane bases)",
+   "note": "Where America’s 681 listed seaplane bases are, from the crowd-sourced OurAirports database. Alaska has more than a fifth, and landlocked Indiana (4.9%) has more than Washington state.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-1a18d726",
+   "cat": "Travel & transport",
+   "sub": "Aviation",
+   "q": "A country’s share of the world’s balloon ports",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 62,
+   "items": [
+    {
+     "n": "United States",
+     "v": 33,
+     "p": 53.23
+    },
+    {
+     "n": "Mexico",
+     "v": 7,
+     "p": 11.29
+    },
+    {
+     "n": "Japan",
+     "v": 3,
+     "p": 4.84
+    },
+    {
+     "n": "Laos",
+     "v": 3,
+     "p": 4.84
+    },
+    {
+     "n": "China",
+     "v": 2,
+     "p": 3.23
+    },
+    {
+     "n": "Germany",
+     "v": 2,
+     "p": 3.23
+    },
+    {
+     "n": "United Kingdom",
+     "v": 2,
+     "p": 3.23
+    },
+    {
+     "n": "Argentina",
+     "v": 1,
+     "p": 1.61
+    },
+    {
+     "n": "Belgium",
+     "v": 1,
+     "p": 1.61
+    },
+    {
+     "n": "Canada",
+     "v": 1,
+     "p": 1.61
+    }
+   ],
+   "src": [
+    {
+     "name": "datasets/airport-codes (OurAirports)",
+     "url": "https://github.com/datasets/airport-codes"
+    }
+   ],
+   "asOf": "OurAirports list as mirrored in datasets/airport-codes, 2026 (62 balloon ports worldwide)",
+   "note": "Registered launch sites for hot-air balloons in the crowd-sourced OurAirports database. Just over half are in the US, and Laos has as many as Japan (3 each).",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-3f79e810",
+   "cat": "Science & nature",
+   "sub": "Plants",
+   "q": "A colour’s share of palm tree fruits",
+   "pool": "Fruit colour",
+   "structure": "poll",
+   "total": 1799,
+   "items": [
+    {
+     "n": "Red",
+     "v": 501,
+     "p": 27.85
+    },
+    {
+     "n": "Brown",
+     "v": 484,
+     "p": 26.9
+    },
+    {
+     "n": "Black",
+     "v": 462,
+     "p": 25.68
+    },
+    {
+     "n": "Orange",
+     "v": 265,
+     "p": 14.73
+    },
+    {
+     "n": "Yellow",
+     "v": 206,
+     "p": 11.45
+    },
+    {
+     "n": "Green",
+     "v": 195,
+     "p": 10.84
+    },
+    {
+     "n": "Purple",
+     "v": 175,
+     "p": 9.73
+    },
+    {
+     "n": "White",
+     "v": 87,
+     "p": 4.84
+    },
+    {
+     "n": "Pink",
+     "v": 36,
+     "p": 2.0
+    },
+    {
+     "n": "Blue",
+     "v": 19,
+     "p": 1.06
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-03-18 Palm trees (PalmTraits 1.0, Kissling et al. 2019)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-03-18"
+    }
+   ],
+   "asOf": "PalmTraits 1.0 (2019): 1,799 palm species with a recorded fruit colour; a species can have several",
+   "note": "Share of 1,799 palm species whose ripe fruit comes in each colour (many have more than one). Red, brown and black are each about a quarter, and 19 species have blue fruit.",
+   "deck": "Nature",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-c854274a",
+   "cat": "Books & words",
+   "sub": "Place names",
+   "q": "A first word’s share of Scotland’s Munro names",
+   "pool": "First word",
+   "structure": "partition",
+   "total": 282,
+   "items": [
+    {
+     "n": "Beinn",
+     "v": 42,
+     "p": 14.89
+    },
+    {
+     "n": "Sgurr",
+     "v": 41,
+     "p": 14.54
+    },
+    {
+     "n": "Carn",
+     "v": 25,
+     "p": 8.87
+    },
+    {
+     "n": "Stob",
+     "v": 19,
+     "p": 6.74
+    },
+    {
+     "n": "Meall",
+     "v": 19,
+     "p": 6.74
+    },
+    {
+     "n": "Ben",
+     "v": 18,
+     "p": 6.38
+    },
+    {
+     "n": "Creag",
+     "v": 6,
+     "p": 2.13
+    },
+    {
+     "n": "Mullach",
+     "v": 6,
+     "p": 2.13
+    },
+    {
+     "n": "Aonach",
+     "v": 5,
+     "p": 1.77
+    },
+    {
+     "n": "Sgorr",
+     "v": 4,
+     "p": 1.42
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-08-19 Scottish Munros (Database of British and Irish Hills)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-08-19"
+    }
+   ],
+   "asOf": "2021 Munro list (282 Scottish mountains over 3,000 ft)",
+   "note": "The first word of each of the 282 Munros’ names. Beinn and Ben are both Gaelic for mountain but are counted separately; Sgurr (a rocky peak) starts almost as many as Beinn, and Carn means a cairn-topped hill.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-ec09c952",
+   "cat": "Games & play",
+   "sub": "Chess",
+   "q": "A country’s share of the world’s rated chess players",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 203191,
+   "items": [
+    {
+     "n": "Spain",
+     "v": 17953,
+     "p": 8.84
+    },
+    {
+     "n": "India",
+     "v": 16813,
+     "p": 8.27
+    },
+    {
+     "n": "France",
+     "v": 16022,
+     "p": 7.89
+    },
+    {
+     "n": "Germany",
+     "v": 13380,
+     "p": 6.58
+    },
+    {
+     "n": "Russia",
+     "v": 7071,
+     "p": 3.48
+    },
+    {
+     "n": "Italy",
+     "v": 6759,
+     "p": 3.33
+    },
+    {
+     "n": "Poland",
+     "v": 6018,
+     "p": 2.96
+    },
+    {
+     "n": "Czechia",
+     "v": 5616,
+     "p": 2.76
+    },
+    {
+     "n": "United States",
+     "v": 4575,
+     "p": 2.25
+    },
+    {
+     "n": "Netherlands",
+     "v": 4291,
+     "p": 2.11
+    },
+    {
+     "n": "Iran",
+     "v": 4205,
+     "p": 2.07
+    },
+    {
+     "n": "Turkey",
+     "v": 3435,
+     "p": 1.69
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-09-23 FIDE chess ratings (FIDE September 2025 list)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-23"
+    }
+   ],
+   "asOf": "FIDE standard rating list, September 2025 (203,191 players)",
+   "note": "Federation of every player on FIDE’s September 2025 standard rating list. Spain has the most rated players (8.8%), just ahead of India; the US has only 2.3%.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-d2e48bee",
+   "cat": "Games & play",
+   "sub": "Chess",
+   "q": "A country’s share of the world’s rated women chess players",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 21082,
+   "items": [
+    {
+     "n": "India",
+     "v": 2207,
+     "p": 10.47
+    },
+    {
+     "n": "Russia",
+     "v": 1473,
+     "p": 6.99
+    },
+    {
+     "n": "France",
+     "v": 1241,
+     "p": 5.89
+    },
+    {
+     "n": "Germany",
+     "v": 1092,
+     "p": 5.18
+    },
+    {
+     "n": "Spain",
+     "v": 921,
+     "p": 4.37
+    },
+    {
+     "n": "Poland",
+     "v": 787,
+     "p": 3.73
+    },
+    {
+     "n": "Sri Lanka",
+     "v": 720,
+     "p": 3.42
+    },
+    {
+     "n": "Iran",
+     "v": 449,
+     "p": 2.13
+    },
+    {
+     "n": "United States",
+     "v": 403,
+     "p": 1.91
+    },
+    {
+     "n": "Greece",
+     "v": 393,
+     "p": 1.86
+    },
+    {
+     "n": "Turkey",
+     "v": 389,
+     "p": 1.85
+    },
+    {
+     "n": "Brazil",
+     "v": 384,
+     "p": 1.82
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-09-23 FIDE chess ratings (FIDE September 2025 list)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-23"
+    }
+   ],
+   "asOf": "FIDE standard rating list, September 2025 (21,082 women and girls)",
+   "note": "Federation of the 21,082 female players on FIDE’s September 2025 standard list. India has more than one in ten, and Sri Lanka (3.4%) has more than the US (1.9%).",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-d7956618",
+   "cat": "Games & play",
+   "sub": "Chess",
+   "q": "A title’s share of titled chess players",
+   "pool": "Title",
+   "structure": "partition",
+   "total": 12668,
+   "items": [
+    {
+     "n": "FIDE Master",
+     "v": 4792,
+     "p": 37.83
+    },
+    {
+     "n": "International Master",
+     "v": 2427,
+     "p": 19.16
+    },
+    {
+     "n": "Candidate Master",
+     "v": 2092,
+     "p": 16.51
+    },
+    {
+     "n": "Grandmaster",
+     "v": 1302,
+     "p": 10.28
+    },
+    {
+     "n": "Woman FIDE Master",
+     "v": 825,
+     "p": 6.51
+    },
+    {
+     "n": "Woman Candidate Master",
+     "v": 644,
+     "p": 5.08
+    },
+    {
+     "n": "Woman International Master",
+     "v": 405,
+     "p": 3.2
+    },
+    {
+     "n": "Woman Grandmaster",
+     "v": 181,
+     "p": 1.43
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-09-23 FIDE chess ratings (FIDE September 2025 list)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-23"
+    }
+   ],
+   "asOf": "FIDE standard rating list, September 2025 (12,668 players with an open or women’s title; each counted once, by their main title)",
+   "note": "Highest title held by each of the 12,668 titled players on FIDE’s September 2025 list. FIDE Masters are the biggest group; only about one titled player in ten is a Grandmaster.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-7d0cfe6b",
+   "cat": "Books & words",
+   "sub": "Classic novels",
+   "q": "A character’s share of name-checks in A Christmas Carol",
+   "pool": "Character",
+   "structure": "partition",
+   "total": 566,
+   "items": [
+    {
+     "n": "Scrooge",
+     "v": 361,
+     "p": 63.78
+    },
+    {
+     "n": "Bob Cratchit",
+     "v": 53,
+     "p": 9.36
+    },
+    {
+     "n": "Jacob Marley",
+     "v": 35,
+     "p": 6.18
+    },
+    {
+     "n": "Tiny Tim",
+     "v": 24,
+     "p": 4.24
+    },
+    {
+     "n": "Fezziwig",
+     "v": 19,
+     "p": 3.36
+    },
+    {
+     "n": "Peter Cratchit",
+     "v": 19,
+     "p": 3.36
+    },
+    {
+     "n": "Old Joe",
+     "v": 18,
+     "p": 3.18
+    },
+    {
+     "n": "Martha Cratchit",
+     "v": 10,
+     "p": 1.77
+    },
+    {
+     "n": "Fred",
+     "v": 9,
+     "p": 1.59
+    },
+    {
+     "n": "Topper",
+     "v": 6,
+     "p": 1.06
+    },
+    {
+     "n": "Mrs Dilber",
+     "v": 5,
+     "p": 0.88
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-12-30 Christmas novels (Project Gutenberg text of A Christmas Carol)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-30"
+    }
+   ],
+   "asOf": "Charles Dickens, 1843 (Project Gutenberg text); 566 mentions of 15 named characters by first name or surname",
+   "note": "How often each named character is mentioned by name in Dickens’s A Christmas Carol (1843); ghosts and the bare surname “Cratchit” are not counted. Scrooge takes nearly two-thirds; Old Joe the rag dealer gets almost as many mentions as Fezziwig.",
+   "deck": "Person",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
+  },
+  {
+   "id": "ov-f704c08e",
+   "cat": "Books & words",
+   "sub": "Languages",
+   "q": "A country’s share of the world’s language isolates",
+   "pool": "Country",
+   "structure": "poll",
+   "total": 182,
+   "items": [
+    {
+     "n": "Papua New Guinea",
+     "v": 30,
+     "p": 16.48
+    },
+    {
+     "n": "United States",
+     "v": 23,
+     "p": 12.64
+    },
+    {
+     "n": "Indonesia",
+     "v": 21,
+     "p": 11.54
+    },
+    {
+     "n": "Brazil",
+     "v": 19,
+     "p": 10.44
+    },
+    {
+     "n": "Venezuela",
+     "v": 10,
+     "p": 5.49
+    },
+    {
+     "n": "Peru",
+     "v": 10,
+     "p": 5.49
+    },
+    {
+     "n": "Bolivia",
+     "v": 10,
+     "p": 5.49
+    },
+    {
+     "n": "Colombia",
+     "v": 9,
+     "p": 4.95
+    },
+    {
+     "n": "Australia",
+     "v": 9,
+     "p": 4.95
+    },
+    {
+     "n": "Mexico",
+     "v": 7,
+     "p": 3.85
+    },
+    {
+     "n": "Ethiopia",
+     "v": 4,
+     "p": 2.2
+    },
+    {
+     "n": "Sudan",
+     "v": 4,
+     "p": 2.2
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-12-23 Languages of the world (Glottolog 5.2.1)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-12-23"
+    }
+   ],
+   "asOf": "Glottolog 5.2.1 (2025): 182 language isolates, living and extinct; a language can be in more than one country",
+   "note": "Language isolates have no known relatives, like Basque. Of 182 in Glottolog, a sixth are spoken (or were) in Papua New Guinea, and Brazil and Indonesia each have about one in ten.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "05:10"
   }
  ],
  "aliases": {
@@ -10307,44 +11331,59 @@
   ],
   "Blue": [
    "blue pokemon",
-   "Blue eyes"
+   "Blue eyes",
+   "bluish",
+   "blueish",
+   "blue-black"
   ],
   "Brown": [
    "brown pokemon",
-   "Brown eyes"
+   "Brown eyes",
+   "brownish"
   ],
   "Green": [
    "green pokemon",
-   "Green eyes"
+   "Green eyes",
+   "greenish"
   ],
   "Red": [
    "red pokemon",
-   "Red eyes"
+   "Red eyes",
+   "reddish",
+   "scarlet",
+   "crimson"
   ],
   "White": [
    "white pokemon",
    "White eyes",
-   "No pupils"
+   "No pupils",
+   "whitish",
+   "cream"
   ],
   "Yellow": [
    "yellow pokemon",
    "Yellow eyes",
    "Gold",
-   "Golden"
+   "Golden",
+   "yellowish"
   ],
   "Purple": [
    "purple pokemon",
    "Violet",
-   "Purple hair"
+   "Purple hair",
+   "purplish",
+   "mauve"
   ],
   "Pink": [
    "pink pokemon",
-   "Magenta"
+   "Magenta",
+   "pinkish"
   ],
   "Black": [
    "black pokemon",
    "Black eyes",
-   "Dark"
+   "Dark",
+   "blackish"
   ],
   "Grey": [
    "Gray",
@@ -12146,7 +13185,8 @@
    "Indonesa",
    "IDN",
    "indo",
-   "indonesia"
+   "indonesia",
+   "ID"
   ],
   "Australia": [
    "Aus",
@@ -12158,12 +13198,15 @@
   "Brazil": [
    "Brasil",
    "BRA",
-   "brasil"
+   "brasil",
+   "BR"
   ],
   "Mexico": [
    "México",
    "MEX",
-   "méxico"
+   "méxico",
+   "MX",
+   "mexican"
   ],
   "Madagascar": [
    "Madagasgar",
@@ -12176,7 +13219,8 @@
    "People’s Republic of China",
    "CHN",
    "peoples republic of china",
-   "prc"
+   "prc",
+   "chinese"
   ],
   "Philippines": [
    "The Philippines",
@@ -12192,35 +13236,45 @@
    "U.S.",
    "U.S.A.",
    "the US",
-   "the States"
+   "the States",
+   "American"
   ],
   "Peru": [
    "Perú",
-   "perú"
+   "perú",
+   "PER",
+   "PE"
   ],
   "Argentina": [
    "Argentine",
-   "ARG"
+   "ARG",
+   "Argentinia"
   ],
   "Papua New Guinea": [
    "PNG",
    "New Guinea",
    "png",
-   "new guinea"
+   "new guinea",
+   "PG",
+   "Papua"
   ],
   "Ethiopia": [
-   "Abyssinia"
+   "Abyssinia",
+   "ETH",
+   "ET"
   ],
   "Colombia": [
    "Columbia",
    "COL",
-   "columbia"
+   "columbia",
+   "CO"
   ],
   "India": [
    "Bharat",
    "IND",
    "indian",
-   "bharat"
+   "bharat",
+   "IN"
   ],
   "Asia": [
    "Asian"
@@ -12898,7 +13952,9 @@
   "Orange": [
    "oranges",
    "orange zest",
-   "blood orange"
+   "blood orange",
+   "orangey",
+   "orange-red"
   ],
   "Raspberry": [
    "raspberries",
@@ -12942,37 +13998,53 @@
    "Britain",
    "Great Britain",
    "GB",
-   "England"
+   "England",
+   "GBR",
+   "British"
   ],
   "Canada": [
-   "CAN"
+   "CAN",
+   "CA",
+   "canadian"
   ],
   "France": [
-   "FRA"
+   "FRA",
+   "FR",
+   "french"
   ],
   "Russia": [
    "Russian Federation",
-   "RUS"
+   "RUS",
+   "RU",
+   "russian"
   ],
   "Germany": [
    "Deutschland",
    "GER",
-   "DEU"
+   "DEU",
+   "West Germany",
+   "German",
+   "DE"
   ],
   "Italy": [
    "Italia",
-   "ITA"
+   "ITA",
+   "italian"
   ],
   "Japan": [
    "JPN",
-   "Nippon"
+   "Nippon",
+   "JP",
+   "japanese"
   ],
   "South Korea": [
    "Korea",
    "Republic of Korea",
    "S Korea",
    "S. Korea",
-   "ROK"
+   "ROK",
+   "KOR",
+   "korean"
   ],
   "Panama": [
    "Panamá",
@@ -12987,11 +14059,13 @@
    "Marshal Islands"
   ],
   "Singapore": [
-   "SGP"
+   "SGP",
+   "SG"
   ],
   "Hong Kong": [
    "HK",
-   "Hongkong"
+   "Hongkong",
+   "HKG"
   ],
   "Greenland": [
    "Kalaallit Nunaat"
@@ -13008,7 +14082,9 @@
   ],
   "Greece": [
    "Hellas",
-   "GRE"
+   "GRE",
+   "GRC",
+   "greek"
   ],
   "South Africa": [
    "RSA",
@@ -13702,7 +14778,10 @@
   ],
   "Sri Lanka": [
    "sl",
-   "srilanka"
+   "srilanka",
+   "SRI",
+   "LKA",
+   "Ceylon"
   ],
   "Bangladesh": [
    "ban",
@@ -13758,13 +14837,15 @@
    "ga"
   ],
   "Michigan": [
-   "mi"
+   "mi",
+   "Mich"
   ],
   "Oregon": [
    "or"
   ],
   "Louisiana": [
-   "la"
+   "la",
+   "Louisianna"
   ],
   "North Dakota": [
    "nd",
@@ -13772,10 +14853,13 @@
   ],
   "Washington": [
    "wa",
-   "washington state"
+   "washington state",
+   "Wash"
   ],
   "Minnesota": [
-   "mn"
+   "mn",
+   "Minnasota",
+   "Minn"
   ],
   "Montana": [
    "mt"
@@ -14207,16 +15291,23 @@
    "glass frog"
   ],
   "Venezuela": [
-   "venezuala"
+   "venezuala",
+   "VEN",
+   "VE"
   ],
   "Malaysia": [
-   "malaysia"
+   "malaysia",
+   "MYS",
+   "MY",
+   "malaysian"
   ],
   "Vietnam": [
    "viet nam"
   ],
   "Bolivia": [
-   "bolivia"
+   "bolivia",
+   "BOL",
+   "BO"
   ],
   "Salt": [
    "sea salt",
@@ -14281,6 +15372,319 @@
   ],
   "Honey": [
    "honey"
+  ],
+  "Belgium": [
+   "BEL",
+   "belgian",
+   "Belguim"
+  ],
+  "Netherlands": [
+   "NED",
+   "Holland",
+   "The Netherlands",
+   "Dutch",
+   "NL"
+  ],
+  "Spain": [
+   "ESP",
+   "spanish",
+   "España",
+   "Espana"
+  ],
+  "Luxembourg": [
+   "LUX",
+   "Luxemburg",
+   "Luxembourgish"
+  ],
+  "Switzerland": [
+   "SUI",
+   "Swiss",
+   "CH"
+  ],
+  "Denmark": [
+   "DEN",
+   "Danish",
+   "DK"
+  ],
+  "Taiwan": [
+   "TWN",
+   "Chinese Taipei",
+   "ROC",
+   "taiwanese"
+  ],
+  "Thailand": [
+   "THA",
+   "Thai",
+   "Siam"
+  ],
+  "Chromosome 1": [
+   "1",
+   "chr1",
+   "chromosome one",
+   "chromo 1",
+   "chromosone 1"
+  ],
+  "Chromosome 2": [
+   "2",
+   "chr2",
+   "chromosome two",
+   "chromosone 2"
+  ],
+  "Chromosome 3": [
+   "3",
+   "chr3",
+   "chromosome three"
+  ],
+  "Chromosome 4": [
+   "4",
+   "chr4",
+   "chromosome four"
+  ],
+  "Chromosome 5": [
+   "5",
+   "chr5",
+   "chromosome five"
+  ],
+  "Chromosome 6": [
+   "6",
+   "chr6",
+   "chromosome six"
+  ],
+  "Chromosome 7": [
+   "7",
+   "chr7",
+   "chromosome seven"
+  ],
+  "Chromosome X": [
+   "X",
+   "chrX",
+   "X chromosome",
+   "the X"
+  ],
+  "Chromosome 8": [
+   "8",
+   "chr8",
+   "chromosome eight"
+  ],
+  "Chromosome 9": [
+   "9",
+   "chr9",
+   "chromosome nine"
+  ],
+  "Chromosome 11": [
+   "11",
+   "chr11",
+   "chromosome eleven"
+  ],
+  "Chromosome 10": [
+   "10",
+   "chr10",
+   "chromosome ten"
+  ],
+  "Chromosome 12": [
+   "12",
+   "chr12",
+   "chromosome twelve"
+  ],
+  "Chromosome Y": [
+   "Y",
+   "chrY",
+   "Y chromosome",
+   "the Y"
+  ],
+  "Chromosome 21": [
+   "21",
+   "chr21",
+   "chromosome twenty-one",
+   "chromosome twenty one"
+  ],
+  "Alaska": [
+   "AK",
+   "Alaksa"
+  ],
+  "Maine": [
+   "ME"
+  ],
+  "Indiana": [
+   "IN",
+   "Ind"
+  ],
+  "Wisconsin": [
+   "WI",
+   "Wisc",
+   "Wisconson"
+  ],
+  "New Hampshire": [
+   "NH"
+  ],
+  "New York": [
+   "NY",
+   "New York state"
+  ],
+  "Massachusetts": [
+   "MA",
+   "Mass",
+   "Massachusets",
+   "Massachussetts"
+  ],
+  "Laos": [
+   "Lao",
+   "Lao PDR",
+   "LA"
+  ],
+  "Beinn": [
+   "Bein",
+   "Bheinn",
+   "Beinne"
+  ],
+  "Sgurr": [
+   "Sgùrr",
+   "Sgur",
+   "Scurr"
+  ],
+  "Carn": [
+   "Càrn",
+   "Cairn",
+   "Karn"
+  ],
+  "Stob": [
+   "Stobb"
+  ],
+  "Meall": [
+   "Meal",
+   "Mel"
+  ],
+  "Ben": [
+   "Benn"
+  ],
+  "Creag": [
+   "Craig",
+   "Creagh"
+  ],
+  "Mullach": [
+   "Mulach"
+  ],
+  "Aonach": [
+   "Aonoch"
+  ],
+  "Sgorr": [
+   "Sgòrr",
+   "Sgor",
+   "Sgorr Dhearg"
+  ],
+  "Poland": [
+   "POL",
+   "PL",
+   "polish"
+  ],
+  "Czechia": [
+   "CZE",
+   "Czech Republic",
+   "Czech",
+   "CZ"
+  ],
+  "Iran": [
+   "IRI",
+   "IRN",
+   "Persia",
+   "IR"
+  ],
+  "Turkey": [
+   "TUR",
+   "Türkiye",
+   "Turkiye",
+   "TR"
+  ],
+  "FIDE Master": [
+   "FM"
+  ],
+  "International Master": [
+   "IM",
+   "Int. Master",
+   "Intl Master"
+  ],
+  "Candidate Master": [
+   "CM",
+   "Candidate"
+  ],
+  "Grandmaster": [
+   "GM",
+   "Grand Master",
+   "Grandmaster title",
+   "International Grandmaster"
+  ],
+  "Woman FIDE Master": [
+   "WFM",
+   "Women FIDE Master"
+  ],
+  "Woman Candidate Master": [
+   "WCM",
+   "Women Candidate Master"
+  ],
+  "Woman International Master": [
+   "WIM",
+   "Women International Master"
+  ],
+  "Woman Grandmaster": [
+   "WGM",
+   "Women Grandmaster",
+   "Woman Grand Master",
+   "Lady Grandmaster"
+  ],
+  "Scrooge": [
+   "Ebenezer Scrooge",
+   "Ebeneezer Scrooge",
+   "Ebenezer"
+  ],
+  "Bob Cratchit": [
+   "Bob",
+   "Cratchit",
+   "Bob Cratchet",
+   "Mr Cratchit"
+  ],
+  "Jacob Marley": [
+   "Marley",
+   "Jacob",
+   "Marley’s ghost",
+   "Marley's ghost"
+  ],
+  "Tiny Tim": [
+   "Tim",
+   "Tim Cratchit",
+   "Tiny Tim Cratchit"
+  ],
+  "Fezziwig": [
+   "Mr Fezziwig",
+   "Old Fezziwig",
+   "Fezzywig",
+   "Fezzi wig"
+  ],
+  "Peter Cratchit": [
+   "Peter"
+  ],
+  "Old Joe": [
+   "Joe"
+  ],
+  "Martha Cratchit": [
+   "Martha"
+  ],
+  "Fred": [
+   "Scrooge’s nephew",
+   "Scrooge's nephew",
+   "nephew",
+   "Nephew Fred"
+  ],
+  "Topper": [
+   "Mr Topper"
+  ],
+  "Mrs Dilber": [
+   "Dilber",
+   "Mrs. Dilber",
+   "the laundress"
+  ],
+  "Sudan": [
+   "SDN",
+   "SD"
   ]
  }
 }
