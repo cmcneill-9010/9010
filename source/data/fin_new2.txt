@@ -1,4 +1,0 @@
-<h2>Standings</h2><div class="card" style="padding:4px 14px;display:block">${t.map((p,i)=>`<div style="display:flex;align-items:center;gap:10px;padding:9px 0;${i?"border-top:1px solid rgba(127,127,127,.25)":""}"><b style="width:22px">${i+1}</b><div style="flex:1;min-width:0"><b>${esc(p.name)}</b> <span class="mute" style="font-size:14px">${p.wins} round${p.wins===1?"":"s"} won</span></div><b style="font-size:${i===0?22:18}px">${fmt(p.total)}</b></div>`).join("")}</div>
-${awardsHtml()}
-${RECAP?`<img class="recap" src="${RECAP}" alt="Game recap card" style="margin-top:14px">`:""}<button class="go" data-act="recapsave" style="width:100%;margin:6px 0">📤 Share or save the recap</button>${fbCard()}
-<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700;padding:8px 0">Round by round</summary>${S.rounds.map((r,i)=>histCard(r,i)).join("")}</details>
