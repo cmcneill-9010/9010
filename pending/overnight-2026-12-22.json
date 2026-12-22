@@ -299,6 +299,61 @@
     "Cocoa: bank has a craft-chocolate bean-origin question (different subject and answer list), flagged for the final review",
     "OWID grapher and catalogue hosts are blocked from this session, so FAOSTAT figures came via statisticsoftheworld.com"
    ]
+  },
+  {
+   "time": "2026-12-22 04:10 PST",
+   "sources": [
+    {
+     "name": "PokemonTCG/pokemon-tcg-data (English card and set JSON, to November 2026)",
+     "url": "https://github.com/PokemonTCG/pokemon-tcg-data"
+    },
+    {
+     "name": "Wikipedia: List of best-selling game consoles",
+     "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles"
+    },
+    {
+     "name": "TidyTuesday 2026-06-09 films based on video games (Wikipedia)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-06-09"
+    },
+    {
+     "name": "Wikipedia: List of most-viewed YouTube videos",
+     "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
+    },
+    {
+     "name": "Wikipedia: Enlargement of the United Nations",
+     "url": "https://en.wikipedia.org/wiki/Enlargement_of_the_United_Nations"
+    },
+    {
+     "name": "TidyTuesday 2026-10-13 AmphibiaWeb frogs and toads",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-10-13"
+    },
+    {
+     "name": "TidyTuesday 2025-09-16 Allrecipes (tastyR)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-16"
+    },
+    {
+     "name": "PokeAPI pokemon.csv – re-used source, new field (weight)",
+     "url": "https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon.csv"
+    }
+   ],
+   "added": 13,
+   "by_cat": {
+    "Games & play": 6,
+    "TV, film & music": 1,
+    "Tech & brands": 2,
+    "History & people": 1,
+    "Animals": 2,
+    "Food & drink": 1
+   },
+   "skipped": [
+    "Console share of the 12 best-selling consoles: answer list too close to the pending ‘platform’s share of video game sales’ question, so used handhelds and makers instead",
+    "Ballon d’Or wins by country: only an incomplete table was reachable and the 2026 winner was not yet in it",
+    "Country of discovery of the elements: the only reachable table had clear errors (e.g. nihonium credited to Russia/US, not Japan)",
+    "EuroLeague titles: the TidyTuesday table only covers current teams, so historic winners are missing",
+    "UN admissions by decade: nothing within 2 points of 10% (1950s 12.4%), so used single years",
+    "Castles, roundabouts, Olympics, Hot 100 and Netflix sources: already well covered in bank.json",
+    "No new Sport question this run; Sport is still the thinnest category in the batch"
+   ]
   }
  ],
  "questions": [
@@ -8999,13 +9054,1126 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "03:10"
+  },
+  {
+   "id": "ov-1b9cd709",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "An energy type’s share of Pokémon cards",
+   "pool": "Pokémon TCG energy type",
+   "structure": "partition",
+   "total": 17543,
+   "items": [
+    {
+     "n": "Water",
+     "v": 2454,
+     "p": 13.99
+    },
+    {
+     "n": "Grass",
+     "v": 2419,
+     "p": 13.79
+    },
+    {
+     "n": "Psychic",
+     "v": 2376,
+     "p": 13.54
+    },
+    {
+     "n": "Colorless",
+     "v": 2209,
+     "p": 12.59
+    },
+    {
+     "n": "Fighting",
+     "v": 1898,
+     "p": 10.82
+    },
+    {
+     "n": "Fire",
+     "v": 1594,
+     "p": 9.09
+    },
+    {
+     "n": "Lightning",
+     "v": 1586,
+     "p": 9.04
+    },
+    {
+     "n": "Darkness",
+     "v": 1289,
+     "p": 7.35
+    },
+    {
+     "n": "Metal",
+     "v": 938,
+     "p": 5.35
+    },
+    {
+     "n": "Dragon",
+     "v": 542,
+     "p": 3.09
+    },
+    {
+     "n": "Fairy",
+     "v": 238,
+     "p": 1.36
+    }
+   ],
+   "src": [
+    {
+     "name": "PokemonTCG/pokemon-tcg-data (English card and set JSON, to November 2026)",
+     "url": "https://github.com/PokemonTCG/pokemon-tcg-data"
+    }
+   ],
+   "asOf": "November 2026",
+   "note": "All 17,543 English Pokémon Trading Card Game Pokémon cards from 1999 to the Mega Evolution sets, by their (first) energy type. Fire and Lightning are almost level on about 9% each; Fairy cards, dropped in 2020, are just 1.4%.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-c56fa9cf",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "A Pokémon’s share of the ten most-printed Pokémon’s cards",
+   "pool": "Pokémon",
+   "structure": "partition",
+   "total": 909,
+   "items": [
+    {
+     "n": "Pikachu",
+     "v": 213,
+     "p": 23.43
+    },
+    {
+     "n": "Charizard",
+     "v": 107,
+     "p": 11.77
+    },
+    {
+     "n": "Unown",
+     "v": 96,
+     "p": 10.56
+    },
+    {
+     "n": "Mewtwo",
+     "v": 89,
+     "p": 9.79
+    },
+    {
+     "n": "Eevee",
+     "v": 87,
+     "p": 9.57
+    },
+    {
+     "n": "Raichu",
+     "v": 71,
+     "p": 7.81
+    },
+    {
+     "n": "Meowth",
+     "v": 66,
+     "p": 7.26
+    },
+    {
+     "n": "Rayquaza",
+     "v": 63,
+     "p": 6.93
+    },
+    {
+     "n": "Lucario",
+     "v": 60,
+     "p": 6.6
+    },
+    {
+     "n": "Gyarados",
+     "v": 57,
+     "p": 6.27
+    }
+   ],
+   "src": [
+    {
+     "name": "PokemonTCG/pokemon-tcg-data (English card and set JSON, to November 2026)",
+     "url": "https://github.com/PokemonTCG/pokemon-tcg-data"
+    }
+   ],
+   "asOf": "November 2026",
+   "note": "Cards for the ten Pokémon that appear on the most English trading cards (909 cards between them). Pikachu has 213 cards; the surprise is Unown, third with 96, because so many sets printed a card for each letter.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-39bbad0b",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "A series’ share of all Pokémon trading cards",
+   "pool": "Pokémon TCG series",
+   "structure": "partition",
+   "total": 20442,
+   "items": [
+    {
+     "n": "Sword & Shield",
+     "v": 3667,
+     "p": 17.94
+    },
+    {
+     "n": "Scarlet & Violet",
+     "v": 3595,
+     "p": 17.59
+    },
+    {
+     "n": "Sun & Moon",
+     "v": 2973,
+     "p": 14.54
+    },
+    {
+     "n": "XY",
+     "v": 1926,
+     "p": 9.42
+    },
+    {
+     "n": "EX",
+     "v": 1766,
+     "p": 8.64
+    },
+    {
+     "n": "Black & White",
+     "v": 1437,
+     "p": 7.03
+    },
+    {
+     "n": "Mega Evolution",
+     "v": 1311,
+     "p": 6.41
+    },
+    {
+     "n": "Diamond & Pearl",
+     "v": 900,
+     "p": 4.4
+    },
+    {
+     "n": "HeartGold & SoulSilver",
+     "v": 545,
+     "p": 2.67
+    },
+    {
+     "n": "E-Card",
+     "v": 529,
+     "p": 2.59
+    },
+    {
+     "n": "Platinum",
+     "v": 517,
+     "p": 2.53
+    },
+    {
+     "n": "Base",
+     "v": 494,
+     "p": 2.42
+    },
+    {
+     "n": "Neo",
+     "v": 365,
+     "p": 1.79
+    },
+    {
+     "n": "Gym",
+     "v": 264,
+     "p": 1.29
+    },
+    {
+     "n": "POP",
+     "v": 153,
+     "p": 0.75
+    }
+   ],
+   "src": [
+    {
+     "name": "PokemonTCG/pokemon-tcg-data (English card and set JSON, to November 2026)",
+     "url": "https://github.com/PokemonTCG/pokemon-tcg-data"
+    }
+   ],
+   "asOf": "November 2026",
+   "note": "All 20,442 English Pokémon TCG cards grouped by series, from Base (1999) to Mega Evolution (2025–26); stray promo groupings left out. Modern sets are huge: Sword & Shield (2020–23) alone has more than twice as many cards as Base, Gym, Neo and e-Card put together.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-44c0daea",
+   "cat": "Games & play",
+   "sub": "Consoles",
+   "q": "A handheld’s share of handheld console sales",
+   "pool": "Handheld console",
+   "structure": "partition",
+   "total": 737.93,
+   "items": [
+    {
+     "n": "Nintendo Switch",
+     "v": 156.59,
+     "p": 21.22
+    },
+    {
+     "n": "Nintendo DS",
+     "v": 154.02,
+     "p": 20.87
+    },
+    {
+     "n": "Game Boy and Game Boy Color",
+     "v": 118.69,
+     "p": 16.08
+    },
+    {
+     "n": "Game Boy Advance",
+     "v": 81.51,
+     "p": 11.05
+    },
+    {
+     "n": "PlayStation Portable",
+     "v": 80.0,
+     "p": 10.84
+    },
+    {
+     "n": "Nintendo 3DS",
+     "v": 75.94,
+     "p": 10.29
+    },
+    {
+     "n": "Nintendo Switch 2",
+     "v": 23.68,
+     "p": 3.21
+    },
+    {
+     "n": "PlayStation Vita",
+     "v": 16.0,
+     "p": 2.17
+    },
+    {
+     "n": "Game Gear",
+     "v": 14.0,
+     "p": 1.9
+    },
+    {
+     "n": "Leapster",
+     "v": 7.0,
+     "p": 0.95
+    },
+    {
+     "n": "WonderSwan",
+     "v": 3.5,
+     "p": 0.47
+    },
+    {
+     "n": "N-Gage",
+     "v": 3.0,
+     "p": 0.41
+    },
+    {
+     "n": "Atari Lynx",
+     "v": 2.0,
+     "p": 0.27
+    },
+    {
+     "n": "Neo Geo Pocket",
+     "v": 2.0,
+     "p": 0.27
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia: List of best-selling game consoles",
+     "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles"
+    }
+   ],
+   "asOf": "November 2026",
+   "note": "Lifetime units for every handheld (Switch and Switch 2 counted as handhelds) on Wikipedia’s best-selling consoles list: 738 million in all. The original Switch has only just overtaken the DS; the PSP sold almost exactly as many as the Game Boy Advance.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-8228161c",
+   "cat": "Games & play",
+   "sub": "Consoles",
+   "q": "A company’s share of all games consoles sold",
+   "pool": "Console maker",
+   "structure": "partition",
+   "total": 1951.32,
+   "items": [
+    {
+     "n": "Nintendo",
+     "v": 903.14,
+     "p": 46.28
+    },
+    {
+     "n": "Sony",
+     "v": 658.39,
+     "p": 33.74
+    },
+    {
+     "n": "Microsoft",
+     "v": 201,
+     "p": 10.3
+    },
+    {
+     "n": "Sega",
+     "v": 87.54,
+     "p": 4.49
+    },
+    {
+     "n": "Atari",
+     "v": 34,
+     "p": 1.74
+    },
+    {
+     "n": "VTech",
+     "v": 11,
+     "p": 0.56
+    },
+    {
+     "n": "Tectoy",
+     "v": 11,
+     "p": 0.56
+    },
+    {
+     "n": "NEC/Hudson Soft",
+     "v": 10,
+     "p": 0.51
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia: List of best-selling game consoles",
+     "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles"
+    }
+   ],
+   "asOf": "November 2026",
+   "note": "Lifetime sales of every console on Wikipedia’s best-selling list (VR headsets left out), about 1.95 billion units. Microsoft’s four Xbox generations together come to 201 million – not far above the PlayStation 2’s 160 million on its own.",
+   "deck": "World",
+   "diff": "easy",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-9e61bd03",
+   "cat": "TV, film & music",
+   "sub": "Video games",
+   "q": "A game series’ share of video-game film box office",
+   "pool": "Video game franchise",
+   "structure": "partition",
+   "total": 11952354336,
+   "items": [
+    {
+     "n": "Mario",
+     "v": 2231390409,
+     "p": 18.67
+    },
+    {
+     "n": "Resident Evil",
+     "v": 1278190352,
+     "p": 10.69
+    },
+    {
+     "n": "Sonic the Hedgehog",
+     "v": 1214777103,
+     "p": 10.16
+    },
+    {
+     "n": "Pokémon",
+     "v": 1013338759,
+     "p": 8.48
+    },
+    {
+     "n": "Minecraft",
+     "v": 957802316,
+     "p": 8.01
+    },
+    {
+     "n": "Tomb Raider",
+     "v": 705859531,
+     "p": 5.91
+    },
+    {
+     "n": "Five Nights at Freddy’s",
+     "v": 533512069,
+     "p": 4.46
+    },
+    {
+     "n": "Angry Birds",
+     "v": 500125976,
+     "p": 4.18
+    },
+    {
+     "n": "Warcraft",
+     "v": 439048914,
+     "p": 3.67
+    },
+    {
+     "n": "Rampage",
+     "v": 428028233,
+     "p": 3.58
+    },
+    {
+     "n": "Uncharted",
+     "v": 401748820,
+     "p": 3.36
+    },
+    {
+     "n": "Prince of Persia",
+     "v": 336365676,
+     "p": 2.81
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2026-06-09 films based on video games (Wikipedia)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-06-09"
+    }
+   ],
+   "asOf": "June 2026",
+   "note": "Worldwide takings of cinema films based on video games with dollar figures on Wikipedia ($12 billion in all; some Japanese-only releases left out). Eleven Resident Evil films have together just beaten three Sonic films.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-e4b92b61",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "A Pokémon’s share of the weight of the ten heaviest originals",
+   "pool": "Pokémon",
+   "structure": "partition",
+   "total": 2174.5,
+   "items": [
+    {
+     "n": "Snorlax",
+     "v": 460.0,
+     "p": 21.15
+    },
+    {
+     "n": "Golem",
+     "v": 300.0,
+     "p": 13.8
+    },
+    {
+     "n": "Gyarados",
+     "v": 235.0,
+     "p": 10.81
+    },
+    {
+     "n": "Lapras",
+     "v": 220.0,
+     "p": 10.12
+    },
+    {
+     "n": "Onix",
+     "v": 210.0,
+     "p": 9.66
+    },
+    {
+     "n": "Dragonite",
+     "v": 210.0,
+     "p": 9.66
+    },
+    {
+     "n": "Arcanine",
+     "v": 155.0,
+     "p": 7.13
+    },
+    {
+     "n": "Cloyster",
+     "v": 132.5,
+     "p": 6.09
+    },
+    {
+     "n": "Machamp",
+     "v": 130.0,
+     "p": 5.98
+    },
+    {
+     "n": "Mewtwo",
+     "v": 122.0,
+     "p": 5.61
+    }
+   ],
+   "src": [
+    {
+     "name": "PokeAPI pokemon.csv (weights)",
+     "url": "https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon.csv"
+    }
+   ],
+   "asOf": "2025",
+   "note": "Official weights of the ten heaviest of the original 151 Pokémon (2,175 kg together). Snorlax weighs 460 kg; Onix, though 8.8 m long, weighs the same as Dragonite at 210 kg.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-5c0b389e",
+   "cat": "Tech & brands",
+   "sub": "YouTube",
+   "q": "A video’s share of YouTube’s ten most-viewed videos’ views",
+   "pool": "YouTube video",
+   "structure": "partition",
+   "total": 85.69,
+   "items": [
+    {
+     "n": "Baby Shark Dance",
+     "v": 17.28,
+     "p": 20.17
+    },
+    {
+     "n": "Wheels on the Bus",
+     "v": 9.34,
+     "p": 10.9
+    },
+    {
+     "n": "Despacito",
+     "v": 9.11,
+     "p": 10.63
+    },
+    {
+     "n": "A Facebook advert",
+     "v": 8.02,
+     "p": 9.36
+    },
+    {
+     "n": "Bath Song",
+     "v": 7.61,
+     "p": 8.88
+    },
+    {
+     "n": "Johny Johny Yes Papa",
+     "v": 7.24,
+     "p": 8.45
+    },
+    {
+     "n": "Phonics Song with Two Words",
+     "v": 7.08,
+     "p": 8.26
+    },
+    {
+     "n": "See You Again",
+     "v": 7.08,
+     "p": 8.26
+    },
+    {
+     "n": "Shape of You",
+     "v": 6.79,
+     "p": 7.92
+    },
+    {
+     "n": "Axel F",
+     "v": 6.14,
+     "p": 7.17
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia: List of most-viewed YouTube videos",
+     "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
+    }
+   ],
+   "asOf": "August 2026",
+   "note": "Views of the ten most-watched YouTube videos (86 billion in all). Baby Shark Dance has 17 billion on its own; fourth place is a Facebook advert uploaded in 2022 under a coded title.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-f7c2c481",
+   "cat": "Tech & brands",
+   "sub": "YouTube",
+   "q": "A channel’s share of views of YouTube’s 30 most-watched videos",
+   "pool": "YouTube channel",
+   "structure": "partition",
+   "total": 180.41,
+   "items": [
+    {
+     "n": "Cocomelon",
+     "v": 26.26,
+     "p": 14.56
+    },
+    {
+     "n": "Pinkfong",
+     "v": 17.28,
+     "p": 9.58
+    },
+    {
+     "n": "Ed Sheeran",
+     "v": 10.93,
+     "p": 6.06
+    },
+    {
+     "n": "Luis Fonsi",
+     "v": 9.11,
+     "p": 5.05
+    },
+    {
+     "n": "Katy Perry",
+     "v": 8.45,
+     "p": 4.68
+    },
+    {
+     "n": "Maroon 5",
+     "v": 8.37,
+     "p": 4.64
+    },
+    {
+     "n": "Facebook",
+     "v": 8.02,
+     "p": 4.45
+    },
+    {
+     "n": "LooLoo Kids",
+     "v": 7.24,
+     "p": 4.01
+    },
+    {
+     "n": "ChuChu TV",
+     "v": 7.08,
+     "p": 3.92
+    },
+    {
+     "n": "Wiz Khalifa",
+     "v": 7.08,
+     "p": 3.92
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia: List of most-viewed YouTube videos",
+     "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
+    }
+   ],
+   "asOf": "August 2026",
+   "note": "Views of the 30 most-viewed YouTube videos (180 billion) by the channel that uploaded them. Cocomelon has four of the 30; 11 of the 30 are songs and cartoons for small children.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-6ced2c5e",
+   "cat": "History & people",
+   "sub": "United Nations",
+   "q": "A year’s share of today’s UN members, by year joined",
+   "pool": "Year",
+   "structure": "partition",
+   "total": 193,
+   "items": [
+    {
+     "n": "1945",
+     "v": 49,
+     "p": 25.39
+    },
+    {
+     "n": "1960",
+     "v": 17,
+     "p": 8.81
+    },
+    {
+     "n": "1955",
+     "v": 16,
+     "p": 8.29
+    },
+    {
+     "n": "1992",
+     "v": 13,
+     "p": 6.74
+    },
+    {
+     "n": "1991",
+     "v": 7,
+     "p": 3.63
+    },
+    {
+     "n": "1962",
+     "v": 6,
+     "p": 3.11
+    },
+    {
+     "n": "1975",
+     "v": 6,
+     "p": 3.11
+    },
+    {
+     "n": "1993",
+     "v": 6,
+     "p": 3.11
+    },
+    {
+     "n": "1946",
+     "v": 4,
+     "p": 2.07
+    },
+    {
+     "n": "1956",
+     "v": 4,
+     "p": 2.07
+    },
+    {
+     "n": "1961",
+     "v": 4,
+     "p": 2.07
+    },
+    {
+     "n": "1966",
+     "v": 4,
+     "p": 2.07
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia: Enlargement of the United Nations",
+     "url": "https://en.wikipedia.org/wiki/Enlargement_of_the_United_Nations"
+    },
+    {
+     "name": "United Nations: Member States",
+     "url": "https://www.un.org/en/member-states/"
+    }
+   ],
+   "asOf": "2026",
+   "note": "Year in which each of today’s 193 UN members joined (successor states such as Tanzania and Germany counted from their earlier date). 1960, ‘the Year of Africa’, brought in 17 new members; the newest, South Sudan, joined in 2011.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-b7d83d68",
+   "cat": "Animals",
+   "sub": "Frogs",
+   "q": "A family’s share of the world’s frog species",
+   "pool": "Frog family",
+   "structure": "partition",
+   "total": 8018,
+   "items": [
+    {
+     "n": "Tree frogs",
+     "v": 1086,
+     "p": 13.54
+    },
+    {
+     "n": "Rain frogs",
+     "v": 840,
+     "p": 10.48
+    },
+    {
+     "n": "Narrow-mouthed frogs",
+     "v": 768,
+     "p": 9.58
+    },
+    {
+     "n": "True toads",
+     "v": 666,
+     "p": 8.31
+    },
+    {
+     "n": "True frogs",
+     "v": 470,
+     "p": 5.86
+    },
+    {
+     "n": "Shrub and flying frogs",
+     "v": 467,
+     "p": 5.82
+    },
+    {
+     "n": "Horned toads",
+     "v": 369,
+     "p": 4.6
+    },
+    {
+     "n": "Mantellas",
+     "v": 300,
+     "p": 3.74
+    },
+    {
+     "n": "Fork-tongued frogs",
+     "v": 265,
+     "p": 3.31
+    },
+    {
+     "n": "Southern frogs",
+     "v": 246,
+     "p": 3.07
+    },
+    {
+     "n": "Robber frogs",
+     "v": 241,
+     "p": 3.01
+    },
+    {
+     "n": "Reed frogs",
+     "v": 236,
+     "p": 2.94
+    },
+    {
+     "n": "Poison dart frogs",
+     "v": 214,
+     "p": 2.67
+    },
+    {
+     "n": "Glass frogs",
+     "v": 171,
+     "p": 2.13
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2026-10-13 AmphibiaWeb frogs and toads",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-10-13"
+    }
+   ],
+   "asOf": "2026",
+   "note": "AmphibiaWeb’s 8,018 frog and toad species by family (common names used). The rain frogs (Strabomantidae) of the Andes and Amazon number 840 species, more than all the true toads; glass frogs, with see-through bellies, are 2%.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-5f7b0c33",
+   "cat": "Animals",
+   "sub": "Frogs",
+   "q": "A country’s share of the world’s frog species",
+   "pool": "Country",
+   "structure": "poll",
+   "total": 8018,
+   "items": [
+    {
+     "n": "Brazil",
+     "v": 1173,
+     "p": 14.63
+    },
+    {
+     "n": "Colombia",
+     "v": 777,
+     "p": 9.69
+    },
+    {
+     "n": "Ecuador",
+     "v": 696,
+     "p": 8.68
+    },
+    {
+     "n": "Peru",
+     "v": 676,
+     "p": 8.43
+    },
+    {
+     "n": "China",
+     "v": 593,
+     "p": 7.4
+    },
+    {
+     "n": "Madagascar",
+     "v": 443,
+     "p": 5.53
+    },
+    {
+     "n": "Papua New Guinea",
+     "v": 435,
+     "p": 5.43
+    },
+    {
+     "n": "India",
+     "v": 430,
+     "p": 5.36
+    },
+    {
+     "n": "Indonesia",
+     "v": 400,
+     "p": 4.99
+    },
+    {
+     "n": "Venezuela",
+     "v": 351,
+     "p": 4.38
+    },
+    {
+     "n": "Malaysia",
+     "v": 296,
+     "p": 3.69
+    },
+    {
+     "n": "Vietnam",
+     "v": 294,
+     "p": 3.67
+    },
+    {
+     "n": "Mexico",
+     "v": 272,
+     "p": 3.39
+    },
+    {
+     "n": "Bolivia",
+     "v": 262,
+     "p": 3.27
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2026-10-13 AmphibiaWeb frogs and toads",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-10-13"
+    }
+   ],
+   "asOf": "2026",
+   "note": "Share of AmphibiaWeb’s 8,018 frog and toad species found in each country (many species live in more than one, so shares overlap). Brazil has over 1,170 species; Madagascar’s 443 are almost all found nowhere else.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
+  },
+  {
+   "id": "ov-8a10b9e6",
+   "cat": "Food & drink",
+   "sub": "Recipes",
+   "q": "An ingredient’s share of Allrecipes recipes",
+   "pool": "Ingredient",
+   "structure": "poll",
+   "total": 14426,
+   "items": [
+    {
+     "n": "Salt",
+     "v": 8864,
+     "p": 61.44
+    },
+    {
+     "n": "Sugar",
+     "v": 5667,
+     "p": 39.28
+    },
+    {
+     "n": "Butter",
+     "v": 4799,
+     "p": 33.27
+    },
+    {
+     "n": "Onion",
+     "v": 5113,
+     "p": 35.44
+    },
+    {
+     "n": "Eggs",
+     "v": 4636,
+     "p": 32.14
+    },
+    {
+     "n": "Garlic",
+     "v": 4578,
+     "p": 31.73
+    },
+    {
+     "n": "Flour",
+     "v": 4313,
+     "p": 29.9
+    },
+    {
+     "n": "Cheese",
+     "v": 4005,
+     "p": 27.76
+    },
+    {
+     "n": "Milk",
+     "v": 2737,
+     "p": 18.97
+    },
+    {
+     "n": "Chicken",
+     "v": 2191,
+     "p": 15.19
+    },
+    {
+     "n": "Tomato",
+     "v": 1965,
+     "p": 13.62
+    },
+    {
+     "n": "Lemon",
+     "v": 1706,
+     "p": 11.83
+    },
+    {
+     "n": "Cinnamon",
+     "v": 1678,
+     "p": 11.63
+    },
+    {
+     "n": "Beef",
+     "v": 1397,
+     "p": 9.68
+    },
+    {
+     "n": "Potato",
+     "v": 1208,
+     "p": 8.37
+    },
+    {
+     "n": "Rice",
+     "v": 1009,
+     "p": 6.99
+    },
+    {
+     "n": "Chocolate",
+     "v": 772,
+     "p": 5.35
+    },
+    {
+     "n": "Bacon",
+     "v": 630,
+     "p": 4.37
+    },
+    {
+     "n": "Honey",
+     "v": 622,
+     "p": 4.31
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-09-16 Allrecipes (tastyR)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-16"
+    }
+   ],
+   "asOf": "2025",
+   "note": "Share of 14,426 recipes on Allrecipes.com listing each ingredient (chicken and beef include stock; cheese includes cream cheese). Salt is in three recipes in five; cinnamon (11.6%) turns up more often than beef.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "04:10"
   }
  ],
  "aliases": {
   "Water": [
    "Water type",
    "Water-type",
-   "water pokemon"
+   "water pokemon",
+   "water type",
+   "water energy"
   ],
   "Normal": [
    "Normal type",
@@ -9020,7 +10188,9 @@
    "grass pokemon",
    "Plant",
    "Leaf",
-   "grass egg group"
+   "grass egg group",
+   "grass type",
+   "grass energy"
   ],
   "Bug": [
    "Bug type",
@@ -9032,7 +10202,9 @@
   "Fire": [
    "Fire type",
    "Fire-type",
-   "fire pokemon"
+   "fire pokemon",
+   "fire type",
+   "fire energy"
   ],
   "Psychic": [
    "Psychic type",
@@ -9040,7 +10212,10 @@
    "psychic pokemon",
    "Psychc",
    "Psycic",
-   "Psy"
+   "Psy",
+   "psychic type",
+   "psychic energy",
+   "psychc"
   ],
   "Electric": [
    "Electric type",
@@ -9082,14 +10257,18 @@
    "Fighter",
    "Fighting games",
    "Beat em up",
-   "Combat"
+   "Combat",
+   "fighting type",
+   "fighting energy",
+   "fight"
   ],
   "Dragon": [
    "Dragon type",
    "Dragon-type",
    "dragon pokemon",
    "Dragons",
-   "dragon egg group"
+   "dragon egg group",
+   "dragon type"
   ],
   "Steel": [
    "Steel type",
@@ -9114,7 +10293,9 @@
    "Fairy-type",
    "fairy pokemon",
    "Fairie",
-   "fairy egg group"
+   "fairy egg group",
+   "fairy type",
+   "fairy energy"
   ],
   "Flying": [
    "Flying type",
@@ -9346,7 +10527,11 @@
   ],
   "Nintendo DS": [
    "DS",
-   "NDS"
+   "NDS",
+   "ds",
+   "nds",
+   "ds lite",
+   "dsi"
   ],
   "PlayStation": [
    "PS1",
@@ -9357,7 +10542,10 @@
   ],
   "Game Boy Advance": [
    "GBA",
-   "Gameboy Advance"
+   "Gameboy Advance",
+   "gba",
+   "gameboy advance",
+   "game boy advanced"
   ],
   "PSP": [
    "PlayStation Portable"
@@ -9383,7 +10571,10 @@
    "Famicom"
   ],
   "Nintendo 3DS": [
-   "3DS"
+   "3DS",
+   "3ds",
+   "3 ds",
+   "2ds"
   ],
   "Nintendo 64": [
    "N64"
@@ -9399,7 +10590,8 @@
    "Nintendo GameCube"
   ],
   "Nintendo": [
-   "Nintendo of America"
+   "Nintendo of America",
+   "nintendo"
   ],
   "Electronic Arts": [
    "EA",
@@ -9412,7 +10604,10 @@
   "Sony": [
    "Sony Computer Entertainment",
    "PlayStation Studios",
-   "SCE"
+   "SCE",
+   "playstation",
+   "sony interactive",
+   "sie"
   ],
   "Ubisoft": [
    "Ubi Soft"
@@ -9429,7 +10624,10 @@
   "Konami": [
    "Konami Digital Entertainment"
   ],
-  "Sega": [],
+  "Sega": [
+   "sega",
+   "segga"
+  ],
   "Bandai Namco": [
    "Namco Bandai",
    "Namco",
@@ -9438,7 +10636,9 @@
   "Microsoft": [
    "Microsoft Game Studios",
    "Xbox Game Studios",
-   "MS"
+   "MS",
+   "xbox",
+   "msft"
   ],
   "Capcom": [],
   "Square Enix": [
@@ -9692,7 +10892,8 @@
   ],
   "Atari": [
    "Atari Games",
-   "Infogrames"
+   "Infogrames",
+   "atari"
   ],
   "Lazy": [
    "lazy villager"
@@ -10944,7 +12145,8 @@
    "RI",
    "Indonesa",
    "IDN",
-   "indo"
+   "indo",
+   "indonesia"
   ],
   "Australia": [
    "Aus",
@@ -10955,22 +12157,26 @@
   ],
   "Brazil": [
    "Brasil",
-   "BRA"
+   "BRA",
+   "brasil"
   ],
   "Mexico": [
    "México",
-   "MEX"
+   "MEX",
+   "méxico"
   ],
   "Madagascar": [
    "Madagasgar",
-   "Malagasy Republic"
+   "Malagasy Republic",
+   "madagaskar"
   ],
   "China": [
    "PRC",
    "People's Republic of China",
    "People’s Republic of China",
    "CHN",
-   "peoples republic of china"
+   "peoples republic of china",
+   "prc"
   ],
   "Philippines": [
    "The Philippines",
@@ -10989,7 +12195,8 @@
    "the States"
   ],
   "Peru": [
-   "Perú"
+   "Perú",
+   "perú"
   ],
   "Argentina": [
    "Argentine",
@@ -10997,19 +12204,23 @@
   ],
   "Papua New Guinea": [
    "PNG",
-   "New Guinea"
+   "New Guinea",
+   "png",
+   "new guinea"
   ],
   "Ethiopia": [
    "Abyssinia"
   ],
   "Colombia": [
    "Columbia",
-   "COL"
+   "COL",
+   "columbia"
   ],
   "India": [
    "Bharat",
    "IND",
-   "indian"
+   "indian",
+   "bharat"
   ],
   "Asia": [
    "Asian"
@@ -11681,7 +12892,8 @@
    "choc",
    "cocoa",
    "chocolatey",
-   "dark chocolate"
+   "dark chocolate",
+   "chocolate chips"
   ],
   "Orange": [
    "oranges",
@@ -11695,7 +12907,8 @@
   "Lemon": [
    "lemons",
    "lemon zest",
-   "lemon curd"
+   "lemon curd",
+   "lemon juice"
   ],
   "Apple": [
    "apples",
@@ -12336,7 +13549,9 @@
   "Pokémon": [
    "pokemon",
    "pokeman",
-   "pocket monsters"
+   "pocket monsters",
+   "pokémon",
+   "detective pikachu"
   ],
   "Hello Kitty": [
    "kitty",
@@ -12379,7 +13594,8 @@
    "marvel films"
   ],
   "Sonic the Hedgehog": [
-   "sonic"
+   "sonic",
+   "sonic movie"
   ],
   "Yu-Gi-Oh!": [
    "yugioh",
@@ -12387,7 +13603,9 @@
    "yu gi oh"
   ],
   "Minecraft": [
-   "mine craft"
+   "mine craft",
+   "minecraft movie",
+   "a minecraft movie"
   ],
   "Dragon Ball": [
    "dragonball",
@@ -12409,7 +13627,8 @@
    "007"
   ],
   "Angry Birds": [
-   "angrybirds"
+   "angrybirds",
+   "angry birds movie"
   ],
   "The Lord of the Rings": [
    "lord of the rings",
@@ -12498,7 +13717,9 @@
   "Ireland": [
    "ire"
   ],
-  "Ecuador": [],
+  "Ecuador": [
+   "equador"
+  ],
   "Nigeria": [
    "naija"
   ],
@@ -12558,6 +13779,508 @@
   ],
   "Montana": [
    "mt"
+  ],
+  "Colorless": [
+   "colourless",
+   "normal",
+   "colorless energy",
+   "colourless energy"
+  ],
+  "Lightning": [
+   "electric",
+   "lightning energy",
+   "electric type"
+  ],
+  "Darkness": [
+   "dark",
+   "dark type",
+   "darkness energy"
+  ],
+  "Metal": [
+   "steel",
+   "metal energy",
+   "steel type"
+  ],
+  "Pikachu": [
+   "pikachu",
+   "pika"
+  ],
+  "Charizard": [
+   "charizard",
+   "charzard",
+   "charizzard"
+  ],
+  "Unown": [
+   "unown",
+   "unknown pokemon"
+  ],
+  "Mewtwo": [
+   "mew two",
+   "mew 2",
+   "mewtwo"
+  ],
+  "Eevee": [
+   "eevee",
+   "eve",
+   "evee"
+  ],
+  "Raichu": [
+   "raichu",
+   "raichoo"
+  ],
+  "Meowth": [
+   "meowth",
+   "meouth"
+  ],
+  "Rayquaza": [
+   "rayquaza",
+   "rayquasa",
+   "rayquazza"
+  ],
+  "Lucario": [
+   "lucario"
+  ],
+  "Gyarados": [
+   "gyarados",
+   "gyrados",
+   "garados"
+  ],
+  "Sword & Shield": [
+   "sword and shield",
+   "swsh",
+   "sword shield"
+  ],
+  "Scarlet & Violet": [
+   "scarlet and violet",
+   "sv",
+   "scarlet violet"
+  ],
+  "Sun & Moon": [
+   "sun and moon",
+   "sm",
+   "sun moon"
+  ],
+  "XY": [
+   "x and y",
+   "x y",
+   "x&y",
+   "kalos"
+  ],
+  "EX": [
+   "ex series",
+   "ruby sapphire ex"
+  ],
+  "Black & White": [
+   "black and white",
+   "bw",
+   "black white"
+  ],
+  "Mega Evolution": [
+   "mega",
+   "mega evolution series"
+  ],
+  "Diamond & Pearl": [
+   "diamond and pearl",
+   "dp",
+   "diamond pearl"
+  ],
+  "HeartGold & SoulSilver": [
+   "heartgold soulsilver",
+   "hgss",
+   "heart gold soul silver"
+  ],
+  "E-Card": [
+   "e card",
+   "ecard",
+   "e-reader"
+  ],
+  "Platinum": [
+   "pokemon platinum"
+  ],
+  "Base": [
+   "base set",
+   "original",
+   "base series"
+  ],
+  "Neo": [
+   "neo genesis",
+   "neo series"
+  ],
+  "Gym": [
+   "gym heroes",
+   "gym challenge",
+   "gym series"
+  ],
+  "POP": [
+   "pop series",
+   "pokemon organized play"
+  ],
+  "Nintendo Switch": [
+   "switch",
+   "switch 1",
+   "original switch",
+   "nintendo switch 1"
+  ],
+  "Game Boy and Game Boy Color": [
+   "game boy",
+   "gameboy",
+   "game boy color",
+   "game boy colour",
+   "gbc",
+   "gb"
+  ],
+  "PlayStation Portable": [
+   "psp",
+   "playstation portable",
+   "play station portable"
+  ],
+  "Nintendo Switch 2": [
+   "switch 2",
+   "switch two"
+  ],
+  "PlayStation Vita": [
+   "vita",
+   "ps vita",
+   "psvita"
+  ],
+  "Game Gear": [
+   "sega game gear",
+   "gamegear"
+  ],
+  "Leapster": [
+   "leapfrog leapster"
+  ],
+  "WonderSwan": [
+   "wonder swan",
+   "bandai wonderswan"
+  ],
+  "N-Gage": [
+   "ngage",
+   "n gage",
+   "nokia n-gage"
+  ],
+  "Atari Lynx": [
+   "lynx"
+  ],
+  "Neo Geo Pocket": [
+   "neogeo pocket",
+   "neo-geo pocket",
+   "ngp"
+  ],
+  "VTech": [
+   "v tech",
+   "vtech"
+  ],
+  "Tectoy": [
+   "tec toy"
+  ],
+  "NEC/Hudson Soft": [
+   "nec",
+   "hudson",
+   "hudson soft",
+   "turbografx",
+   "pc engine"
+  ],
+  "Resident Evil": [
+   "biohazard",
+   "re",
+   "resident evil films"
+  ],
+  "Tomb Raider": [
+   "lara croft",
+   "tombraider"
+  ],
+  "Five Nights at Freddy’s": [
+   "five nights at freddy's",
+   "five nights at freddys",
+   "fnaf"
+  ],
+  "Warcraft": [
+   "world of warcraft",
+   "wow"
+  ],
+  "Rampage": [
+   "rampage"
+  ],
+  "Uncharted": [
+   "uncharted"
+  ],
+  "Prince of Persia": [
+   "prince of persia"
+  ],
+  "Snorlax": [
+   "snorlax",
+   "snorelax"
+  ],
+  "Golem": [
+   "golem"
+  ],
+  "Lapras": [
+   "lapras",
+   "lapris"
+  ],
+  "Onix": [
+   "onix",
+   "onyx"
+  ],
+  "Dragonite": [
+   "dragonite",
+   "dragonight"
+  ],
+  "Arcanine": [
+   "arcanine",
+   "arcanin"
+  ],
+  "Cloyster": [
+   "cloyster",
+   "cloister"
+  ],
+  "Machamp": [
+   "machamp"
+  ],
+  "Baby Shark Dance": [
+   "baby shark",
+   "pinkfong baby shark",
+   "baby shark dance"
+  ],
+  "Wheels on the Bus": [
+   "the wheels on the bus",
+   "wheels on the bus cocomelon"
+  ],
+  "Despacito": [
+   "despacito",
+   "luis fonsi despacito"
+  ],
+  "A Facebook advert": [
+   "facebook ad",
+   "facebook advert",
+   "facebook",
+   "facebook video"
+  ],
+  "Bath Song": [
+   "bath song",
+   "cocomelon bath song"
+  ],
+  "Johny Johny Yes Papa": [
+   "johnny johnny yes papa",
+   "johny johny",
+   "johnny johnny"
+  ],
+  "Phonics Song with Two Words": [
+   "phonics song",
+   "chuchu tv phonics song",
+   "abc phonics"
+  ],
+  "See You Again": [
+   "see you again",
+   "wiz khalifa see you again"
+  ],
+  "Shape of You": [
+   "shape of you",
+   "ed sheeran shape of you"
+  ],
+  "Axel F": [
+   "crazy frog",
+   "axel f crazy frog"
+  ],
+  "Cocomelon": [
+   "coco melon",
+   "cocomelon nursery rhymes"
+  ],
+  "Pinkfong": [
+   "pink fong",
+   "pinkfong baby shark"
+  ],
+  "Ed Sheeran": [
+   "sheeran",
+   "ed sheran"
+  ],
+  "Luis Fonsi": [
+   "fonsi",
+   "luis fonsi despacito"
+  ],
+  "Katy Perry": [
+   "katy perry",
+   "katie perry"
+  ],
+  "Maroon 5": [
+   "maroon five",
+   "maroon5"
+  ],
+  "Facebook": [
+   "meta",
+   "facebook ad"
+  ],
+  "LooLoo Kids": [
+   "looloo",
+   "loo loo kids"
+  ],
+  "ChuChu TV": [
+   "chu chu tv",
+   "chuchu"
+  ],
+  "Wiz Khalifa": [
+   "wiz khalifa",
+   "whiz khalifa"
+  ],
+  "1945": [
+   "founding members",
+   "founder members",
+   "original members"
+  ],
+  "1960": [
+   "year of africa"
+  ],
+  "1955": [],
+  "1992": [],
+  "1991": [],
+  "1962": [],
+  "1975": [],
+  "1993": [],
+  "1946": [],
+  "1956": [],
+  "1961": [],
+  "1966": [],
+  "Tree frogs": [
+   "hylidae",
+   "treefrogs",
+   "tree frog"
+  ],
+  "Rain frogs": [
+   "strabomantidae",
+   "rain frog",
+   "terrarana"
+  ],
+  "Narrow-mouthed frogs": [
+   "microhylidae",
+   "narrowmouth frogs",
+   "narrow mouthed frogs"
+  ],
+  "True toads": [
+   "bufonidae",
+   "toads",
+   "toad"
+  ],
+  "True frogs": [
+   "ranidae"
+  ],
+  "Shrub and flying frogs": [
+   "rhacophoridae",
+   "flying frogs",
+   "shrub frogs",
+   "asian tree frogs"
+  ],
+  "Horned toads": [
+   "megophryidae",
+   "horned frogs",
+   "asian toadfrogs"
+  ],
+  "Mantellas": [
+   "mantellidae",
+   "mantella",
+   "madagascar frogs"
+  ],
+  "Fork-tongued frogs": [
+   "dicroglossidae",
+   "fork tongued frogs"
+  ],
+  "Southern frogs": [
+   "leptodactylidae",
+   "leptodactylids"
+  ],
+  "Robber frogs": [
+   "eleutherodactylidae",
+   "coqui"
+  ],
+  "Reed frogs": [
+   "hyperoliidae",
+   "sedge frogs"
+  ],
+  "Poison dart frogs": [
+   "dendrobatidae",
+   "poison arrow frogs",
+   "poison frogs",
+   "dart frogs"
+  ],
+  "Glass frogs": [
+   "centrolenidae",
+   "glass frog"
+  ],
+  "Venezuela": [
+   "venezuala"
+  ],
+  "Malaysia": [
+   "malaysia"
+  ],
+  "Vietnam": [
+   "viet nam"
+  ],
+  "Bolivia": [
+   "bolivia"
+  ],
+  "Salt": [
+   "sea salt",
+   "table salt"
+  ],
+  "Sugar": [
+   "white sugar",
+   "caster sugar",
+   "brown sugar"
+  ],
+  "Butter": [
+   "unsalted butter"
+  ],
+  "Onion": [
+   "onions"
+  ],
+  "Eggs": [
+   "egg"
+  ],
+  "Garlic": [
+   "garlic clove",
+   "garlic powder"
+  ],
+  "Flour": [
+   "plain flour",
+   "all-purpose flour"
+  ],
+  "Cheese": [
+   "cheddar",
+   "parmesan"
+  ],
+  "Milk": [
+   "whole milk"
+  ],
+  "Chicken": [
+   "chicken breast",
+   "chicken stock"
+  ],
+  "Tomato": [
+   "tomatoes",
+   "tomatos"
+  ],
+  "Cinnamon": [
+   "cinammon",
+   "cinnamon powder"
+  ],
+  "Beef": [
+   "minced beef",
+   "ground beef",
+   "mince"
+  ],
+  "Potato": [
+   "potatoes",
+   "potatos",
+   "spud"
+  ],
+  "Rice": [
+   "white rice"
+  ],
+  "Bacon": [
+   "streaky bacon"
+  ],
+  "Honey": [
+   "honey"
   ]
  }
 }
