@@ -1247,9 +1247,10 @@ setTimeout(()=>{try{const _ag=A.again;A.again=function(){try{if((S.rounds||[]).l
 /* ---------- Same player, same record: name hints on setup, merge on the handicap screen ---------- */
 function knownNames(){return(LEAGUE||[]).filter(p=>p&&p.name&&(p.rounds||0)>0).map(p=>String(p.name))}
 function nameHint(x){const a=nz(x);if(a.length<2)return"";const K=knownNames();if(K.some(k=>nz(k)===a))return"";let best="",bd=9;for(const k of K){const b=nz(k);if(!b)continue;let d=9;if(b.length>=2&&(a.startsWith(b)||b.startsWith(a)))d=0.5;else if(a.length>=4&&b.length>=4)d=hsLev(a,b);if(d<bd){bd=d;best=k}}return bd<=(a.length>=7?2:1)?best:""}
-function nameHintHtml(i){const x=S.names[i]||"",h=x&&nameHint(x);return h?`<div style="margin:-6px 0 10px 44px;font-size:13px"><span class="mute">Played before as</span> <button class="ghost sm" data-act="nmfix" data-i="${i}" data-n="${esc(h)}" style="min-height:30px;padding:0 10px;width:auto">${esc(h)}?</button></div>`:""}
+function nameHintIn(i){const x=S.names[i]||"",h=x&&nameHint(x);return h?`<div style="margin:-6px 0 10px 44px;font-size:13px"><span class="mute">Played before as</span> <button class="ghost sm" data-act="nmfix" data-i="${i}" data-n="${esc(h)}" style="min-height:30px;padding:0 10px;width:auto">${esc(h)}?</button></div>`:""}
+function nameHintHtml(i){return`<div id="nh${i}">${nameHintIn(i)}</div>`}
 A.nmfix=el=>{const i=+el.dataset.i;S.names[i]=el.dataset.n;save();render()};
-document.addEventListener("change",e=>{const f=e.target&&e.target.dataset&&e.target.dataset.f||"";if(f.startsWith("name:")&&S.screen==="setup")render()});
+document.addEventListener("input",e=>{const f=e.target&&e.target.dataset&&e.target.dataset.f||"";if(f.startsWith("name:")&&S.screen==="setup"){const i=+f.split(":")[1];clearTimeout(UI.nhT);UI.nhT=setTimeout(()=>{const el=document.getElementById("nh"+i);if(el)el.innerHTML=nameHintIn(i)},350)}});
 const lgKey=n=>nz(n).replace(/[^a-z0-9]+/g,"-").slice(0,40)||"player";
 function mergeHtml(){const L=hcapSorted();if(L.length<2)return"";if(!UI.mg)return`<button class="ghost sm" data-act="mgopen" style="width:100%;margin-top:4px">🔗 Same person, two names? Merge them</button>`;
  const opt=(sel,skipAcc)=>L.filter(p=>!(skipAcc&&p.acc)).map(p=>`<option value="${esc(p.name)}" ${sel===p.name?"selected":""}>${esc(p.name)} (${p.rounds} rounds)</option>`).join("");
