@@ -275,24 +275,29 @@
     {
      "name": "Web: ESPNcricinfo Test results summary; FAOSTAT 2024 crop production (banana, avocado, cocoa) via statisticsoftheworld.com",
      "url": "https://www.espncricinfo.com/records/results-summary-283877"
+    },
+    {
+     "name": "TidyTuesday 2022-01-11 bee colonies (USDA NASS)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-01-11"
     }
    ],
-   "added": 11,
+   "added": 12,
    "by_cat": {
     "Art & culture": 2,
     "Games & play": 2,
     "Money & work": 1,
     "TV, film & music": 2,
     "Sport": 1,
-    "Food & drink": 3
+    "Food & drink": 3,
+    "Animals": 1
    },
    "skipped": [
     "TidyTuesday 2021-11-23 Doctor Who (revived era only): Doctor share of episodes has only 5 answers; writer and director shares have nothing within 2 points of 10% (Moffat 23.8%, Chibnall 14.6%, Davies 14.0%, then Gatiss 5.5%)",
     "Mario Kart 64: player and country shares of records left out – players are obscure handles and country shares have nothing near 10%",
     "Bob Ross palette size (10 colours = 10.9% of paintings) – dropped to avoid a third Bob Ross question",
     "Test matches played per team – near-duplicate of the Test wins question",
-    "Bee colonies (TidyTuesday 2022-01-11) downloaded but not used, to keep to four source groups; OWID grapher and catalogue hosts are blocked from this session, so FAOSTAT figures came via statisticsoftheworld.com",
-    "Cocoa: bank has a craft-chocolate bean-origin question (different subject and answer list), flagged for the final review"
+    "Cocoa: bank has a craft-chocolate bean-origin question (different subject and answer list), flagged for the final review",
+    "OWID grapher and catalogue hosts are blocked from this session, so FAOSTAT figures came via statisticsoftheworld.com"
    ]
   }
  ],
@@ -8910,6 +8915,90 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "03:10"
+  },
+  {
+   "id": "ov-2e8046a9",
+   "cat": "Animals",
+   "sub": "Insects",
+   "q": "A state’s share of US honeybee colonies in winter",
+   "pool": "US state",
+   "structure": "partition",
+   "total": 2923240,
+   "items": [
+    {
+     "n": "California",
+     "v": 1240000,
+     "p": 42.42
+    },
+    {
+     "n": "Florida",
+     "v": 300000,
+     "p": 10.26
+    },
+    {
+     "n": "Texas",
+     "v": 240000,
+     "p": 8.21
+    },
+    {
+     "n": "Idaho",
+     "v": 168000,
+     "p": 5.75
+    },
+    {
+     "n": "Georgia",
+     "v": 120000,
+     "p": 4.11
+    },
+    {
+     "n": "Michigan",
+     "v": 78000,
+     "p": 2.67
+    },
+    {
+     "n": "Oregon",
+     "v": 76000,
+     "p": 2.6
+    },
+    {
+     "n": "Louisiana",
+     "v": 51000,
+     "p": 1.74
+    },
+    {
+     "n": "North Dakota",
+     "v": 51000,
+     "p": 1.74
+    },
+    {
+     "n": "Washington",
+     "v": 48000,
+     "p": 1.64
+    },
+    {
+     "n": "Minnesota",
+     "v": 41000,
+     "p": 1.4
+    },
+    {
+     "n": "Montana",
+     "v": 40000,
+     "p": 1.37
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2022-01-11 bee colonies (USDA NASS Honey Bee Colonies report)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2022/2022-01-11"
+    }
+   ],
+   "asOf": "January–March 2021",
+   "note": "Honeybee colonies kept in each state in January–March 2021 (2.9 million across the US). Hives are moved around the country: by July–September North Dakota’s share is 14%, close to California’s 20%.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
   }
  ],
  "aliases": {
@@ -10245,7 +10334,8 @@
   ],
   "California": [
    "CA",
-   "Cali"
+   "Cali",
+   "calif"
   ],
   "Rome": [
    "Roma",
@@ -12435,6 +12525,39 @@
   "Cameroon": [
    "cameroun"
   ],
-  "Sierra Leone": []
+  "Sierra Leone": [],
+  "Florida": [
+   "fl",
+   "fla"
+  ],
+  "Idaho": [
+   "id"
+  ],
+  "Georgia": [
+   "ga"
+  ],
+  "Michigan": [
+   "mi"
+  ],
+  "Oregon": [
+   "or"
+  ],
+  "Louisiana": [
+   "la"
+  ],
+  "North Dakota": [
+   "nd",
+   "n dakota"
+  ],
+  "Washington": [
+   "wa",
+   "washington state"
+  ],
+  "Minnesota": [
+   "mn"
+  ],
+  "Montana": [
+   "mt"
+  ]
  }
 }
