@@ -90,6 +90,45 @@
     "Mammal Diversity Database orders, Steam survey languages, List of Wikipedias: pages or full tables not reachable this run (MDD GitHub repo blocked for this session; Steam and Meta pages not fetchable)",
     "Category mix is gaming-heavy this run; next runs should favour science, animals, geography/trade, music, food, history"
    ]
+  },
+  {
+   "time": "2026-12-21 23:10 PST",
+   "sources": [
+    {
+     "name": "TidyTuesday 2019-06-11 Meteorites (NASA / Meteoritical Society), with reverse_geocoder for countries and US states",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-06-11"
+    },
+    {
+     "name": "TidyTuesday 2020-07-14 Astronauts (Stavnichuk & Corlett database)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-07-14"
+    },
+    {
+     "name": "TidyTuesday 2019-08-13 Roman emperors",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-08-13"
+    },
+    {
+     "name": "TidyTuesday 2023-09-12 The global human day (Human Chronome Project, PNAS 2023)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2023/2023-09-12"
+    }
+   ],
+   "added": 12,
+   "by_cat": {
+    "Food & drink": 1,
+    "History & people": 4,
+    "Home & habits": 2,
+    "Places & flags": 1,
+    "Science & nature": 4
+   },
+   "skipped": [
+    "Nobel, Eurovision, wine, chocolate, Bob Ross, rocket launches, food/diet carbon: already heavily covered in bank.json",
+    "Meteorite falls by decade: flat ~5% per decade, nothing near 10%; meteorite mass of observed falls: nearest answer Jilin 7.9% (over 2 points)",
+    "Meteorite classes (L6, H5 etc.): too technical for players",
+    "Astronaut launch vehicle (Shuttle/Soyuz/Apollo): no answer near 10%; birth decade and selection decade: near-duplicates of first-flight decade",
+    "Roman dynasty: dataset's dynasty labels are unreliable (e.g. 22 emperors lumped as 'Gordian', Galba as 'Flavian'); birth province dropped as near-duplicate of birth city",
+    "Global human day 'Interactive' leisure and 'Artifacts'/'Allocation' country polls: category definitions not confirmable from the paper pages reachable this run",
+    "Notes: Augustus's reign start corrected from dataset's 26 BC to 27 BC; country polls from the human-day data include modelled values for countries without surveys (several Balkan and African countries share identical figures) – flag for Cameron",
+    "Country and US-state assignment for meteorites is by nearest GeoNames place to the coordinates, so a handful near borders may be misassigned"
+   ]
   }
  ],
  "questions": [
@@ -2232,6 +2271,2791 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "22:10"
+  },
+  {
+   "id": "ov-5b826882",
+   "cat": "Science & nature",
+   "sub": "Space",
+   "q": "A meteorite’s share of the weight of all known meteorites",
+   "pool": "Meteorite",
+   "structure": "partition",
+   "total": 605.3,
+   "items": [
+    {
+     "n": "Hoba",
+     "v": 60,
+     "p": 9.91
+    },
+    {
+     "n": "Cape York",
+     "v": 58.2,
+     "p": 9.62
+    },
+    {
+     "n": "Campo del Cielo",
+     "v": 50,
+     "p": 8.26
+    },
+    {
+     "n": "Canyon Diablo",
+     "v": 30,
+     "p": 4.96
+    },
+    {
+     "n": "Armanty",
+     "v": 28,
+     "p": 4.63
+    },
+    {
+     "n": "Gibeon",
+     "v": 26,
+     "p": 4.3
+    },
+    {
+     "n": "Chupaderos",
+     "v": 24.3,
+     "p": 4.01
+    },
+    {
+     "n": "Mundrabilla",
+     "v": 24,
+     "p": 3.97
+    },
+    {
+     "n": "Sikhote-Alin",
+     "v": 23,
+     "p": 3.8
+    },
+    {
+     "n": "Bacubirito",
+     "v": 22,
+     "p": 3.63
+    },
+    {
+     "n": "Mbosi",
+     "v": 16,
+     "p": 2.64
+    },
+    {
+     "n": "Willamette",
+     "v": 15.5,
+     "p": 2.56
+    }
+   ],
+   "src": [
+    {
+     "name": "NASA Meteoritical Bulletin data via TidyTuesday 2019-06-11",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-06-11"
+    }
+   ],
+   "asOf": "Meteoritical Society catalogue to 2013 (about 45,600 meteorites, 605 tonnes)",
+   "note": "Shares of the combined recorded mass (in tonnes) of every catalogued meteorite. Namibia’s Hoba, about 60 tonnes of iron, has never been moved from where it was found in 1920.",
+   "deck": "Nature",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-3a4f5575",
+   "cat": "Science & nature",
+   "sub": "Space",
+   "q": "A place’s share of all meteorites ever found",
+   "pool": "Place",
+   "structure": "partition",
+   "total": 32117,
+   "items": [
+    {
+     "n": "Antarctica",
+     "v": 22096,
+     "p": 68.8
+    },
+    {
+     "n": "Oman",
+     "v": 3098,
+     "p": 9.65
+    },
+    {
+     "n": "United States",
+     "v": 1662,
+     "p": 5.17
+    },
+    {
+     "n": "Libya",
+     "v": 1489,
+     "p": 4.64
+    },
+    {
+     "n": "Australia",
+     "v": 642,
+     "p": 2.0
+    },
+    {
+     "n": "Algeria",
+     "v": 631,
+     "p": 1.96
+    },
+    {
+     "n": "Chile",
+     "v": 405,
+     "p": 1.26
+    },
+    {
+     "n": "Kenya",
+     "v": 228,
+     "p": 0.71
+    },
+    {
+     "n": "Morocco",
+     "v": 169,
+     "p": 0.53
+    },
+    {
+     "n": "India",
+     "v": 134,
+     "p": 0.42
+    }
+   ],
+   "src": [
+    {
+     "name": "NASA Meteoritical Bulletin data via TidyTuesday 2019-06-11",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-06-11"
+    },
+    {
+     "name": "reverse_geocoder (GeoNames) for country from coordinates",
+     "url": "https://github.com/thampiman/reverse-geocoder"
+    }
+   ],
+   "asOf": "Catalogue to 2013; 32,117 meteorites with known coordinates",
+   "note": "Every catalogued meteorite with a known location, assigned to a country from its coordinates. Antarctica dominates because dark rocks are easy to spot on blue ice – and Oman’s gravel desert is the next best hunting ground.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-73aec7da",
+   "cat": "Science & nature",
+   "sub": "Space",
+   "q": "A country’s share of meteorites seen falling",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 1096,
+   "items": [
+    {
+     "n": "United States",
+     "v": 147,
+     "p": 13.41
+    },
+    {
+     "n": "India",
+     "v": 125,
+     "p": 11.41
+    },
+    {
+     "n": "France",
+     "v": 62,
+     "p": 5.66
+    },
+    {
+     "n": "China",
+     "v": 59,
+     "p": 5.38
+    },
+    {
+     "n": "Russia",
+     "v": 49,
+     "p": 4.47
+    },
+    {
+     "n": "Japan",
+     "v": 42,
+     "p": 3.83
+    },
+    {
+     "n": "Ukraine",
+     "v": 32,
+     "p": 2.92
+    },
+    {
+     "n": "Germany",
+     "v": 31,
+     "p": 2.83
+    },
+    {
+     "n": "Italy",
+     "v": 31,
+     "p": 2.83
+    },
+    {
+     "n": "Spain",
+     "v": 25,
+     "p": 2.28
+    },
+    {
+     "n": "Argentina",
+     "v": 22,
+     "p": 2.01
+    },
+    {
+     "n": "Brazil",
+     "v": 22,
+     "p": 2.01
+    }
+   ],
+   "src": [
+    {
+     "name": "NASA Meteoritical Bulletin data via TidyTuesday 2019-06-11",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-06-11"
+    },
+    {
+     "name": "reverse_geocoder (GeoNames) for country from coordinates",
+     "url": "https://github.com/thampiman/reverse-geocoder"
+    }
+   ],
+   "asOf": "Catalogue to 2013; 1,096 observed falls with known coordinates",
+   "note": "Meteorites recovered after someone saw them come down, placed by country from their coordinates. India has recorded more witnessed falls than anywhere except the US.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-b394ee5c",
+   "cat": "Places & flags",
+   "sub": "Geography",
+   "q": "A state’s share of meteorites found in the US",
+   "pool": "US state",
+   "structure": "partition",
+   "total": 1662,
+   "items": [
+    {
+     "n": "Texas",
+     "v": 302,
+     "p": 18.17
+    },
+    {
+     "n": "New Mexico",
+     "v": 218,
+     "p": 13.12
+    },
+    {
+     "n": "California",
+     "v": 213,
+     "p": 12.82
+    },
+    {
+     "n": "Kansas",
+     "v": 143,
+     "p": 8.6
+    },
+    {
+     "n": "Arizona",
+     "v": 121,
+     "p": 7.28
+    },
+    {
+     "n": "Nevada",
+     "v": 102,
+     "p": 6.14
+    },
+    {
+     "n": "Colorado",
+     "v": 85,
+     "p": 5.11
+    },
+    {
+     "n": "Nebraska",
+     "v": 52,
+     "p": 3.13
+    },
+    {
+     "n": "Oklahoma",
+     "v": 39,
+     "p": 2.35
+    },
+    {
+     "n": "North Carolina",
+     "v": 28,
+     "p": 1.68
+    }
+   ],
+   "src": [
+    {
+     "name": "NASA Meteoritical Bulletin data via TidyTuesday 2019-06-11",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-06-11"
+    },
+    {
+     "name": "reverse_geocoder (GeoNames) for state from coordinates",
+     "url": "https://github.com/thampiman/reverse-geocoder"
+    }
+   ],
+   "asOf": "Catalogue to 2013; 1,662 US meteorites with coordinates",
+   "note": "Catalogued US meteorites (found or seen falling) by state, placed from their coordinates. Dry, open, ploughed land helps: Texas and New Mexico lead, and farm-belt Kansas outscores Arizona.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-d5b5198d",
+   "cat": "Science & nature",
+   "sub": "Space",
+   "q": "A country’s share of astronauts not from the US or Russia",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 98,
+   "items": [
+    {
+     "n": "Japan",
+     "v": 12,
+     "p": 12.24
+    },
+    {
+     "n": "China",
+     "v": 11,
+     "p": 11.22
+    },
+    {
+     "n": "Germany",
+     "v": 11,
+     "p": 11.22
+    },
+    {
+     "n": "France",
+     "v": 10,
+     "p": 10.2
+    },
+    {
+     "n": "Canada",
+     "v": 10,
+     "p": 10.2
+    },
+    {
+     "n": "Italy",
+     "v": 7,
+     "p": 7.14
+    },
+    {
+     "n": "United Kingdom",
+     "v": 5,
+     "p": 5.1
+    },
+    {
+     "n": "Belgium",
+     "v": 2,
+     "p": 2.04
+    },
+    {
+     "n": "Netherlands",
+     "v": 2,
+     "p": 2.04
+    }
+   ],
+   "src": [
+    {
+     "name": "Stavnichuk & Corlett astronaut database (Mendeley Data) via TidyTuesday 2020-07-14",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-07-14"
+    }
+   ],
+   "asOf": "Everyone who flew to space 1961 – January 2020 (564 people)",
+   "note": "Of the 564 people who had flown to space by early 2020, 466 were American or Soviet/Russian; these are the other 98 by country (British-American dual nationals counted as UK). Japan leads – China had sent only 11.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-34acc67f",
+   "cat": "History & people",
+   "sub": "Space",
+   "q": "A decade’s share of people who’ve been to space",
+   "pool": "Decade",
+   "structure": "partition",
+   "total": 564,
+   "items": [
+    {
+     "n": "1960s",
+     "v": 44,
+     "p": 7.8
+    },
+    {
+     "n": "1970s",
+     "v": 50,
+     "p": 8.87
+    },
+    {
+     "n": "1980s",
+     "v": 131,
+     "p": 23.23
+    },
+    {
+     "n": "1990s",
+     "v": 167,
+     "p": 29.61
+    },
+    {
+     "n": "2000s",
+     "v": 118,
+     "p": 20.92
+    },
+    {
+     "n": "2010s",
+     "v": 54,
+     "p": 9.57
+    }
+   ],
+   "src": [
+    {
+     "name": "Stavnichuk & Corlett astronaut database (Mendeley Data) via TidyTuesday 2020-07-14",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-07-14"
+    }
+   ],
+   "asOf": "First flights 1961–2019 (564 people)",
+   "note": "Everyone who reached space by 2019, by the decade of their first flight. The Space Shuttle made the 1990s the busiest decade by far – nearly three in ten of all space travellers first flew then.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-5878f5d5",
+   "cat": "History & people",
+   "sub": "Ancient history",
+   "q": "An emperor’s share of Rome’s imperial years up to AD 395",
+   "pool": "Roman emperor",
+   "structure": "poll",
+   "total": 421.0,
+   "items": [
+    {
+     "n": "Augustus",
+     "v": 40.6,
+     "p": 9.64
+    },
+    {
+     "n": "Constantine the Great",
+     "v": 30.8,
+     "p": 7.32
+    },
+    {
+     "n": "Constantius II",
+     "v": 24.4,
+     "p": 5.8
+    },
+    {
+     "n": "Antoninus Pius",
+     "v": 22.7,
+     "p": 5.39
+    },
+    {
+     "n": "Tiberius",
+     "v": 22.5,
+     "p": 5.34
+    },
+    {
+     "n": "Hadrian",
+     "v": 20.9,
+     "p": 4.96
+    },
+    {
+     "n": "Diocletian",
+     "v": 20.4,
+     "p": 4.85
+    },
+    {
+     "n": "Trajan",
+     "v": 19.5,
+     "p": 4.63
+    },
+    {
+     "n": "Caracalla",
+     "v": 19.3,
+     "p": 4.58
+    },
+    {
+     "n": "Maximian",
+     "v": 19.1,
+     "p": 4.54
+    },
+    {
+     "n": "Marcus Aurelius",
+     "v": 19.0,
+     "p": 4.51
+    },
+    {
+     "n": "Septimius Severus",
+     "v": 17.8,
+     "p": 4.23
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia-derived Roman emperors data via TidyTuesday 2019-08-13",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-08-13"
+    }
+   ],
+   "asOf": "27 BC – AD 395 (Augustus to Theodosius I); Augustus’s start year corrected from the dataset’s 26 BC to 27 BC",
+   "note": "Each emperor’s reign as a share of the 421 years from Augustus (27 BC) to the death of Theodosius I; co-emperors overlap, so shares don’t add to 100. Augustus ruled for over 40 years, longer than any successor.",
+   "deck": "Person",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-57d4e552",
+   "cat": "History & people",
+   "sub": "Ancient history",
+   "q": "A route to power’s share of Roman emperors",
+   "pool": "How they became emperor",
+   "structure": "partition",
+   "total": 68,
+   "items": [
+    {
+     "n": "Inherited it",
+     "v": 35,
+     "p": 51.47
+    },
+    {
+     "n": "Seized power",
+     "v": 10,
+     "p": 14.71
+    },
+    {
+     "n": "Chosen by the Senate",
+     "v": 7,
+     "p": 10.29
+    },
+    {
+     "n": "Chosen by the army",
+     "v": 7,
+     "p": 10.29
+    },
+    {
+     "n": "Appointed by an emperor",
+     "v": 4,
+     "p": 5.88
+    },
+    {
+     "n": "Chosen by the Praetorian Guard",
+     "v": 3,
+     "p": 4.41
+    },
+    {
+     "n": "Bought it",
+     "v": 1,
+     "p": 1.47
+    },
+    {
+     "n": "Elected",
+     "v": 1,
+     "p": 1.47
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia-derived Roman emperors data via TidyTuesday 2019-08-13",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-08-13"
+    }
+   ],
+   "asOf": "68 emperors, 27 BC – AD 395",
+   "note": "How each of 68 Roman emperors from Augustus to Theodosius I came to the throne. Didius Julianus literally bought it in AD 193, when the Praetorian Guard auctioned the empire – he lasted 66 days.",
+   "deck": "Person",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-0fdcce3f",
+   "cat": "History & people",
+   "sub": "Ancient history",
+   "q": "A city’s share of Roman emperors’ birthplaces",
+   "pool": "City",
+   "structure": "partition",
+   "total": 68,
+   "items": [
+    {
+     "n": "Rome",
+     "v": 9,
+     "p": 13.24
+    },
+    {
+     "n": "Sirmium (Serbia)",
+     "v": 8,
+     "p": 11.76
+    },
+    {
+     "n": "Antium",
+     "v": 2,
+     "p": 2.94
+    },
+    {
+     "n": "Lugdunum (Lyon)",
+     "v": 2,
+     "p": 2.94
+    },
+    {
+     "n": "Italica (near Seville)",
+     "v": 2,
+     "p": 2.94
+    },
+    {
+     "n": "Lanuvium",
+     "v": 2,
+     "p": 2.94
+    },
+    {
+     "n": "Milan",
+     "v": 2,
+     "p": 2.94
+    },
+    {
+     "n": "Cibalae",
+     "v": 2,
+     "p": 2.94
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia-derived Roman emperors data via TidyTuesday 2019-08-13",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2019/2019-08-13"
+    }
+   ],
+   "asOf": "68 emperors, 27 BC – AD 395",
+   "note": "Where 68 emperors from Augustus to Theodosius I were born (several birthplaces are unknown). Sirmium, now Sremska Mitrovica in Serbia, produced eight – almost as many as Rome itself.",
+   "deck": "Person",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-9c9d1048",
+   "cat": "Home & habits",
+   "sub": "Everyday life",
+   "q": "An activity’s share of the average human day",
+   "pool": "Activity",
+   "structure": "partition",
+   "total": 24,
+   "items": [
+    {
+     "n": "Sleep and bed rest",
+     "v": 9.1,
+     "p": 37.92
+    },
+    {
+     "n": "TV, screens and other passive leisure",
+     "v": 2.59,
+     "p": 10.79
+    },
+    {
+     "n": "Eating meals",
+     "v": 1.6,
+     "p": 6.67
+    },
+    {
+     "n": "Socialising",
+     "v": 1.12,
+     "p": 4.67
+    },
+    {
+     "n": "School and study",
+     "v": 1.07,
+     "p": 4.46
+    },
+    {
+     "n": "Washing and grooming",
+     "v": 1.05,
+     "p": 4.38
+    },
+    {
+     "n": "Cooking",
+     "v": 0.92,
+     "p": 3.83
+    },
+    {
+     "n": "Admin, trade and organising",
+     "v": 0.91,
+     "p": 3.79
+    },
+    {
+     "n": "Travelling",
+     "v": 0.9,
+     "p": 3.75
+    },
+    {
+     "n": "Farming, fishing and foraging",
+     "v": 0.81,
+     "p": 3.38
+    },
+    {
+     "n": "Cleaning and tidying the home",
+     "v": 0.75,
+     "p": 3.12
+    },
+    {
+     "n": "Sport and exercise",
+     "v": 0.42,
+     "p": 1.75
+    }
+   ],
+   "src": [
+    {
+     "name": "Human Chronome Project, 'The global human day' (PNAS 2023) via TidyTuesday 2023-09-12",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2023/2023-09-12"
+    }
+   ],
+   "asOf": "Around 2000–2019 surveys, modelled for all 8 billion people",
+   "note": "How the average person on Earth – babies to pensioners – spends 24 hours, from a 2023 study pooling time-use surveys from 145 countries. We spend more time washing and grooming than cooking.",
+   "deck": "Life",
+   "diff": "easy",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-90f4e83f",
+   "cat": "Food & drink",
+   "sub": "Everyday life",
+   "q": "Mealtimes’ share of a country’s day",
+   "pool": "Country",
+   "structure": "poll",
+   "total": 24,
+   "items": [
+    {
+     "n": "Greece",
+     "v": 2.27,
+     "p": 9.46
+    },
+    {
+     "n": "France",
+     "v": 2.21,
+     "p": 9.21
+    },
+    {
+     "n": "Netherlands",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Bosnia and Herzegovina",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "North Macedonia",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Croatia",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Albania",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Montenegro",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Malta",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Portugal",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Italy",
+     "v": 2.01,
+     "p": 8.38
+    },
+    {
+     "n": "Serbia",
+     "v": 2.0,
+     "p": 8.33
+    },
+    {
+     "n": "Spain",
+     "v": 2.0,
+     "p": 8.33
+    },
+    {
+     "n": "Tanzania",
+     "v": 2.0,
+     "p": 8.33
+    },
+    {
+     "n": "Switzerland",
+     "v": 1.96,
+     "p": 8.17
+    },
+    {
+     "n": "South Korea",
+     "v": 1.92,
+     "p": 8.0
+    },
+    {
+     "n": "Bulgaria",
+     "v": 1.92,
+     "p": 8.0
+    },
+    {
+     "n": "Luxembourg",
+     "v": 1.9,
+     "p": 7.92
+    },
+    {
+     "n": "Türkiye",
+     "v": 1.9,
+     "p": 7.92
+    },
+    {
+     "n": "Belgium",
+     "v": 1.89,
+     "p": 7.88
+    },
+    {
+     "n": "Burundi",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Djibouti",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Comoros",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Kenya",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Malawi",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Mozambique",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Madagascar",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Eritrea",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "South Sudan",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Réunion",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Mayotte",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Seychelles",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Uganda",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Zimbabwe",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Zambia",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Rwanda",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Somalia",
+     "v": 1.88,
+     "p": 7.83
+    },
+    {
+     "n": "Fiji",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Ethiopia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Guam",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Indonesia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Cambodia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Kiribati",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Laos",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Myanmar",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "New Caledonia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Micronesia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Brunei",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Tonga",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Papua New Guinea",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Malaysia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Singapore",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Solomon Islands",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "French Polynesia",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Philippines",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Thailand",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Vietnam",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Samoa",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Timor-Leste",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Vanuatu",
+     "v": 1.83,
+     "p": 7.62
+    },
+    {
+     "n": "Romania",
+     "v": 1.8,
+     "p": 7.5
+    },
+    {
+     "n": "Syria",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Palestine",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Qatar",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Georgia",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Bahrain",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Algeria",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Armenia",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "United Arab Emirates",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Cyprus",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Azerbaijan",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Lebanon",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Jordan",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Israel",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Saudi Arabia",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Yemen",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Kuwait",
+     "v": 1.79,
+     "p": 7.46
+    },
+    {
+     "n": "Germany",
+     "v": 1.78,
+     "p": 7.42
+    },
+    {
+     "n": "Ghana",
+     "v": 1.72,
+     "p": 7.17
+    },
+    {
+     "n": "Poland",
+     "v": 1.71,
+     "p": 7.12
+    },
+    {
+     "n": "Japan",
+     "v": 1.69,
+     "p": 7.04
+    },
+    {
+     "n": "Hungary",
+     "v": 1.69,
+     "p": 7.04
+    },
+    {
+     "n": "Sweden",
+     "v": 1.69,
+     "p": 7.04
+    },
+    {
+     "n": "India",
+     "v": 1.66,
+     "p": 6.92
+    },
+    {
+     "n": "Austria",
+     "v": 1.64,
+     "p": 6.83
+    },
+    {
+     "n": "Norway",
+     "v": 1.63,
+     "p": 6.79
+    },
+    {
+     "n": "Afghanistan",
+     "v": 1.62,
+     "p": 6.75
+    },
+    {
+     "n": "Nepal",
+     "v": 1.62,
+     "p": 6.75
+    },
+    {
+     "n": "Sri Lanka",
+     "v": 1.62,
+     "p": 6.75
+    },
+    {
+     "n": "Bhutan",
+     "v": 1.62,
+     "p": 6.75
+    },
+    {
+     "n": "Bangladesh",
+     "v": 1.62,
+     "p": 6.75
+    },
+    {
+     "n": "Maldives",
+     "v": 1.62,
+     "p": 6.75
+    },
+    {
+     "n": "Macau",
+     "v": 1.61,
+     "p": 6.71
+    },
+    {
+     "n": "North Korea",
+     "v": 1.61,
+     "p": 6.71
+    },
+    {
+     "n": "Hong Kong",
+     "v": 1.61,
+     "p": 6.71
+    },
+    {
+     "n": "China",
+     "v": 1.6,
+     "p": 6.67
+    },
+    {
+     "n": "United Kingdom",
+     "v": 1.6,
+     "p": 6.67
+    },
+    {
+     "n": "Iceland",
+     "v": 1.6,
+     "p": 6.67
+    },
+    {
+     "n": "Denmark",
+     "v": 1.6,
+     "p": 6.67
+    },
+    {
+     "n": "Niger",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Nigeria",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Senegal",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Sierra Leone",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Latvia",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Guinea-Bissau",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Burkina Faso",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Cape Verde",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Gambia",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Ivory Coast",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Guinea",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Togo",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Liberia",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Mauritania",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Mali",
+     "v": 1.59,
+     "p": 6.62
+    },
+    {
+     "n": "Finland",
+     "v": 1.58,
+     "p": 6.58
+    },
+    {
+     "n": "Ireland",
+     "v": 1.58,
+     "p": 6.58
+    },
+    {
+     "n": "Lithuania",
+     "v": 1.57,
+     "p": 6.54
+    },
+    {
+     "n": "Libya",
+     "v": 1.57,
+     "p": 6.54
+    },
+    {
+     "n": "Egypt",
+     "v": 1.57,
+     "p": 6.54
+    },
+    {
+     "n": "Western Sahara",
+     "v": 1.57,
+     "p": 6.54
+    },
+    {
+     "n": "Tajikistan",
+     "v": 1.56,
+     "p": 6.5
+    },
+    {
+     "n": "Kazakhstan",
+     "v": 1.56,
+     "p": 6.5
+    },
+    {
+     "n": "Kyrgyzstan",
+     "v": 1.56,
+     "p": 6.5
+    },
+    {
+     "n": "Turkmenistan",
+     "v": 1.56,
+     "p": 6.5
+    },
+    {
+     "n": "Uzbekistan",
+     "v": 1.56,
+     "p": 6.5
+    },
+    {
+     "n": "Slovakia",
+     "v": 1.54,
+     "p": 6.42
+    },
+    {
+     "n": "Moldova",
+     "v": 1.54,
+     "p": 6.42
+    },
+    {
+     "n": "Iraq",
+     "v": 1.54,
+     "p": 6.42
+    },
+    {
+     "n": "Czechia",
+     "v": 1.54,
+     "p": 6.42
+    },
+    {
+     "n": "Ukraine",
+     "v": 1.54,
+     "p": 6.42
+    },
+    {
+     "n": "Estonia",
+     "v": 1.52,
+     "p": 6.33
+    },
+    {
+     "n": "Mongolia",
+     "v": 1.5,
+     "p": 6.25
+    },
+    {
+     "n": "Slovenia",
+     "v": 1.5,
+     "p": 6.25
+    },
+    {
+     "n": "Iran",
+     "v": 1.47,
+     "p": 6.12
+    },
+    {
+     "n": "Australia",
+     "v": 1.45,
+     "p": 6.04
+    },
+    {
+     "n": "Russia",
+     "v": 1.45,
+     "p": 6.04
+    },
+    {
+     "n": "Taiwan",
+     "v": 1.42,
+     "p": 5.92
+    },
+    {
+     "n": "New Zealand",
+     "v": 1.42,
+     "p": 5.92
+    },
+    {
+     "n": "Morocco",
+     "v": 1.41,
+     "p": 5.88
+    },
+    {
+     "n": "Mauritius",
+     "v": 1.38,
+     "p": 5.75
+    },
+    {
+     "n": "Brazil",
+     "v": 1.36,
+     "p": 5.67
+    },
+    {
+     "n": "Tunisia",
+     "v": 1.32,
+     "p": 5.5
+    },
+    {
+     "n": "Uruguay",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Ecuador",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Argentina",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Suriname",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Guyana",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "French Guiana",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Venezuela",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Paraguay",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Peru",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Chile",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Bolivia",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Canada",
+     "v": 1.31,
+     "p": 5.46
+    },
+    {
+     "n": "Pakistan",
+     "v": 1.3,
+     "p": 5.42
+    },
+    {
+     "n": "Benin",
+     "v": 1.3,
+     "p": 5.42
+    },
+    {
+     "n": "El Salvador",
+     "v": 1.3,
+     "p": 5.42
+    },
+    {
+     "n": "Lesotho",
+     "v": 1.29,
+     "p": 5.38
+    },
+    {
+     "n": "Botswana",
+     "v": 1.29,
+     "p": 5.38
+    },
+    {
+     "n": "Eswatini",
+     "v": 1.29,
+     "p": 5.38
+    },
+    {
+     "n": "South Africa",
+     "v": 1.29,
+     "p": 5.38
+    },
+    {
+     "n": "Namibia",
+     "v": 1.29,
+     "p": 5.38
+    },
+    {
+     "n": "Mexico",
+     "v": 1.28,
+     "p": 5.33
+    },
+    {
+     "n": "Bahamas",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Antigua and Barbuda",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Aruba",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Guadeloupe",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Nicaragua",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Martinique",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Saint Lucia",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Honduras",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Haiti",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Guatemala",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Grenada",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Panama",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "United States Virgin Islands",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Saint Vincent and the Grenadines",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Barbados",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Belize",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Cuba",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Curaçao",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Dominican Republic",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Jamaica",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Puerto Rico",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Trinidad and Tobago",
+     "v": 1.27,
+     "p": 5.29
+    },
+    {
+     "n": "Oman",
+     "v": 1.21,
+     "p": 5.04
+    },
+    {
+     "n": "Belarus",
+     "v": 1.15,
+     "p": 4.79
+    },
+    {
+     "n": "Angola",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "DR Congo",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Republic of the Congo",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Central African Republic",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Cameroon",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "São Tomé and Príncipe",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Gabon",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Equatorial Guinea",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Chad",
+     "v": 1.14,
+     "p": 4.75
+    },
+    {
+     "n": "Colombia",
+     "v": 1.12,
+     "p": 4.67
+    },
+    {
+     "n": "United States",
+     "v": 1.12,
+     "p": 4.67
+    },
+    {
+     "n": "Costa Rica",
+     "v": 1.09,
+     "p": 4.54
+    }
+   ],
+   "src": [
+    {
+     "name": "Human Chronome Project, 'The global human day' (PNAS 2023) via TidyTuesday 2023-09-12",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2023/2023-09-12"
+    }
+   ],
+   "asOf": "Around 2000–2019 surveys; 199 countries and territories",
+   "note": "Hours a day the average person spends eating meals, as a share of 24, from a 2023 study pooling national time-use surveys (gaps filled by modelling). The Greeks and French linger longest – over two hours a day.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
+  },
+  {
+   "id": "ov-ed676f36",
+   "cat": "Home & habits",
+   "sub": "Everyday life",
+   "q": "TV and other passive leisure’s share of a country’s day",
+   "pool": "Country",
+   "structure": "poll",
+   "total": 24,
+   "items": [
+    {
+     "n": "Japan",
+     "v": 3.89,
+     "p": 16.21
+    },
+    {
+     "n": "Taiwan",
+     "v": 3.66,
+     "p": 15.25
+    },
+    {
+     "n": "Serbia",
+     "v": 3.55,
+     "p": 14.79
+    },
+    {
+     "n": "Finland",
+     "v": 3.48,
+     "p": 14.5
+    },
+    {
+     "n": "Malaysia",
+     "v": 3.47,
+     "p": 14.46
+    },
+    {
+     "n": "Brunei",
+     "v": 3.46,
+     "p": 14.42
+    },
+    {
+     "n": "Fiji",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Indonesia",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "New Caledonia",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "French Polynesia",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Philippines",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Singapore",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Solomon Islands",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Thailand",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Papua New Guinea",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Guam",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Laos",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Kiribati",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Timor-Leste",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Tonga",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Vanuatu",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Vietnam",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Samoa",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Micronesia",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Cambodia",
+     "v": 3.45,
+     "p": 14.38
+    },
+    {
+     "n": "Myanmar",
+     "v": 3.44,
+     "p": 14.33
+    },
+    {
+     "n": "Hungary",
+     "v": 3.43,
+     "p": 14.29
+    },
+    {
+     "n": "United States",
+     "v": 3.4,
+     "p": 14.17
+    },
+    {
+     "n": "Ireland",
+     "v": 3.34,
+     "p": 13.92
+    },
+    {
+     "n": "Sweden",
+     "v": 3.32,
+     "p": 13.83
+    },
+    {
+     "n": "Greece",
+     "v": 3.32,
+     "p": 13.83
+    },
+    {
+     "n": "Belgium",
+     "v": 3.31,
+     "p": 13.79
+    },
+    {
+     "n": "Mauritius",
+     "v": 3.29,
+     "p": 13.71
+    },
+    {
+     "n": "Estonia",
+     "v": 3.28,
+     "p": 13.67
+    },
+    {
+     "n": "Denmark",
+     "v": 3.23,
+     "p": 13.46
+    },
+    {
+     "n": "Iceland",
+     "v": 3.22,
+     "p": 13.42
+    },
+    {
+     "n": "United Kingdom",
+     "v": 3.22,
+     "p": 13.42
+    },
+    {
+     "n": "Tunisia",
+     "v": 3.17,
+     "p": 13.21
+    },
+    {
+     "n": "Germany",
+     "v": 3.15,
+     "p": 13.12
+    },
+    {
+     "n": "Romania",
+     "v": 3.14,
+     "p": 13.08
+    },
+    {
+     "n": "New Zealand",
+     "v": 3.14,
+     "p": 13.08
+    },
+    {
+     "n": "Türkiye",
+     "v": 3.11,
+     "p": 12.96
+    },
+    {
+     "n": "Azerbaijan",
+     "v": 3.1,
+     "p": 12.92
+    },
+    {
+     "n": "Israel",
+     "v": 3.1,
+     "p": 12.92
+    },
+    {
+     "n": "Georgia",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "United Arab Emirates",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Armenia",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Cyprus",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Kuwait",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Latvia",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Qatar",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Syria",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Saudi Arabia",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Lithuania",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Bahrain",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Lebanon",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Slovenia",
+     "v": 3.09,
+     "p": 12.88
+    },
+    {
+     "n": "Yemen",
+     "v": 3.08,
+     "p": 12.83
+    },
+    {
+     "n": "Algeria",
+     "v": 3.08,
+     "p": 12.83
+    },
+    {
+     "n": "Palestine",
+     "v": 3.08,
+     "p": 12.83
+    },
+    {
+     "n": "Jordan",
+     "v": 3.08,
+     "p": 12.83
+    },
+    {
+     "n": "Bulgaria",
+     "v": 3.07,
+     "p": 12.79
+    },
+    {
+     "n": "Iraq",
+     "v": 3.07,
+     "p": 12.79
+    },
+    {
+     "n": "Switzerland",
+     "v": 3.07,
+     "p": 12.79
+    },
+    {
+     "n": "Albania",
+     "v": 3.06,
+     "p": 12.75
+    },
+    {
+     "n": "Australia",
+     "v": 3.06,
+     "p": 12.75
+    },
+    {
+     "n": "Montenegro",
+     "v": 3.05,
+     "p": 12.71
+    },
+    {
+     "n": "Western Sahara",
+     "v": 3.04,
+     "p": 12.67
+    },
+    {
+     "n": "Libya",
+     "v": 3.04,
+     "p": 12.67
+    },
+    {
+     "n": "South Africa",
+     "v": 3.03,
+     "p": 12.62
+    },
+    {
+     "n": "Egypt",
+     "v": 3.03,
+     "p": 12.62
+    },
+    {
+     "n": "Malta",
+     "v": 3.03,
+     "p": 12.62
+    },
+    {
+     "n": "Croatia",
+     "v": 3.03,
+     "p": 12.62
+    },
+    {
+     "n": "North Macedonia",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "Namibia",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "Portugal",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "Eswatini",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "Lesotho",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "France",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "Botswana",
+     "v": 3.02,
+     "p": 12.58
+    },
+    {
+     "n": "Bosnia and Herzegovina",
+     "v": 3.01,
+     "p": 12.54
+    },
+    {
+     "n": "Poland",
+     "v": 3.0,
+     "p": 12.5
+    },
+    {
+     "n": "Norway",
+     "v": 2.97,
+     "p": 12.38
+    },
+    {
+     "n": "Spain",
+     "v": 2.96,
+     "p": 12.33
+    },
+    {
+     "n": "Morocco",
+     "v": 2.96,
+     "p": 12.33
+    },
+    {
+     "n": "Italy",
+     "v": 2.93,
+     "p": 12.21
+    },
+    {
+     "n": "Netherlands",
+     "v": 2.91,
+     "p": 12.13
+    },
+    {
+     "n": "Uruguay",
+     "v": 2.9,
+     "p": 12.08
+    },
+    {
+     "n": "Argentina",
+     "v": 2.9,
+     "p": 12.08
+    },
+    {
+     "n": "Venezuela",
+     "v": 2.89,
+     "p": 12.04
+    },
+    {
+     "n": "Chile",
+     "v": 2.88,
+     "p": 12.0
+    },
+    {
+     "n": "Brazil",
+     "v": 2.88,
+     "p": 12.0
+    },
+    {
+     "n": "Suriname",
+     "v": 2.86,
+     "p": 11.92
+    },
+    {
+     "n": "Paraguay",
+     "v": 2.86,
+     "p": 11.92
+    },
+    {
+     "n": "French Guiana",
+     "v": 2.86,
+     "p": 11.92
+    },
+    {
+     "n": "Bolivia",
+     "v": 2.86,
+     "p": 11.92
+    },
+    {
+     "n": "Peru",
+     "v": 2.85,
+     "p": 11.88
+    },
+    {
+     "n": "Guyana",
+     "v": 2.85,
+     "p": 11.88
+    },
+    {
+     "n": "Canada",
+     "v": 2.85,
+     "p": 11.88
+    },
+    {
+     "n": "Ecuador",
+     "v": 2.85,
+     "p": 11.88
+    },
+    {
+     "n": "Iran",
+     "v": 2.82,
+     "p": 11.75
+    },
+    {
+     "n": "Austria",
+     "v": 2.79,
+     "p": 11.62
+    },
+    {
+     "n": "Colombia",
+     "v": 2.77,
+     "p": 11.54
+    },
+    {
+     "n": "Hong Kong",
+     "v": 2.76,
+     "p": 11.5
+    },
+    {
+     "n": "Macau",
+     "v": 2.71,
+     "p": 11.29
+    },
+    {
+     "n": "North Korea",
+     "v": 2.71,
+     "p": 11.29
+    },
+    {
+     "n": "Luxembourg",
+     "v": 2.61,
+     "p": 10.88
+    },
+    {
+     "n": "Mongolia",
+     "v": 2.59,
+     "p": 10.79
+    },
+    {
+     "n": "Oman",
+     "v": 2.59,
+     "p": 10.79
+    },
+    {
+     "n": "Belarus",
+     "v": 2.58,
+     "p": 10.75
+    },
+    {
+     "n": "China",
+     "v": 2.58,
+     "p": 10.75
+    },
+    {
+     "n": "Benin",
+     "v": 2.53,
+     "p": 10.54
+    },
+    {
+     "n": "South Korea",
+     "v": 2.46,
+     "p": 10.25
+    },
+    {
+     "n": "Tanzania",
+     "v": 2.43,
+     "p": 10.12
+    },
+    {
+     "n": "Ukraine",
+     "v": 2.39,
+     "p": 9.96
+    },
+    {
+     "n": "Czechia",
+     "v": 2.38,
+     "p": 9.92
+    },
+    {
+     "n": "Moldova",
+     "v": 2.38,
+     "p": 9.92
+    },
+    {
+     "n": "Slovakia",
+     "v": 2.37,
+     "p": 9.88
+    },
+    {
+     "n": "Kyrgyzstan",
+     "v": 2.35,
+     "p": 9.79
+    },
+    {
+     "n": "Burkina Faso",
+     "v": 2.33,
+     "p": 9.71
+    },
+    {
+     "n": "Liberia",
+     "v": 2.31,
+     "p": 9.62
+    },
+    {
+     "n": "Senegal",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Sierra Leone",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Niger",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Nigeria",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Mali",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Mauritania",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Guinea-Bissau",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Gambia",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Guinea",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Cape Verde",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Ivory Coast",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Togo",
+     "v": 2.3,
+     "p": 9.58
+    },
+    {
+     "n": "Tajikistan",
+     "v": 2.27,
+     "p": 9.46
+    },
+    {
+     "n": "Turkmenistan",
+     "v": 2.27,
+     "p": 9.46
+    },
+    {
+     "n": "Uzbekistan",
+     "v": 2.27,
+     "p": 9.46
+    },
+    {
+     "n": "Comoros",
+     "v": 2.26,
+     "p": 9.42
+    },
+    {
+     "n": "Zimbabwe",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Uganda",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Somalia",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Rwanda",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "South Sudan",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Réunion",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Mozambique",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Zambia",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Seychelles",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Kazakhstan",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Kenya",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Madagascar",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Malawi",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Mayotte",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Burundi",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Djibouti",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Eritrea",
+     "v": 2.25,
+     "p": 9.38
+    },
+    {
+     "n": "Ghana",
+     "v": 2.2,
+     "p": 9.17
+    },
+    {
+     "n": "Costa Rica",
+     "v": 2.19,
+     "p": 9.12
+    },
+    {
+     "n": "Cuba",
+     "v": 2.14,
+     "p": 8.92
+    },
+    {
+     "n": "Ethiopia",
+     "v": 2.14,
+     "p": 8.92
+    },
+    {
+     "n": "Aruba",
+     "v": 2.12,
+     "p": 8.83
+    },
+    {
+     "n": "El Salvador",
+     "v": 2.12,
+     "p": 8.83
+    },
+    {
+     "n": "Saint Lucia",
+     "v": 2.1,
+     "p": 8.75
+    },
+    {
+     "n": "Nicaragua",
+     "v": 2.1,
+     "p": 8.75
+    },
+    {
+     "n": "Bahamas",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Curaçao",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Antigua and Barbuda",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Barbados",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Guadeloupe",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Saint Vincent and the Grenadines",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Trinidad and Tobago",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "United States Virgin Islands",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Puerto Rico",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Guatemala",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Grenada",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Panama",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Martinique",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Belize",
+     "v": 2.09,
+     "p": 8.71
+    },
+    {
+     "n": "Honduras",
+     "v": 2.08,
+     "p": 8.67
+    },
+    {
+     "n": "Dominican Republic",
+     "v": 2.08,
+     "p": 8.67
+    },
+    {
+     "n": "Haiti",
+     "v": 2.08,
+     "p": 8.67
+    },
+    {
+     "n": "Mexico",
+     "v": 2.08,
+     "p": 8.67
+    },
+    {
+     "n": "Jamaica",
+     "v": 2.07,
+     "p": 8.62
+    },
+    {
+     "n": "Maldives",
+     "v": 2.06,
+     "p": 8.58
+    },
+    {
+     "n": "Nepal",
+     "v": 2.06,
+     "p": 8.58
+    },
+    {
+     "n": "Afghanistan",
+     "v": 2.05,
+     "p": 8.54
+    },
+    {
+     "n": "Bhutan",
+     "v": 2.05,
+     "p": 8.54
+    },
+    {
+     "n": "Sri Lanka",
+     "v": 2.05,
+     "p": 8.54
+    },
+    {
+     "n": "Bangladesh",
+     "v": 2.05,
+     "p": 8.54
+    },
+    {
+     "n": "India",
+     "v": 2.02,
+     "p": 8.42
+    },
+    {
+     "n": "Republic of the Congo",
+     "v": 1.99,
+     "p": 8.29
+    },
+    {
+     "n": "Pakistan",
+     "v": 1.97,
+     "p": 8.21
+    },
+    {
+     "n": "Russia",
+     "v": 1.97,
+     "p": 8.21
+    },
+    {
+     "n": "Central African Republic",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "Equatorial Guinea",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "Cameroon",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "Gabon",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "São Tomé and Príncipe",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "Angola",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "Chad",
+     "v": 1.84,
+     "p": 7.67
+    },
+    {
+     "n": "DR Congo",
+     "v": 1.83,
+     "p": 7.62
+    }
+   ],
+   "src": [
+    {
+     "name": "Human Chronome Project, 'The global human day' (PNAS 2023) via TidyTuesday 2023-09-12",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2023/2023-09-12"
+    }
+   ],
+   "asOf": "Around 2000–2019 surveys; 199 countries and territories",
+   "note": "Hours a day the average person spends on passive leisure such as watching TV and screens, as a share of 24, from a 2023 study pooling time-use surveys (gaps filled by modelling). Japan tops the world at almost four hours.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "23:10"
   }
  ],
  "aliases": {
@@ -3324,6 +6148,372 @@
    "Period drama",
    "Period",
    "History"
+  ],
+  "Admin, trade and organising": [
+   "Admin",
+   "Administration",
+   "Organising",
+   "Organizing",
+   "Paperwork",
+   "Trade",
+   "Business admin",
+   "Shopping"
+  ],
+  "Antium": [
+   "Anzio",
+   "Antitum"
+  ],
+  "Antoninus Pius": [
+   "Antonius Pius",
+   "Antoninus",
+   "Pius"
+  ],
+  "Appointed by an emperor": [
+   "Appointed by emperor",
+   "Chosen by an emperor",
+   "Emperor appointed",
+   "Adopted",
+   "Appointment by emperor"
+  ],
+  "Arizona": [
+   "AZ"
+  ],
+  "Armanty": [
+   "Xinjiang meteorite",
+   "Armanty iron"
+  ],
+  "Augustus": [
+   "Octavian",
+   "Caesar Augustus",
+   "Octavius",
+   "Gaius Octavius"
+  ],
+  "Bacubirito": [
+   "Bacubirito meteorite"
+  ],
+  "Bought it": [
+   "Bought",
+   "Purchase",
+   "Purchased",
+   "Bought the throne",
+   "Auction",
+   "Bribery",
+   "Paid for it"
+  ],
+  "Campo del Cielo": [
+   "Campo de Cielo",
+   "El Chaco",
+   "Gancedo"
+  ],
+  "Canyon Diablo": [
+   "Meteor Crater",
+   "Barringer",
+   "Canon Diablo",
+   "Cañon Diablo"
+  ],
+  "Cape York": [
+   "Ahnighito",
+   "The Tent",
+   "Cape York meteorite"
+  ],
+  "Caracalla": [
+   "Antoninus Caracalla"
+  ],
+  "Chosen by the Praetorian Guard": [
+   "Praetorian Guard",
+   "Praetorians",
+   "By the guard",
+   "Appointment by Praetorian Guard"
+  ],
+  "Chosen by the Senate": [
+   "Senate",
+   "Appointed by the Senate",
+   "By the Senate",
+   "Appointment by Senate"
+  ],
+  "Chosen by the army": [
+   "Army",
+   "Military",
+   "Soldiers",
+   "The legions",
+   "Appointed by the army",
+   "Acclaimed by the army",
+   "Appointment by army"
+  ],
+  "Chupaderos": [
+   "Chupaderos meteorite"
+  ],
+  "Cibalae": [
+   "Vinkovci",
+   "Cibalis"
+  ],
+  "Cleaning and tidying the home": [
+   "Housework",
+   "Cleaning",
+   "Tidying",
+   "Chores",
+   "Housekeeping",
+   "Home maintenance"
+  ],
+  "Colorado": [
+   "CO"
+  ],
+  "Constantine the Great": [
+   "Constantine",
+   "Constantine I",
+   "Constantine 1"
+  ],
+  "Constantius II": [
+   "Constantius 2",
+   "Consantius II",
+   "Constantius"
+  ],
+  "Cooking": [
+   "Food preparation",
+   "Cooking food",
+   "Making food",
+   "Preparing food"
+  ],
+  "Diocletian": [
+   "Diocles"
+  ],
+  "Eating meals": [
+   "Eating",
+   "Meals",
+   "Mealtimes",
+   "Food",
+   "Dining",
+   "Meal times"
+  ],
+  "Elected": [
+   "Election",
+   "Voted in"
+  ],
+  "Farming, fishing and foraging": [
+   "Farming",
+   "Agriculture",
+   "Fishing",
+   "Foraging",
+   "Growing food",
+   "Food growing",
+   "Gardening"
+  ],
+  "Gibeon": [
+   "Gibeon meteorite"
+  ],
+  "Hadrian": [
+   "Hadrianus"
+  ],
+  "Hoba": [
+   "Hoba meteorite",
+   "Hoba West"
+  ],
+  "Inherited it": [
+   "Inherited",
+   "Inheritance",
+   "Birthright",
+   "Born to it",
+   "Heir",
+   "Hereditary",
+   "Family"
+  ],
+  "Italica (near Seville)": [
+   "Italica",
+   "Santiponce",
+   "Seville",
+   "Sevilla"
+  ],
+  "Kansas": [
+   "KS"
+  ],
+  "Lanuvium": [
+   "Lanuvio"
+  ],
+  "Lugdunum (Lyon)": [
+   "Lugdunum",
+   "Lyon",
+   "Lyons"
+  ],
+  "Marcus Aurelius": [
+   "Aurelius",
+   "Marcus"
+  ],
+  "Maximian": [
+   "Maximianus",
+   "Maximian Herculius"
+  ],
+  "Mbosi": [
+   "Mbozi"
+  ],
+  "Milan": [
+   "Mediolanum",
+   "Milano"
+  ],
+  "Mundrabilla": [
+   "Mundrabilla meteorite"
+  ],
+  "Nebraska": [
+   "NE"
+  ],
+  "Nevada": [
+   "NV"
+  ],
+  "New Mexico": [
+   "NM"
+  ],
+  "Oklahoma": [
+   "OK"
+  ],
+  "Texas": [
+   "TX"
+  ],
+  "California": [
+   "CA",
+   "Cali"
+  ],
+  "Rome": [
+   "Roma",
+   "City of Rome"
+  ],
+  "School and study": [
+   "School",
+   "Schooling",
+   "Study",
+   "Studying",
+   "Education",
+   "Homework",
+   "Learning",
+   "Research"
+  ],
+  "Seized power": [
+   "Seized",
+   "Seized it",
+   "Usurped",
+   "Usurpation",
+   "Coup",
+   "Took power",
+   "Force"
+  ],
+  "Septimius Severus": [
+   "Septimus Severus",
+   "Severus",
+   "Septimius"
+  ],
+  "Sikhote-Alin": [
+   "Sikhote Alin",
+   "Sikhote-Aline"
+  ],
+  "Sirmium (Serbia)": [
+   "Sirmium",
+   "Sremska Mitrovica",
+   "Mitrovica"
+  ],
+  "Sleep and bed rest": [
+   "Sleep",
+   "Sleeping",
+   "Bed",
+   "Bed rest",
+   "Bedrest",
+   "Resting in bed"
+  ],
+  "Socialising": [
+   "Socializing",
+   "Social",
+   "Friends",
+   "Chatting",
+   "Talking",
+   "Seeing friends",
+   "Socialising with friends"
+  ],
+  "Sport and exercise": [
+   "Sport",
+   "Sports",
+   "Exercise",
+   "Working out",
+   "Gym",
+   "Active recreation",
+   "Fitness"
+  ],
+  "TV, screens and other passive leisure": [
+   "TV",
+   "Television",
+   "Watching TV",
+   "Screens",
+   "Screen time",
+   "Passive leisure",
+   "Reading",
+   "Watching television",
+   "Relaxing"
+  ],
+  "Tiberius": [
+   "Tiberius Caesar"
+  ],
+  "Trajan": [
+   "Traianus",
+   "Trajanus"
+  ],
+  "Travelling": [
+   "Traveling",
+   "Travel",
+   "Commuting",
+   "Transport",
+   "Getting around",
+   "Journeys"
+  ],
+  "Washing and grooming": [
+   "Washing",
+   "Grooming",
+   "Hygiene",
+   "Personal care",
+   "Showering",
+   "Bathing",
+   "Getting ready"
+  ],
+  "Willamette": [
+   "Willamette meteorite",
+   "Tomanowos"
+  ],
+  "1960s": [
+   "60s",
+   "Sixties",
+   "1960",
+   "The sixties"
+  ],
+  "1970s": [
+   "70s",
+   "Seventies",
+   "1970"
+  ],
+  "1980s": [
+   "80s",
+   "Eighties",
+   "1980"
+  ],
+  "1990s": [
+   "90s",
+   "Nineties",
+   "1990"
+  ],
+  "2000s": [
+   "00s",
+   "Noughties",
+   "Two thousands",
+   "2000",
+   "Aughts"
+  ],
+  "2010s": [
+   "10s",
+   "Twenty-tens",
+   "Tens",
+   "2010"
+  ],
+  "Antarctica": [
+   "Antarctic",
+   "South Pole",
+   "Antartica"
+  ],
+  "Oman": [
+   "Sultanate of Oman"
   ]
  }
 }
