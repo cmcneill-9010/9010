@@ -415,6 +415,66 @@
     "Kept Games & play to three chess questions this run because Pokémon and gaming already make up a third of the batch",
     "Noticed for the final run: pending ov-7289ce4d (merchant ships) duplicates bank d0ae9dcf7"
    ]
+  },
+  {
+   "time": "2026-12-22 06:10 PST",
+   "final": true,
+   "sources": [],
+   "questions_added": {},
+   "removed": [
+    {
+     "id": "ov-9c9d1048",
+     "why": "same data as bank ddb6ea693 (average person’s day)"
+    },
+    {
+     "id": "ov-39b45371",
+     "why": "duplicate of bank d20d34cad (heliports)"
+    },
+    {
+     "id": "ov-7289ce4d",
+     "why": "duplicate of bank d0ae9dcf7 (merchant ships)"
+    },
+    {
+     "id": "ov-e471b5ee",
+     "why": "near-duplicate of bank de7e1c2bf (coastline)"
+    },
+    {
+     "id": "ov-f8160f0d",
+     "why": "duplicate of bank d718e2865 (railway track)"
+    },
+    {
+     "id": "ov-086421bb",
+     "why": "duplicate of bank de6dbb3da (206 bones)"
+    },
+    {
+     "id": "ov-921f2120",
+     "why": "near-duplicate of ov-4e55c4bc (Pokémon types)"
+    },
+    {
+     "id": "ov-a09f2a71",
+     "why": "near-duplicate of ov-c1aa63b1 (genre sales)"
+    },
+    {
+     "id": "ov-ec09c952",
+     "why": "near-duplicate of ov-d2e48bee (same FIDE list, mostly the same countries); kept the women’s version, which has the closer answer"
+    },
+    {
+     "id": "ov-20a21cc3",
+     "why": "near-duplicate of bank d34a7f59a (Tour de France wins by country), and after correcting the figures no answer was within 2 points of 10%"
+    }
+   ],
+   "corrected": [
+    "ov-c56fa9cf: Mew was missing from the top ten (replaces Gyarados; total 913)",
+    "ov-3f79e810: Red 501→500 (one species double-counted)",
+    "ov-5c0b389e, ov-f7c2c481: YouTube views refreshed to 20 Dec 2026 (SociaVault tracker); closest answer to 10% is now the Facebook advert",
+    "ov-e947b124: date range in question was wrong (data runs to 2011)",
+    "ov-1702c298: added four LEGO themes the list had skipped",
+    "ov-28d45073: added Ecuador, DR Congo and Japan, which the list had skipped",
+    "ov-e6370762: structure changed to poll (independent shares)",
+    "ov-b7d83d68: Horned toads relabelled Litter frogs",
+    "notes fixed on ov-2e8046a9, vgsales x4, ov-e3209670, ov-57d4e552, ov-42fa13e3, ov-d7956618, ov-c854274a, ov-3cc59afa"
+   ],
+   "checked": "All remaining figures re-derived from source by code; see pending/overnight-review.md"
   }
  ],
  "questions": [
@@ -422,7 +482,7 @@
    "id": "ov-4e55c4bc",
    "cat": "Games & play",
    "sub": "Pokémon",
-   "q": "A type’s share of all Pokémon (by main type)",
+   "q": "A main type’s share of all Pokémon",
    "pool": "Pokémon type",
    "structure": "partition",
    "total": 1025,
@@ -790,115 +850,6 @@
    "run": "21:10"
   },
   {
-   "id": "ov-921f2120",
-   "cat": "Games & play",
-   "sub": "Pokémon",
-   "q": "A type’s share of the original 151 Pokémon’s types",
-   "pool": "Pokémon type",
-   "structure": "partition",
-   "total": 218,
-   "items": [
-    {
-     "n": "Poison",
-     "v": 33,
-     "p": 15.14
-    },
-    {
-     "n": "Water",
-     "v": 32,
-     "p": 14.68
-    },
-    {
-     "n": "Normal",
-     "v": 22,
-     "p": 10.09
-    },
-    {
-     "n": "Flying",
-     "v": 19,
-     "p": 8.72
-    },
-    {
-     "n": "Grass",
-     "v": 14,
-     "p": 6.42
-    },
-    {
-     "n": "Ground",
-     "v": 14,
-     "p": 6.42
-    },
-    {
-     "n": "Psychic",
-     "v": 14,
-     "p": 6.42
-    },
-    {
-     "n": "Fire",
-     "v": 12,
-     "p": 5.5
-    },
-    {
-     "n": "Bug",
-     "v": 12,
-     "p": 5.5
-    },
-    {
-     "n": "Rock",
-     "v": 11,
-     "p": 5.05
-    },
-    {
-     "n": "Electric",
-     "v": 9,
-     "p": 4.13
-    },
-    {
-     "n": "Fighting",
-     "v": 8,
-     "p": 3.67
-    },
-    {
-     "n": "Fairy",
-     "v": 5,
-     "p": 2.29
-    },
-    {
-     "n": "Ice",
-     "v": 5,
-     "p": 2.29
-    },
-    {
-     "n": "Ghost",
-     "v": 3,
-     "p": 1.38
-    },
-    {
-     "n": "Dragon",
-     "v": 3,
-     "p": 1.38
-    },
-    {
-     "n": "Steel",
-     "v": 2,
-     "p": 0.92
-    }
-   ],
-   "src": [
-    {
-     "name": "PokeAPI data (veekun pokedex CSVs), GitHub",
-     "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
-    }
-   ],
-   "asOf": "Gen 1 Pokémon, types as in current games",
-   "note": "All 218 type slots of the first 151 Pokémon, using today's types (so Clefairy counts as Fairy). Poison was the most common type in Red and Blue, thanks to lines like Zubat, Nidoran and Bulbasaur.",
-   "deck": "Random",
-   "diff": "medium",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "21:10"
-  },
-  {
    "id": "ov-c1aa63b1",
    "cat": "Games & play",
    "sub": "Video games",
@@ -970,88 +921,9 @@
     }
    ],
    "asOf": "1980–2016",
-   "note": "VGChartz estimates for about 16,600 games that sold over 100,000 copies, 1980–2016. Action leads; strategy games, a PC favourite, made up only about 2% of copies sold.",
+   "note": "VGChartz sales estimates for about 16,600 game releases, 1980–2016. Action leads; strategy games, a PC favourite, made up only about 2% of copies sold.",
    "deck": "Object",
    "diff": "easy",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "21:10"
-  },
-  {
-   "id": "ov-a09f2a71",
-   "cat": "Games & play",
-   "sub": "Video games",
-   "q": "A genre’s share of Nintendo’s game sales",
-   "pool": "game genre",
-   "structure": "partition",
-   "total": 1786.56,
-   "items": [
-    {
-     "n": "Platform",
-     "v": 427.21,
-     "p": 23.91
-    },
-    {
-     "n": "Role-Playing",
-     "v": 284.9,
-     "p": 15.95
-    },
-    {
-     "n": "Sports",
-     "v": 218.01,
-     "p": 12.2
-    },
-    {
-     "n": "Racing",
-     "v": 151.3,
-     "p": 8.47
-    },
-    {
-     "n": "Action",
-     "v": 128.18,
-     "p": 7.17
-    },
-    {
-     "n": "Puzzle",
-     "v": 124.88,
-     "p": 6.99
-    },
-    {
-     "n": "Simulation",
-     "v": 85.27,
-     "p": 4.77
-    },
-    {
-     "n": "Shooter",
-     "v": 69.73,
-     "p": 3.9
-    },
-    {
-     "n": "Fighting",
-     "v": 53.35,
-     "p": 2.99
-    },
-    {
-     "n": "Adventure",
-     "v": 35.71,
-     "p": 2.0
-    },
-    {
-     "n": "Strategy",
-     "v": 27.35,
-     "p": 1.53
-    }
-   ],
-   "src": [
-    {
-     "name": "Video game sales from VGChartz (Kaggle vgsales.csv, mirrored on GitHub)",
-     "url": "https://github.com/RunestoneInteractive/httlads/blob/master/Data/vgsales.csv"
-    }
-   ],
-   "asOf": "1980–2016",
-   "note": "VGChartz estimates for about 16,600 games that sold over 100,000 copies, 1980–2016. Platformers like Mario lead Nintendo's sales; role-playing is second, largely thanks to Pokémon.",
-   "deck": "Object",
-   "diff": "medium",
    "added": "2026-12-22",
    "status": "pending",
    "run": "21:10"
@@ -1128,7 +1000,7 @@
     }
    ],
    "asOf": "1980–2016",
-   "note": "VGChartz estimates for about 16,600 games that sold over 100,000 copies, 1980–2016. Role-playing games make up over a quarter of Japanese sales, while shooters – 12% worldwide – manage only 3%.",
+   "note": "VGChartz sales estimates for about 16,600 game releases, 1980–2016. Role-playing games make up over a quarter of Japanese sales, while shooters – 12% worldwide – manage only 3%.",
    "deck": "Object",
    "diff": "medium",
    "added": "2026-12-22",
@@ -1237,7 +1109,7 @@
     }
    ],
    "asOf": "1980–2016",
-   "note": "VGChartz estimates for about 16,600 games that sold over 100,000 copies, 1980–2016. Xbox 360, PS3 and Wii finish within a point of each other, all behind the PlayStation 2.",
+   "note": "VGChartz sales estimates for about 16,600 game releases, 1980–2016. Xbox 360, PS3 and Wii finish within a point of each other, all behind the PlayStation 2.",
    "deck": "Object",
    "diff": "hard",
    "added": "2026-12-22",
@@ -1331,7 +1203,7 @@
     }
    ],
    "asOf": "1980–2016",
-   "note": "VGChartz estimates for about 16,600 games that sold over 100,000 copies, 1980–2016. Nintendo sold one in five of all copies; Electronic Arts, mostly on sports games, is a clear second.",
+   "note": "VGChartz sales estimates for about 16,600 game releases, 1980–2016. Nintendo sold one in five of all copies; Electronic Arts, mostly on sports games, is a clear second.",
    "deck": "Object",
    "diff": "medium",
    "added": "2026-12-22",
@@ -1368,6 +1240,11 @@
      "p": 5.06
     },
     {
+     "n": "Educational and Dacta",
+     "v": 146019,
+     "p": 4.58
+    },
+    {
      "n": "Ninjago",
      "v": 122642,
      "p": 3.85
@@ -1376,6 +1253,11 @@
      "n": "Friends",
      "v": 97045,
      "p": 3.04
+    },
+    {
+     "n": "Town",
+     "v": 84269,
+     "p": 2.64
     },
     {
      "n": "Icons",
@@ -1388,6 +1270,11 @@
      "p": 2.21
     },
     {
+     "n": "Universal Building Set",
+     "v": 68216,
+     "p": 2.14
+    },
+    {
      "n": "Harry Potter",
      "v": 67826,
      "p": 2.13
@@ -1396,6 +1283,11 @@
      "n": "DC Super Heroes",
      "v": 62205,
      "p": 1.95
+    },
+    {
+     "n": "LEGO Ideas",
+     "v": 57559,
+     "p": 1.81
     },
     {
      "n": "Seasonal",
@@ -2218,7 +2110,7 @@
      "p": 19.59
     },
     {
-     "n": "Scooby-Dooby-Doo!",
+     "n": "Rooby-Rooby-Roo!",
      "v": 413,
      "p": 16.09
     },
@@ -2254,7 +2146,7 @@
      "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2021/2021-07-13"
     }
    ],
-   "asOf": "603 episodes and films, 1969–2021",
+   "asOf": "603 episodes and films, 1969–2021; eight best-known catchphrases",
    "note": "Times each catchphrase is said across 603 Scooby-Doo episodes and films. Shaggy’s ‘Zoinks!’ accounts for nearly half; Daphne’s ‘Jeepers!’ is heard about a fifth as often.",
    "deck": "Random",
    "diff": "medium",
@@ -2498,7 +2390,7 @@
    "id": "ov-e947b124",
    "cat": "TV, film & music",
    "sub": "Film & TV",
-   "q": "A story type’s share of Hollywood’s box office, 1965–2006",
+   "q": "A story type’s share of Hollywood’s box office, 1990s–2000s",
    "pool": "Story type",
    "structure": "partition",
    "total": 265.3,
@@ -2550,8 +2442,8 @@
      "url": "https://github.com/vega/vega-datasets/blob/main/data/movies.json"
     }
    ],
-   "asOf": "About 3,000 films, mostly 1990s–2006; worldwide gross in $bn",
-   "note": "Worldwide takings of about 2,753 mainly 1990s and early-2000s Hollywood films, by kind of story. Superhero films were only about a twentieth – before the Marvel era began in 2008.",
+   "asOf": "About 2,750 films, mostly 1990s–2011; worldwide gross in $bn",
+   "note": "Worldwide takings of about 2,750 mostly 1990s and 2000s Hollywood films (to 2011), by kind of story. Superhero films took only about a twentieth – the dataset ends just as the Marvel films were getting going.",
    "deck": "Random",
    "diff": "medium",
    "added": "2026-12-22",
@@ -2965,24 +2857,14 @@
    "total": 564,
    "items": [
     {
-     "n": "1960s",
-     "v": 44,
-     "p": 7.8
-    },
-    {
-     "n": "1970s",
-     "v": 50,
-     "p": 8.87
+     "n": "1990s",
+     "v": 167,
+     "p": 29.61
     },
     {
      "n": "1980s",
      "v": 131,
      "p": 23.23
-    },
-    {
-     "n": "1990s",
-     "v": 167,
-     "p": 29.61
     },
     {
      "n": "2000s",
@@ -2993,6 +2875,16 @@
      "n": "2010s",
      "v": 54,
      "p": 9.57
+    },
+    {
+     "n": "1970s",
+     "v": 50,
+     "p": 8.87
+    },
+    {
+     "n": "1960s",
+     "v": 44,
+     "p": 7.8
     }
    ],
    "src": [
@@ -3150,7 +3042,7 @@
     }
    ],
    "asOf": "68 emperors, 27 BC – AD 395",
-   "note": "How each of 68 Roman emperors from Augustus to Theodosius I came to the throne. Didius Julianus literally bought it in AD 193, when the Praetorian Guard auctioned the empire – he lasted 66 days.",
+   "note": "How each of 68 Roman emperors from Augustus to Theodosius I came to the throne. Didius Julianus literally bought it in AD 193, when the Praetorian Guard auctioned the empire – he was dead within months.",
    "deck": "Person",
    "diff": "medium",
    "added": "2026-12-22",
@@ -3217,90 +3109,6 @@
    "note": "Where 68 emperors from Augustus to Theodosius I were born (several birthplaces are unknown). Sirmium, now Sremska Mitrovica in Serbia, produced eight – almost as many as Rome itself.",
    "deck": "Person",
    "diff": "hard",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "23:10"
-  },
-  {
-   "id": "ov-9c9d1048",
-   "cat": "Home & habits",
-   "sub": "Everyday life",
-   "q": "An activity’s share of the average human day",
-   "pool": "Activity",
-   "structure": "partition",
-   "total": 24,
-   "items": [
-    {
-     "n": "Sleep and bed rest",
-     "v": 9.1,
-     "p": 37.92
-    },
-    {
-     "n": "TV, screens and other passive leisure",
-     "v": 2.59,
-     "p": 10.79
-    },
-    {
-     "n": "Eating meals",
-     "v": 1.6,
-     "p": 6.67
-    },
-    {
-     "n": "Socialising",
-     "v": 1.12,
-     "p": 4.67
-    },
-    {
-     "n": "School and study",
-     "v": 1.07,
-     "p": 4.46
-    },
-    {
-     "n": "Washing and grooming",
-     "v": 1.05,
-     "p": 4.38
-    },
-    {
-     "n": "Cooking",
-     "v": 0.92,
-     "p": 3.83
-    },
-    {
-     "n": "Admin, trade and organising",
-     "v": 0.91,
-     "p": 3.79
-    },
-    {
-     "n": "Travelling",
-     "v": 0.9,
-     "p": 3.75
-    },
-    {
-     "n": "Farming, fishing and foraging",
-     "v": 0.81,
-     "p": 3.38
-    },
-    {
-     "n": "Cleaning and tidying the home",
-     "v": 0.75,
-     "p": 3.12
-    },
-    {
-     "n": "Sport and exercise",
-     "v": 0.42,
-     "p": 1.75
-    }
-   ],
-   "src": [
-    {
-     "name": "Human Chronome Project, 'The global human day' (PNAS 2023) via TidyTuesday 2023-09-12",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2023/2023-09-12"
-    }
-   ],
-   "asOf": "Around 2000–2019 surveys, modelled for all 8 billion people",
-   "note": "How the average person on Earth – babies to pensioners – spends 24 hours, from a 2023 study pooling time-use surveys from 145 countries. We spend more time washing and grooming than cooking.",
-   "deck": "Life",
-   "diff": "easy",
    "added": "2026-12-22",
    "status": "pending",
    "run": "23:10"
@@ -5855,7 +5663,7 @@
     }
    ],
    "asOf": "Living species in the Mammal Diversity Database (to 2026); main English name",
-   "note": "The last word of the main English name of every living mammal species (6,791). More mammals are called ‘something rat’ than ‘something mouse’ – and one in six is a ‘something bat’.",
+   "note": "The last word of the main English name of every living mammal species (6,791). ‘Rat’ beats ‘mouse’ – unless you count the 99 deermice – and about one in six is a ‘something bat’.",
    "deck": "Nature",
    "diff": "medium",
    "added": "2026-12-22",
@@ -5935,6 +5743,21 @@
      "n": "Colombia",
      "v": 60,
      "p": 2.01
+    },
+    {
+     "n": "Ecuador",
+     "v": 55,
+     "p": 1.84
+    },
+    {
+     "n": "DR Congo",
+     "v": 47,
+     "p": 1.57
+    },
+    {
+     "n": "Japan",
+     "v": 47,
+     "p": 1.57
     },
     {
      "n": "India",
@@ -6797,7 +6620,7 @@
    "id": "ov-004d3012",
    "cat": "Games & play",
    "sub": "Pokémon",
-   "q": "An Egg Group’s share of Pokémon Egg Group listings",
+   "q": "An Egg Group’s share of Pokémon Egg Groups",
    "pool": "Egg Group",
    "structure": "partition",
    "total": 1304,
@@ -7151,7 +6974,7 @@
     }
    ],
    "asOf": "Signature and showstopper bakes, series 1–10 (2010–2019)",
-   "note": "Mentions of the ten most-used flavours in the names of nearly 1,400 signature and showstopper bakes from the first ten series. Chocolate turns up in about one bake in seven.",
+   "note": "Bakes naming one of the ten most-used flavours, out of nearly 1,400 signature and showstopper bakes from the first ten series. Chocolate turns up in about one bake in seven.",
    "deck": "Object",
    "diff": "medium",
    "added": "2026-12-22",
@@ -7235,342 +7058,6 @@
    ],
    "asOf": "Factbook airport counts, mostly 2025",
    "note": "Every airport and airstrip the CIA counts, paved or not, across 235 countries and territories – 47,248 in all. The US alone has about a third of them, and Brazil is a distant second.",
-   "deck": "World",
-   "diff": "medium",
-   "structure": "partition",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "02:10"
-  },
-  {
-   "id": "ov-39b45371",
-   "cat": "Travel & transport",
-   "sub": "Heliports",
-   "q": "A country’s share of the world’s heliports",
-   "pool": "Country",
-   "total": 21741,
-   "items": [
-    {
-     "n": "United States",
-     "v": 8130,
-     "p": 37.39
-    },
-    {
-     "n": "Japan",
-     "v": 3036,
-     "p": 13.96
-    },
-    {
-     "n": "Brazil",
-     "v": 1871,
-     "p": 8.61
-    },
-    {
-     "n": "South Korea",
-     "v": 1280,
-     "p": 5.89
-    },
-    {
-     "n": "Canada",
-     "v": 506,
-     "p": 2.33
-    },
-    {
-     "n": "Russia",
-     "v": 494,
-     "p": 2.27
-    },
-    {
-     "n": "Mexico",
-     "v": 488,
-     "p": 2.24
-    },
-    {
-     "n": "Germany",
-     "v": 449,
-     "p": 2.07
-    },
-    {
-     "n": "Philippines",
-     "v": 416,
-     "p": 1.91
-    },
-    {
-     "n": "France",
-     "v": 405,
-     "p": 1.86
-    },
-    {
-     "n": "Australia",
-     "v": 392,
-     "p": 1.8
-    },
-    {
-     "n": "India",
-     "v": 289,
-     "p": 1.33
-    }
-   ],
-   "src": [
-    {
-     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
-     "url": "https://github.com/factbook/factbook.json"
-    }
-   ],
-   "asOf": "Factbook heliport counts, mostly 2025",
-   "note": "Heliports counted by the CIA World Factbook across 166 countries and territories. Japan has more than Brazil, Canada and Russia combined.",
-   "deck": "World",
-   "diff": "hard",
-   "structure": "partition",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "02:10"
-  },
-  {
-   "id": "ov-7289ce4d",
-   "cat": "Money & work",
-   "sub": "Shipping",
-   "q": "A country’s share of the world’s merchant ships",
-   "pool": "Country (flag)",
-   "total": 103594,
-   "items": [
-    {
-     "n": "Indonesia",
-     "v": 11422,
-     "p": 11.03
-    },
-    {
-     "n": "China",
-     "v": 8314,
-     "p": 8.03
-    },
-    {
-     "n": "Panama",
-     "v": 8174,
-     "p": 7.89
-    },
-    {
-     "n": "Japan",
-     "v": 5229,
-     "p": 5.05
-    },
-    {
-     "n": "Liberia",
-     "v": 4821,
-     "p": 4.65
-    },
-    {
-     "n": "Marshall Islands",
-     "v": 4180,
-     "p": 4.03
-    },
-    {
-     "n": "United States",
-     "v": 3533,
-     "p": 3.41
-    },
-    {
-     "n": "Singapore",
-     "v": 3202,
-     "p": 3.09
-    },
-    {
-     "n": "Russia",
-     "v": 2910,
-     "p": 2.81
-    },
-    {
-     "n": "Hong Kong",
-     "v": 2537,
-     "p": 2.45
-    },
-    {
-     "n": "Philippines",
-     "v": 2203,
-     "p": 2.13
-    },
-    {
-     "n": "South Korea",
-     "v": 2149,
-     "p": 2.07
-    }
-   ],
-   "src": [
-    {
-     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
-     "url": "https://github.com/factbook/factbook.json"
-    }
-   ],
-   "asOf": "Factbook merchant marine counts, mostly 2023",
-   "note": "Merchant ships of all sizes by the flag they fly, 103,594 in total. Indonesia tops the count, while Panama, Liberia and the Marshall Islands are popular ‘flags of convenience’ for foreign owners.",
-   "deck": "World",
-   "diff": "hard",
-   "structure": "partition",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "02:10"
-  },
-  {
-   "id": "ov-e471b5ee",
-   "cat": "Places & flags",
-   "sub": "Coastlines",
-   "q": "A country’s share of the world’s coastline, Canada aside",
-   "pool": "Country or territory",
-   "total": 583794,
-   "items": [
-    {
-     "n": "Indonesia",
-     "v": 54716,
-     "p": 9.37
-    },
-    {
-     "n": "Greenland",
-     "v": 44087,
-     "p": 7.55
-    },
-    {
-     "n": "Russia",
-     "v": 37653,
-     "p": 6.45
-    },
-    {
-     "n": "Philippines",
-     "v": 36289,
-     "p": 6.22
-    },
-    {
-     "n": "Japan",
-     "v": 29751,
-     "p": 5.1
-    },
-    {
-     "n": "Australia",
-     "v": 25760,
-     "p": 4.41
-    },
-    {
-     "n": "Norway",
-     "v": 25148,
-     "p": 4.31
-    },
-    {
-     "n": "United States",
-     "v": 19924,
-     "p": 3.41
-    },
-    {
-     "n": "New Zealand",
-     "v": 15134,
-     "p": 2.59
-    },
-    {
-     "n": "China",
-     "v": 14500,
-     "p": 2.48
-    },
-    {
-     "n": "Greece",
-     "v": 13676,
-     "p": 2.34
-    },
-    {
-     "n": "United Kingdom",
-     "v": 12429,
-     "p": 2.13
-    }
-   ],
-   "src": [
-    {
-     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
-     "url": "https://github.com/factbook/factbook.json"
-    }
-   ],
-   "asOf": "CIA World Factbook coastline lengths, 2025 edition",
-   "note": "Coastline lengths for every country and territory except Canada and Antarctica. Canada was left out because its Arctic islands give it 26% of the world’s coastline on its own, so it would win every time.",
-   "deck": "World",
-   "diff": "hard",
-   "structure": "partition",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "02:10"
-  },
-  {
-   "id": "ov-f8160f0d",
-   "cat": "Travel & transport",
-   "sub": "Railways",
-   "q": "A country’s share of the world’s railway track",
-   "pool": "Country",
-   "total": 1290009,
-   "items": [
-    {
-     "n": "United States",
-     "v": 293564,
-     "p": 22.76
-    },
-    {
-     "n": "China",
-     "v": 150000,
-     "p": 11.63
-    },
-    {
-     "n": "Russia",
-     "v": 85494,
-     "p": 6.63
-    },
-    {
-     "n": "India",
-     "v": 65554,
-     "p": 5.08
-    },
-    {
-     "n": "Canada",
-     "v": 49422,
-     "p": 3.83
-    },
-    {
-     "n": "Germany",
-     "v": 39379,
-     "p": 3.05
-    },
-    {
-     "n": "Australia",
-     "v": 32606,
-     "p": 2.53
-    },
-    {
-     "n": "South Africa",
-     "v": 30400,
-     "p": 2.36
-    },
-    {
-     "n": "Brazil",
-     "v": 29850,
-     "p": 2.31
-    },
-    {
-     "n": "France",
-     "v": 27860,
-     "p": 2.16
-    },
-    {
-     "n": "Japan",
-     "v": 27311,
-     "p": 2.12
-    },
-    {
-     "n": "Mexico",
-     "v": 23389,
-     "p": 1.81
-    }
-   ],
-   "src": [
-    {
-     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
-     "url": "https://github.com/factbook/factbook.json"
-    }
-   ],
-   "asOf": "Factbook railway lengths, latest year for each country (2014–2024)",
-   "note": "Route length of railway lines in 137 countries, about 1.3 million km in all. The US has nearly twice China’s mileage, though about 40,000 km of China’s is high-speed line.",
    "deck": "World",
    "diff": "medium",
    "structure": "partition",
@@ -7977,14 +7464,14 @@
      "p": 0.91
     },
     {
-     "n": "7",
-     "v": 7,
-     "p": 0.13
-    },
-    {
      "n": "8",
      "v": 8,
      "p": 0.15
+    },
+    {
+     "n": "7",
+     "v": 7,
+     "p": 0.13
     }
    ],
    "src": [
@@ -7997,90 +7484,6 @@
    "note": "The 5,288 confirmed exoplanets, grouped by how many planets are known in their star system. Most are the only planet found around their star; just two systems, TRAPPIST-1 and Kepler-90, have seven or more.",
    "deck": "Nature",
    "diff": "hard",
-   "structure": "partition",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "02:10"
-  },
-  {
-   "id": "ov-086421bb",
-   "cat": "Science & nature",
-   "sub": "Human body",
-   "q": "A body part’s share of your 206 bones",
-   "pool": "Body part",
-   "total": 206,
-   "items": [
-    {
-     "n": "Hands and wrists",
-     "v": 54,
-     "p": 26.21
-    },
-    {
-     "n": "Feet and ankles",
-     "v": 52,
-     "p": 25.24
-    },
-    {
-     "n": "Spine",
-     "v": 26,
-     "p": 12.62
-    },
-    {
-     "n": "Ribs",
-     "v": 24,
-     "p": 11.65
-    },
-    {
-     "n": "Skull",
-     "v": 22,
-     "p": 10.68
-    },
-    {
-     "n": "Legs",
-     "v": 8,
-     "p": 3.88
-    },
-    {
-     "n": "Arms",
-     "v": 6,
-     "p": 2.91
-    },
-    {
-     "n": "Ear bones",
-     "v": 6,
-     "p": 2.91
-    },
-    {
-     "n": "Shoulders",
-     "v": 4,
-     "p": 1.94
-    },
-    {
-     "n": "Hips",
-     "v": 2,
-     "p": 0.97
-    },
-    {
-     "n": "Breastbone",
-     "v": 1,
-     "p": 0.49
-    },
-    {
-     "n": "Hyoid",
-     "v": 1,
-     "p": 0.49
-    }
-   ],
-   "src": [
-    {
-     "name": "Wikipedia: List of bones of the human skeleton (via Wikiwand)",
-     "url": "https://www.wikiwand.com/en/articles/Human_bones"
-    }
-   ],
-   "asOf": "Typical adult skeleton",
-   "note": "How the 206 bones of a typical adult are spread around the body (legs = thigh, kneecap, shin and calf bones; arms = upper arm and forearm). Over half are in the hands and feet.",
-   "deck": "Life",
-   "diff": "medium",
    "structure": "partition",
    "added": "2026-12-22",
    "status": "pending",
@@ -8412,7 +7815,7 @@
    "id": "ov-f6ed32c2",
    "cat": "Money & work",
    "sub": "Entertainment",
-   "q": "A revenue stream’s share of the biggest media franchises’ earnings",
+   "q": "A revenue stream’s share of top media franchises’ earnings",
    "pool": "Revenue stream",
    "structure": "partition",
    "total": 1522.2,
@@ -8552,7 +7955,7 @@
    "sub": "Video games",
    "q": "Video games’ share of a franchise’s earnings",
    "pool": "Media franchise",
-   "structure": "partition",
+   "structure": "poll",
    "total": 100,
    "items": [
     {
@@ -9109,7 +8512,7 @@
     }
    ],
    "asOf": "January–March 2021",
-   "note": "Honeybee colonies kept in each state in January–March 2021 (2.9 million across the US). Hives are moved around the country: by July–September North Dakota’s share is 14%, close to California’s 20%.",
+   "note": "Honeybee colonies kept in each state in January–March 2021 (2.9 million across the US). Hives are moved around the country: by July–September 2020 North Dakota’s share is 14%, close to California’s 20%.",
    "deck": "World",
    "diff": "medium",
    "added": "2026-12-22",
@@ -9199,60 +8602,60 @@
    "id": "ov-c56fa9cf",
    "cat": "Games & play",
    "sub": "Pokémon",
-   "q": "A Pokémon’s share of the ten most-printed Pokémon’s cards",
+   "q": "A Pokémon’s share of cards for the ten most-printed Pokémon",
    "pool": "Pokémon",
    "structure": "partition",
-   "total": 909,
+   "total": 913,
    "items": [
     {
      "n": "Pikachu",
      "v": 213,
-     "p": 23.43
+     "p": 23.33
     },
     {
      "n": "Charizard",
      "v": 107,
-     "p": 11.77
+     "p": 11.72
     },
     {
      "n": "Unown",
      "v": 96,
-     "p": 10.56
+     "p": 10.51
     },
     {
      "n": "Mewtwo",
      "v": 89,
-     "p": 9.79
+     "p": 9.75
     },
     {
      "n": "Eevee",
      "v": 87,
-     "p": 9.57
+     "p": 9.53
     },
     {
      "n": "Raichu",
      "v": 71,
-     "p": 7.81
+     "p": 7.78
     },
     {
      "n": "Meowth",
      "v": 66,
-     "p": 7.26
+     "p": 7.23
     },
     {
      "n": "Rayquaza",
      "v": 63,
-     "p": 6.93
+     "p": 6.9
+    },
+    {
+     "n": "Mew",
+     "v": 61,
+     "p": 6.68
     },
     {
      "n": "Lucario",
      "v": 60,
-     "p": 6.6
-    },
-    {
-     "n": "Gyarados",
-     "v": 57,
-     "p": 6.27
+     "p": 6.57
     }
    ],
    "src": [
@@ -9262,7 +8665,7 @@
     }
    ],
    "asOf": "November 2026",
-   "note": "Cards for the ten Pokémon that appear on the most English trading cards (909 cards between them). Pikachu has 213 cards; the surprise is Unown, third with 96, because so many sets printed a card for each letter.",
+   "note": "Cards for the ten Pokémon that appear on the most English trading cards (913 cards between them). Pikachu has 213 cards; the surprise is Unown, third with 96, because so many sets printed a card for each letter.",
    "deck": "World",
    "diff": "medium",
    "added": "2026-12-22",
@@ -9614,7 +9017,7 @@
    "id": "ov-e4b92b61",
    "cat": "Games & play",
    "sub": "Pokémon",
-   "q": "A Pokémon’s share of the weight of the ten heaviest originals",
+   "q": "A Pokémon’s share of the ten heaviest Gen 1 Pokémon’s weight",
    "pool": "Pokémon",
    "structure": "partition",
    "total": 2174.5,
@@ -9688,70 +9091,74 @@
    "id": "ov-5c0b389e",
    "cat": "Tech & brands",
    "sub": "YouTube",
-   "q": "A video’s share of YouTube’s ten most-viewed videos’ views",
+   "q": "A video’s share of views of YouTube’s top ten videos",
    "pool": "YouTube video",
    "structure": "partition",
-   "total": 85.69,
+   "total": 88.06,
    "items": [
     {
      "n": "Baby Shark Dance",
-     "v": 17.28,
-     "p": 20.17
+     "v": 17.71,
+     "p": 20.11
     },
     {
      "n": "Wheels on the Bus",
-     "v": 9.34,
-     "p": 10.9
+     "v": 9.93,
+     "p": 11.28
     },
     {
      "n": "Despacito",
-     "v": 9.11,
-     "p": 10.63
+     "v": 9.21,
+     "p": 10.46
     },
     {
      "n": "A Facebook advert",
-     "v": 8.02,
-     "p": 9.36
+     "v": 8.62,
+     "p": 9.78
     },
     {
      "n": "Bath Song",
-     "v": 7.61,
-     "p": 8.88
+     "v": 7.71,
+     "p": 8.76
     },
     {
      "n": "Johny Johny Yes Papa",
-     "v": 7.24,
-     "p": 8.45
-    },
-    {
-     "n": "Phonics Song with Two Words",
-     "v": 7.08,
+     "v": 7.28,
      "p": 8.26
     },
     {
      "n": "See You Again",
-     "v": 7.08,
-     "p": 8.26
+     "v": 7.19,
+     "p": 8.16
+    },
+    {
+     "n": "Phonics Song with Two Words",
+     "v": 7.18,
+     "p": 8.15
     },
     {
      "n": "Shape of You",
-     "v": 6.79,
-     "p": 7.92
+     "v": 6.87,
+     "p": 7.8
     },
     {
      "n": "Axel F",
-     "v": 6.14,
-     "p": 7.17
+     "v": 6.37,
+     "p": 7.23
     }
    ],
    "src": [
+    {
+     "name": "SociaVault most-viewed YouTube videos tracker (updated 20 December 2026)",
+     "url": "https://sociavault.com/data/most-viewed-youtube-videos"
+    },
     {
      "name": "Wikipedia: List of most-viewed YouTube videos",
      "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
     }
    ],
-   "asOf": "August 2026",
-   "note": "Views of the ten most-watched YouTube videos (86 billion in all). Baby Shark Dance has 17 billion on its own; fourth place is a Facebook advert uploaded in 2022 under a coded title.",
+   "asOf": "20 December 2026 (views in billions; these move daily)",
+   "note": "Views of the ten most-watched YouTube videos (88 billion in all). Baby Shark Dance has nearly 18 billion on its own; fourth place is a Facebook advert with a coded title.",
    "deck": "World",
    "diff": "medium",
    "added": "2026-12-22",
@@ -9762,70 +9169,74 @@
    "id": "ov-f7c2c481",
    "cat": "Tech & brands",
    "sub": "YouTube",
-   "q": "A channel’s share of views of YouTube’s 30 most-watched videos",
+   "q": "A channel’s share of views of YouTube’s top 30 videos",
    "pool": "YouTube channel",
    "structure": "partition",
-   "total": 180.41,
+   "total": 186.23,
    "items": [
     {
      "n": "Cocomelon",
-     "v": 26.26,
-     "p": 14.56
+     "v": 27.51,
+     "p": 14.77
     },
     {
      "n": "Pinkfong",
-     "v": 17.28,
-     "p": 9.58
+     "v": 17.71,
+     "p": 9.51
     },
     {
      "n": "Ed Sheeran",
-     "v": 10.93,
-     "p": 6.06
+     "v": 11.16,
+     "p": 5.99
     },
     {
      "n": "Luis Fonsi",
-     "v": 9.11,
-     "p": 5.05
+     "v": 9.21,
+     "p": 4.95
     },
     {
      "n": "Katy Perry",
-     "v": 8.45,
-     "p": 4.68
-    },
-    {
-     "n": "Maroon 5",
-     "v": 8.37,
-     "p": 4.64
+     "v": 8.73,
+     "p": 4.69
     },
     {
      "n": "Facebook",
-     "v": 8.02,
-     "p": 4.45
+     "v": 8.62,
+     "p": 4.63
+    },
+    {
+     "n": "Maroon 5",
+     "v": 8.61,
+     "p": 4.62
     },
     {
      "n": "LooLoo Kids",
-     "v": 7.24,
-     "p": 4.01
-    },
-    {
-     "n": "ChuChu TV",
-     "v": 7.08,
-     "p": 3.92
+     "v": 7.28,
+     "p": 3.91
     },
     {
      "n": "Wiz Khalifa",
-     "v": 7.08,
-     "p": 3.92
+     "v": 7.19,
+     "p": 3.86
+    },
+    {
+     "n": "ChuChu TV",
+     "v": 7.18,
+     "p": 3.85
     }
    ],
    "src": [
+    {
+     "name": "SociaVault most-viewed YouTube videos tracker (updated 20 December 2026)",
+     "url": "https://sociavault.com/data/most-viewed-youtube-videos"
+    },
     {
      "name": "Wikipedia: List of most-viewed YouTube videos",
      "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos"
     }
    ],
-   "asOf": "August 2026",
-   "note": "Views of the 30 most-viewed YouTube videos (180 billion) by the channel that uploaded them. Cocomelon has four of the 30; 11 of the 30 are songs and cartoons for small children.",
+   "asOf": "20 December 2026 (views in billions; these move daily)",
+   "note": "Views of the 30 most-viewed YouTube videos (186 billion) by the channel that uploaded them. Cocomelon has four of the 30, and 11 of the 30 are songs and cartoons for small children.",
    "deck": "World",
    "diff": "medium",
    "added": "2026-12-22",
@@ -9836,7 +9247,7 @@
    "id": "ov-6ced2c5e",
    "cat": "History & people",
    "sub": "United Nations",
-   "q": "A year’s share of today’s UN members, by year joined",
+   "q": "A joining year’s share of today’s UN members",
    "pool": "Year",
    "structure": "partition",
    "total": 193,
@@ -9960,7 +9371,7 @@
      "p": 5.82
     },
     {
-     "n": "Horned toads",
+     "n": "Litter frogs",
      "v": 369,
      "p": 4.6
     },
@@ -10128,14 +9539,14 @@
      "p": 39.28
     },
     {
-     "n": "Butter",
-     "v": 4799,
-     "p": 33.27
-    },
-    {
      "n": "Onion",
      "v": 5113,
      "p": 35.44
+    },
+    {
+     "n": "Butter",
+     "v": 4799,
+     "p": 33.27
     },
     {
      "n": "Eggs",
@@ -10226,90 +9637,6 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "04:10"
-  },
-  {
-   "id": "ov-20a21cc3",
-   "cat": "Sport",
-   "sub": "Cycling",
-   "q": "A country’s share of Tour de France stage wins",
-   "pool": "Country",
-   "structure": "partition",
-   "total": 2184,
-   "items": [
-    {
-     "n": "France",
-     "v": 691,
-     "p": 31.64
-    },
-    {
-     "n": "Belgium",
-     "v": 460,
-     "p": 21.06
-    },
-    {
-     "n": "Italy",
-     "v": 262,
-     "p": 12.0
-    },
-    {
-     "n": "Netherlands",
-     "v": 157,
-     "p": 7.19
-    },
-    {
-     "n": "Spain",
-     "v": 125,
-     "p": 5.72
-    },
-    {
-     "n": "Germany",
-     "v": 85,
-     "p": 3.89
-    },
-    {
-     "n": "Luxembourg",
-     "v": 70,
-     "p": 3.21
-    },
-    {
-     "n": "United Kingdom",
-     "v": 67,
-     "p": 3.07
-    },
-    {
-     "n": "Switzerland",
-     "v": 57,
-     "p": 2.61
-    },
-    {
-     "n": "United States",
-     "v": 38,
-     "p": 1.74
-    },
-    {
-     "n": "Australia",
-     "v": 29,
-     "p": 1.33
-    },
-    {
-     "n": "Denmark",
-     "v": 18,
-     "p": 0.82
-    }
-   ],
-   "src": [
-    {
-     "name": "TidyTuesday 2020-04-07 Tour de France (tdf_stages, from Alastair Rushworth’s tdf package)",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-07"
-    }
-   ],
-   "asOf": "1903–2017 (2,184 stages won by individual riders; team time trials left out; West Germany counted with Germany)",
-   "note": "Rider nationality for every Tour de France stage won by an individual from 1903 to 2017. France and Belgium won more than half between them; Luxembourg (3.2%) has won more stages than Britain (3.1%).",
-   "deck": "World",
-   "diff": "medium",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "05:10"
   },
   {
    "id": "ov-282cac02",
@@ -10658,8 +9985,8 @@
    "items": [
     {
      "n": "Red",
-     "v": 501,
-     "p": 27.85
+     "v": 500,
+     "p": 27.79
     },
     {
      "n": "Brown",
@@ -10788,91 +10115,7 @@
     }
    ],
    "asOf": "2021 Munro list (282 Scottish mountains over 3,000 ft)",
-   "note": "The first word of each of the 282 Munros’ names. Beinn and Ben are both Gaelic for mountain but are counted separately; Sgurr (a rocky peak) starts almost as many as Beinn, and Carn means a cairn-topped hill.",
-   "deck": "World",
-   "diff": "hard",
-   "added": "2026-12-22",
-   "status": "pending",
-   "run": "05:10"
-  },
-  {
-   "id": "ov-ec09c952",
-   "cat": "Games & play",
-   "sub": "Chess",
-   "q": "A country’s share of the world’s rated chess players",
-   "pool": "Country",
-   "structure": "partition",
-   "total": 203191,
-   "items": [
-    {
-     "n": "Spain",
-     "v": 17953,
-     "p": 8.84
-    },
-    {
-     "n": "India",
-     "v": 16813,
-     "p": 8.27
-    },
-    {
-     "n": "France",
-     "v": 16022,
-     "p": 7.89
-    },
-    {
-     "n": "Germany",
-     "v": 13380,
-     "p": 6.58
-    },
-    {
-     "n": "Russia",
-     "v": 7071,
-     "p": 3.48
-    },
-    {
-     "n": "Italy",
-     "v": 6759,
-     "p": 3.33
-    },
-    {
-     "n": "Poland",
-     "v": 6018,
-     "p": 2.96
-    },
-    {
-     "n": "Czechia",
-     "v": 5616,
-     "p": 2.76
-    },
-    {
-     "n": "United States",
-     "v": 4575,
-     "p": 2.25
-    },
-    {
-     "n": "Netherlands",
-     "v": 4291,
-     "p": 2.11
-    },
-    {
-     "n": "Iran",
-     "v": 4205,
-     "p": 2.07
-    },
-    {
-     "n": "Turkey",
-     "v": 3435,
-     "p": 1.69
-    }
-   ],
-   "src": [
-    {
-     "name": "TidyTuesday 2025-09-23 FIDE chess ratings (FIDE September 2025 list)",
-     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-09-23"
-    }
-   ],
-   "asOf": "FIDE standard rating list, September 2025 (203,191 players)",
-   "note": "Federation of every player on FIDE’s September 2025 standard rating list. Spain has the most rated players (8.8%), just ahead of India; the US has only 2.3%.",
+   "note": "The first word of each of the 282 Munros’ names. Beinn and Ben are both Gaelic for mountain but are counted separately; Sgurr (a rocky peak) starts almost as many as Beinn, and Carn means a cairn-topped hill. Articles such as An and A’ are skipped, so An Teallach counts under Teallach.",
    "deck": "World",
    "diff": "hard",
    "added": "2026-12-22",
@@ -11020,7 +10263,7 @@
     }
    ],
    "asOf": "FIDE standard rating list, September 2025 (12,668 players with an open or women’s title; each counted once, by their main title)",
-   "note": "Highest title held by each of the 12,668 titled players on FIDE’s September 2025 list. FIDE Masters are the biggest group; only about one titled player in ten is a Grandmaster.",
+   "note": "Main FIDE title of each of the 12,668 titled players on FIDE’s September 2025 list. FIDE Masters are the biggest group; only about one titled player in ten is a Grandmaster.",
    "deck": "Random",
    "diff": "medium",
    "added": "2026-12-22",
@@ -11196,7 +10439,6 @@
    "Water type",
    "Water-type",
    "water pokemon",
-   "water type",
    "water energy"
   ],
   "Normal": [
@@ -11213,7 +10455,6 @@
    "Plant",
    "Leaf",
    "grass egg group",
-   "grass type",
    "grass energy"
   ],
   "Bug": [
@@ -11227,7 +10468,6 @@
    "Fire type",
    "Fire-type",
    "fire pokemon",
-   "fire type",
    "fire energy"
   ],
   "Psychic": [
@@ -11237,9 +10477,7 @@
    "Psychc",
    "Psycic",
    "Psy",
-   "psychic type",
-   "psychic energy",
-   "psychc"
+   "psychic energy"
   ],
   "Electric": [
    "Electric type",
@@ -11282,17 +10520,14 @@
    "Fighting games",
    "Beat em up",
    "Combat",
-   "fighting type",
-   "fighting energy",
-   "fight"
+   "fighting energy"
   ],
   "Dragon": [
    "Dragon type",
    "Dragon-type",
    "dragon pokemon",
    "Dragons",
-   "dragon egg group",
-   "dragon type"
+   "dragon egg group"
   ],
   "Steel": [
    "Steel type",
@@ -11318,7 +10553,6 @@
    "fairy pokemon",
    "Fairie",
    "fairy egg group",
-   "fairy type",
    "fairy energy"
   ],
   "Flying": [
@@ -11562,13 +10796,13 @@
    "Playstation3"
   ],
   "Wii": [
-   "Nintendo Wii"
+   "Nintendo Wii",
+   "Wii console",
+   "the Wii"
   ],
   "Nintendo DS": [
    "DS",
    "NDS",
-   "ds",
-   "nds",
    "ds lite",
    "dsi"
   ],
@@ -11582,15 +10816,15 @@
   "Game Boy Advance": [
    "GBA",
    "Gameboy Advance",
-   "gba",
-   "gameboy advance",
    "game boy advanced"
   ],
   "PSP": [
-   "PlayStation Portable"
+   "PlayStation Portable",
+   "Sony PSP"
   ],
   "PlayStation 4": [
-   "PS4"
+   "PS4",
+   "Playstation four"
   ],
   "PC": [
    "Computer",
@@ -11611,12 +10845,12 @@
   ],
   "Nintendo 3DS": [
    "3DS",
-   "3ds",
    "3 ds",
    "2ds"
   ],
   "Nintendo 64": [
-   "N64"
+   "N64",
+   "Ultra 64"
   ],
   "SNES": [
    "Super Nintendo",
@@ -11629,8 +10863,7 @@
    "Nintendo GameCube"
   ],
   "Nintendo": [
-   "Nintendo of America",
-   "nintendo"
+   "Nintendo of America"
   ],
   "Electronic Arts": [
    "EA",
@@ -11649,7 +10882,8 @@
    "sie"
   ],
   "Ubisoft": [
-   "Ubi Soft"
+   "Ubi Soft",
+   "Ubisoft Entertainment"
   ],
   "Take-Two Interactive": [
    "Take-Two",
@@ -11661,10 +10895,10 @@
    "THQ Nordic"
   ],
   "Konami": [
-   "Konami Digital Entertainment"
+   "Konami Digital Entertainment",
+   "KCE"
   ],
   "Sega": [
-   "sega",
    "segga"
   ],
   "Bandai Namco": [
@@ -11679,14 +10913,9 @@
    "xbox",
    "msft"
   ],
-  "Capcom": [],
-  "Square Enix": [
-   "Square",
-   "Enix",
-   "SquareSoft"
-  ],
-  "Disney Interactive Studios": [
-   "Disney"
+  "Capcom": [
+   "Capcom Co",
+   "Kapcom"
   ],
   "Star Wars": [
    "Lego Star Wars",
@@ -11698,8 +10927,7 @@
    "Technics"
   ],
   "Creator": [
-   "Lego Creator",
-   "Creator Expert"
+   "Lego Creator"
   ],
   "City": [
    "Lego City"
@@ -11731,36 +10959,9 @@
    "Super Heroes DC",
    "Batman"
   ],
-  "Duplo": [
-   "Lego Duplo"
-  ],
   "Seasonal": [
    "Christmas",
    "Holiday"
-  ],
-  "Bionicle": [
-   "Lego Bionicle"
-  ],
-  "Castle": [
-   "Lego Castle",
-   "Knights"
-  ],
-  "Space": [
-   "Lego Space"
-  ],
-  "Collectible Minifigures": [
-   "Minifigures",
-   "CMF",
-   "Minifigs"
-  ],
-  "Architecture": [
-   "Lego Architecture"
-  ],
-  "Legends of Chima": [
-   "Chima"
-  ],
-  "The LEGO Movie": [
-   "Lego Movie"
   ],
   "C": [
    "Letter C",
@@ -11907,10 +11108,12 @@
    "Brains"
   ],
   "Liver": [
-   "The liver"
+   "The liver",
+   "hepatic"
   ],
   "Heart": [
-   "The heart"
+   "The heart",
+   "cardiac"
   ],
   "Kidneys": [
    "Kidney",
@@ -11931,8 +11134,7 @@
   ],
   "Atari": [
    "Atari Games",
-   "Infogrames",
-   "atari"
+   "Infogrames"
   ],
   "Lazy": [
    "lazy villager"
@@ -12061,29 +11263,13 @@
    "Trading",
    "Money"
   ],
-  "Bluffing": [
-   "Bluff",
-   "Deception"
-  ],
   "Animals": [
    "Animal"
-  ],
-  "Medieval": [
-   "Middle Ages"
   ],
   "World War II": [
    "WWII",
    "WW2",
    "Second World War"
-  ],
-  "Humor": [
-   "Humour",
-   "Funny",
-   "Comedy"
-  ],
-  "Miniatures": [
-   "Minis",
-   "Miniature"
   ],
   "30 minutes": [
    "30",
@@ -12183,22 +11369,23 @@
    "Chief Hakoda"
   ],
   "Suki": [
-   "Sooki"
+   "Sooki",
+   "Kyoshi warrior"
   ],
-  "Mai": [],
+  "Mai": [
+   "Mai (Avatar)",
+   "Mai Zuko"
+  ],
   "Ozai": [
    "Fire Lord Ozai",
    "Firelord Ozai",
    "Fire Lord"
   ],
-  "Hama": [],
+  "Hama": [
+   "Hama the bloodbender"
+  ],
   "Roku": [
    "Avatar Roku"
-  ],
-  "Iroh": [
-   "Uncle Iroh",
-   "General Iroh",
-   "Uncle"
   ],
   "Zoinks!": [
    "Zoinks",
@@ -12209,11 +11396,6 @@
    "Jinkies",
    "Jinkys",
    "Jinkeys"
-  ],
-  "Scooby-Dooby-Doo!": [
-   "Scooby Dooby Doo",
-   "Rooby rooby roo",
-   "Rooby-rooby-roo"
   ],
   "Jeepers!": [
    "Jeepers",
@@ -12310,7 +11492,8 @@
    "Strawberry"
   ],
   "Hazel": [
-   "Hazel eyes"
+   "Hazel eyes",
+   "hazel eyed"
   ],
   "Variable": [
    "Changing",
@@ -12353,16 +11536,6 @@
    "Period drama",
    "Period",
    "History"
-  ],
-  "Admin, trade and organising": [
-   "Admin",
-   "Administration",
-   "Organising",
-   "Organizing",
-   "Paperwork",
-   "Trade",
-   "Business admin",
-   "Shopping"
   ],
   "Antium": [
    "Anzio",
@@ -12452,14 +11625,6 @@
    "Vinkovci",
    "Cibalis"
   ],
-  "Cleaning and tidying the home": [
-   "Housework",
-   "Cleaning",
-   "Tidying",
-   "Chores",
-   "Housekeeping",
-   "Home maintenance"
-  ],
   "Colorado": [
    "CO"
   ],
@@ -12473,35 +11638,12 @@
    "Consantius II",
    "Constantius"
   ],
-  "Cooking": [
-   "Food preparation",
-   "Cooking food",
-   "Making food",
-   "Preparing food"
-  ],
   "Diocletian": [
    "Diocles"
-  ],
-  "Eating meals": [
-   "Eating",
-   "Meals",
-   "Mealtimes",
-   "Food",
-   "Dining",
-   "Meal times"
   ],
   "Elected": [
    "Election",
    "Voted in"
-  ],
-  "Farming, fishing and foraging": [
-   "Farming",
-   "Agriculture",
-   "Fishing",
-   "Foraging",
-   "Growing food",
-   "Food growing",
-   "Gardening"
   ],
   "Gibeon": [
    "Gibeon meteorite"
@@ -12581,16 +11723,6 @@
    "Roma",
    "City of Rome"
   ],
-  "School and study": [
-   "School",
-   "Schooling",
-   "Study",
-   "Studying",
-   "Education",
-   "Homework",
-   "Learning",
-   "Research"
-  ],
   "Seized power": [
    "Seized",
    "Seized it",
@@ -12614,66 +11746,12 @@
    "Sremska Mitrovica",
    "Mitrovica"
   ],
-  "Sleep and bed rest": [
-   "Sleep",
-   "Sleeping",
-   "Bed",
-   "Bed rest",
-   "Bedrest",
-   "Resting in bed"
-  ],
-  "Socialising": [
-   "Socializing",
-   "Social",
-   "Friends",
-   "Chatting",
-   "Talking",
-   "Seeing friends",
-   "Socialising with friends"
-  ],
-  "Sport and exercise": [
-   "Sport",
-   "Sports",
-   "Exercise",
-   "Working out",
-   "Gym",
-   "Active recreation",
-   "Fitness"
-  ],
-  "TV, screens and other passive leisure": [
-   "TV",
-   "Television",
-   "Watching TV",
-   "Screens",
-   "Screen time",
-   "Passive leisure",
-   "Reading",
-   "Watching television",
-   "Relaxing"
-  ],
   "Tiberius": [
    "Tiberius Caesar"
   ],
   "Trajan": [
    "Traianus",
    "Trajanus"
-  ],
-  "Travelling": [
-   "Traveling",
-   "Travel",
-   "Commuting",
-   "Transport",
-   "Getting around",
-   "Journeys"
-  ],
-  "Washing and grooming": [
-   "Washing",
-   "Grooming",
-   "Hygiene",
-   "Personal care",
-   "Showering",
-   "Bathing",
-   "Getting ready"
   ],
   "Willamette": [
    "Willamette meteorite",
@@ -13185,7 +12263,6 @@
    "Indonesa",
    "IDN",
    "indo",
-   "indonesia",
    "ID"
   ],
   "Australia": [
@@ -13198,13 +12275,11 @@
   "Brazil": [
    "Brasil",
    "BRA",
-   "brasil",
    "BR"
   ],
   "Mexico": [
    "México",
    "MEX",
-   "méxico",
    "MX",
    "mexican"
   ],
@@ -13219,7 +12294,6 @@
    "People’s Republic of China",
    "CHN",
    "peoples republic of china",
-   "prc",
    "chinese"
   ],
   "Philippines": [
@@ -13241,7 +12315,6 @@
   ],
   "Peru": [
    "Perú",
-   "perú",
    "PER",
    "PE"
   ],
@@ -13253,8 +12326,6 @@
   "Papua New Guinea": [
    "PNG",
    "New Guinea",
-   "png",
-   "new guinea",
    "PG",
    "Papua"
   ],
@@ -13266,14 +12337,12 @@
   "Colombia": [
    "Columbia",
    "COL",
-   "columbia",
    "CO"
   ],
   "India": [
    "Bharat",
    "IND",
    "indian",
-   "bharat",
    "IN"
   ],
   "Asia": [
@@ -13395,32 +12464,35 @@
    "Apex"
   ],
   "C sharp": [
-   "C#",
    "D flat",
    "Db",
-   "C# major",
    "C sharp major",
-   "Csharp"
+   "Csharp",
+   "C-sharp"
   ],
   "D sharp": [
-   "D#",
    "E flat",
-   "Eb"
+   "Eb",
+   "D-sharp",
+   "Dsharp"
   ],
   "F sharp": [
-   "F#",
    "G flat",
-   "Gb"
+   "Gb",
+   "F-sharp",
+   "Fsharp"
   ],
   "G sharp": [
-   "G#",
    "A flat",
-   "Ab"
+   "Ab",
+   "G-sharp",
+   "Gsharp"
   ],
   "A sharp": [
-   "A#",
    "B flat",
-   "Bb"
+   "Bb",
+   "A-sharp",
+   "Asharp"
   ],
   "Ganymede": [
    "Ganymed"
@@ -13435,7 +12507,11 @@
   "Callisto": [
    "Kallisto"
   ],
-  "Io": [],
+  "Io": [
+   "Jupiter I",
+   "Io moon",
+   "Eyo"
+  ],
   "Moon": [
    "The Moon",
    "Luna",
@@ -13443,13 +12519,20 @@
    "Earth's Moon"
   ],
   "Europa": [
-   "Europe moon"
+   "Jupiter II",
+   "Europa moon"
   ],
   "Triton": [
    "Neptune's Triton"
   ],
-  "Titania": [],
-  "Oberon": [],
+  "Titania": [
+   "Uranus III",
+   "Titania moon"
+  ],
+  "Oberon": [
+   "Uranus IV",
+   "Oberon moon"
+  ],
   "Rhea": [
    "Rhea moon"
   ],
@@ -13497,8 +12580,6 @@
    "music videos"
   ],
   "Manga": [
-   "comic",
-   "comics",
    "Japanese comics",
    "web manga",
    "4-koma",
@@ -13526,7 +12607,6 @@
   ],
   "Novel": [
    "novels",
-   "book",
    "literature"
   ],
   "Picture book": [
@@ -13663,7 +12743,6 @@
    "K"
   ],
   "Castling": [
-   "castle",
    "castles",
    "O-O",
    "0-0",
@@ -13830,7 +12909,6 @@
   ],
   "Speed": [
    "Spe",
-   "Spd",
    "speed stat"
   ],
   "Special Attack": [
@@ -13990,7 +13068,8 @@
    "pistachio nut"
   ],
   "Walnut": [
-   "walnuts"
+   "walnuts",
+   "walnut cake"
   ],
   "United Kingdom": [
    "UK",
@@ -14053,11 +13132,6 @@
   "Liberia": [
    "LBR"
   ],
-  "Marshall Islands": [
-   "Marshalls",
-   "Republic of the Marshall Islands",
-   "Marshal Islands"
-  ],
   "Singapore": [
    "SGP",
    "SG"
@@ -14066,9 +13140,6 @@
    "HK",
    "Hongkong",
    "HKG"
-  ],
-  "Greenland": [
-   "Kalaallit Nunaat"
   ],
   "Norway": [
    "Norge",
@@ -14283,81 +13354,6 @@
    "Eight",
    "8 planets",
    "Kepler-90"
-  ],
-  "Hands and wrists": [
-   "Hands",
-   "Hand",
-   "Wrists",
-   "Wrist",
-   "Fingers",
-   "Carpals",
-   "Metacarpals"
-  ],
-  "Feet and ankles": [
-   "Feet",
-   "Foot",
-   "Ankles",
-   "Ankle",
-   "Toes",
-   "Tarsals",
-   "Metatarsals"
-  ],
-  "Spine": [
-   "Backbone",
-   "Vertebrae",
-   "Vertebral column",
-   "Spinal column",
-   "Back"
-  ],
-  "Ribs": [
-   "Rib cage",
-   "Ribcage",
-   "Rib"
-  ],
-  "Skull": [
-   "Head",
-   "Cranium",
-   "Skull and face",
-   "Face"
-  ],
-  "Legs": [
-   "Leg",
-   "Femur",
-   "Thigh",
-   "Shin",
-   "Kneecap",
-   "Patella",
-   "Tibia",
-   "Fibula"
-  ],
-  "Ear bones": [
-   "Ears",
-   "Ear",
-   "Ossicles",
-   "Hammer anvil stirrup",
-   "Middle ear"
-  ],
-  "Shoulders": [
-   "Shoulder",
-   "Collarbone",
-   "Clavicle",
-   "Shoulder blade",
-   "Scapula"
-  ],
-  "Hips": [
-   "Hip",
-   "Pelvis",
-   "Hip bones"
-  ],
-  "Breastbone": [
-   "Sternum",
-   "Breast bone",
-   "Chest bone"
-  ],
-  "Hyoid": [
-   "Hyoid bone",
-   "Throat bone",
-   "Tongue bone"
   ],
   "Titanium White": [
    "white",
@@ -14626,7 +13622,6 @@
    "pokemon",
    "pokeman",
    "pocket monsters",
-   "pokémon",
    "detective pikachu"
   ],
   "Hello Kitty": [
@@ -14802,30 +13797,48 @@
   "Nigeria": [
    "naija"
   ],
-  "Angola": [],
+  "Angola": [
+   "AGO"
+  ],
   "Tanzania": [
    "united republic of tanzania"
   ],
-  "Guatemala": [],
+  "Guatemala": [
+   "GTM",
+   "Guatamala"
+  ],
   "Dominican Republic": [
    "dominican rep",
    "dr",
    "dominica republic"
   ],
-  "Kenya": [],
-  "Israel": [],
-  "Haiti": [],
+  "Kenya": [
+   "KEN"
+  ],
+  "Israel": [
+   "ISR"
+  ],
+  "Haiti": [
+   "HTI",
+   "Hayti"
+  ],
   "Côte d'Ivoire": [
    "ivory coast",
    "cote divoire",
    "cote d'ivoire",
    "côte d’ivoire"
   ],
-  "Ghana": [],
+  "Ghana": [
+   "GHA",
+   "Gold Coast"
+  ],
   "Cameroon": [
    "cameroun"
   ],
-  "Sierra Leone": [],
+  "Sierra Leone": [
+   "SLE",
+   "Sierra Leon"
+  ],
   "Florida": [
    "fl",
    "fla"
@@ -14886,46 +13899,38 @@
    "steel type"
   ],
   "Pikachu": [
-   "pikachu",
    "pika"
   ],
   "Charizard": [
-   "charizard",
    "charzard",
    "charizzard"
   ],
   "Unown": [
-   "unown",
    "unknown pokemon"
   ],
   "Mewtwo": [
    "mew two",
-   "mew 2",
-   "mewtwo"
+   "mew 2"
   ],
   "Eevee": [
-   "eevee",
    "eve",
    "evee"
   ],
   "Raichu": [
-   "raichu",
    "raichoo"
   ],
   "Meowth": [
-   "meowth",
    "meouth"
   ],
   "Rayquaza": [
-   "rayquaza",
    "rayquasa",
    "rayquazza"
   ],
   "Lucario": [
-   "lucario"
+   "Lucaryo",
+   "#448"
   ],
   "Gyarados": [
-   "gyarados",
    "gyrados",
    "garados"
   ],
@@ -14979,7 +13984,9 @@
    "e-reader"
   ],
   "Platinum": [
-   "pokemon platinum"
+   "pokemon platinum",
+   "Platinum era",
+   "Platinum series"
   ],
   "Base": [
    "base set",
@@ -15015,7 +14022,6 @@
   ],
   "PlayStation Portable": [
    "psp",
-   "playstation portable",
    "play station portable"
   ],
   "Nintendo Switch 2": [
@@ -15052,11 +14058,11 @@
    "ngp"
   ],
   "VTech": [
-   "v tech",
-   "vtech"
+   "v tech"
   ],
   "Tectoy": [
-   "tec toy"
+   "tec toy",
+   "Tectoy Brazil"
   ],
   "NEC/Hudson Soft": [
    "nec",
@@ -15084,55 +14090,52 @@
    "wow"
   ],
   "Rampage": [
-   "rampage"
+   "Rampage film",
+   "Rampage movie"
   ],
   "Uncharted": [
-   "uncharted"
+   "Uncharted film",
+   "Uncharted movie"
   ],
   "Prince of Persia": [
-   "prince of persia"
+   "Prince of Persia: The Sands of Time",
+   "PoP"
   ],
   "Snorlax": [
-   "snorlax",
    "snorelax"
   ],
   "Golem": [
-   "golem"
+   "Gollem",
+   "#76"
   ],
   "Lapras": [
-   "lapras",
    "lapris"
   ],
   "Onix": [
-   "onix",
    "onyx"
   ],
   "Dragonite": [
-   "dragonite",
    "dragonight"
   ],
   "Arcanine": [
-   "arcanine",
    "arcanin"
   ],
   "Cloyster": [
-   "cloyster",
    "cloister"
   ],
   "Machamp": [
-   "machamp"
+   "Machump",
+   "#68"
   ],
   "Baby Shark Dance": [
    "baby shark",
-   "pinkfong baby shark",
-   "baby shark dance"
+   "pinkfong baby shark"
   ],
   "Wheels on the Bus": [
    "the wheels on the bus",
    "wheels on the bus cocomelon"
   ],
   "Despacito": [
-   "despacito",
    "luis fonsi despacito"
   ],
   "A Facebook advert": [
@@ -15142,7 +14145,6 @@
    "facebook video"
   ],
   "Bath Song": [
-   "bath song",
    "cocomelon bath song"
   ],
   "Johny Johny Yes Papa": [
@@ -15156,11 +14158,9 @@
    "abc phonics"
   ],
   "See You Again": [
-   "see you again",
    "wiz khalifa see you again"
   ],
   "Shape of You": [
-   "shape of you",
    "ed sheeran shape of you"
   ],
   "Axel F": [
@@ -15184,7 +14184,6 @@
    "luis fonsi despacito"
   ],
   "Katy Perry": [
-   "katy perry",
    "katie perry"
   ],
   "Maroon 5": [
@@ -15204,7 +14203,6 @@
    "chuchu"
   ],
   "Wiz Khalifa": [
-   "wiz khalifa",
    "whiz khalifa"
   ],
   "1945": [
@@ -15215,16 +14213,39 @@
   "1960": [
    "year of africa"
   ],
-  "1955": [],
-  "1992": [],
-  "1991": [],
-  "1962": [],
-  "1975": [],
-  "1993": [],
-  "1946": [],
-  "1956": [],
-  "1961": [],
-  "1966": [],
+  "1955": [
+   "55",
+   "nineteen fifty-five"
+  ],
+  "1992": [
+   "92",
+   "nineteen ninety-two"
+  ],
+  "1991": [
+   "91",
+   "nineteen ninety-one"
+  ],
+  "1962": [
+   "62"
+  ],
+  "1975": [
+   "75"
+  ],
+  "1993": [
+   "93"
+  ],
+  "1946": [
+   "46"
+  ],
+  "1956": [
+   "56"
+  ],
+  "1961": [
+   "61"
+  ],
+  "1966": [
+   "66"
+  ],
   "Tree frogs": [
    "hylidae",
    "treefrogs",
@@ -15246,18 +14267,15 @@
    "toad"
   ],
   "True frogs": [
-   "ranidae"
+   "ranidae",
+   "true frog",
+   "Ranid frogs"
   ],
   "Shrub and flying frogs": [
    "rhacophoridae",
    "flying frogs",
    "shrub frogs",
    "asian tree frogs"
-  ],
-  "Horned toads": [
-   "megophryidae",
-   "horned frogs",
-   "asian toadfrogs"
   ],
   "Mantellas": [
    "mantellidae",
@@ -15296,7 +14314,6 @@
    "VE"
   ],
   "Malaysia": [
-   "malaysia",
    "MYS",
    "MY",
    "malaysian"
@@ -15305,7 +14322,6 @@
    "viet nam"
   ],
   "Bolivia": [
-   "bolivia",
    "BOL",
    "BO"
   ],
@@ -15371,7 +14387,8 @@
    "streaky bacon"
   ],
   "Honey": [
-   "honey"
+   "honey glaze",
+   "runny honey"
   ],
   "Belgium": [
    "BEL",
@@ -15675,7 +14692,8 @@
    "Nephew Fred"
   ],
   "Topper": [
-   "Mr Topper"
+   "Mr Topper",
+   "Mr. Topper"
   ],
   "Mrs Dilber": [
    "Dilber",
@@ -15685,6 +14703,82 @@
   "Sudan": [
    "SDN",
    "SD"
+  ],
+  "Rooby-Rooby-Roo!": [
+   "Scooby Dooby Doo",
+   "Rooby rooby roo",
+   "Rooby-rooby-roo",
+   "Rooby Roo",
+   "Ruh-roh",
+   "Ruh roh",
+   "Scooby-Dooby-Doo",
+   "Raggy"
+  ],
+  "Mew": [
+   "Myuu",
+   "#151",
+   "Mew pokemon"
+  ],
+  "Town": [
+   "LEGO Town",
+   "Legoland Town",
+   "Classic Town"
+  ],
+  "LEGO Ideas": [
+   "Ideas",
+   "CUUSOO",
+   "LEGO CUUSOO"
+  ],
+  "Universal Building Set": [
+   "Universal Building",
+   "Basic sets",
+   "Basic",
+   "LEGO Basic"
+  ],
+  "Educational and Dacta": [
+   "Education",
+   "LEGO Education",
+   "Dacta",
+   "Educational",
+   "Mindstorms Education"
+  ],
+  "DR Congo": [
+   "Democratic Republic of the Congo",
+   "DRC",
+   "Congo-Kinshasa",
+   "Zaire",
+   "Congo DR"
+  ],
+  "Ukraine": [
+   "UA",
+   "UKR",
+   "Ukrainian SSR"
+  ],
+  "Libya": [
+   "LBY",
+   "Libyan desert"
+  ],
+  "Algeria": [
+   "DZA",
+   "Algerian Sahara"
+  ],
+  "Chile": [
+   "Atacama",
+   "CHL"
+  ],
+  "Morocco": [
+   "MAR",
+   "Maroc"
+  ],
+  "North Carolina": [
+   "NC",
+   "N Carolina"
+  ],
+  "Litter frogs": [
+   "megophryidae",
+   "horned frogs",
+   "asian toadfrogs",
+   "Asian horned frogs"
   ]
  }
 }
