@@ -38,6 +38,58 @@
     "andrejewski periodic-table discovery years: data has obvious errors (aluminium 'ancient'), not used",
     "Our World in Data and jsDelivr not reachable from the shell this run"
    ]
+  },
+  {
+   "time": "2026-12-21 22:10 PST",
+   "sources": [
+    {
+     "name": "TidyTuesday 2020-05-05 Animal Crossing villagers",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-05-05"
+    },
+    {
+     "name": "TidyTuesday 2020-08-11 Avatar: The Last Airbender transcripts",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-08-11"
+    },
+    {
+     "name": "TidyTuesday 2021-07-13 Scooby-Doo episodes",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2021/2021-07-13"
+    },
+    {
+     "name": "TidyTuesday 2022-01-25 BoardGameGeek board games",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2022/2022-01-25"
+    },
+    {
+     "name": "FiveThirtyEight comic-characters (Marvel and DC wikia)",
+     "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters"
+    },
+    {
+     "name": "vega-datasets movies.json",
+     "url": "https://github.com/vega/vega-datasets/blob/main/data/movies.json"
+    },
+    {
+     "name": "PokeAPI CSVs (moves, habitats, names) – re-used source, new tables",
+     "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
+    }
+   ],
+   "added": 12,
+   "by_cat": {
+    "Games & play": 6,
+    "TV, film & music": 4,
+    "Art & culture": 2
+   },
+   "skipped": [
+    "Scooby-Doo who caught/unmasked the villain: only five gang members, under the six-answer minimum",
+    "Lichess openings (TidyTuesday 2024-10-01): nearest answer Sicilian 12.8%, not within 2 points",
+    "Doctor Who revival writers (TidyTuesday 2023-11-28): no answer near 10%; Doctors only five answers",
+    "Avatar lines across all three seasons and per Book 1/2: no answer within 2 points (Book 3 used instead)",
+    "Chicago bird window collisions (TidyTuesday 2019-04-30): species too niche for players",
+    "Vega movies by distributor/genre/source: near-duplicate of bank studio question or no answer near 10%",
+    "Bigfoot, UFO, haunted places, Himalaya, cheese, noodles, coffee, passwords, Daily Show, biopics, bones: already in bank.json",
+    "OWID energy: bank already has 100+ energy questions",
+    "NASA Exoplanet Archive counts page: only three facilities listed, no answer near 10% by method",
+    "Mammal Diversity Database orders, Steam survey languages, List of Wikipedias: pages or full tables not reachable this run (MDD GitHub repo blocked for this session; Steam and Meta pages not fetchable)",
+    "Category mix is gaming-heavy this run; next runs should favour science, animals, geography/trade, music, food, history"
+   ]
   }
  ],
  "questions": [
@@ -1232,6 +1284,954 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "21:10"
+  },
+  {
+   "id": "ov-81e1295c",
+   "cat": "Games & play",
+   "sub": "Gaming",
+   "q": "A personality’s share of Animal Crossing villagers",
+   "pool": "Villager personality",
+   "structure": "partition",
+   "total": 391,
+   "items": [
+    {
+     "n": "Lazy",
+     "v": 60,
+     "p": 15.35
+    },
+    {
+     "n": "Normal",
+     "v": 59,
+     "p": 15.09
+    },
+    {
+     "n": "Cranky",
+     "v": 55,
+     "p": 14.07
+    },
+    {
+     "n": "Snooty",
+     "v": 55,
+     "p": 14.07
+    },
+    {
+     "n": "Jock",
+     "v": 55,
+     "p": 14.07
+    },
+    {
+     "n": "Peppy",
+     "v": 49,
+     "p": 12.53
+    },
+    {
+     "n": "Smug",
+     "v": 34,
+     "p": 8.7
+    },
+    {
+     "n": "Sisterly",
+     "v": 24,
+     "p": 6.14
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2020-05-05 Animal Crossing villagers (VillagerDB)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-05-05"
+    }
+   ],
+   "asOf": "New Horizons, 391 villagers (2020)",
+   "note": "All 391 villagers in Animal Crossing: New Horizons at launch, by personality. Smug and Sisterly (‘uchi’) are the rarest – each made up of fewer than one in ten villagers.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-19764756",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "A type’s share of all Pokémon moves",
+   "pool": "Pokémon type",
+   "structure": "partition",
+   "total": 920,
+   "items": [
+    {
+     "n": "Normal",
+     "v": 200,
+     "p": 21.74
+    },
+    {
+     "n": "Psychic",
+     "v": 79,
+     "p": 8.59
+    },
+    {
+     "n": "Grass",
+     "v": 59,
+     "p": 6.41
+    },
+    {
+     "n": "Fighting",
+     "v": 57,
+     "p": 6.2
+    },
+    {
+     "n": "Dark",
+     "v": 52,
+     "p": 5.65
+    },
+    {
+     "n": "Electric",
+     "v": 49,
+     "p": 5.33
+    },
+    {
+     "n": "Water",
+     "v": 49,
+     "p": 5.33
+    },
+    {
+     "n": "Fire",
+     "v": 47,
+     "p": 5.11
+    },
+    {
+     "n": "Steel",
+     "v": 38,
+     "p": 4.13
+    },
+    {
+     "n": "Poison",
+     "v": 36,
+     "p": 3.91
+    },
+    {
+     "n": "Bug",
+     "v": 34,
+     "p": 3.7
+    },
+    {
+     "n": "Ghost",
+     "v": 34,
+     "p": 3.7
+    },
+    {
+     "n": "Ice",
+     "v": 33,
+     "p": 3.59
+    },
+    {
+     "n": "Fairy",
+     "v": 33,
+     "p": 3.59
+    },
+    {
+     "n": "Dragon",
+     "v": 32,
+     "p": 3.48
+    },
+    {
+     "n": "Flying",
+     "v": 31,
+     "p": 3.37
+    },
+    {
+     "n": "Ground",
+     "v": 31,
+     "p": 3.37
+    },
+    {
+     "n": "Rock",
+     "v": 26,
+     "p": 2.83
+    }
+   ],
+   "src": [
+    {
+     "name": "PokeAPI data (veekun pokedex CSVs), GitHub",
+     "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
+    }
+   ],
+   "asOf": "Gens 1–9, 920 moves",
+   "note": "Every one of the 920 main-series moves up to Scarlet and Violet, by its type. Normal is by far the biggest – more than one move in five – thanks to staples like Tackle, Growl and Hyper Beam.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-441c5947",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "A habitat’s share of the first 386 Pokémon",
+   "pool": "Pokémon habitat",
+   "structure": "partition",
+   "total": 386,
+   "items": [
+    {
+     "n": "Grassland",
+     "v": 80,
+     "p": 20.73
+    },
+    {
+     "n": "Forest",
+     "v": 71,
+     "p": 18.39
+    },
+    {
+     "n": "Water’s edge",
+     "v": 47,
+     "p": 12.18
+    },
+    {
+     "n": "Mountain",
+     "v": 45,
+     "p": 11.66
+    },
+    {
+     "n": "Sea",
+     "v": 40,
+     "p": 10.36
+    },
+    {
+     "n": "Urban",
+     "v": 37,
+     "p": 9.59
+    },
+    {
+     "n": "Cave",
+     "v": 29,
+     "p": 7.51
+    },
+    {
+     "n": "Rough terrain",
+     "v": 27,
+     "p": 6.99
+    },
+    {
+     "n": "Rare",
+     "v": 10,
+     "p": 2.59
+    }
+   ],
+   "src": [
+    {
+     "name": "PokeAPI data (veekun pokedex CSVs), GitHub",
+     "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
+    }
+   ],
+   "asOf": "Gens 1–3 (FireRed/LeafGreen Pokédex habitats)",
+   "note": "The FireRed and LeafGreen Pokédex sorted the first 386 Pokémon into nine habitats – the only games that did. ‘Rare’ was a catch-all for legendaries like Mewtwo and Rayquaza.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-4d551d2e",
+   "cat": "Games & play",
+   "sub": "Pokémon",
+   "q": "A letter’s share of how Pokémon names end",
+   "pool": "Last letter",
+   "structure": "partition",
+   "total": 1025,
+   "items": [
+    {
+     "n": "E",
+     "v": 152,
+     "p": 14.83
+    },
+    {
+     "n": "N",
+     "v": 101,
+     "p": 9.85
+    },
+    {
+     "n": "A",
+     "v": 93,
+     "p": 9.07
+    },
+    {
+     "n": "R",
+     "v": 83,
+     "p": 8.1
+    },
+    {
+     "n": "T",
+     "v": 80,
+     "p": 7.8
+    },
+    {
+     "n": "S",
+     "v": 69,
+     "p": 6.73
+    },
+    {
+     "n": "O",
+     "v": 57,
+     "p": 5.56
+    },
+    {
+     "n": "L",
+     "v": 55,
+     "p": 5.37
+    },
+    {
+     "n": "Y",
+     "v": 52,
+     "p": 5.07
+    },
+    {
+     "n": "K",
+     "v": 34,
+     "p": 3.32
+    },
+    {
+     "n": "M",
+     "v": 34,
+     "p": 3.32
+    },
+    {
+     "n": "H",
+     "v": 33,
+     "p": 3.22
+    },
+    {
+     "n": "G",
+     "v": 28,
+     "p": 2.73
+    },
+    {
+     "n": "D",
+     "v": 27,
+     "p": 2.63
+    }
+   ],
+   "src": [
+    {
+     "name": "PokeAPI data (veekun pokedex CSVs), GitHub",
+     "url": "https://github.com/PokeAPI/pokeapi/tree/master/data/v2/csv"
+    }
+   ],
+   "asOf": "Gens 1–9, 1,025 English names",
+   "note": "The last letter of each of the 1,025 Pokémon’s English names. E is the commonest ending; N comes second thanks to all the ‘-on’ names, such as Vaporeon, Jolteon and Charmeleon.",
+   "deck": "Random",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-2ca1ddc3",
+   "cat": "Games & play",
+   "sub": "Board games",
+   "q": "A category’s share of BoardGameGeek’s board game tags",
+   "pool": "Board game category",
+   "structure": "partition",
+   "total": 56632,
+   "items": [
+    {
+     "n": "Card game",
+     "v": 6402,
+     "p": 11.3
+    },
+    {
+     "n": "Wargame",
+     "v": 3820,
+     "p": 6.75
+    },
+    {
+     "n": "Fantasy",
+     "v": 2681,
+     "p": 4.73
+    },
+    {
+     "n": "Party game",
+     "v": 1968,
+     "p": 3.48
+    },
+    {
+     "n": "Dice",
+     "v": 1847,
+     "p": 3.26
+    },
+    {
+     "n": "Science fiction",
+     "v": 1666,
+     "p": 2.94
+    },
+    {
+     "n": "Fighting",
+     "v": 1658,
+     "p": 2.93
+    },
+    {
+     "n": "Children’s game",
+     "v": 1635,
+     "p": 2.89
+    },
+    {
+     "n": "Abstract strategy",
+     "v": 1545,
+     "p": 2.73
+    },
+    {
+     "n": "Economic",
+     "v": 1503,
+     "p": 2.65
+    },
+    {
+     "n": "Animals",
+     "v": 1354,
+     "p": 2.39
+    },
+    {
+     "n": "World War II",
+     "v": 1212,
+     "p": 2.14
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2022-01-25 board games (BoardGameGeek)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2022/2022-01-25"
+    }
+   ],
+   "asOf": "About 21,600 ranked games (Jan 2022)",
+   "note": "Each of BoardGameGeek’s 21,631 ranked games carries one or more category tags; this is each tag’s share of all tags. Wargames are the second-biggest category on the site.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-a8b35e9c",
+   "cat": "Games & play",
+   "sub": "Board games",
+   "q": "A playing time’s share of board game boxes",
+   "pool": "Time on the box",
+   "structure": "partition",
+   "total": 20857,
+   "items": [
+    {
+     "n": "30 minutes",
+     "v": 3804,
+     "p": 18.24
+    },
+    {
+     "n": "1 hour",
+     "v": 3169,
+     "p": 15.19
+    },
+    {
+     "n": "45 minutes",
+     "v": 2182,
+     "p": 10.46
+    },
+    {
+     "n": "20 minutes",
+     "v": 2134,
+     "p": 10.23
+    },
+    {
+     "n": "2 hours",
+     "v": 1704,
+     "p": 8.17
+    },
+    {
+     "n": "1.5 hours",
+     "v": 1687,
+     "p": 8.09
+    },
+    {
+     "n": "15 minutes",
+     "v": 1292,
+     "p": 6.19
+    },
+    {
+     "n": "3 hours",
+     "v": 837,
+     "p": 4.01
+    },
+    {
+     "n": "10 minutes",
+     "v": 796,
+     "p": 3.82
+    },
+    {
+     "n": "40 minutes",
+     "v": 579,
+     "p": 2.78
+    },
+    {
+     "n": "4 hours",
+     "v": 552,
+     "p": 2.65
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2022-01-25 board games (BoardGameGeek)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2022/2022-01-25"
+    }
+   ],
+   "asOf": "About 20,800 ranked games with a listed time (Jan 2022)",
+   "note": "The playing time printed on the box for BoardGameGeek’s ranked games. Half an hour is the most common claim, while 45 minutes and 20 minutes are neck and neck.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-ef4251a8",
+   "cat": "TV, film & music",
+   "sub": "Film & TV",
+   "q": "A character’s share of lines in Avatar’s final season",
+   "pool": "Avatar character",
+   "structure": "partition",
+   "total": 3308,
+   "items": [
+    {
+     "n": "Sokka",
+     "v": 526,
+     "p": 15.9
+    },
+    {
+     "n": "Aang",
+     "v": 486,
+     "p": 14.69
+    },
+    {
+     "n": "Zuko",
+     "v": 433,
+     "p": 13.09
+    },
+    {
+     "n": "Katara",
+     "v": 388,
+     "p": 11.73
+    },
+    {
+     "n": "Toph",
+     "v": 265,
+     "p": 8.01
+    },
+    {
+     "n": "Azula",
+     "v": 119,
+     "p": 3.6
+    },
+    {
+     "n": "Hakoda",
+     "v": 65,
+     "p": 1.96
+    },
+    {
+     "n": "Suki",
+     "v": 58,
+     "p": 1.75
+    },
+    {
+     "n": "Mai",
+     "v": 54,
+     "p": 1.63
+    },
+    {
+     "n": "Ozai",
+     "v": 50,
+     "p": 1.51
+    },
+    {
+     "n": "Hama",
+     "v": 49,
+     "p": 1.48
+    },
+    {
+     "n": "Roku",
+     "v": 47,
+     "p": 1.42
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2020-08-11 Avatar: The Last Airbender transcripts (appa R package)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-08-11"
+    }
+   ],
+   "asOf": "Book Three: Fire (2007–08)",
+   "note": "Spoken lines in Book Three: Fire, the last season of Avatar: The Last Airbender. Sokka out-talks Aang himself, and Zuko – the villain of season one – has more lines than Katara.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-3cc59afa",
+   "cat": "TV, film & music",
+   "sub": "Film & TV",
+   "q": "A catchphrase’s share of Scooby-Doo catchphrases",
+   "pool": "Scooby-Doo catchphrase",
+   "structure": "partition",
+   "total": 2567,
+   "items": [
+    {
+     "n": "Zoinks!",
+     "v": 1229,
+     "p": 47.88
+    },
+    {
+     "n": "Jinkies!",
+     "v": 503,
+     "p": 19.59
+    },
+    {
+     "n": "Scooby-Dooby-Doo!",
+     "v": 413,
+     "p": 16.09
+    },
+    {
+     "n": "Jeepers!",
+     "v": 247,
+     "p": 9.62
+    },
+    {
+     "n": "Scooby-Doo, where are you?",
+     "v": 76,
+     "p": 2.96
+    },
+    {
+     "n": "My glasses!",
+     "v": 45,
+     "p": 1.75
+    },
+    {
+     "n": "Groovy!",
+     "v": 34,
+     "p": 1.32
+    },
+    {
+     "n": "That just about wraps it up",
+     "v": 20,
+     "p": 0.78
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2021-07-13 Scooby-Doo episodes (plummye, Kaggle)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2021/2021-07-13"
+    }
+   ],
+   "asOf": "603 episodes and films, 1969–2021",
+   "note": "Times each catchphrase is said across 603 Scooby-Doo episodes and films. Shaggy’s ‘Zoinks!’ accounts for nearly half; Daphne’s ‘Jeepers!’ is heard about a fifth as often.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-bd6a94cf",
+   "cat": "TV, film & music",
+   "sub": "Film & TV",
+   "q": "A motive’s share of Scooby-Doo villains’ schemes",
+   "pool": "Villain motive",
+   "structure": "partition",
+   "total": 536,
+   "items": [
+    {
+     "n": "Seeing off a rival",
+     "v": 168,
+     "p": 31.34
+    },
+    {
+     "n": "Theft",
+     "v": 125,
+     "p": 23.32
+    },
+    {
+     "n": "Treasure",
+     "v": 54,
+     "p": 10.07
+    },
+    {
+     "n": "Taking over",
+     "v": 42,
+     "p": 7.84
+    },
+    {
+     "n": "Natural resources",
+     "v": 26,
+     "p": 4.85
+    },
+    {
+     "n": "Smuggling",
+     "v": 22,
+     "p": 4.1
+    },
+    {
+     "n": "Keeping people away",
+     "v": 15,
+     "p": 2.8
+    },
+    {
+     "n": "Kidnapping",
+     "v": 12,
+     "p": 2.24
+    },
+    {
+     "n": "Protecting a place",
+     "v": 11,
+     "p": 2.05
+    },
+    {
+     "n": "Food",
+     "v": 11,
+     "p": 2.05
+    },
+    {
+     "n": "Inheritance",
+     "v": 8,
+     "p": 1.49
+    },
+    {
+     "n": "Counterfeiting",
+     "v": 6,
+     "p": 1.12
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2021-07-13 Scooby-Doo episodes (plummye, Kaggle)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2021/2021-07-13"
+    }
+   ],
+   "asOf": "1969–2021 episodes and films with a motive",
+   "note": "Why the villain did it, across Scooby-Doo episodes and films with a known motive. Scaring off a rival business is the most common plan; hidden treasure is behind about one in ten.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-8e5dbef2",
+   "cat": "Art & culture",
+   "sub": "Art",
+   "q": "A hair colour’s share of DC Comics characters",
+   "pool": "Hair colour",
+   "structure": "partition",
+   "total": 4622,
+   "items": [
+    {
+     "n": "Black",
+     "v": 1574,
+     "p": 34.05
+    },
+    {
+     "n": "Brown",
+     "v": 1148,
+     "p": 24.84
+    },
+    {
+     "n": "Blond",
+     "v": 744,
+     "p": 16.1
+    },
+    {
+     "n": "Red",
+     "v": 461,
+     "p": 9.97
+    },
+    {
+     "n": "White",
+     "v": 346,
+     "p": 7.49
+    },
+    {
+     "n": "Grey",
+     "v": 157,
+     "p": 3.4
+    },
+    {
+     "n": "Green",
+     "v": 42,
+     "p": 0.91
+    },
+    {
+     "n": "Blue",
+     "v": 41,
+     "p": 0.89
+    },
+    {
+     "n": "Purple",
+     "v": 32,
+     "p": 0.69
+    },
+    {
+     "n": "Strawberry Blond",
+     "v": 28,
+     "p": 0.61
+    }
+   ],
+   "src": [
+    {
+     "name": "FiveThirtyEight comic-characters (DC Wikia, 2014)",
+     "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters"
+    }
+   ],
+   "asOf": "DC Wikia characters with a listed hair colour (2014)",
+   "note": "Characters on the DC fan wiki with a hair colour listed, as collected by FiveThirtyEight in 2014. Redheads such as Poison Ivy and Barbara Gordon make up a tenth, far above real life.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-e6c05451",
+   "cat": "Art & culture",
+   "sub": "Art",
+   "q": "An eye colour’s share of Marvel characters",
+   "pool": "Eye colour",
+   "structure": "partition",
+   "total": 6609,
+   "items": [
+    {
+     "n": "Blue",
+     "v": 1962,
+     "p": 29.69
+    },
+    {
+     "n": "Brown",
+     "v": 1924,
+     "p": 29.11
+    },
+    {
+     "n": "Green",
+     "v": 613,
+     "p": 9.28
+    },
+    {
+     "n": "Black",
+     "v": 555,
+     "p": 8.4
+    },
+    {
+     "n": "Red",
+     "v": 508,
+     "p": 7.69
+    },
+    {
+     "n": "White",
+     "v": 400,
+     "p": 6.05
+    },
+    {
+     "n": "Yellow",
+     "v": 256,
+     "p": 3.87
+    },
+    {
+     "n": "Grey",
+     "v": 95,
+     "p": 1.44
+    },
+    {
+     "n": "Hazel",
+     "v": 76,
+     "p": 1.15
+    },
+    {
+     "n": "Variable",
+     "v": 49,
+     "p": 0.74
+    }
+   ],
+   "src": [
+    {
+     "name": "FiveThirtyEight comic-characters (Marvel Wikia, 2014)",
+     "url": "https://github.com/fivethirtyeight/data/tree/master/comic-characters"
+    }
+   ],
+   "asOf": "Marvel Wikia characters with a listed eye colour (2014)",
+   "note": "Characters on the Marvel fan wiki with an eye colour listed (FiveThirtyEight, 2014). Red, white and yellow eyes – rare or impossible in people – together beat green.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
+  },
+  {
+   "id": "ov-e947b124",
+   "cat": "TV, film & music",
+   "sub": "Film & TV",
+   "q": "A story type’s share of Hollywood’s box office, 1965–2006",
+   "pool": "Story type",
+   "structure": "partition",
+   "total": 265.3,
+   "items": [
+    {
+     "n": "Present-day fiction",
+     "v": 106.81,
+     "p": 40.26
+    },
+    {
+     "n": "Fantasy",
+     "v": 39.95,
+     "p": 15.06
+    },
+    {
+     "n": "Science fiction",
+     "v": 37.07,
+     "p": 13.97
+    },
+    {
+     "n": "Historical fiction",
+     "v": 29.38,
+     "p": 11.07
+    },
+    {
+     "n": "Children’s fiction",
+     "v": 25.11,
+     "p": 9.47
+    },
+    {
+     "n": "Superhero",
+     "v": 13.49,
+     "p": 5.08
+    },
+    {
+     "n": "Dramatised true story",
+     "v": 12.42,
+     "p": 4.68
+    },
+    {
+     "n": "Documentary",
+     "v": 1.08,
+     "p": 0.41
+    }
+   ],
+   "src": [
+    {
+     "name": "vega-datasets movies.json (The Numbers, via Vega)",
+     "url": "https://github.com/vega/vega-datasets/blob/main/data/movies.json"
+    }
+   ],
+   "asOf": "About 3,000 films, mostly 1990s–2006; worldwide gross in $bn",
+   "note": "Worldwide takings of about 2,753 mainly 1990s and early-2000s Hollywood films, by kind of story. Superhero films were only about a twentieth – before the Marvel era began in 2008.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "22:10"
   }
  ],
  "aliases": {
@@ -1243,7 +2243,9 @@
   "Normal": [
    "Normal type",
    "Normal-type",
-   "normal pokemon"
+   "normal pokemon",
+   "normal villager",
+   "Sweet"
   ],
   "Grass": [
    "Grass type",
@@ -1310,7 +2312,8 @@
    "Fight",
    "Fighter",
    "Fighting games",
-   "Beat em up"
+   "Beat em up",
+   "Combat"
   ],
   "Dragon": [
    "Dragon type",
@@ -1350,37 +2353,51 @@
    "Bird"
   ],
   "Blue": [
-   "blue pokemon"
+   "blue pokemon",
+   "Blue eyes"
   ],
   "Brown": [
-   "brown pokemon"
+   "brown pokemon",
+   "Brown eyes"
   ],
   "Green": [
-   "green pokemon"
+   "green pokemon",
+   "Green eyes"
   ],
   "Red": [
-   "red pokemon"
+   "red pokemon",
+   "Red eyes"
   ],
   "White": [
-   "white pokemon"
+   "white pokemon",
+   "White eyes",
+   "No pupils"
   ],
   "Yellow": [
-   "yellow pokemon"
+   "yellow pokemon",
+   "Yellow eyes",
+   "Gold",
+   "Golden"
   ],
   "Purple": [
    "purple pokemon",
-   "Violet"
+   "Violet",
+   "Purple hair"
   ],
   "Pink": [
    "pink pokemon",
    "Magenta"
   ],
   "Black": [
-   "black pokemon"
+   "black pokemon",
+   "Black eyes",
+   "Dark"
   ],
   "Grey": [
    "Gray",
-   "Silver"
+   "Silver",
+   "Grey eyes",
+   "Gray eyes"
   ],
   "Gen 1 (Kanto)": [
    "Gen 1",
@@ -1738,11 +2755,15 @@
   ],
   "T": [
    "Letter T",
-   "Ts"
+   "Ts",
+   "The letter T",
+   "Ends in T"
   ],
   "S": [
    "Letter S",
-   "Ss"
+   "Ss",
+   "The letter S",
+   "Ends in S"
   ],
   "P": [
    "Letter P",
@@ -1750,11 +2771,15 @@
   ],
   "N": [
    "Letter N",
-   "Ns"
+   "Ns",
+   "The letter N",
+   "Ends in N"
   ],
   "R": [
    "Letter R",
-   "Rs"
+   "Rs",
+   "The letter R",
+   "Ends in R"
   ],
   "B": [
    "Letter B",
@@ -1762,19 +2787,27 @@
   ],
   "M": [
    "Letter M",
-   "Ms"
+   "Ms",
+   "The letter M",
+   "Ends in M"
   ],
   "A": [
    "Letter A",
-   "As"
+   "As",
+   "The letter A",
+   "Ends in A"
   ],
   "L": [
    "Letter L",
-   "Ls"
+   "Ls",
+   "The letter L",
+   "Ends in L"
   ],
   "H": [
    "Letter H",
-   "Hs"
+   "Hs",
+   "The letter H",
+   "Ends in H"
   ],
   "F": [
    "Letter F",
@@ -1786,19 +2819,27 @@
   ],
   "G": [
    "Letter G",
-   "Gs"
+   "Gs",
+   "The letter G",
+   "Ends in G"
   ],
   "O": [
    "Letter O",
-   "Os"
+   "Os",
+   "The letter O",
+   "Ends in O"
   ],
   "E": [
    "Letter E",
-   "Es"
+   "Es",
+   "The letter E",
+   "Ends in E"
   ],
   "D": [
    "Letter D",
-   "Ds"
+   "Ds",
+   "The letter D",
+   "Ends in D"
   ],
   "Z": [
    "Letter Z",
@@ -1806,7 +2847,9 @@
   ],
   "Y": [
    "Letter Y",
-   "Ys"
+   "Ys",
+   "The letter Y",
+   "Ends in Y"
   ],
   "V": [
    "Letter V",
@@ -1814,7 +2857,9 @@
   ],
   "K": [
    "Letter K",
-   "Ks"
+   "Ks",
+   "The letter K",
+   "Ends in K"
   ],
   "X": [
    "Letter X",
@@ -1859,6 +2904,426 @@
   "Atari": [
    "Atari Games",
    "Infogrames"
+  ],
+  "Lazy": [
+   "lazy villager"
+  ],
+  "Cranky": [
+   "cranky villager",
+   "Grumpy"
+  ],
+  "Snooty": [
+   "snooty villager",
+   "Snobby",
+   "Snotty"
+  ],
+  "Jock": [
+   "jock villager",
+   "Sporty"
+  ],
+  "Peppy": [
+   "peppy villager",
+   "Perky"
+  ],
+  "Smug": [
+   "smug villager"
+  ],
+  "Sisterly": [
+   "Uchi",
+   "Big sister",
+   "Big sis",
+   "Sistery"
+  ],
+  "Grassland": [
+   "Grass land",
+   "Grasslands",
+   "Field",
+   "Fields",
+   "Meadow",
+   "Plains"
+  ],
+  "Forest": [
+   "Forests",
+   "Woods",
+   "Woodland"
+  ],
+  "Water’s edge": [
+   "Waters edge",
+   "Water's edge",
+   "Waterside",
+   "Shore",
+   "River",
+   "Lake"
+  ],
+  "Mountain": [
+   "Mountains",
+   "Mountainside"
+  ],
+  "Sea": [
+   "Ocean",
+   "The sea",
+   "Seas"
+  ],
+  "Urban": [
+   "City",
+   "Town",
+   "Cities",
+   "Urban areas"
+  ],
+  "Cave": [
+   "Caves",
+   "Cavern",
+   "Underground"
+  ],
+  "Rough terrain": [
+   "Rough-terrain",
+   "Rocky",
+   "Desert"
+  ],
+  "Rare": [
+   "Legendary",
+   "Unknown habitat"
+  ],
+  "Card game": [
+   "Cards",
+   "Card games",
+   "Card"
+  ],
+  "Wargame": [
+   "War game",
+   "War games",
+   "Wargames",
+   "War"
+  ],
+  "Fantasy": [
+   "Fantasy films"
+  ],
+  "Party game": [
+   "Party",
+   "Party games"
+  ],
+  "Dice": [
+   "Dice game",
+   "Dice games"
+  ],
+  "Science fiction": [
+   "Sci-fi",
+   "Scifi",
+   "Sci fi",
+   "SF",
+   "Space"
+  ],
+  "Children’s game": [
+   "Children's game",
+   "Kids",
+   "Kids' game",
+   "Children",
+   "Family"
+  ],
+  "Abstract strategy": [
+   "Abstract",
+   "Strategy",
+   "Abstract games"
+  ],
+  "Economic": [
+   "Economy",
+   "Trading",
+   "Money"
+  ],
+  "Bluffing": [
+   "Bluff",
+   "Deception"
+  ],
+  "Animals": [
+   "Animal"
+  ],
+  "Medieval": [
+   "Middle Ages"
+  ],
+  "World War II": [
+   "WWII",
+   "WW2",
+   "Second World War"
+  ],
+  "Humor": [
+   "Humour",
+   "Funny",
+   "Comedy"
+  ],
+  "Miniatures": [
+   "Minis",
+   "Miniature"
+  ],
+  "30 minutes": [
+   "30",
+   "30 mins",
+   "30 min",
+   "Half an hour",
+   "half hour"
+  ],
+  "1 hour": [
+   "60",
+   "60 minutes",
+   "60 mins",
+   "An hour",
+   "One hour",
+   "1 hr"
+  ],
+  "45 minutes": [
+   "45",
+   "45 mins",
+   "45 min",
+   "Three quarters of an hour"
+  ],
+  "20 minutes": [
+   "20",
+   "20 mins",
+   "20 min"
+  ],
+  "2 hours": [
+   "120",
+   "120 minutes",
+   "2 hrs",
+   "Two hours"
+  ],
+  "1.5 hours": [
+   "90",
+   "90 minutes",
+   "90 mins",
+   "An hour and a half",
+   "One and a half hours",
+   "1 and a half hours"
+  ],
+  "15 minutes": [
+   "15",
+   "15 mins",
+   "Quarter of an hour",
+   "A quarter of an hour"
+  ],
+  "3 hours": [
+   "180",
+   "180 minutes",
+   "Three hours"
+  ],
+  "10 minutes": [
+   "10",
+   "10 mins",
+   "Ten minutes"
+  ],
+  "40 minutes": [
+   "40",
+   "40 mins"
+  ],
+  "4 hours": [
+   "240",
+   "240 minutes",
+   "Four hours"
+  ],
+  "Aang": [
+   "Avatar Aang",
+   "The Avatar",
+   "Ang",
+   "Ahng"
+  ],
+  "Sokka": [
+   "Soka",
+   "Sokkah",
+   "Socca"
+  ],
+  "Katara": [
+   "Katarra",
+   "Kitara"
+  ],
+  "Zuko": [
+   "Prince Zuko",
+   "Zukko",
+   "Zucko"
+  ],
+  "Toph": [
+   "Toph Beifong",
+   "Toff",
+   "Tof"
+  ],
+  "Azula": [
+   "Princess Azula",
+   "Azulla"
+  ],
+  "Hakoda": [
+   "Chief Hakoda"
+  ],
+  "Suki": [
+   "Sooki"
+  ],
+  "Mai": [],
+  "Ozai": [
+   "Fire Lord Ozai",
+   "Firelord Ozai",
+   "Fire Lord"
+  ],
+  "Hama": [],
+  "Roku": [
+   "Avatar Roku"
+  ],
+  "Iroh": [
+   "Uncle Iroh",
+   "General Iroh",
+   "Uncle"
+  ],
+  "Zoinks!": [
+   "Zoinks",
+   "Zoinks Scoob",
+   "Zoinx"
+  ],
+  "Jinkies!": [
+   "Jinkies",
+   "Jinkys",
+   "Jinkeys"
+  ],
+  "Scooby-Dooby-Doo!": [
+   "Scooby Dooby Doo",
+   "Rooby rooby roo",
+   "Rooby-rooby-roo",
+   "Scooby dooby doo"
+  ],
+  "Jeepers!": [
+   "Jeepers",
+   "Jeepers creepers"
+  ],
+  "Scooby-Doo, where are you?": [
+   "Scooby Doo where are you",
+   "Where are you",
+   "Scooby-Doo where are you"
+  ],
+  "My glasses!": [
+   "My glasses",
+   "I can't see without my glasses",
+   "Glasses"
+  ],
+  "Groovy!": [
+   "Groovy"
+  ],
+  "That just about wraps it up": [
+   "Just about wrapped up",
+   "That wraps it up",
+   "Wraps it up"
+  ],
+  "Seeing off a rival": [
+   "Competition",
+   "Rival",
+   "Business rival",
+   "Rivalry",
+   "Scaring off competition"
+  ],
+  "Theft": [
+   "Stealing",
+   "Robbery",
+   "Burglary"
+  ],
+  "Treasure": [
+   "Hidden treasure",
+   "Gold",
+   "Loot"
+  ],
+  "Taking over": [
+   "Conquer",
+   "World domination",
+   "Power",
+   "Conquest",
+   "Take over the world"
+  ],
+  "Natural resources": [
+   "Natural resource",
+   "Oil",
+   "Mining",
+   "Gold mine",
+   "Land"
+  ],
+  "Smuggling": [
+   "Smugglers",
+   "Contraband"
+  ],
+  "Keeping people away": [
+   "Trespassing",
+   "Scaring people off",
+   "Privacy"
+  ],
+  "Kidnapping": [
+   "Abduction",
+   "Abduct"
+  ],
+  "Protecting a place": [
+   "Preservation",
+   "Conservation",
+   "Saving a place"
+  ],
+  "Food": [
+   "Recipe"
+  ],
+  "Inheritance": [
+   "Will",
+   "Inherit",
+   "Money from a will"
+  ],
+  "Counterfeiting": [
+   "Counterfeit",
+   "Forgery",
+   "Fake money"
+  ],
+  "Blond": [
+   "Blonde",
+   "Blond hair",
+   "Fair",
+   "Yellow"
+  ],
+  "Strawberry Blond": [
+   "Strawberry blonde",
+   "Strawberry"
+  ],
+  "Hazel": [
+   "Hazel eyes"
+  ],
+  "Variable": [
+   "Changing",
+   "Multicoloured",
+   "Multicolored"
+  ],
+  "Present-day fiction": [
+   "Contemporary fiction",
+   "Contemporary",
+   "Modern day",
+   "Present day",
+   "Realistic fiction"
+  ],
+  "Children’s fiction": [
+   "Kids fiction",
+   "Kids",
+   "Children's",
+   "Family",
+   "Kids' films",
+   "Children's films"
+  ],
+  "Superhero": [
+   "Super hero",
+   "Superheroes",
+   "Comic book",
+   "Super Hero"
+  ],
+  "Dramatised true story": [
+   "Dramatization",
+   "Dramatisation",
+   "True story",
+   "Based on a true story",
+   "Biopic"
+  ],
+  "Documentary": [
+   "Factual",
+   "Documentaries"
+  ],
+  "Historical fiction": [
+   "Historical",
+   "Period drama",
+   "Period",
+   "History"
   ]
  }
 }
