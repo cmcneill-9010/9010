@@ -129,6 +129,46 @@
     "Notes: Augustus's reign start corrected from dataset's 26 BC to 27 BC; country polls from the human-day data include modelled values for countries without surveys (several Balkan and African countries share identical figures) – flag for Cameron",
     "Country and US-state assignment for meteorites is by nearest GeoNames place to the coordinates, so a handful near borders may be misassigned"
    ]
+  },
+  {
+   "time": "2026-12-22 00:10 PST",
+   "sources": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists)",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    },
+    {
+     "name": "TidyTuesday 2021-03-16 video games (SteamCharts monthly players)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2021/2021-03-16"
+    },
+    {
+     "name": "TidyTuesday 2020-01-21 Spotify songs (audio features)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-01-21"
+    },
+    {
+     "name": "NASA JPL planetary satellite physical parameters via devstronomy nasa-data-scraper",
+     "url": "https://github.com/devstronomy/nasa-data-scraper"
+    }
+   ],
+   "added": 12,
+   "by_cat": {
+    "Animals": 6,
+    "Places & flags": 2,
+    "History & people": 1,
+    "Games & play": 1,
+    "TV, film & music": 1,
+    "Science & nature": 1
+   },
+   "skipped": [
+    "Marsupial families: nearest answer cuscuses and brushtail possums 7.6%, over 2 points from 10%",
+    "Bat families: free-tailed bats 8.8% qualifies but too niche, and would make a fifth ‘family’s share’ question in one run",
+    "Mammal species named by naturalist: Oldfield Thomas 13.0%, nothing within 2 points (used as a fact in a note instead)",
+    "Planet shares of mass, diameter and surface area: no answer near 10%; moons by planet: near-duplicate of the moon-mass question",
+    "Steam single years (2013, 2016, 2018, 2020): near-duplicates of the 2012–2021 question",
+    "Spotify playlist genres are evenly sampled by design; artists: sample-driven, not meaningful",
+    "Independence days, UFO shapes, plastic brand audit, Tour de France (TidyTuesday): already in bank.json",
+    "Our World in Data GitHub API listing blocked from this session; no OWID files used"
+   ]
   }
  ],
  "questions": [
@@ -5056,6 +5096,983 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "23:10"
+  },
+  {
+   "id": "ov-1584c7a6",
+   "cat": "Animals",
+   "sub": "Mammals",
+   "q": "An order’s share of all mammal species",
+   "pool": "mammal group",
+   "structure": "partition",
+   "total": 6791,
+   "items": [
+    {
+     "n": "Rodents",
+     "v": 2766,
+     "p": 40.73
+    },
+    {
+     "n": "Bats",
+     "v": 1506,
+     "p": 22.18
+    },
+    {
+     "n": "Shrews, moles and hedgehogs",
+     "v": 615,
+     "p": 9.06
+    },
+    {
+     "n": "Primates",
+     "v": 510,
+     "p": 7.51
+    },
+    {
+     "n": "Even-toed hoofed mammals and whales",
+     "v": 368,
+     "p": 5.42
+    },
+    {
+     "n": "Carnivores",
+     "v": 314,
+     "p": 4.62
+    },
+    {
+     "n": "Kangaroos, koalas and possums",
+     "v": 154,
+     "p": 2.27
+    },
+    {
+     "n": "American opossums",
+     "v": 132,
+     "p": 1.94
+    },
+    {
+     "n": "Rabbits, hares and pikas",
+     "v": 114,
+     "p": 1.68
+    },
+    {
+     "n": "Quolls, dunnarts and Tasmanian devils",
+     "v": 89,
+     "p": 1.31
+    },
+    {
+     "n": "Tenrecs and golden moles",
+     "v": 55,
+     "p": 0.81
+    },
+    {
+     "n": "Armadillos",
+     "v": 25,
+     "p": 0.37
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026)",
+   "note": "All 6,791 living mammal species in the American Society of Mammalogists’ database, by order. Rodents and bats together make up almost two in every three mammal species.",
+   "deck": "Nature",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-d71d661b",
+   "cat": "Animals",
+   "sub": "Mammals",
+   "q": "A family’s share of carnivore species",
+   "pool": "carnivore family",
+   "structure": "partition",
+   "total": 314,
+   "items": [
+    {
+     "n": "Weasels, otters and badgers",
+     "v": 70,
+     "p": 22.29
+    },
+    {
+     "n": "Cats",
+     "v": 46,
+     "p": 14.65
+    },
+    {
+     "n": "Dogs, wolves and foxes",
+     "v": 39,
+     "p": 12.42
+    },
+    {
+     "n": "Civets and genets",
+     "v": 36,
+     "p": 11.46
+    },
+    {
+     "n": "Mongooses",
+     "v": 35,
+     "p": 11.15
+    },
+    {
+     "n": "True seals",
+     "v": 19,
+     "p": 6.05
+    },
+    {
+     "n": "Skunks",
+     "v": 15,
+     "p": 4.78
+    },
+    {
+     "n": "Sea lions and fur seals",
+     "v": 15,
+     "p": 4.78
+    },
+    {
+     "n": "Raccoons",
+     "v": 13,
+     "p": 4.14
+    },
+    {
+     "n": "Bears",
+     "v": 8,
+     "p": 2.55
+    },
+    {
+     "n": "Fossa and Malagasy carnivores",
+     "v": 7,
+     "p": 2.23
+    },
+    {
+     "n": "Hyenas",
+     "v": 5,
+     "p": 1.59
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); 314 carnivoran species",
+   "note": "The 314 living species in the order Carnivora, by family. The weasel family is the biggest by far, while bears have just eight species and hyenas five.",
+   "deck": "Nature",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-be2a5a6d",
+   "cat": "Animals",
+   "sub": "Mammals",
+   "q": "A family’s share of hoofed mammals and whales",
+   "pool": "even-toed family",
+   "structure": "partition",
+   "total": 368,
+   "items": [
+    {
+     "n": "Cattle, antelope, sheep and goats",
+     "v": 153,
+     "p": 41.58
+    },
+    {
+     "n": "Deer",
+     "v": 60,
+     "p": 16.3
+    },
+    {
+     "n": "Ocean dolphins",
+     "v": 41,
+     "p": 11.14
+    },
+    {
+     "n": "Beaked whales",
+     "v": 24,
+     "p": 6.52
+    },
+    {
+     "n": "Pigs",
+     "v": 18,
+     "p": 4.89
+    },
+    {
+     "n": "Rorqual whales",
+     "v": 11,
+     "p": 2.99
+    },
+    {
+     "n": "Mouse-deer",
+     "v": 10,
+     "p": 2.72
+    },
+    {
+     "n": "Porpoises",
+     "v": 8,
+     "p": 2.17
+    },
+    {
+     "n": "Camels and llamas",
+     "v": 7,
+     "p": 1.9
+    },
+    {
+     "n": "Musk deer",
+     "v": 7,
+     "p": 1.9
+    },
+    {
+     "n": "Giraffes and okapi",
+     "v": 5,
+     "p": 1.36
+    },
+    {
+     "n": "Hippos",
+     "v": 2,
+     "p": 0.54
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); 368 species in Artiodactyla",
+   "note": "Biologists now put whales and dolphins in the same order as cows and deer – the even-toed hoofed mammals (368 living species). Ocean dolphins alone outnumber all the pig species.",
+   "deck": "Nature",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-1d874d54",
+   "cat": "Animals",
+   "sub": "Mammals",
+   "q": "A group’s share of primate species",
+   "pool": "primate group",
+   "structure": "partition",
+   "total": 510,
+   "items": [
+    {
+     "n": "Old World monkeys",
+     "v": 166,
+     "p": 32.55
+    },
+    {
+     "n": "Lemurs",
+     "v": 102,
+     "p": 20.0
+    },
+    {
+     "n": "Titis, sakis and uakaris",
+     "v": 58,
+     "p": 11.37
+    },
+    {
+     "n": "Marmosets and tamarins",
+     "v": 54,
+     "p": 10.59
+    },
+    {
+     "n": "Spider and howler monkeys",
+     "v": 23,
+     "p": 4.51
+    },
+    {
+     "n": "Gibbons",
+     "v": 20,
+     "p": 3.92
+    },
+    {
+     "n": "Capuchins and squirrel monkeys",
+     "v": 19,
+     "p": 3.73
+    },
+    {
+     "n": "Bushbabies",
+     "v": 19,
+     "p": 3.73
+    },
+    {
+     "n": "Lorises and pottos",
+     "v": 17,
+     "p": 3.33
+    },
+    {
+     "n": "Tarsiers",
+     "v": 14,
+     "p": 2.75
+    },
+    {
+     "n": "Night monkeys",
+     "v": 10,
+     "p": 1.96
+    },
+    {
+     "n": "Great apes",
+     "v": 8,
+     "p": 1.57
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); 510 primate species",
+   "note": "All 510 living primate species, grouped by family (lemurs combine five families, all from Madagascar). Great apes – humans included – are just eight species.",
+   "deck": "Nature",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-30589c6e",
+   "cat": "Animals",
+   "sub": "Mammals",
+   "q": "A family’s share of rodent species",
+   "pool": "rodent family",
+   "structure": "partition",
+   "total": 2766,
+   "items": [
+    {
+     "n": "Hamsters, voles and New World mice",
+     "v": 882,
+     "p": 31.89
+    },
+    {
+     "n": "Old World rats and mice",
+     "v": 865,
+     "p": 31.27
+    },
+    {
+     "n": "Squirrels",
+     "v": 321,
+     "p": 11.61
+    },
+    {
+     "n": "Spiny rats",
+     "v": 103,
+     "p": 3.72
+    },
+    {
+     "n": "Kangaroo rats and pocket mice",
+     "v": 73,
+     "p": 2.64
+    },
+    {
+     "n": "Tuco-tucos",
+     "v": 67,
+     "p": 2.42
+    },
+    {
+     "n": "Pocket gophers",
+     "v": 49,
+     "p": 1.77
+    },
+    {
+     "n": "Mole-rats and bamboo rats",
+     "v": 48,
+     "p": 1.74
+    },
+    {
+     "n": "Jerboas",
+     "v": 41,
+     "p": 1.48
+    },
+    {
+     "n": "Porcupines",
+     "v": 32,
+     "p": 1.16
+    },
+    {
+     "n": "Dormice",
+     "v": 31,
+     "p": 1.12
+    },
+    {
+     "n": "Guinea pigs and capybaras",
+     "v": 24,
+     "p": 0.87
+    },
+    {
+     "n": "Beavers",
+     "v": 2,
+     "p": 0.07
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); 2,766 rodent species",
+   "note": "The 2,766 living rodent species by family. Two families of mice, rats, voles and hamsters make up almost two-thirds; there are only two kinds of beaver.",
+   "deck": "Nature",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-e3209670",
+   "cat": "Animals",
+   "sub": "Mammals",
+   "q": "A word’s share of how mammal names end",
+   "pool": "last word",
+   "structure": "partition",
+   "total": 6791,
+   "items": [
+    {
+     "n": "Bat",
+     "v": 1147,
+     "p": 16.89
+    },
+    {
+     "n": "Rat",
+     "v": 790,
+     "p": 11.63
+    },
+    {
+     "n": "Mouse",
+     "v": 728,
+     "p": 10.72
+    },
+    {
+     "n": "Shrew",
+     "v": 503,
+     "p": 7.41
+    },
+    {
+     "n": "Squirrel",
+     "v": 273,
+     "p": 4.02
+    },
+    {
+     "n": "Vole",
+     "v": 163,
+     "p": 2.4
+    },
+    {
+     "n": "Opossum",
+     "v": 132,
+     "p": 1.94
+    },
+    {
+     "n": "Mole",
+     "v": 96,
+     "p": 1.41
+    },
+    {
+     "n": "Lemur",
+     "v": 91,
+     "p": 1.34
+    },
+    {
+     "n": "Fox",
+     "v": 87,
+     "p": 1.28
+    },
+    {
+     "n": "Gerbil",
+     "v": 71,
+     "p": 1.05
+    },
+    {
+     "n": "Monkey",
+     "v": 68,
+     "p": 1.0
+    },
+    {
+     "n": "Whale",
+     "v": 51,
+     "p": 0.75
+    },
+    {
+     "n": "Dolphin",
+     "v": 38,
+     "p": 0.56
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); main English name",
+   "note": "The last word of the main English name of every living mammal species (6,791). More mammals are called ‘something rat’ than ‘something mouse’ – and one in six is a ‘something bat’.",
+   "deck": "Nature",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-28d45073",
+   "cat": "Places & flags",
+   "sub": "Wildlife",
+   "q": "A country’s share of mammals found in only one country",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 2986,
+   "items": [
+    {
+     "n": "Indonesia",
+     "v": 343,
+     "p": 11.49
+    },
+    {
+     "n": "Australia",
+     "v": 259,
+     "p": 8.67
+    },
+    {
+     "n": "Brazil",
+     "v": 248,
+     "p": 8.31
+    },
+    {
+     "n": "Mexico",
+     "v": 204,
+     "p": 6.83
+    },
+    {
+     "n": "Madagascar",
+     "v": 204,
+     "p": 6.83
+    },
+    {
+     "n": "China",
+     "v": 185,
+     "p": 6.2
+    },
+    {
+     "n": "Philippines",
+     "v": 157,
+     "p": 5.26
+    },
+    {
+     "n": "United States",
+     "v": 129,
+     "p": 4.32
+    },
+    {
+     "n": "Peru",
+     "v": 93,
+     "p": 3.11
+    },
+    {
+     "n": "Argentina",
+     "v": 89,
+     "p": 2.98
+    },
+    {
+     "n": "Papua New Guinea",
+     "v": 89,
+     "p": 2.98
+    },
+    {
+     "n": "Ethiopia",
+     "v": 61,
+     "p": 2.04
+    },
+    {
+     "n": "Colombia",
+     "v": 60,
+     "p": 2.01
+    },
+    {
+     "n": "India",
+     "v": 44,
+     "p": 1.47
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); 2,986 species found in a single country",
+   "note": "Of 2,986 mammal species found in just one country, which country holds them. Indonesia leads thanks to its thousands of islands; Madagascar, one big island, ties with Mexico.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-bce510c1",
+   "cat": "Places & flags",
+   "sub": "Wildlife",
+   "q": "A continent’s share of mammals found on one continent only",
+   "pool": "Continent",
+   "structure": "partition",
+   "total": 6172,
+   "items": [
+    {
+     "n": "Asia",
+     "v": 1810,
+     "p": 29.33
+    },
+    {
+     "n": "Africa",
+     "v": 1462,
+     "p": 23.69
+    },
+    {
+     "n": "South America",
+     "v": 1352,
+     "p": 21.91
+    },
+    {
+     "n": "North America",
+     "v": 822,
+     "p": 13.32
+    },
+    {
+     "n": "Oceania",
+     "v": 635,
+     "p": 10.29
+    },
+    {
+     "n": "Europe",
+     "v": 91,
+     "p": 1.47
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); 6,172 species found on a single continent",
+   "note": "The 6,172 mammal species that live on only one continent, by continent. Europe has only about 90 of its own – most of its mammals are shared with Asia.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-7d35b522",
+   "cat": "History & people",
+   "sub": "Science history",
+   "q": "A half-century’s share of mammal species named",
+   "pool": "Period",
+   "structure": "partition",
+   "total": 6791,
+   "items": [
+    {
+     "n": "1900–1949",
+     "v": 1861,
+     "p": 27.4
+    },
+    {
+     "n": "1850–1899",
+     "v": 1543,
+     "p": 22.72
+    },
+    {
+     "n": "1800–1849",
+     "v": 1180,
+     "p": 17.38
+    },
+    {
+     "n": "2000 onwards",
+     "v": 968,
+     "p": 14.25
+    },
+    {
+     "n": "1950–1999",
+     "v": 755,
+     "p": 11.12
+    },
+    {
+     "n": "1758–1799",
+     "v": 484,
+     "p": 7.13
+    }
+   ],
+   "src": [
+    {
+     "name": "Mammal Diversity Database (American Society of Mammalogists), GitHub",
+     "url": "https://github.com/mammaldiversity/mammaldiversity.github.io"
+    }
+   ],
+   "asOf": "Living species in the Mammal Diversity Database (to 2026); year each species was first scientifically named",
+   "note": "When each living mammal species was first formally named, from Linnaeus in 1758 onwards. One man, Oldfield Thomas of the Natural History Museum, named 886 of them – about one in eight.",
+   "deck": "Nature",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-05fb75a6",
+   "cat": "Games & play",
+   "sub": "Video games",
+   "q": "A game’s share of Steam players, 2012–2021",
+   "pool": "PC game",
+   "structure": "partition",
+   "total": 231300801,
+   "items": [
+    {
+     "n": "Dota 2",
+     "v": 47188121,
+     "p": 20.4
+    },
+    {
+     "n": "Counter-Strike: Global Offensive",
+     "v": 32099063,
+     "p": 13.88
+    },
+    {
+     "n": "PUBG: Battlegrounds",
+     "v": 23137194,
+     "p": 10.0
+    },
+    {
+     "n": "Team Fortress 2",
+     "v": 5500066,
+     "p": 2.38
+    },
+    {
+     "n": "Grand Theft Auto V",
+     "v": 4545350,
+     "p": 1.97
+    },
+    {
+     "n": "Rainbow Six Siege",
+     "v": 3322836,
+     "p": 1.44
+    },
+    {
+     "n": "Warframe",
+     "v": 3214114,
+     "p": 1.39
+    },
+    {
+     "n": "ARK: Survival Evolved",
+     "v": 2950449,
+     "p": 1.28
+    },
+    {
+     "n": "Civilization V",
+     "v": 2899576,
+     "p": 1.25
+    },
+    {
+     "n": "Rust",
+     "v": 2868306,
+     "p": 1.24
+    },
+    {
+     "n": "Cyberpunk 2077",
+     "v": 439247,
+     "p": 0.19
+    },
+    {
+     "n": "Apex Legends",
+     "v": 332176,
+     "p": 0.14
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2021-03-16 video games (SteamCharts)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2021/2021-03-16"
+    }
+   ],
+   "asOf": "July 2012 – February 2021; 1,258 games tracked by SteamCharts",
+   "note": "Average number of people playing at once, added up month by month, across the 1,258 most-played Steam games. Valve’s own Dota 2 and Counter-Strike hold a third between them; PUBG got to a tenth in just four years.",
+   "deck": "Object",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-27c67a4c",
+   "cat": "TV, film & music",
+   "sub": "Music",
+   "q": "A musical key’s share of popular songs",
+   "pool": "Musical key",
+   "structure": "partition",
+   "total": 28356,
+   "items": [
+    {
+     "n": "C sharp",
+     "v": 3436,
+     "p": 12.12
+    },
+    {
+     "n": "C",
+     "v": 3001,
+     "p": 10.58
+    },
+    {
+     "n": "G",
+     "v": 2907,
+     "p": 10.25
+    },
+    {
+     "n": "A",
+     "v": 2631,
+     "p": 9.28
+    },
+    {
+     "n": "B",
+     "v": 2579,
+     "p": 9.1
+    },
+    {
+     "n": "D",
+     "v": 2478,
+     "p": 8.74
+    },
+    {
+     "n": "F",
+     "v": 2301,
+     "p": 8.11
+    },
+    {
+     "n": "F sharp",
+     "v": 2262,
+     "p": 7.98
+    },
+    {
+     "n": "G sharp",
+     "v": 2066,
+     "p": 7.29
+    },
+    {
+     "n": "A sharp",
+     "v": 1973,
+     "p": 6.96
+    },
+    {
+     "n": "E",
+     "v": 1925,
+     "p": 6.79
+    },
+    {
+     "n": "D sharp",
+     "v": 797,
+     "p": 2.81
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2020-01-21 Spotify songs (spotifyr / Spotify audio features)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/master/data/2020/2020-01-21"
+    }
+   ],
+   "asOf": "28,356 songs from Spotify playlists across pop, rap, rock, R&B, Latin and EDM (2020)",
+   "note": "The key Spotify’s software detects in about 28,000 songs from popular playlists (major and minor combined, sharps written as sharps). C sharp edges out C, while D sharp is oddly rare at under 3%.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
+  },
+  {
+   "id": "ov-a7162862",
+   "cat": "Science & nature",
+   "sub": "Space",
+   "q": "A moon’s share of the mass of all known moons",
+   "pool": "Moon",
+   "structure": "partition",
+   "total": 638.9,
+   "items": [
+    {
+     "n": "Ganymede",
+     "v": 148.1,
+     "p": 23.19
+    },
+    {
+     "n": "Titan",
+     "v": 134.5,
+     "p": 21.06
+    },
+    {
+     "n": "Callisto",
+     "v": 107.6,
+     "p": 16.84
+    },
+    {
+     "n": "Io",
+     "v": 89.3,
+     "p": 13.98
+    },
+    {
+     "n": "Moon",
+     "v": 73.5,
+     "p": 11.5
+    },
+    {
+     "n": "Europa",
+     "v": 48.0,
+     "p": 7.51
+    },
+    {
+     "n": "Triton",
+     "v": 21.4,
+     "p": 3.35
+    },
+    {
+     "n": "Titania",
+     "v": 3.4,
+     "p": 0.54
+    },
+    {
+     "n": "Oberon",
+     "v": 2.9,
+     "p": 0.45
+    },
+    {
+     "n": "Rhea",
+     "v": 2.3,
+     "p": 0.36
+    },
+    {
+     "n": "Iapetus",
+     "v": 1.8,
+     "p": 0.28
+    },
+    {
+     "n": "Charon",
+     "v": 1.5,
+     "p": 0.24
+    }
+   ],
+   "src": [
+    {
+     "name": "NASA JPL planetary satellite physical parameters (devstronomy nasa-data-scraper)",
+     "url": "https://github.com/devstronomy/nasa-data-scraper"
+    },
+    {
+     "name": "NASA JPL Solar System Dynamics: planetary satellite physical parameters",
+     "url": "https://ssd.jpl.nasa.gov/sats/phys_par/"
+    }
+   ],
+   "asOf": "177 moons of the planets and Pluto; mass in billion trillion kg",
+   "note": "The combined mass of every moon of the planets and Pluto, worked out from NASA’s gravity figures. Our Moon is only the fifth heaviest; Jupiter’s four big moons and Saturn’s Titan hold over three-quarters.",
+   "deck": "Nature",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "00:10"
   }
  ],
  "aliases": {
@@ -5575,7 +6592,10 @@
   ],
   "C": [
    "Letter C",
-   "Cs"
+   "Cs",
+   "C major",
+   "C minor",
+   "C natural"
   ],
   "T": [
    "Letter T",
@@ -5607,7 +6627,9 @@
   ],
   "B": [
    "Letter B",
-   "Bs"
+   "Bs",
+   "B major",
+   "B minor"
   ],
   "M": [
    "Letter M",
@@ -5619,7 +6641,9 @@
    "Letter A",
    "As",
    "The letter A",
-   "Ends in A"
+   "Ends in A",
+   "A major",
+   "A minor"
   ],
   "L": [
    "Letter L",
@@ -5635,7 +6659,9 @@
   ],
   "F": [
    "Letter F",
-   "Fs"
+   "Fs",
+   "F major",
+   "F minor"
   ],
   "I": [
    "Letter I",
@@ -5645,7 +6671,9 @@
    "Letter G",
    "Gs",
    "The letter G",
-   "Ends in G"
+   "Ends in G",
+   "G major",
+   "G minor"
   ],
   "O": [
    "Letter O",
@@ -5657,13 +6685,17 @@
    "Letter E",
    "Es",
    "The letter E",
-   "Ends in E"
+   "Ends in E",
+   "E major",
+   "E minor"
   ],
   "D": [
    "Letter D",
    "Ds",
    "The letter D",
-   "Ends in D"
+   "Ends in D",
+   "D major",
+   "D minor"
   ],
   "Z": [
    "Letter Z",
@@ -6514,6 +7546,685 @@
   ],
   "Oman": [
    "Sultanate of Oman"
+  ],
+  "Rodents": [
+   "Rodent",
+   "Rodentia",
+   "Mice and rats",
+   "Rats",
+   "Mice"
+  ],
+  "Bats": [
+   "Bat",
+   "Chiroptera"
+  ],
+  "Shrews, moles and hedgehogs": [
+   "Shrews",
+   "Moles",
+   "Hedgehogs",
+   "Shrew",
+   "Mole",
+   "Hedgehog",
+   "Eulipotyphla",
+   "Insectivores"
+  ],
+  "Primates": [
+   "Primate",
+   "Monkeys",
+   "Apes",
+   "Monkeys and apes"
+  ],
+  "Even-toed hoofed mammals and whales": [
+   "Artiodactyla",
+   "Cetartiodactyla",
+   "Even-toed ungulates",
+   "Hoofed mammals",
+   "Ungulates",
+   "Whales",
+   "Cows",
+   "Cattle",
+   "Deer"
+  ],
+  "Carnivores": [
+   "Carnivore",
+   "Carnivora",
+   "Carnivorans",
+   "Meat eaters"
+  ],
+  "Kangaroos, koalas and possums": [
+   "Kangaroos",
+   "Koalas",
+   "Possums",
+   "Diprotodontia",
+   "Wombats",
+   "Marsupials"
+  ],
+  "American opossums": [
+   "Opossums",
+   "Opossum",
+   "Didelphimorphia"
+  ],
+  "Rabbits, hares and pikas": [
+   "Rabbits",
+   "Hares",
+   "Pikas",
+   "Lagomorphs",
+   "Lagomorpha",
+   "Bunnies"
+  ],
+  "Quolls, dunnarts and Tasmanian devils": [
+   "Dasyurids",
+   "Dasyuromorphia",
+   "Tasmanian devil",
+   "Quolls",
+   "Dunnarts",
+   "Marsupial carnivores"
+  ],
+  "Tenrecs and golden moles": [
+   "Tenrecs",
+   "Golden moles",
+   "Afrosoricida"
+  ],
+  "Armadillos": [
+   "Armadillo",
+   "Cingulata"
+  ],
+  "Weasels, otters and badgers": [
+   "Weasels",
+   "Otters",
+   "Badgers",
+   "Mustelids",
+   "Mustelidae",
+   "Weasel family",
+   "Stoats",
+   "Ferrets",
+   "Wolverines",
+   "Martens"
+  ],
+  "Cats": [
+   "Cat",
+   "Felids",
+   "Felidae",
+   "Big cats",
+   "Cat family",
+   "Lions",
+   "Tigers"
+  ],
+  "Dogs, wolves and foxes": [
+   "Dogs",
+   "Wolves",
+   "Foxes",
+   "Canids",
+   "Canidae",
+   "Dog family",
+   "Jackals"
+  ],
+  "Civets and genets": [
+   "Civets",
+   "Civet",
+   "Genets",
+   "Viverrids",
+   "Viverridae",
+   "Binturong"
+  ],
+  "Mongooses": [
+   "Mongoose",
+   "Mongeese",
+   "Mongooses and meerkats",
+   "Meerkats",
+   "Herpestidae"
+  ],
+  "True seals": [
+   "Seals",
+   "Seal",
+   "Earless seals",
+   "Phocids",
+   "Phocidae"
+  ],
+  "Skunks": [
+   "Skunk",
+   "Mephitidae",
+   "Stink badgers"
+  ],
+  "Sea lions and fur seals": [
+   "Sea lions",
+   "Fur seals",
+   "Eared seals",
+   "Otariidae"
+  ],
+  "Raccoons": [
+   "Raccoon",
+   "Racoons",
+   "Racoon",
+   "Coatis",
+   "Kinkajous",
+   "Procyonidae"
+  ],
+  "Bears": [
+   "Bear",
+   "Ursidae",
+   "Pandas"
+  ],
+  "Fossa and Malagasy carnivores": [
+   "Fossa",
+   "Fossas",
+   "Eupleridae",
+   "Malagasy carnivores"
+  ],
+  "Hyenas": [
+   "Hyena",
+   "Hyaenas",
+   "Hyaena",
+   "Hyaenidae"
+  ],
+  "Cattle, antelope, sheep and goats": [
+   "Cattle",
+   "Cows",
+   "Antelope",
+   "Antelopes",
+   "Sheep",
+   "Goats",
+   "Bovids",
+   "Bovidae",
+   "Buffalo",
+   "Bison"
+  ],
+  "Deer": [
+   "Cervids",
+   "Cervidae",
+   "Deer family",
+   "Moose",
+   "Elk",
+   "Reindeer"
+  ],
+  "Ocean dolphins": [
+   "Dolphins",
+   "Dolphin",
+   "Oceanic dolphins",
+   "Delphinidae",
+   "Orcas",
+   "Killer whales"
+  ],
+  "Beaked whales": [
+   "Beaked whale",
+   "Ziphiidae"
+  ],
+  "Pigs": [
+   "Pig",
+   "Hogs",
+   "Boars",
+   "Wild boar",
+   "Suidae",
+   "Warthogs"
+  ],
+  "Rorqual whales": [
+   "Rorquals",
+   "Blue whale",
+   "Humpback whales",
+   "Fin whales",
+   "Baleen whales",
+   "Balaenopteridae"
+  ],
+  "Mouse-deer": [
+   "Mouse deer",
+   "Chevrotains",
+   "Tragulidae"
+  ],
+  "Porpoises": [
+   "Porpoise",
+   "Phocoenidae"
+  ],
+  "Camels and llamas": [
+   "Camels",
+   "Llamas",
+   "Camelids",
+   "Alpacas",
+   "Camelidae"
+  ],
+  "Musk deer": [
+   "Moschidae"
+  ],
+  "Giraffes and okapi": [
+   "Giraffes",
+   "Giraffe",
+   "Okapi",
+   "Giraffidae"
+  ],
+  "Hippos": [
+   "Hippo",
+   "Hippopotamus",
+   "Hippopotamuses",
+   "Hippopotami"
+  ],
+  "Old World monkeys": [
+   "Old-World monkeys",
+   "Baboons",
+   "Macaques",
+   "Colobus",
+   "Cercopithecidae"
+  ],
+  "Lemurs": [
+   "Lemur",
+   "Indri",
+   "Sifakas",
+   "Aye-aye",
+   "Mouse lemurs"
+  ],
+  "Titis, sakis and uakaris": [
+   "Titis",
+   "Titi monkeys",
+   "Sakis",
+   "Uakaris",
+   "Pitheciidae"
+  ],
+  "Marmosets and tamarins": [
+   "Marmosets",
+   "Tamarins",
+   "Marmoset",
+   "Tamarin",
+   "Callitrichidae"
+  ],
+  "Spider and howler monkeys": [
+   "Spider monkeys",
+   "Howler monkeys",
+   "Howlers",
+   "Woolly monkeys",
+   "Atelidae"
+  ],
+  "Gibbons": [
+   "Gibbon",
+   "Siamangs",
+   "Lesser apes",
+   "Hylobatidae"
+  ],
+  "Capuchins and squirrel monkeys": [
+   "Capuchins",
+   "Capuchin",
+   "Squirrel monkeys",
+   "Cebidae"
+  ],
+  "Bushbabies": [
+   "Bushbaby",
+   "Bush babies",
+   "Galagos",
+   "Galago",
+   "Galagidae"
+  ],
+  "Lorises and pottos": [
+   "Lorises",
+   "Loris",
+   "Slow loris",
+   "Pottos",
+   "Lorisidae"
+  ],
+  "Tarsiers": [
+   "Tarsier",
+   "Tarsiidae"
+  ],
+  "Night monkeys": [
+   "Owl monkeys",
+   "Douroucoulis",
+   "Aotidae"
+  ],
+  "Great apes": [
+   "Apes",
+   "Hominids",
+   "Hominidae",
+   "Gorillas",
+   "Chimpanzees",
+   "Orangutans",
+   "Humans"
+  ],
+  "Hamsters, voles and New World mice": [
+   "Hamsters",
+   "Voles",
+   "Lemmings",
+   "Cricetids",
+   "Cricetidae",
+   "Deer mice"
+  ],
+  "Old World rats and mice": [
+   "Rats and mice",
+   "Mice",
+   "Rats",
+   "Murids",
+   "Muridae",
+   "Gerbils"
+  ],
+  "Squirrels": [
+   "Squirrel",
+   "Chipmunks",
+   "Marmots",
+   "Prairie dogs",
+   "Sciuridae"
+  ],
+  "Spiny rats": [
+   "Spiny rat",
+   "Echimyidae"
+  ],
+  "Kangaroo rats and pocket mice": [
+   "Kangaroo rats",
+   "Pocket mice",
+   "Heteromyidae"
+  ],
+  "Tuco-tucos": [
+   "Tuco tucos",
+   "Tucotucos",
+   "Ctenomyidae"
+  ],
+  "Pocket gophers": [
+   "Gophers",
+   "Gopher",
+   "Geomyidae"
+  ],
+  "Mole-rats and bamboo rats": [
+   "Mole rats",
+   "Mole-rats",
+   "Bamboo rats",
+   "Blind mole-rats",
+   "Spalacidae"
+  ],
+  "Jerboas": [
+   "Jerboa",
+   "Jumping mice",
+   "Dipodidae"
+  ],
+  "Porcupines": [
+   "Porcupine"
+  ],
+  "Dormice": [
+   "Dormouse",
+   "Gliridae"
+  ],
+  "Guinea pigs and capybaras": [
+   "Guinea pigs",
+   "Guinea pig",
+   "Capybaras",
+   "Capybara",
+   "Cavies",
+   "Caviidae"
+  ],
+  "Beavers": [
+   "Beaver",
+   "Castoridae"
+  ],
+  "Bat": [
+   "Bats"
+  ],
+  "Rat": [
+   "Rats"
+  ],
+  "Mouse": [
+   "Mice"
+  ],
+  "Shrew": [
+   "Shrews"
+  ],
+  "Squirrel": [
+   "Squirrels"
+  ],
+  "Vole": [
+   "Voles"
+  ],
+  "Opossum": [
+   "Opossums",
+   "Possum"
+  ],
+  "Mole": [
+   "Moles"
+  ],
+  "Lemur": [
+   "Lemurs"
+  ],
+  "Fox": [
+   "Foxes"
+  ],
+  "Gerbil": [
+   "Gerbils"
+  ],
+  "Monkey": [
+   "Monkeys"
+  ],
+  "Whale": [
+   "Whales"
+  ],
+  "Dolphin": [
+   "Dolphins"
+  ],
+  "Indonesia": [
+   "Indonesian",
+   "RI"
+  ],
+  "Australia": [
+   "Aus",
+   "Oz",
+   "Aussie"
+  ],
+  "Brazil": [
+   "Brasil"
+  ],
+  "Mexico": [
+   "México"
+  ],
+  "Madagascar": [
+   "Madagasgar",
+   "Malagasy Republic"
+  ],
+  "China": [
+   "PRC",
+   "People's Republic of China"
+  ],
+  "Philippines": [
+   "The Philippines",
+   "Phillipines",
+   "Philipines"
+  ],
+  "United States": [
+   "USA",
+   "US",
+   "America",
+   "United States of America"
+  ],
+  "Peru": [
+   "Perú"
+  ],
+  "Argentina": [
+   "Argentine"
+  ],
+  "Papua New Guinea": [
+   "PNG",
+   "New Guinea"
+  ],
+  "Ethiopia": [
+   "Abyssinia"
+  ],
+  "Colombia": [
+   "Columbia"
+  ],
+  "India": [
+   "Bharat"
+  ],
+  "Asia": [
+   "Asian"
+  ],
+  "Africa": [
+   "African"
+  ],
+  "South America": [
+   "S America",
+   "Latin America"
+  ],
+  "North America": [
+   "N America",
+   "Central America"
+  ],
+  "Oceania": [
+   "Australasia",
+   "Australia and Oceania"
+  ],
+  "Europe": [
+   "European"
+  ],
+  "1758–1799": [
+   "1700s",
+   "18th century",
+   "1758-1799",
+   "Before 1800"
+  ],
+  "1800–1849": [
+   "1800-1849",
+   "Early 1800s",
+   "Early 19th century"
+  ],
+  "1850–1899": [
+   "1850-1899",
+   "Late 1800s",
+   "Victorian era",
+   "Late 19th century"
+  ],
+  "1900–1949": [
+   "1900-1949",
+   "Early 1900s",
+   "Early 20th century"
+  ],
+  "1950–1999": [
+   "1950-1999",
+   "Late 1900s",
+   "Late 20th century"
+  ],
+  "2000 onwards": [
+   "2000s",
+   "21st century",
+   "Since 2000",
+   "2000+",
+   "2000-present"
+  ],
+  "Dota 2": [
+   "Dota",
+   "DotA",
+   "Defense of the Ancients"
+  ],
+  "Counter-Strike: Global Offensive": [
+   "CS:GO",
+   "CSGO",
+   "CS GO",
+   "Counter-Strike",
+   "Counter Strike",
+   "Counterstrike",
+   "CS2",
+   "Counter-Strike 2"
+  ],
+  "PUBG: Battlegrounds": [
+   "PUBG",
+   "PlayerUnknown's Battlegrounds",
+   "Playerunknowns Battlegrounds",
+   "Battlegrounds"
+  ],
+  "Team Fortress 2": [
+   "TF2",
+   "Team Fortress"
+  ],
+  "Grand Theft Auto V": [
+   "GTA V",
+   "GTA 5",
+   "GTAV",
+   "GTA5",
+   "Grand Theft Auto 5",
+   "GTA"
+  ],
+  "Rainbow Six Siege": [
+   "R6",
+   "R6 Siege",
+   "Rainbow 6 Siege",
+   "Tom Clancy's Rainbow Six Siege",
+   "Rainbow Six"
+  ],
+  "Warframe": [
+   "War frame"
+  ],
+  "ARK: Survival Evolved": [
+   "ARK",
+   "Ark Survival Evolved"
+  ],
+  "Civilization V": [
+   "Civ 5",
+   "Civ V",
+   "Civilization 5",
+   "Sid Meier's Civilization V",
+   "Civilisation V",
+   "Civilisation 5"
+  ],
+  "Rust": [
+   "Rust game"
+  ],
+  "Cyberpunk 2077": [
+   "Cyberpunk"
+  ],
+  "Apex Legends": [
+   "Apex"
+  ],
+  "C sharp": [
+   "C#",
+   "D flat",
+   "Db",
+   "C# major",
+   "C sharp major",
+   "Csharp"
+  ],
+  "D sharp": [
+   "D#",
+   "E flat",
+   "Eb"
+  ],
+  "F sharp": [
+   "F#",
+   "G flat",
+   "Gb"
+  ],
+  "G sharp": [
+   "G#",
+   "A flat",
+   "Ab"
+  ],
+  "A sharp": [
+   "A#",
+   "B flat",
+   "Bb"
+  ],
+  "Ganymede": [
+   "Ganymed"
+  ],
+  "Titan": [
+   "Saturn's Titan"
+  ],
+  "Callisto": [
+   "Kallisto"
+  ],
+  "Io": [
+   "IO"
+  ],
+  "Moon": [
+   "The Moon",
+   "Luna",
+   "Our Moon",
+   "Earth's Moon"
+  ],
+  "Europa": [
+   "Europe moon"
+  ],
+  "Triton": [
+   "Neptune's Triton"
+  ],
+  "Titania": [],
+  "Oberon": [],
+  "Rhea": [
+   "Rhea moon"
+  ],
+  "Iapetus": [
+   "Japetus"
+  ],
+  "Charon": [
+   "Pluto's moon"
   ]
  }
 }
