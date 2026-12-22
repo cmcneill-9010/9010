@@ -1,0 +1,722 @@
+{
+ "batch": "90/10 question batch",
+ "vetted": "2026-12-22",
+ "kept": 12,
+ "binned": 90,
+ "log": [
+  {
+   "id": "EN01",
+   "question": "What % of each country's electricity came from wind in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN02",
+   "question": "What % of each country's electricity came from solar in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN03",
+   "question": "What % of each country's electricity came from nuclear power in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN04",
+   "question": "What % of each country's electricity came from coal in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN05",
+   "question": "What % of each country's electricity came from hydropower (dams) in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN06",
+   "question": "Which countries generate the world's nuclear power? (share of world total, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "EN07",
+   "question": "Which countries generate the world's solar power? (share of world total, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "EN08",
+   "question": "Which countries generate the world's wind power? (share of world total, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "EN09",
+   "question": "Which countries generate the world's electricity? (share of world total, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "EN10",
+   "question": "Which countries produce the world's oil? (share of world production, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN11",
+   "question": "Which countries produce the world's natural gas? (share of world production, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "EN12",
+   "question": "Where did the UK's electricity come from in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "CO01",
+   "question": "Which countries emit the world's CO₂? (share of world fossil CO₂, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "CO02",
+   "question": "Of all the CO₂ ever emitted since 1750, which countries emitted it?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "CO03",
+   "question": "Of all the CO₂ ever emitted by humans, what share came in each decade?",
+   "verdict": "Keep",
+   "as": "A decade’s share of all the CO₂ ever emitted",
+   "why": null
+  },
+  {
+   "id": "PO01",
+   "question": "What share of the world's people live on each continent? (2023)",
+   "verdict": "Keep",
+   "as": "A continent’s share of the world’s people",
+   "why": null
+  },
+  {
+   "id": "PO02",
+   "question": "Which countries do Europe's people live in? (share of Europe's population, 2023)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "PO03",
+   "question": "Which countries do South America's people live in? (2023)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "PO04",
+   "question": "Which countries do the EU's people live in? (share of EU population, 2023)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "PO05",
+   "question": "Which countries do Africa's people live in? (share of Africa's population, 2023)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "AR01",
+   "question": "Which countries take up the world's land? (share of total area of UN member states)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "AR02",
+   "question": "Which countries take up the EU's land? (share of EU area)",
+   "verdict": "Keep",
+   "as": "A country’s share of the EU’s land",
+   "why": null
+  },
+  {
+   "id": "AR03",
+   "question": "Which countries take up South America's land?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "AR04",
+   "question": "Which countries take up Africa's land?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "GD01",
+   "question": "Which countries make up the EU economy? (share of EU GDP, 2025)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "GD03",
+   "question": "Which countries make up South America's economy? (share of GDP, 2025)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FL01",
+   "question": "What % of each country's flag is red?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FL02",
+   "question": "What % of each country's flag is white?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FL03",
+   "question": "What % of each country's flag is blue?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FL04",
+   "question": "What % of each country's flag is green?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FL05",
+   "question": "What % of each country's flag is yellow?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "CV01",
+   "question": "Which countries recorded the world's Covid deaths? (share of all confirmed deaths)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Covid deaths and vaccination: too grim for a party game"
+  },
+  {
+   "id": "CV02",
+   "question": "What % of each country's population was fully vaccinated against Covid?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Covid deaths and vaccination: too grim for a party game"
+  },
+  {
+   "id": "CV03",
+   "question": "During the pandemic, how many more deaths than normal did each country have? (% above expected)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Covid deaths and vaccination: too grim for a party game"
+  },
+  {
+   "id": "CV04",
+   "question": "Which countries gave out the world's Covid jabs? (share of all doses)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Covid deaths and vaccination: too grim for a party game"
+  },
+  {
+   "id": "OL01",
+   "question": "Of all Summer Olympic medals ever awarded, which countries won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "OL02",
+   "question": "Of all Winter Olympic medals ever awarded, which countries won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "OL03",
+   "question": "Of all Summer Olympic medals ever awarded, which sports were they in?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "OL04",
+   "question": "Of all Team GB's Summer Olympic medals, which sports were they won in?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "OL05",
+   "question": "Of all the USA's Summer Olympic medals, which sports were they won in?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "NB01",
+   "question": "Of all Nobel Prizes ever handed out, which category were they in? (share of laureates)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "NB02",
+   "question": "Where were Nobel Prize winners born? (share of laureates by country of birth today)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "EV01",
+   "question": "Of all Eurovision Song Contests, which countries won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "SP01",
+   "question": "Of all Tour de France winners, which countries were they from?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "SP02",
+   "question": "Of all London Marathon winners (men, women and wheelchair), which countries were they from?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "NA01",
+   "question": "Of everyone who has reached the top of Everest, which countries were they from?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "NA02",
+   "question": "Of all expeditions to Nepal's Himalayan peaks, which mountain were they on?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FD01",
+   "question": "Of all the world's cheeses listed on cheese.com, which countries are they from?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FD03",
+   "question": "American coffee lovers: what's your favourite coffee drink?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FD04",
+   "question": "American coffee lovers: how do you brew coffee at home? (% using each method)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FD06",
+   "question": "Where do the cocoa beans in craft chocolate bars come from? (share of reviewed bars)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FD07",
+   "question": "Of 130,000 wines reviewed by Wine Enthusiast, which countries were they from?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "FD08",
+   "question": "Of 130,000 wines reviewed by Wine Enthusiast, which grape was most common?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "TV01",
+   "question": "Which countries make the films and shows on Netflix? (share of titles by production country)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "TV02",
+   "question": "What genres fill up Netflix? (share of genre tags)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "HI01",
+   "question": "Countries that celebrate an independence day: who did they gain independence from?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "RN01",
+   "question": "When people report a UFO, what shape do they say it was?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "NA03",
+   "question": "Which countries have the world's active volcanoes? (share of volcanoes active in the last ~12,000 years)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "NA04",
+   "question": "Of the world's 500 plants that have gone extinct, which continent were they from?",
+   "verdict": "Keep",
+   "as": "A continent’s share of the world’s extinct plants",
+   "why": null
+  },
+  {
+   "id": "LT01",
+   "question": "In Shakespeare's Romeo and Juliet, what share of the words does each character speak?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "LT02",
+   "question": "In Shakespeare's Hamlet, what share of the words does each character speak?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "LT03",
+   "question": "In Shakespeare's Macbeth, what share of the words does each character speak?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FB01",
+   "question": "Of all English top-flight league titles ever, which clubs won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FB02",
+   "question": "Of all Premier League titles since 1992, which clubs won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FB03",
+   "question": "Of all European Cup and Champions League titles, which countries' clubs won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FB04",
+   "question": "Of all European Cup and Champions League titles, which clubs won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "FB05",
+   "question": "Of all men's World Cups, which countries won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "SP03",
+   "question": "Of all F1 Constructors' Championships, which teams won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "F1 is capped; the bank already has six F1 questions"
+  },
+  {
+   "id": "TN01",
+   "question": "Of all men's Grand Slam singles titles since 2000, which players won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "TN02",
+   "question": "Of all women's Grand Slam singles titles since 2000, which players won them?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "CO04",
+   "question": "Of all the CO₂ the UK has ever emitted, what share came in each decade?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "CO05",
+   "question": "Back in 1900, which countries emitted the world's CO₂?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "EN13",
+   "question": "What % of each country's electricity came from gas in 2024?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "AR05",
+   "question": "What share of the world's land does each continent cover?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "GD04",
+   "question": "Which countries make up Africa's economy? (share of Africa's GDP, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "OL07",
+   "question": "Of all Team GB's Summer Olympic medals (to 2016), at which Games were they won?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "OL08",
+   "question": "Of all Winter Olympic medals ever awarded (to 2014), which sports were they in?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "NB03",
+   "question": "What % of each Nobel Prize category's winners have been women?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "EV02",
+   "question": "Of all Eurovision finals, which countries came last?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "FD09",
+   "question": "American coffee lovers: how many cups of coffee do you drink a day?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "FD11",
+   "question": "Where are craft chocolate makers based? (share of reviewed bars by maker's country)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "FD12",
+   "question": "Where do specialty coffee beans come from? (share of graded samples by country)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Niche: shares of one institute’s graded samples"
+  },
+  {
+   "id": "FD13",
+   "question": "Of the CO₂ from the average Brit's diet, which foods cause it?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "TV03",
+   "question": "What age rating do Netflix titles carry? (share of titles, US ratings)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "US age-rating codes, hard to name"
+  },
+  {
+   "id": "NA05",
+   "question": "What type are the world's active volcanoes? (share of volcanoes by type)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "RN03",
+   "question": "When are UFOs reported? (share of sightings by hour of the day)",
+   "verdict": "Keep",
+   "as": "An hour’s share of UFO sightings",
+   "why": null
+  },
+  {
+   "id": "RN04",
+   "question": "Which US states report the most UFOs? (share of US sightings)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "HI02",
+   "question": "Countries that celebrate an independence day: in which decade did they become independent?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Mixes decades with whole centuries as answers"
+  },
+  {
+   "id": "WL01",
+   "question": "What % of the world's countries have each language as an official language?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "WL02",
+   "question": "What % of the world's countries use each currency?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "EN14",
+   "question": "What % of each country's electricity was low-carbon (renewables plus nuclear) in 2024?",
+   "verdict": "Keep",
+   "as": "Low-carbon power’s share of a country’s electricity",
+   "why": null
+  },
+  {
+   "id": "EN15",
+   "question": "Which countries dig up the world's coal? (share of world production, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "CO07",
+   "question": "What % of each country's CO₂ comes from burning coal? (2024)",
+   "verdict": "Keep",
+   "as": "Coal’s share of a country’s CO₂ emissions",
+   "why": null
+  },
+  {
+   "id": "AR06",
+   "question": "Of the world's 193 UN countries, which continent are they on?",
+   "verdict": "Keep",
+   "as": "A continent’s share of the world’s countries",
+   "why": null
+  },
+  {
+   "id": "PO06",
+   "question": "Which countries do Latin America and the Caribbean's people live in? (2023)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "No answer close enough to 10%"
+  },
+  {
+   "id": "GD05",
+   "question": "Which countries make up Asia's economy? (share of Asia's GDP, 2024)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Already in the bank"
+  },
+  {
+   "id": "NB04",
+   "question": "Of all Nobel Prize winners (to 2016), in which decade did they win?",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Stale data (to 2016/2022) and no verified update; bank already covers the topic"
+  },
+  {
+   "id": "TN04",
+   "question": "Of all women's Grand Slam singles titles since 2000, which countries' players won them?",
+   "verdict": "Keep",
+   "as": "A country’s share of women’s Grand Slam titles since 2000",
+   "why": null
+  },
+  {
+   "id": "PO07",
+   "question": "Back in 1950, what share of the world's people lived on each continent?",
+   "verdict": "Keep",
+   "as": "A continent’s share of the world’s people in 1950",
+   "why": null
+  },
+  {
+   "id": "AR07",
+   "question": "Leaving out Russia, which countries take up Europe's land?",
+   "verdict": "Keep",
+   "as": "A country’s share of Europe’s land, not counting Russia",
+   "why": null
+  },
+  {
+   "id": "EN17",
+   "question": "Which EU countries generate the EU's electricity? (share of EU generation, 2024)",
+   "verdict": "Keep",
+   "as": "A country’s share of the EU’s electricity",
+   "why": null
+  },
+  {
+   "id": "NA07",
+   "question": "Which parts of the world are the active volcanoes in? (share by region)",
+   "verdict": "Bin",
+   "as": null,
+   "why": "Volcano region names players could not guess"
+  }
+ ]
+}
