@@ -200,7 +200,7 @@ _o=open('/home/claude/data/fin_old1.txt').read().rstrip('\n');_n=open('/home/cla
 _o=open('/home/claude/data/fin_old2.txt').read().rstrip('\n');_n=open('/home/claude/data/fin_new2.txt').read().rstrip('\n');rep(_o,_n,1)
 
 # ---- V4i: quick start, join from home, juicy card, preload
-rep('return[hero+custBanner()+live+shareCard()+how+ownerLine(),has?dock(D("cont","Continue game"),D("new","New game","ghost")):D("new","New game")]}','return[hero+custBanner()+live+joinBtn()+shareCard()+how+ownerLine(),has?dock(D("cont","Continue game"),D("new","New game","ghost")):D("new","New game")]}',1)
+rep('return[hero+custBanner()+live+shareCard()+how+ownerLine(),has?dock(D("cont","Continue game"),D("new","New game","ghost")):D("new","New game")]}','return[hero+custBanner()+live+homeSearch()+joinBtn()+shareCard()+how+ownerLine(),has?dock(D("cont","Continue game"),D("new","New game","ghost")):D("new","New game")]}',1)
 rep('A.joinscr=()=>{UI.err="";S.screen="join";render()};','A.joinscr=()=>{UI.err="";UI.jfrom=S.screen;S.screen="join";render();window.scrollTo(0,0)};',1)
 rep('A.jback=()=>{UI.err="";S.screen="setup";render()};','A.jback=()=>{UI.err="";S.screen=UI.jfrom==="home"?"home":"setup";render()};',1)
 rep('const t=totals();g.font="600 36px "+fb;g.fillStyle="#c9b79c";g.fillText("WINNER"','const t=totals(),JM=juicyList();g.font="600 36px "+fb;g.fillStyle="#c9b79c";g.fillText("WINNER"',1)
