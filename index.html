@@ -1065,7 +1065,7 @@ const OWNER="C. McNeill";
 function ownerLine(){return`<p class="mute" style="font-size:12px;text-align:center;margin:18px 0 4px;line-height:1.5">90/10 © 2026 ${OWNER}. All rights reserved.<br>The game, its design and its question bank may not be copied or reused without permission.</p>`}
 /* ---------- Game report: collected automatically, sent once when the game ends ---------- */
 function fbUrl(){try{const u=window.NINETY_FEEDBACK_URL;return(!window.claude&&u&&/^https:\/\/script\.google\.com\//.test(u))?u:null}catch(e){return null}}
-function fbOn(){return!!window.claude||!!fbUrl()}
+function fbOn(){return!!window.claude||!!fbUrl()||!!accCfg()}
 
 
 
@@ -1077,7 +1077,7 @@ function gameReport(){const R=S.rounds||[];return{
  scores:(typeof totals==="function"?totals():[]).map(p=>({who:p.name,total:p.total,played:p.played}))}}
 async function sendReport(extra){if(!fbOn()||!(S.rounds||[]).length)return false;const p=Object.assign(gameReport(),extra||{});const flat={at:p.at,version:p.version,bank:p.bank,game:p.game,players:p.players,rounds:p.rounds,stars:p.stars||"",note:p.note||"",binned:JSON.stringify(p.binned),flagged:JSON.stringify(p.flagged),written:JSON.stringify(p.written),questions:JSON.stringify(p.questions),scores:JSON.stringify(p.scores)};
  try{if(window.claude){const db=await claude.use("db");if(!db)return false;await db.collection("reports").doc((p.game||"g")+"-"+Date.now().toString(36)).set(flat);return true}
-  const u=fbUrl();if(!u)return false;await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}catch(e){return false}}
+  const u=fbUrl();if(u){await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}const c=accCfg();if(!c)return false;const row={};["at","version","bank","game","players","rounds","stars","note","binned","flagged","written","questions","scores"].forEach(k=>{row[k]=flat[k]===undefined||flat[k]===null?null:String(flat[k])});const r=await fetch(c.supabaseUrl+"/rest/v1/game_reports",{method:"POST",headers:{apikey:c.anonKey,Authorization:"Bearer "+c.anonKey,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(row)});return r.ok}catch(e){return false}}
 async function autoReport(){if(S.fbSent===(S.gameId||"x")||!(S.rounds||[]).length)return;S.fbSent=S.gameId||"x";save();const ok=await sendReport();if(!ok){S.fbSent=null;save()}}
 
 function fbCard(){if(!fbOn()||!S.rounds.length)return"";setTimeout(autoReport,0);const F=UI.fb=UI.fb||{};

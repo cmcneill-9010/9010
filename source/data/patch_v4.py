@@ -249,4 +249,10 @@ _R2=[('@supabase/supabase-js@2/dist','@supabase/supabase-js@2.45.4/dist',1),
 ('function viewPlayer(){','function roomFinal(){try{if(RM&&IS_HOST)RM.emit("final",{t:totals().map(x=>({name:x.name,total:x.total,wins:x.wins}))}).catch(()=>{})}catch(e){}}\nfunction viewPlayer(){',1)]
 for _a,_b,_c in _R2:
     assert s.count(_a)==_c,('supa',_a[:60],s.count(_a)); s=s.replace(_a,_b)
+
+# ---- 22 Dec: game reports from the website go to Supabase (table game_reports) when no Apps Script link is set
+_R3=[('function fbOn(){return!!window.claude||!!fbUrl()}','function fbOn(){return!!window.claude||!!fbUrl()||!!accCfg()}',1),
+('const u=fbUrl();if(!u)return false;await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}','const u=fbUrl();if(u){await fetch(u,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(flat)});return true}const c=accCfg();if(!c)return false;const row={};["at","version","bank","game","players","rounds","stars","note","binned","flagged","written","questions","scores"].forEach(k=>{row[k]=flat[k]===undefined||flat[k]===null?null:String(flat[k])});const r=await fetch(c.supabaseUrl+"/rest/v1/game_reports",{method:"POST",headers:{apikey:c.anonKey,Authorization:"Bearer "+c.anonKey,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(row)});return r.ok}',1)]
+for _a,_b,_c in _R3:
+    assert s.count(_a)==_c,('fb',_a[:60],s.count(_a)); s=s.replace(_a,_b)
 open(p,'w').write(s); print('patched',len(s))

@@ -1,4 +1,10 @@
-# Game reports into a Google Sheet
+# Game reports
+
+**Now on by default (22 December 2026).** Every finished game on the website sends one report to the `game_reports` table in the 90/10 Supabase project. Nobody can read reports with the public key: only you, in the Supabase dashboard (Table Editor → game_reports), or Claude through the Supabase connection. The Claude version keeps its reports in the artifact's own database, as before.
+
+The Google Sheet route below still works: if `window.NINETY_FEEDBACK_URL` in `config.js` is set to an Apps Script `/exec` link, reports go there instead.
+
+## Optional: game reports into a Google Sheet
 
 Every finished game sends one row automatically: the questions played, everyone's answers and figures, any questions written in play, anything binned or flagged, the scores, and an optional star rating. Players don't have to do anything.
 
