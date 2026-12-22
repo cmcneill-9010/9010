@@ -1166,7 +1166,7 @@ try{matchItem=function(q,ans){const a=nz(ans);if(!a)return{};const items=q.items
  for(const v of synVariants(ans)){const vz=nz(v);if(vz.length<3)continue;for(const it of items)if(keysOf(it.n).filter(k=>k.length>=3).includes(vz))return{it,fuzzy:true}}
  const sc=scoreItems(q,ans,a);
 const s2=sc.length>1?sc[1][0]:0;if(sc.length&&((sc[0][0]>=.8&&sc[0][0]-s2>=.065)||(sc[0][0]>=.69&&s2<.45)))return{it:sc[0][1],fuzzy:true};
- return{sug:sc.filter(x=>x[0]>=.45).slice(0,3).map(x=>x[1].n)}}}catch(e){}
+ const sg=sc.filter(x=>x[0]>=.45).slice(0,3).map(x=>x[1].n);if(!sg.length&&a.length>=3)items.forEach(it=>{if(sg.length<3&&!sg.includes(it.n)&&keysOf(it.n).some(k=>k.length>=3&&lev(a,k)<=1))sg.push(it.n)});return{sug:sg}}}catch(e){}
 try{sugFill=function(q,c,e){const used=new Set(c.entries.map(x=>x.tid).filter(Boolean));let fz=[];try{fz=scoreItems(q,e.a).filter(x=>x[0]>=.3&&!used.has(x[1].n)).slice(0,3).map(x=>x[1].n)}catch(x){}
  if(fz.length<3){const a=nz(e.a);if(a.length>=3){const lv=[];for(const it of q.items){if(used.has(it.n)||fz.includes(it.n))continue;let b=99;for(const k of keysOf(it.n)){if(!k)continue;b=Math.min(b,lev(a,k)/Math.max(a.length,k.length))}if(b<=.5)lv.push([b,it.n])}lv.sort((x,y)=>x[0]-y[0]);lv.slice(0,3-fz.length).forEach(x=>fz.push(x[1]))}}
  let pool=q.items.filter(i=>!used.has(i.n)&&!fz.includes(i.n));if(pool.filter(i=>+i.p>0).length>=3)pool=pool.filter(i=>+i.p>0);pool=pool.map(i=>i.n);const rnd=[];while(rnd.length<3&&pool.length)rnd.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0]);e.sug=fz.concat(rnd);e.sugN=fz.length}}catch(e){}
