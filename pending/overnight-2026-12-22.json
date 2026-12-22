@@ -217,6 +217,45 @@
     "Lund–Browder skin-area chart: comes from burns care, left out as an upsetting subject",
     "NASA Exoplanet Archive blocked from this session"
    ]
+  },
+  {
+   "time": "2026-12-22 02:10 PST",
+   "sources": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json, weekly mirror of cia.gov) – airports, heliports, merchant marine, coastline, railways, national anthems",
+     "url": "https://github.com/factbook/factbook.json"
+    },
+    {
+     "name": "TidyTuesday 2025-05-27 Dungeons & Dragons monsters (SRD 5.2)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-05-27"
+    },
+    {
+     "name": "Open Exoplanet Catalogue tables (Hanno Rein)",
+     "url": "https://github.com/OpenExoplanetCatalogue/oec_tables"
+    },
+    {
+     "name": "Wikipedia: List of bones of the human skeleton (read via Wikiwand)",
+     "url": "https://www.wikiwand.com/en/articles/Human_bones"
+    }
+   ],
+   "added": 12,
+   "by_cat": {
+    "Travel & transport": 3,
+    "Money & work": 1,
+    "Places & flags": 1,
+    "History & people": 1,
+    "Games & play": 4,
+    "Science & nature": 2
+   },
+   "skipped": [
+    "Factbook land borders (each shared border counted twice; nothing near 10%), ports (US 17.6%, Canada 7.5%), national-symbol animals (keyword matching too fuzzy)",
+    "Factbook government types: needs judgement calls to classify and some entries are out of date (Barbados still listed as a Commonwealth realm), so left out",
+    "Exoplanet discovery method, host-star class, discovery year and name prefix: nothing within 2 points of 10%; catalogue tables stop in 2023 (NASA Exoplanet Archive blocked from this session)",
+    "D&D challenge ratings: dull, and fractional CRs make awkward answers",
+    "Doctor Who and Mario Kart 64 re-checked: still nothing usable (as in the 01:10 run)",
+    "Coastline: Canada excluded on purpose (26% alone) and stated in the question",
+    "Wikipedia direct fetch was not answered in time; used the Wikiwand copy of the same article"
+   ]
   }
  ],
  "questions": [
@@ -6959,6 +6998,934 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "01:10"
+  },
+  {
+   "id": "ov-9d46b492",
+   "cat": "Travel & transport",
+   "sub": "Airports",
+   "q": "A country’s share of the world’s airports",
+   "pool": "Country",
+   "total": 47248,
+   "items": [
+    {
+     "n": "United States",
+     "v": 16116,
+     "p": 34.11
+    },
+    {
+     "n": "Brazil",
+     "v": 5297,
+     "p": 11.21
+    },
+    {
+     "n": "Australia",
+     "v": 2257,
+     "p": 4.78
+    },
+    {
+     "n": "Mexico",
+     "v": 1580,
+     "p": 3.34
+    },
+    {
+     "n": "Canada",
+     "v": 1459,
+     "p": 3.09
+    },
+    {
+     "n": "France",
+     "v": 1218,
+     "p": 2.58
+    },
+    {
+     "n": "United Kingdom",
+     "v": 1057,
+     "p": 2.24
+    },
+    {
+     "n": "Russia",
+     "v": 905,
+     "p": 1.92
+    },
+    {
+     "n": "Germany",
+     "v": 840,
+     "p": 1.78
+    },
+    {
+     "n": "Argentina",
+     "v": 764,
+     "p": 1.62
+    },
+    {
+     "n": "Colombia",
+     "v": 661,
+     "p": 1.4
+    },
+    {
+     "n": "Italy",
+     "v": 655,
+     "p": 1.39
+    }
+   ],
+   "src": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
+     "url": "https://github.com/factbook/factbook.json"
+    }
+   ],
+   "asOf": "Factbook airport counts, mostly 2025",
+   "note": "Every airport and airstrip the CIA counts, paved or not, across 235 countries and territories – 47,248 in all. The US alone has about a third of them, and Brazil is a distant second.",
+   "deck": "World",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-39b45371",
+   "cat": "Travel & transport",
+   "sub": "Heliports",
+   "q": "A country’s share of the world’s heliports",
+   "pool": "Country",
+   "total": 21741,
+   "items": [
+    {
+     "n": "United States",
+     "v": 8130,
+     "p": 37.39
+    },
+    {
+     "n": "Japan",
+     "v": 3036,
+     "p": 13.96
+    },
+    {
+     "n": "Brazil",
+     "v": 1871,
+     "p": 8.61
+    },
+    {
+     "n": "South Korea",
+     "v": 1280,
+     "p": 5.89
+    },
+    {
+     "n": "Canada",
+     "v": 506,
+     "p": 2.33
+    },
+    {
+     "n": "Russia",
+     "v": 494,
+     "p": 2.27
+    },
+    {
+     "n": "Mexico",
+     "v": 488,
+     "p": 2.24
+    },
+    {
+     "n": "Germany",
+     "v": 449,
+     "p": 2.07
+    },
+    {
+     "n": "Philippines",
+     "v": 416,
+     "p": 1.91
+    },
+    {
+     "n": "France",
+     "v": 405,
+     "p": 1.86
+    },
+    {
+     "n": "Australia",
+     "v": 392,
+     "p": 1.8
+    },
+    {
+     "n": "India",
+     "v": 289,
+     "p": 1.33
+    }
+   ],
+   "src": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
+     "url": "https://github.com/factbook/factbook.json"
+    }
+   ],
+   "asOf": "Factbook heliport counts, mostly 2025",
+   "note": "Heliports counted by the CIA World Factbook across 166 countries and territories. Japan has more than Brazil, Canada and Russia combined.",
+   "deck": "World",
+   "diff": "hard",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-7289ce4d",
+   "cat": "Money & work",
+   "sub": "Shipping",
+   "q": "A country’s share of the world’s merchant ships",
+   "pool": "Country (flag)",
+   "total": 103594,
+   "items": [
+    {
+     "n": "Indonesia",
+     "v": 11422,
+     "p": 11.03
+    },
+    {
+     "n": "China",
+     "v": 8314,
+     "p": 8.03
+    },
+    {
+     "n": "Panama",
+     "v": 8174,
+     "p": 7.89
+    },
+    {
+     "n": "Japan",
+     "v": 5229,
+     "p": 5.05
+    },
+    {
+     "n": "Liberia",
+     "v": 4821,
+     "p": 4.65
+    },
+    {
+     "n": "Marshall Islands",
+     "v": 4180,
+     "p": 4.03
+    },
+    {
+     "n": "United States",
+     "v": 3533,
+     "p": 3.41
+    },
+    {
+     "n": "Singapore",
+     "v": 3202,
+     "p": 3.09
+    },
+    {
+     "n": "Russia",
+     "v": 2910,
+     "p": 2.81
+    },
+    {
+     "n": "Hong Kong",
+     "v": 2537,
+     "p": 2.45
+    },
+    {
+     "n": "Philippines",
+     "v": 2203,
+     "p": 2.13
+    },
+    {
+     "n": "South Korea",
+     "v": 2149,
+     "p": 2.07
+    }
+   ],
+   "src": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
+     "url": "https://github.com/factbook/factbook.json"
+    }
+   ],
+   "asOf": "Factbook merchant marine counts, mostly 2023",
+   "note": "Merchant ships of all sizes by the flag they fly, 103,594 in total. Indonesia tops the count, while Panama, Liberia and the Marshall Islands are popular ‘flags of convenience’ for foreign owners.",
+   "deck": "World",
+   "diff": "hard",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-e471b5ee",
+   "cat": "Places & flags",
+   "sub": "Coastlines",
+   "q": "A country’s share of the world’s coastline, Canada aside",
+   "pool": "Country or territory",
+   "total": 583794,
+   "items": [
+    {
+     "n": "Indonesia",
+     "v": 54716,
+     "p": 9.37
+    },
+    {
+     "n": "Greenland",
+     "v": 44087,
+     "p": 7.55
+    },
+    {
+     "n": "Russia",
+     "v": 37653,
+     "p": 6.45
+    },
+    {
+     "n": "Philippines",
+     "v": 36289,
+     "p": 6.22
+    },
+    {
+     "n": "Japan",
+     "v": 29751,
+     "p": 5.1
+    },
+    {
+     "n": "Australia",
+     "v": 25760,
+     "p": 4.41
+    },
+    {
+     "n": "Norway",
+     "v": 25148,
+     "p": 4.31
+    },
+    {
+     "n": "United States",
+     "v": 19924,
+     "p": 3.41
+    },
+    {
+     "n": "New Zealand",
+     "v": 15134,
+     "p": 2.59
+    },
+    {
+     "n": "China",
+     "v": 14500,
+     "p": 2.48
+    },
+    {
+     "n": "Greece",
+     "v": 13676,
+     "p": 2.34
+    },
+    {
+     "n": "United Kingdom",
+     "v": 12429,
+     "p": 2.13
+    }
+   ],
+   "src": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
+     "url": "https://github.com/factbook/factbook.json"
+    }
+   ],
+   "asOf": "CIA World Factbook coastline lengths, 2025 edition",
+   "note": "Coastline lengths for every country and territory except Canada and Antarctica. Canada was left out because its Arctic islands give it 26% of the world’s coastline on its own, so it would win every time.",
+   "deck": "World",
+   "diff": "hard",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-f8160f0d",
+   "cat": "Travel & transport",
+   "sub": "Railways",
+   "q": "A country’s share of the world’s railway track",
+   "pool": "Country",
+   "total": 1290009,
+   "items": [
+    {
+     "n": "United States",
+     "v": 293564,
+     "p": 22.76
+    },
+    {
+     "n": "China",
+     "v": 150000,
+     "p": 11.63
+    },
+    {
+     "n": "Russia",
+     "v": 85494,
+     "p": 6.63
+    },
+    {
+     "n": "India",
+     "v": 65554,
+     "p": 5.08
+    },
+    {
+     "n": "Canada",
+     "v": 49422,
+     "p": 3.83
+    },
+    {
+     "n": "Germany",
+     "v": 39379,
+     "p": 3.05
+    },
+    {
+     "n": "Australia",
+     "v": 32606,
+     "p": 2.53
+    },
+    {
+     "n": "South Africa",
+     "v": 30400,
+     "p": 2.36
+    },
+    {
+     "n": "Brazil",
+     "v": 29850,
+     "p": 2.31
+    },
+    {
+     "n": "France",
+     "v": 27860,
+     "p": 2.16
+    },
+    {
+     "n": "Japan",
+     "v": 27311,
+     "p": 2.12
+    },
+    {
+     "n": "Mexico",
+     "v": 23389,
+     "p": 1.81
+    }
+   ],
+   "src": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
+     "url": "https://github.com/factbook/factbook.json"
+    }
+   ],
+   "asOf": "Factbook railway lengths, latest year for each country (2014–2024)",
+   "note": "Route length of railway lines in 137 countries, about 1.3 million km in all. The US has nearly twice China’s mileage, though about 40,000 km of China’s is high-speed line.",
+   "deck": "World",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-d81b9763",
+   "cat": "History & people",
+   "sub": "National anthems",
+   "q": "A decade’s share of national anthems adopted",
+   "pool": "Decade",
+   "total": 180,
+   "items": [
+    {
+     "n": "1960s",
+     "v": 32,
+     "p": 17.78
+    },
+    {
+     "n": "1990s",
+     "v": 25,
+     "p": 13.89
+    },
+    {
+     "n": "1950s",
+     "v": 20,
+     "p": 11.11
+    },
+    {
+     "n": "1940s",
+     "v": 18,
+     "p": 10.0
+    },
+    {
+     "n": "1970s",
+     "v": 16,
+     "p": 8.89
+    },
+    {
+     "n": "2000s",
+     "v": 13,
+     "p": 7.22
+    },
+    {
+     "n": "1920s",
+     "v": 10,
+     "p": 5.56
+    },
+    {
+     "n": "1930s",
+     "v": 7,
+     "p": 3.89
+    },
+    {
+     "n": "1980s",
+     "v": 6,
+     "p": 3.33
+    },
+    {
+     "n": "1910s",
+     "v": 6,
+     "p": 3.33
+    },
+    {
+     "n": "1840s",
+     "v": 5,
+     "p": 2.78
+    },
+    {
+     "n": "1890s",
+     "v": 4,
+     "p": 2.22
+    }
+   ],
+   "src": [
+    {
+     "name": "CIA World Factbook country profiles (factbook/factbook.json on GitHub, weekly mirror of cia.gov)",
+     "url": "https://github.com/factbook/factbook.json"
+    }
+   ],
+   "asOf": "Year of (first) adoption as given in the CIA World Factbook, 2025",
+   "note": "When the 180 national anthems with a recorded adoption year were officially adopted. Waves of independence show up clearly: across Africa in the 1960s and after the Soviet Union broke up in the 1990s.",
+   "deck": "World",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-3dee468b",
+   "cat": "Games & play",
+   "sub": "Dungeons & Dragons",
+   "q": "A creature type’s share of D&D monsters",
+   "pool": "Creature type",
+   "total": 330,
+   "items": [
+    {
+     "n": "Beast",
+     "v": 84,
+     "p": 25.45
+    },
+    {
+     "n": "Dragon",
+     "v": 45,
+     "p": 13.64
+    },
+    {
+     "n": "Monstrosity",
+     "v": 37,
+     "p": 11.21
+    },
+    {
+     "n": "Fiend",
+     "v": 29,
+     "p": 8.79
+    },
+    {
+     "n": "Humanoid",
+     "v": 26,
+     "p": 7.88
+    },
+    {
+     "n": "Undead",
+     "v": 18,
+     "p": 5.45
+    },
+    {
+     "n": "Elemental",
+     "v": 17,
+     "p": 5.15
+    },
+    {
+     "n": "Fey",
+     "v": 15,
+     "p": 4.55
+    },
+    {
+     "n": "Celestial",
+     "v": 13,
+     "p": 3.94
+    },
+    {
+     "n": "Construct",
+     "v": 10,
+     "p": 3.03
+    },
+    {
+     "n": "Giant",
+     "v": 10,
+     "p": 3.03
+    },
+    {
+     "n": "Aberration",
+     "v": 9,
+     "p": 2.73
+    },
+    {
+     "n": "Plant",
+     "v": 6,
+     "p": 1.82
+    },
+    {
+     "n": "Ooze",
+     "v": 4,
+     "p": 1.21
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-05-27 Dungeons & Dragons monsters (System Reference Document 5.2)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-05-27"
+    }
+   ],
+   "asOf": "D&D 2024 System Reference Document 5.2 (330 monsters)",
+   "note": "Creature types for the 330 monsters in the free 2024 D&D rules reference. Beasts lead because real animals – wolves, bears, even frogs – all get stat blocks; dragons come second because each colour comes in four ages.",
+   "deck": "Random",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-3c1f3fa4",
+   "cat": "Games & play",
+   "sub": "Dungeons & Dragons",
+   "q": "An alignment’s share of D&D monsters",
+   "pool": "Alignment",
+   "total": 330,
+   "items": [
+    {
+     "n": "Unaligned",
+     "v": 125,
+     "p": 37.88
+    },
+    {
+     "n": "Neutral",
+     "v": 50,
+     "p": 15.15
+    },
+    {
+     "n": "Chaotic Evil",
+     "v": 45,
+     "p": 13.64
+    },
+    {
+     "n": "Lawful Evil",
+     "v": 35,
+     "p": 10.61
+    },
+    {
+     "n": "Neutral Evil",
+     "v": 28,
+     "p": 8.48
+    },
+    {
+     "n": "Lawful Good",
+     "v": 20,
+     "p": 6.06
+    },
+    {
+     "n": "Chaotic Good",
+     "v": 11,
+     "p": 3.33
+    },
+    {
+     "n": "Chaotic Neutral",
+     "v": 7,
+     "p": 2.12
+    },
+    {
+     "n": "Neutral Good",
+     "v": 6,
+     "p": 1.82
+    },
+    {
+     "n": "Lawful Neutral",
+     "v": 3,
+     "p": 0.91
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-05-27 Dungeons & Dragons monsters (System Reference Document 5.2)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-05-27"
+    }
+   ],
+   "asOf": "D&D 2024 System Reference Document 5.2 (330 monsters)",
+   "note": "Alignments of the 330 monsters in the free 2024 D&D rules. Animals and mindless creatures are ‘unaligned’; among the rest, evil outnumbers good by nearly three to one.",
+   "deck": "Random",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-8476f87b",
+   "cat": "Games & play",
+   "sub": "Dungeons & Dragons",
+   "q": "A size’s share of D&D monsters",
+   "pool": "Size category",
+   "total": 330,
+   "items": [
+    {
+     "n": "Large",
+     "v": 107,
+     "p": 32.42
+    },
+    {
+     "n": "Medium",
+     "v": 90,
+     "p": 27.27
+    },
+    {
+     "n": "Huge",
+     "v": 34,
+     "p": 10.3
+    },
+    {
+     "n": "Tiny",
+     "v": 25,
+     "p": 7.58
+    },
+    {
+     "n": "Small",
+     "v": 23,
+     "p": 6.97
+    },
+    {
+     "n": "Gargantuan",
+     "v": 15,
+     "p": 4.55
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-05-27 Dungeons & Dragons monsters (System Reference Document 5.2)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-05-27"
+    }
+   ],
+   "asOf": "D&D 2024 System Reference Document 5.2 (330 monsters)",
+   "note": "Size categories, from Tiny to Gargantuan, of the 330 monsters in the 2024 D&D rules reference; 36 creatures (mostly humanoids) that can be either Medium or Small are left out of the list. Large is the most common size.",
+   "deck": "Random",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-bf1c64ce",
+   "cat": "Games & play",
+   "sub": "Dungeons & Dragons",
+   "q": "An ability’s share of D&D monsters’ best scores",
+   "pool": "Ability score",
+   "total": 289,
+   "items": [
+    {
+     "n": "Strength",
+     "v": 161,
+     "p": 55.71
+    },
+    {
+     "n": "Dexterity",
+     "v": 80,
+     "p": 27.68
+    },
+    {
+     "n": "Constitution",
+     "v": 30,
+     "p": 10.38
+    },
+    {
+     "n": "Charisma",
+     "v": 10,
+     "p": 3.46
+    },
+    {
+     "n": "Wisdom",
+     "v": 5,
+     "p": 1.73
+    },
+    {
+     "n": "Intelligence",
+     "v": 3,
+     "p": 1.04
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2025-05-27 Dungeons & Dragons monsters (System Reference Document 5.2)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-05-27"
+    }
+   ],
+   "asOf": "D&D 2024 System Reference Document 5.2",
+   "note": "For the 289 monsters with one clear highest ability score, which of the six it is. Brawn wins: Strength tops more than half of them, and only a handful are cleverest at Intelligence.",
+   "deck": "Random",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-40ba06b6",
+   "cat": "Science & nature",
+   "sub": "Exoplanets",
+   "q": "A system size’s share of known exoplanets",
+   "pool": "Planets in its system",
+   "total": 5288,
+   "items": [
+    {
+     "n": "1 (alone)",
+     "v": 3167,
+     "p": 59.89
+    },
+    {
+     "n": "2",
+     "v": 1178,
+     "p": 22.28
+    },
+    {
+     "n": "3",
+     "v": 501,
+     "p": 9.47
+    },
+    {
+     "n": "4",
+     "v": 264,
+     "p": 4.99
+    },
+    {
+     "n": "5",
+     "v": 115,
+     "p": 2.17
+    },
+    {
+     "n": "6",
+     "v": 48,
+     "p": 0.91
+    },
+    {
+     "n": "7",
+     "v": 7,
+     "p": 0.13
+    },
+    {
+     "n": "8",
+     "v": 8,
+     "p": 0.15
+    }
+   ],
+   "src": [
+    {
+     "name": "Open Exoplanet Catalogue tables (Hanno Rein), confirmed planets",
+     "url": "https://github.com/OpenExoplanetCatalogue/oec_tables"
+    }
+   ],
+   "asOf": "Open Exoplanet Catalogue, confirmed planets up to 2023",
+   "note": "The 5,288 confirmed exoplanets, grouped by how many planets are known in their star system. Most are the only planet found around their star; just two systems, TRAPPIST-1 and Kepler-90, have seven or more.",
+   "deck": "Nature",
+   "diff": "hard",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
+  },
+  {
+   "id": "ov-086421bb",
+   "cat": "Science & nature",
+   "sub": "Human body",
+   "q": "A body part’s share of your 206 bones",
+   "pool": "Body part",
+   "total": 206,
+   "items": [
+    {
+     "n": "Hands and wrists",
+     "v": 54,
+     "p": 26.21
+    },
+    {
+     "n": "Feet and ankles",
+     "v": 52,
+     "p": 25.24
+    },
+    {
+     "n": "Spine",
+     "v": 26,
+     "p": 12.62
+    },
+    {
+     "n": "Ribs",
+     "v": 24,
+     "p": 11.65
+    },
+    {
+     "n": "Skull",
+     "v": 22,
+     "p": 10.68
+    },
+    {
+     "n": "Legs",
+     "v": 8,
+     "p": 3.88
+    },
+    {
+     "n": "Arms",
+     "v": 6,
+     "p": 2.91
+    },
+    {
+     "n": "Ear bones",
+     "v": 6,
+     "p": 2.91
+    },
+    {
+     "n": "Shoulders",
+     "v": 4,
+     "p": 1.94
+    },
+    {
+     "n": "Hips",
+     "v": 2,
+     "p": 0.97
+    },
+    {
+     "n": "Breastbone",
+     "v": 1,
+     "p": 0.49
+    },
+    {
+     "n": "Hyoid",
+     "v": 1,
+     "p": 0.49
+    }
+   ],
+   "src": [
+    {
+     "name": "Wikipedia: List of bones of the human skeleton (via Wikiwand)",
+     "url": "https://www.wikiwand.com/en/articles/Human_bones"
+    }
+   ],
+   "asOf": "Typical adult skeleton",
+   "note": "How the 206 bones of a typical adult are spread around the body (legs = thigh, kneecap, shin and calf bones; arms = upper arm and forearm). Over half are in the hands and feet.",
+   "deck": "Life",
+   "diff": "medium",
+   "structure": "partition",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "02:10"
   }
  ],
  "aliases": {
@@ -8405,7 +9372,9 @@
    "The sixties",
    "the 60s",
    "1960-69",
-   "'60s"
+   "'60s",
+   "sixties",
+   "the sixties"
   ],
   "1970s": [
    "70s",
@@ -8413,7 +9382,8 @@
    "1970",
    "the 70s",
    "1970-79",
-   "'70s"
+   "'70s",
+   "seventies"
   ],
   "1980s": [
    "80s",
@@ -8421,7 +9391,8 @@
    "1980",
    "the 80s",
    "1980-89",
-   "'80s"
+   "'80s",
+   "eighties"
   ],
   "1990s": [
    "90s",
@@ -8429,7 +9400,8 @@
    "1990",
    "the 90s",
    "1990-99",
-   "'90s"
+   "'90s",
+   "nineties"
   ],
   "2000s": [
    "00s",
@@ -8438,7 +9410,8 @@
    "2000",
    "Aughts",
    "2000-09",
-   "the 2000s"
+   "the 2000s",
+   "noughties"
   ],
   "2010s": [
    "10s",
@@ -8900,18 +9873,23 @@
   ],
   "Indonesia": [
    "Indonesian",
-   "RI"
+   "RI",
+   "Indonesa",
+   "IDN"
   ],
   "Australia": [
    "Aus",
    "Oz",
-   "Aussie"
+   "Aussie",
+   "AUS"
   ],
   "Brazil": [
-   "Brasil"
+   "Brasil",
+   "BRA"
   ],
   "Mexico": [
-   "México"
+   "México",
+   "MEX"
   ],
   "Madagascar": [
    "Madagasgar",
@@ -8919,24 +9897,32 @@
   ],
   "China": [
    "PRC",
-   "People's Republic of China"
+   "People's Republic of China",
+   "People’s Republic of China",
+   "CHN"
   ],
   "Philippines": [
    "The Philippines",
    "Phillipines",
-   "Philipines"
+   "Philipines",
+   "PHL"
   ],
   "United States": [
    "USA",
    "US",
    "America",
-   "United States of America"
+   "United States of America",
+   "U.S.",
+   "U.S.A.",
+   "the US",
+   "the States"
   ],
   "Peru": [
    "Perú"
   ],
   "Argentina": [
-   "Argentine"
+   "Argentine",
+   "ARG"
   ],
   "Papua New Guinea": [
    "PNG",
@@ -8946,10 +9932,12 @@
    "Abyssinia"
   ],
   "Colombia": [
-   "Columbia"
+   "Columbia",
+   "COL"
   ],
   "India": [
-   "Bharat"
+   "Bharat",
+   "IND"
   ],
   "Asia": [
    "Asian"
@@ -9418,7 +10406,10 @@
    "humanlike",
    "human",
    "anthropomorphic",
-   "bipedal"
+   "bipedal",
+   "Humanoids",
+   "Humans",
+   "People"
   ],
   "Wings": [
    "winged",
@@ -9435,7 +10426,12 @@
   "Arms": [
    "arm",
    "brachial",
-   "head and arms"
+   "head and arms",
+   "Arm",
+   "Humerus",
+   "Radius",
+   "Ulna",
+   "Forearm"
   ],
   "Fish": [
    "fins",
@@ -9612,7 +10608,8 @@
    "fifties",
    "1957-59",
    "the 50s",
-   "'50s"
+   "'50s",
+   "1950"
   ],
   "Chocolate": [
    "choc",
@@ -9659,6 +10656,365 @@
   ],
   "Walnut": [
    "walnuts"
+  ],
+  "United Kingdom": [
+   "UK",
+   "U.K.",
+   "Britain",
+   "Great Britain",
+   "GB",
+   "England"
+  ],
+  "Canada": [
+   "CAN"
+  ],
+  "France": [
+   "FRA"
+  ],
+  "Russia": [
+   "Russian Federation",
+   "RUS"
+  ],
+  "Germany": [
+   "Deutschland",
+   "GER",
+   "DEU"
+  ],
+  "Italy": [
+   "Italia",
+   "ITA"
+  ],
+  "Japan": [
+   "JPN",
+   "Nippon"
+  ],
+  "South Korea": [
+   "Korea",
+   "Republic of Korea",
+   "S Korea",
+   "S. Korea",
+   "ROK"
+  ],
+  "Panama": [
+   "Panamá",
+   "PAN"
+  ],
+  "Liberia": [
+   "LBR"
+  ],
+  "Marshall Islands": [
+   "Marshalls",
+   "Republic of the Marshall Islands",
+   "Marshal Islands"
+  ],
+  "Singapore": [
+   "SGP"
+  ],
+  "Hong Kong": [
+   "HK",
+   "Hongkong"
+  ],
+  "Greenland": [
+   "Kalaallit Nunaat"
+  ],
+  "Norway": [
+   "Norge",
+   "NOR"
+  ],
+  "New Zealand": [
+   "NZ",
+   "Aotearoa"
+  ],
+  "Greece": [
+   "Hellas",
+   "GRE"
+  ],
+  "South Africa": [
+   "RSA",
+   "SA"
+  ],
+  "1940s": [
+   "40s",
+   "forties",
+   "1940"
+  ],
+  "1920s": [
+   "20s",
+   "twenties",
+   "1920"
+  ],
+  "1930s": [
+   "30s",
+   "thirties",
+   "1930"
+  ],
+  "1910s": [
+   "1910",
+   "teens"
+  ],
+  "1840s": [
+   "1840"
+  ],
+  "1890s": [
+   "1890"
+  ],
+  "Beast": [
+   "Beasts",
+   "Animal",
+   "Animals"
+  ],
+  "Monstrosity": [
+   "Monstrosities",
+   "Monster",
+   "Monstrous"
+  ],
+  "Fiend": [
+   "Fiends",
+   "Demon",
+   "Devil",
+   "Demons and devils"
+  ],
+  "Undead": [
+   "Zombie",
+   "Skeleton",
+   "Undeads"
+  ],
+  "Elemental": [
+   "Elementals"
+  ],
+  "Fey": [
+   "Fae",
+   "Fairy",
+   "Faerie",
+   "Fairies"
+  ],
+  "Celestial": [
+   "Celestials",
+   "Angel"
+  ],
+  "Construct": [
+   "Constructs",
+   "Golem"
+  ],
+  "Giant": [
+   "Giants"
+  ],
+  "Aberration": [
+   "Aberrations",
+   "Abberation"
+  ],
+  "Plant": [
+   "Plants"
+  ],
+  "Ooze": [
+   "Oozes",
+   "Slime"
+  ],
+  "Unaligned": [
+   "No alignment",
+   "None"
+  ],
+  "Neutral": [
+   "True Neutral",
+   "True neutral",
+   "N"
+  ],
+  "Chaotic Evil": [
+   "CE",
+   "Chaotic evil"
+  ],
+  "Lawful Evil": [
+   "LE",
+   "Lawful evil"
+  ],
+  "Neutral Evil": [
+   "NE",
+   "Neutral evil"
+  ],
+  "Lawful Good": [
+   "LG",
+   "Lawful good"
+  ],
+  "Chaotic Good": [
+   "CG",
+   "Chaotic good"
+  ],
+  "Chaotic Neutral": [
+   "CN",
+   "Chaotic neutral"
+  ],
+  "Neutral Good": [
+   "NG",
+   "Neutral good"
+  ],
+  "Lawful Neutral": [
+   "LN",
+   "Lawful neutral"
+  ],
+  "Large": [
+   "L",
+   "Big"
+  ],
+  "Medium": [
+   "M",
+   "Medium-sized"
+  ],
+  "Huge": [
+   "H"
+  ],
+  "Tiny": [
+   "T"
+  ],
+  "Small": [
+   "S"
+  ],
+  "Gargantuan": [
+   "G",
+   "Gargantua",
+   "Garguantuan"
+  ],
+  "Strength": [
+   "STR",
+   "Str",
+   "Strenght"
+  ],
+  "Dexterity": [
+   "DEX",
+   "Dex",
+   "Agility"
+  ],
+  "Constitution": [
+   "CON",
+   "Con",
+   "Stamina"
+  ],
+  "Charisma": [
+   "CHA",
+   "Cha"
+  ],
+  "Wisdom": [
+   "WIS",
+   "Wis"
+  ],
+  "Intelligence": [
+   "INT",
+   "Int",
+   "Intellegence"
+  ],
+  "1 (alone)": [
+   "1",
+   "One",
+   "Alone",
+   "Single",
+   "Single planet",
+   "1 planet",
+   "On its own"
+  ],
+  "2": [
+   "Two",
+   "2 planets",
+   "Pair"
+  ],
+  "3": [
+   "Three",
+   "3 planets"
+  ],
+  "4": [
+   "Four",
+   "4 planets"
+  ],
+  "5": [
+   "Five",
+   "5 planets"
+  ],
+  "6": [
+   "Six",
+   "6 planets"
+  ],
+  "7": [
+   "Seven",
+   "7 planets",
+   "TRAPPIST-1"
+  ],
+  "8": [
+   "Eight",
+   "8 planets",
+   "Kepler-90"
+  ],
+  "Hands and wrists": [
+   "Hands",
+   "Hand",
+   "Wrists",
+   "Wrist",
+   "Fingers",
+   "Carpals",
+   "Metacarpals"
+  ],
+  "Feet and ankles": [
+   "Feet",
+   "Foot",
+   "Ankles",
+   "Ankle",
+   "Toes",
+   "Tarsals",
+   "Metatarsals"
+  ],
+  "Spine": [
+   "Backbone",
+   "Vertebrae",
+   "Vertebral column",
+   "Spinal column",
+   "Back"
+  ],
+  "Ribs": [
+   "Rib cage",
+   "Ribcage",
+   "Rib"
+  ],
+  "Skull": [
+   "Head",
+   "Cranium",
+   "Skull and face",
+   "Face"
+  ],
+  "Legs": [
+   "Leg",
+   "Femur",
+   "Thigh",
+   "Shin",
+   "Kneecap",
+   "Patella",
+   "Tibia",
+   "Fibula"
+  ],
+  "Ear bones": [
+   "Ears",
+   "Ear",
+   "Ossicles",
+   "Hammer anvil stirrup",
+   "Middle ear"
+  ],
+  "Shoulders": [
+   "Shoulder",
+   "Collarbone",
+   "Clavicle",
+   "Shoulder blade",
+   "Scapula"
+  ],
+  "Hips": [
+   "Hip",
+   "Pelvis",
+   "Hip bones"
+  ],
+  "Breastbone": [
+   "Sternum",
+   "Breast bone",
+   "Chest bone"
+  ],
+  "Hyoid": [
+   "Hyoid bone",
+   "Throat bone",
+   "Tongue bone"
   ]
  }
 }
