@@ -256,6 +256,44 @@
     "Coastline: Canada excluded on purpose (26% alone) and stated in the question",
     "Wikipedia direct fetch was not answered in time; used the Wikiwand copy of the same article"
    ]
+  },
+  {
+   "time": "2026-12-22 03:10 PST",
+   "sources": [
+    {
+     "name": "TidyTuesday 2023-02-21 Bob Ross paintings (colours) plus FiveThirtyEight bob-ross elements-by-episode.csv",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-02-21"
+    },
+    {
+     "name": "TidyTuesday 2021-05-25 Mario Kart 64 world records (mkwrs.com)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-05-25"
+    },
+    {
+     "name": "TidyTuesday 2019-07-02 media franchise revenues (Wikipedia highest-grossing media franchises)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-07-02"
+    },
+    {
+     "name": "Web: ESPNcricinfo Test results summary; FAOSTAT 2024 crop production (banana, avocado, cocoa) via statisticsoftheworld.com",
+     "url": "https://www.espncricinfo.com/records/results-summary-283877"
+    }
+   ],
+   "added": 11,
+   "by_cat": {
+    "Art & culture": 2,
+    "Games & play": 2,
+    "Money & work": 1,
+    "TV, film & music": 2,
+    "Sport": 1,
+    "Food & drink": 3
+   },
+   "skipped": [
+    "TidyTuesday 2021-11-23 Doctor Who (revived era only): Doctor share of episodes has only 5 answers; writer and director shares have nothing within 2 points of 10% (Moffat 23.8%, Chibnall 14.6%, Davies 14.0%, then Gatiss 5.5%)",
+    "Mario Kart 64: player and country shares of records left out – players are obscure handles and country shares have nothing near 10%",
+    "Bob Ross palette size (10 colours = 10.9% of paintings) – dropped to avoid a third Bob Ross question",
+    "Test matches played per team – near-duplicate of the Test wins question",
+    "Bee colonies (TidyTuesday 2022-01-11) downloaded but not used, to keep to four source groups; OWID grapher and catalogue hosts are blocked from this session, so FAOSTAT figures came via statisticsoftheworld.com",
+    "Cocoa: bank has a craft-chocolate bean-origin question (different subject and answer list), flagged for the final review"
+   ]
   }
  ],
  "questions": [
@@ -7926,6 +7964,952 @@
    "added": "2026-12-22",
    "status": "pending",
    "run": "02:10"
+  },
+  {
+   "id": "ov-434d029e",
+   "cat": "Art & culture",
+   "sub": "Painting",
+   "q": "A paint’s share of the colours Bob Ross used",
+   "pool": "Paint colour",
+   "structure": "partition",
+   "total": 4274,
+   "items": [
+    {
+     "n": "Titanium White",
+     "v": 400,
+     "p": 9.36
+    },
+    {
+     "n": "Alizarin Crimson",
+     "v": 380,
+     "p": 8.89
+    },
+    {
+     "n": "Van Dyke Brown",
+     "v": 371,
+     "p": 8.68
+    },
+    {
+     "n": "Cadmium Yellow",
+     "v": 346,
+     "p": 8.1
+    },
+    {
+     "n": "Yellow Ochre",
+     "v": 327,
+     "p": 7.65
+    },
+    {
+     "n": "Phthalo Blue",
+     "v": 323,
+     "p": 7.56
+    },
+    {
+     "n": "Bright Red",
+     "v": 321,
+     "p": 7.51
+    },
+    {
+     "n": "Midnight Black",
+     "v": 317,
+     "p": 7.42
+    },
+    {
+     "n": "Sap Green",
+     "v": 306,
+     "p": 7.16
+    },
+    {
+     "n": "Indian Yellow",
+     "v": 292,
+     "p": 6.83
+    },
+    {
+     "n": "Dark Sienna",
+     "v": 290,
+     "p": 6.79
+    },
+    {
+     "n": "Prussian Blue",
+     "v": 263,
+     "p": 6.15
+    },
+    {
+     "n": "Phthalo Green",
+     "v": 116,
+     "p": 2.71
+    },
+    {
+     "n": "Black Gesso",
+     "v": 101,
+     "p": 2.36
+    },
+    {
+     "n": "Burnt Umber",
+     "v": 55,
+     "p": 1.29
+    },
+    {
+     "n": "Liquid Clear",
+     "v": 51,
+     "p": 1.19
+    },
+    {
+     "n": "Liquid Black",
+     "v": 14,
+     "p": 0.33
+    },
+    {
+     "n": "Indian Red",
+     "v": 1,
+     "p": 0.02
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2023-02-21 Bob Ross paintings (Jared Wilber’s Bob Ross colour data)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2023/2023-02-21"
+    }
+   ],
+   "asOf": "The Joy of Painting, 1983–1994",
+   "note": "Every colour picked across all 403 paintings on The Joy of Painting, each painting counting each paint once (4,274 picks). Most paintings used 10–13 colours; Titanium White was used in all but a handful.",
+   "deck": "Object",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-293df00f",
+   "cat": "Art & culture",
+   "sub": "Painting",
+   "q": "A feature’s share of Bob Ross paintings",
+   "pool": "Painting feature",
+   "structure": "poll",
+   "total": 403,
+   "items": [
+    {
+     "n": "Trees",
+     "v": 361,
+     "p": 89.58
+    },
+    {
+     "n": "Clouds",
+     "v": 179,
+     "p": 44.42
+    },
+    {
+     "n": "Mountains",
+     "v": 161,
+     "p": 39.95
+    },
+    {
+     "n": "A lake",
+     "v": 143,
+     "p": 35.48
+    },
+    {
+     "n": "A river",
+     "v": 126,
+     "p": 31.27
+    },
+    {
+     "n": "Snow",
+     "v": 75,
+     "p": 18.61
+    },
+    {
+     "n": "A cabin",
+     "v": 69,
+     "p": 17.12
+    },
+    {
+     "n": "A path",
+     "v": 49,
+     "p": 12.16
+    },
+    {
+     "n": "The sun",
+     "v": 40,
+     "p": 9.93
+    },
+    {
+     "n": "A waterfall",
+     "v": 39,
+     "p": 9.68
+    },
+    {
+     "n": "The ocean",
+     "v": 36,
+     "p": 8.93
+    },
+    {
+     "n": "A beach",
+     "v": 27,
+     "p": 6.7
+    },
+    {
+     "n": "A fence",
+     "v": 24,
+     "p": 5.96
+    },
+    {
+     "n": "A barn",
+     "v": 17,
+     "p": 4.22
+    },
+    {
+     "n": "Flowers",
+     "v": 12,
+     "p": 2.98
+    },
+    {
+     "n": "Palm trees",
+     "v": 9,
+     "p": 2.23
+    }
+   ],
+   "src": [
+    {
+     "name": "FiveThirtyEight, “A Statistical Analysis of the Work of Bob Ross” (elements-by-episode.csv)",
+     "url": "https://github.com/fivethirtyeight/data/tree/master/bob-ross"
+    }
+   ],
+   "asOf": "The Joy of Painting, 1983–1994",
+   "note": "Share of the 403 Joy of Painting episodes whose painting shows each thing, as tagged by FiveThirtyEight; most paintings show several, so shares add up to more than 100%. Nine in ten have a tree, but the moon appears just three times.",
+   "deck": "Object",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-508025a1",
+   "cat": "Games & play",
+   "sub": "Video games",
+   "q": "A track’s share of Mario Kart 64 world records",
+   "pool": "Mario Kart 64 track",
+   "structure": "partition",
+   "total": 2334,
+   "items": [
+    {
+     "n": "Wario Stadium",
+     "v": 201,
+     "p": 8.61
+    },
+    {
+     "n": "Toad's Turnpike",
+     "v": 196,
+     "p": 8.4
+    },
+    {
+     "n": "Frappe Snowland",
+     "v": 180,
+     "p": 7.71
+    },
+    {
+     "n": "D.K.'s Jungle Parkway",
+     "v": 180,
+     "p": 7.71
+    },
+    {
+     "n": "Rainbow Road",
+     "v": 179,
+     "p": 7.67
+    },
+    {
+     "n": "Kalimari Desert",
+     "v": 169,
+     "p": 7.24
+    },
+    {
+     "n": "Mario Raceway",
+     "v": 160,
+     "p": 6.86
+    },
+    {
+     "n": "Yoshi Valley",
+     "v": 160,
+     "p": 6.86
+    },
+    {
+     "n": "Royal Raceway",
+     "v": 149,
+     "p": 6.38
+    },
+    {
+     "n": "Choco Mountain",
+     "v": 148,
+     "p": 6.34
+    },
+    {
+     "n": "Luigi Raceway",
+     "v": 147,
+     "p": 6.3
+    },
+    {
+     "n": "Sherbet Land",
+     "v": 143,
+     "p": 6.13
+    },
+    {
+     "n": "Koopa Troopa Beach",
+     "v": 89,
+     "p": 3.81
+    },
+    {
+     "n": "Banshee Boardwalk",
+     "v": 83,
+     "p": 3.56
+    },
+    {
+     "n": "Moo Moo Farm",
+     "v": 81,
+     "p": 3.47
+    },
+    {
+     "n": "Bowser's Castle",
+     "v": 69,
+     "p": 2.96
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2021-05-25 Mario Kart 64 world records (mkwrs.com)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-05-25"
+    }
+   ],
+   "asOf": "1997 to February 2021",
+   "note": "Every time-trial world record set on the 16 tracks of the 1996 N64 game, single-lap and three-lap, with and without shortcuts (2,334 records). Wario Stadium has seen the most records broken; Bowser’s Castle the fewest.",
+   "deck": "Object",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-f6ed32c2",
+   "cat": "Money & work",
+   "sub": "Entertainment",
+   "q": "A revenue stream’s share of the biggest media franchises’ earnings",
+   "pool": "Revenue stream",
+   "structure": "partition",
+   "total": 1522.2,
+   "items": [
+    {
+     "n": "Merchandise and licensing",
+     "v": 852.6,
+     "p": 56.01
+    },
+    {
+     "n": "Video games and games",
+     "v": 303.9,
+     "p": 19.97
+    },
+    {
+     "n": "Box office",
+     "v": 135.5,
+     "p": 8.9
+    },
+    {
+     "n": "Comics and manga",
+     "v": 121.9,
+     "p": 8.01
+    },
+    {
+     "n": "Home video",
+     "v": 50.1,
+     "p": 3.29
+    },
+    {
+     "n": "TV",
+     "v": 22.4,
+     "p": 1.47
+    },
+    {
+     "n": "Book sales",
+     "v": 19.7,
+     "p": 1.29
+    },
+    {
+     "n": "Music",
+     "v": 16.1,
+     "p": 1.06
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2019-07-02 media franchise revenues (Wikipedia: List of highest-grossing media franchises)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-07-02"
+    }
+   ],
+   "asOf": "Lifetime totals, as listed in 2019",
+   "note": "Lifetime earnings of the 103 highest-grossing media franchises (about $1.5 trillion in all). Merchandise brings in more than games, films and comics put together.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-dfb407c8",
+   "cat": "TV, film & music",
+   "sub": "Franchises",
+   "q": "A franchise’s share of the 10 biggest franchises’ earnings",
+   "pool": "Media franchise",
+   "structure": "partition",
+   "total": 581.5,
+   "items": [
+    {
+     "n": "Pokémon",
+     "v": 90.9,
+     "p": 15.63
+    },
+    {
+     "n": "Hello Kitty",
+     "v": 80.0,
+     "p": 13.76
+    },
+    {
+     "n": "Winnie the Pooh",
+     "v": 74.5,
+     "p": 12.81
+    },
+    {
+     "n": "Mickey Mouse & Friends",
+     "v": 69.7,
+     "p": 11.99
+    },
+    {
+     "n": "Star Wars",
+     "v": 63.0,
+     "p": 10.83
+    },
+    {
+     "n": "Anpanman",
+     "v": 60.1,
+     "p": 10.33
+    },
+    {
+     "n": "Disney Princess",
+     "v": 44.0,
+     "p": 7.57
+    },
+    {
+     "n": "Mario",
+     "v": 35.0,
+     "p": 6.02
+    },
+    {
+     "n": "Shōnen Jump / Jump Comics",
+     "v": 33.2,
+     "p": 5.71
+    },
+    {
+     "n": "Marvel Cinematic Universe",
+     "v": 31.0,
+     "p": 5.33
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2019-07-02 media franchise revenues (Wikipedia: List of highest-grossing media franchises)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-07-02"
+    }
+   ],
+   "asOf": "Lifetime totals, as listed in 2019",
+   "note": "Lifetime earnings from everything – films, games, toys, comics – for the ten highest-grossing media franchises (about $582 billion together). Japan’s Anpanman, a superhero made of bread, out-earns Disney Princess and Mario.",
+   "deck": "Object",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-e6370762",
+   "cat": "Games & play",
+   "sub": "Video games",
+   "q": "Video games’ share of a franchise’s earnings",
+   "pool": "Media franchise",
+   "structure": "partition",
+   "total": 100,
+   "items": [
+    {
+     "n": "Mario",
+     "v": 85.7,
+     "p": 85.7
+    },
+    {
+     "n": "Sonic the Hedgehog",
+     "v": 85.6,
+     "p": 85.6
+    },
+    {
+     "n": "Yu-Gi-Oh!",
+     "v": 61.0,
+     "p": 61.0
+    },
+    {
+     "n": "Minecraft",
+     "v": 40.0,
+     "p": 40.0
+    },
+    {
+     "n": "Pokémon",
+     "v": 29.7,
+     "p": 29.7
+    },
+    {
+     "n": "Dragon Ball",
+     "v": 27.3,
+     "p": 27.3
+    },
+    {
+     "n": "Digimon",
+     "v": 8.6,
+     "p": 8.6
+    },
+    {
+     "n": "Naruto",
+     "v": 6.8,
+     "p": 6.8
+    },
+    {
+     "n": "Star Wars",
+     "v": 6.3,
+     "p": 6.3
+    },
+    {
+     "n": "Spider-Man",
+     "v": 5.3,
+     "p": 5.3
+    },
+    {
+     "n": "Harry Potter",
+     "v": 3.6,
+     "p": 3.6
+    },
+    {
+     "n": "James Bond",
+     "v": 2.5,
+     "p": 2.5
+    },
+    {
+     "n": "Angry Birds",
+     "v": 1.2,
+     "p": 1.2
+    },
+    {
+     "n": "The Lord of the Rings",
+     "v": 0.3,
+     "p": 0.3
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2019-07-02 media franchise revenues (Wikipedia: List of highest-grossing media franchises)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-07-02"
+    }
+   ],
+   "asOf": "Lifetime totals, as listed in 2019",
+   "note": "How much of each franchise’s lifetime earnings came from video games (card games such as Yu-Gi-Oh! count as games too). Pokémon makes about two-thirds of its money from merchandise, not games; Angry Birds began as a phone game but has made almost all its money from toys and licensing.",
+   "deck": "World",
+   "diff": "hard",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-a134c4f3",
+   "cat": "TV, film & music",
+   "sub": "Franchises",
+   "q": "A medium’s share of where the biggest franchises began",
+   "pool": "Original medium",
+   "structure": "partition",
+   "total": 103,
+   "items": [
+    {
+     "n": "Video game",
+     "v": 27,
+     "p": 26.21
+    },
+    {
+     "n": "Cartoon or animated film",
+     "v": 21,
+     "p": 20.39
+    },
+    {
+     "n": "Manga",
+     "v": 17,
+     "p": 16.5
+    },
+    {
+     "n": "Book or novel",
+     "v": 10,
+     "p": 9.71
+    },
+    {
+     "n": "Live-action TV series",
+     "v": 7,
+     "p": 6.8
+    },
+    {
+     "n": "Comic book or strip",
+     "v": 7,
+     "p": 6.8
+    },
+    {
+     "n": "Live-action film",
+     "v": 5,
+     "p": 4.85
+    },
+    {
+     "n": "Anime",
+     "v": 3,
+     "p": 2.91
+    },
+    {
+     "n": "Greeting card",
+     "v": 2,
+     "p": 1.94
+    },
+    {
+     "n": "Digital pet",
+     "v": 2,
+     "p": 1.94
+    }
+   ],
+   "src": [
+    {
+     "name": "TidyTuesday 2019-07-02 media franchise revenues (Wikipedia: List of highest-grossing media franchises)",
+     "url": "https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-07-02"
+    }
+   ],
+   "asOf": "As listed in 2019",
+   "note": "Where each of the 103 highest-grossing media franchises started out. Video games are the most common birthplace; Care Bears and Strawberry Shortcake both began on greetings cards, and Digimon and Tamagotchi as digital pets.",
+   "deck": "Random",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-5ef47fca",
+   "cat": "Sport",
+   "sub": "Cricket",
+   "q": "A team’s share of all men’s Test match wins",
+   "pool": "Test team",
+   "structure": "partition",
+   "total": 1804,
+   "items": [
+    {
+     "n": "Australia",
+     "v": 422,
+     "p": 23.39
+    },
+    {
+     "n": "England",
+     "v": 403,
+     "p": 22.34
+    },
+    {
+     "n": "South Africa",
+     "v": 188,
+     "p": 10.42
+    },
+    {
+     "n": "West Indies",
+     "v": 185,
+     "p": 10.25
+    },
+    {
+     "n": "India",
+     "v": 183,
+     "p": 10.14
+    },
+    {
+     "n": "Pakistan",
+     "v": 151,
+     "p": 8.37
+    },
+    {
+     "n": "New Zealand",
+     "v": 121,
+     "p": 6.71
+    },
+    {
+     "n": "Sri Lanka",
+     "v": 107,
+     "p": 5.93
+    },
+    {
+     "n": "Bangladesh",
+     "v": 23,
+     "p": 1.27
+    },
+    {
+     "n": "Zimbabwe",
+     "v": 14,
+     "p": 0.78
+    },
+    {
+     "n": "Afghanistan",
+     "v": 4,
+     "p": 0.22
+    },
+    {
+     "n": "Ireland",
+     "v": 3,
+     "p": 0.17
+    }
+   ],
+   "src": [
+    {
+     "name": "ESPNcricinfo: Results summary in Test matches",
+     "url": "https://www.espncricinfo.com/records/results-summary-283877"
+    }
+   ],
+   "asOf": "All Tests 1877–2025",
+   "note": "All 1,804 men’s Test matches that ended in a win (draws and ties left out), from the first Test in 1877 to 2025. Australia have won almost half the Tests they have played; England have played the most.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-ec6bbddb",
+   "cat": "Food & drink",
+   "sub": "Crops",
+   "q": "A country’s share of the world’s bananas",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 139413685,
+   "items": [
+    {
+     "n": "India",
+     "v": 37614362,
+     "p": 26.98
+    },
+    {
+     "n": "China",
+     "v": 11759700,
+     "p": 8.44
+    },
+    {
+     "n": "Indonesia",
+     "v": 9260387,
+     "p": 6.64
+    },
+    {
+     "n": "Ecuador",
+     "v": 7585653,
+     "p": 5.44
+    },
+    {
+     "n": "Brazil",
+     "v": 7046345,
+     "p": 5.05
+    },
+    {
+     "n": "Nigeria",
+     "v": 6907142,
+     "p": 4.95
+    },
+    {
+     "n": "Philippines",
+     "v": 5641130,
+     "p": 4.05
+    },
+    {
+     "n": "Angola",
+     "v": 5213106,
+     "p": 3.74
+    },
+    {
+     "n": "Tanzania",
+     "v": 3269970,
+     "p": 2.35
+    },
+    {
+     "n": "Guatemala",
+     "v": 2843487,
+     "p": 2.04
+    }
+   ],
+   "src": [
+    {
+     "name": "FAOSTAT 2024 via Statistics of the World (Banana production by country)",
+     "url": "https://statisticsoftheworld.com/banana-production-by-country"
+    },
+    {
+     "name": "FAO, FAOSTAT: Crops and livestock products",
+     "url": "https://www.fao.org/faostat/en/#data/QCL"
+    }
+   ],
+   "asOf": "2024",
+   "note": "Bananas grown in 2024 (139 million tonnes, not counting plantains). India grows more than China, Indonesia and Ecuador put together.",
+   "deck": "World",
+   "diff": "easy",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-9c61c452",
+   "cat": "Food & drink",
+   "sub": "Crops",
+   "q": "A country’s share of the world’s avocados",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 11226086,
+   "items": [
+    {
+     "n": "Mexico",
+     "v": 2761328,
+     "p": 24.6
+    },
+    {
+     "n": "Colombia",
+     "v": 1267757,
+     "p": 11.29
+    },
+    {
+     "n": "Dominican Republic",
+     "v": 1225409,
+     "p": 10.92
+    },
+    {
+     "n": "Peru",
+     "v": 919602,
+     "p": 8.19
+    },
+    {
+     "n": "Indonesia",
+     "v": 919509,
+     "p": 8.19
+    },
+    {
+     "n": "Kenya",
+     "v": 585000,
+     "p": 5.21
+    },
+    {
+     "n": "Brazil",
+     "v": 427457,
+     "p": 3.81
+    },
+    {
+     "n": "Israel",
+     "v": 246971,
+     "p": 2.2
+    },
+    {
+     "n": "Ethiopia",
+     "v": 201892,
+     "p": 1.8
+    },
+    {
+     "n": "Haiti",
+     "v": 197249,
+     "p": 1.76
+    }
+   ],
+   "src": [
+    {
+     "name": "FAOSTAT 2024 via Statistics of the World (Avocado production by country)",
+     "url": "https://statisticsoftheworld.com/avocado-production-by-country"
+    },
+    {
+     "name": "FAO, FAOSTAT: Crops and livestock products",
+     "url": "https://www.fao.org/faostat/en/#data/QCL"
+    }
+   ],
+   "asOf": "2024",
+   "note": "Avocados grown in 2024 (11.2 million tonnes). Mexico grows about a quarter; the tiny Dominican Republic grows more than Peru.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
+  },
+  {
+   "id": "ov-49a9c3fb",
+   "cat": "Food & drink",
+   "sub": "Crops",
+   "q": "A country’s share of the world’s cocoa beans",
+   "pool": "Country",
+   "structure": "partition",
+   "total": 5233245,
+   "items": [
+    {
+     "n": "Côte d'Ivoire",
+     "v": 1890442,
+     "p": 36.12
+    },
+    {
+     "n": "Indonesia",
+     "v": 632702,
+     "p": 12.09
+    },
+    {
+     "n": "Ghana",
+     "v": 530000,
+     "p": 10.13
+    },
+    {
+     "n": "Ecuador",
+     "v": 403699,
+     "p": 7.71
+    },
+    {
+     "n": "Nigeria",
+     "v": 350000,
+     "p": 6.69
+    },
+    {
+     "n": "Cameroon",
+     "v": 320000,
+     "p": 6.11
+    },
+    {
+     "n": "Brazil",
+     "v": 297509,
+     "p": 5.68
+    },
+    {
+     "n": "Peru",
+     "v": 157253,
+     "p": 3.0
+    },
+    {
+     "n": "Sierra Leone",
+     "v": 93750,
+     "p": 1.79
+    },
+    {
+     "n": "Colombia",
+     "v": 67678,
+     "p": 1.29
+    }
+   ],
+   "src": [
+    {
+     "name": "FAOSTAT 2024 via Statistics of the World (Cocoa production by country)",
+     "url": "https://statisticsoftheworld.com/cocoa-production-by-country"
+    },
+    {
+     "name": "FAO, FAOSTAT: Crops and livestock products",
+     "url": "https://www.fao.org/faostat/en/#data/QCL"
+    }
+   ],
+   "asOf": "2024",
+   "note": "Cocoa beans harvested in 2024 (5.2 million tonnes). Côte d’Ivoire alone grows more than a third of the world’s chocolate.",
+   "deck": "World",
+   "diff": "medium",
+   "added": "2026-12-22",
+   "status": "pending",
+   "run": "03:10"
   }
  ],
  "aliases": {
@@ -8378,7 +9362,8 @@
   ],
   "Star Wars": [
    "Lego Star Wars",
-   "SW"
+   "SW",
+   "starwars"
   ],
   "Technic": [
    "Lego Technic",
@@ -8410,7 +9395,8 @@
   "Harry Potter": [
    "Lego Harry Potter",
    "Hogwarts",
-   "Wizarding World"
+   "Wizarding World",
+   "hp"
   ],
   "DC Super Heroes": [
    "DC",
@@ -8898,8 +9884,7 @@
   "Scooby-Dooby-Doo!": [
    "Scooby Dooby Doo",
    "Rooby rooby roo",
-   "Rooby-rooby-roo",
-   "Scooby dooby doo"
+   "Rooby-rooby-roo"
   ],
   "Jeepers!": [
    "Jeepers",
@@ -9021,8 +10006,7 @@
   "Superhero": [
    "Super hero",
    "Superheroes",
-   "Comic book",
-   "Super Hero"
+   "Comic book"
   ],
   "Dramatised true story": [
    "Dramatization",
@@ -9372,9 +10356,7 @@
    "The sixties",
    "the 60s",
    "1960-69",
-   "'60s",
-   "sixties",
-   "the sixties"
+   "'60s"
   ],
   "1970s": [
    "70s",
@@ -9382,8 +10364,7 @@
    "1970",
    "the 70s",
    "1970-79",
-   "'70s",
-   "seventies"
+   "'70s"
   ],
   "1980s": [
    "80s",
@@ -9391,8 +10372,7 @@
    "1980",
    "the 80s",
    "1980-89",
-   "'80s",
-   "eighties"
+   "'80s"
   ],
   "1990s": [
    "90s",
@@ -9400,8 +10380,7 @@
    "1990",
    "the 90s",
    "1990-99",
-   "'90s",
-   "nineties"
+   "'90s"
   ],
   "2000s": [
    "00s",
@@ -9410,8 +10389,7 @@
    "2000",
    "Aughts",
    "2000-09",
-   "the 2000s",
-   "noughties"
+   "the 2000s"
   ],
   "2010s": [
    "10s",
@@ -9875,13 +10853,15 @@
    "Indonesian",
    "RI",
    "Indonesa",
-   "IDN"
+   "IDN",
+   "indo"
   ],
   "Australia": [
    "Aus",
    "Oz",
    "Aussie",
-   "AUS"
+   "aussies",
+   "australian"
   ],
   "Brazil": [
    "Brasil",
@@ -9899,7 +10879,8 @@
    "PRC",
    "People's Republic of China",
    "People’s Republic of China",
-   "CHN"
+   "CHN",
+   "peoples republic of china"
   ],
   "Philippines": [
    "The Philippines",
@@ -9937,7 +10918,8 @@
   ],
   "India": [
    "Bharat",
-   "IND"
+   "IND",
+   "indian"
   ],
   "Asia": [
    "Asian"
@@ -9996,7 +10978,6 @@
   ],
   "Dota 2": [
    "Dota",
-   "DotA",
    "Defense of the Ancients"
   ],
   "Counter-Strike: Global Offensive": [
@@ -10099,9 +11080,7 @@
   "Callisto": [
    "Kallisto"
   ],
-  "Io": [
-   "IO"
-  ],
+  "Io": [],
   "Moon": [
    "The Moon",
    "Luna",
@@ -10167,7 +11146,8 @@
    "comics",
    "Japanese comics",
    "web manga",
-   "4-koma"
+   "4-koma",
+   "manga comics"
   ],
   "Original story": [
    "Original",
@@ -10202,8 +11182,7 @@
    "books"
   ],
   "Bones": [
-   "Studio Bones",
-   "BONES"
+   "Studio Bones"
   ],
   "Madhouse": [
    "Mad House",
@@ -10216,7 +11195,6 @@
   ],
   "Kyoto Animation": [
    "KyoAni",
-   "Kyoani",
    "Kyoto Ani"
   ],
   "J.C.Staff": [
@@ -10427,7 +11405,6 @@
    "arm",
    "brachial",
    "head and arms",
-   "Arm",
    "Humerus",
    "Radius",
    "Ulna",
@@ -10524,7 +11501,6 @@
   "HP": [
    "hit points",
    "health",
-   "Hit Points",
    "life"
   ],
   "Soyuz": [
@@ -10723,7 +11699,9 @@
   ],
   "New Zealand": [
    "NZ",
-   "Aotearoa"
+   "Aotearoa",
+   "black caps",
+   "blackcaps"
   ],
   "Greece": [
    "Hellas",
@@ -10731,7 +11709,8 @@
   ],
   "South Africa": [
    "RSA",
-   "SA"
+   "SA",
+   "proteas"
   ],
   "1940s": [
    "40s",
@@ -10816,40 +11795,31 @@
   ],
   "Neutral": [
    "True Neutral",
-   "True neutral",
    "N"
   ],
   "Chaotic Evil": [
-   "CE",
-   "Chaotic evil"
+   "CE"
   ],
   "Lawful Evil": [
-   "LE",
-   "Lawful evil"
+   "LE"
   ],
   "Neutral Evil": [
-   "NE",
-   "Neutral evil"
+   "NE"
   ],
   "Lawful Good": [
-   "LG",
-   "Lawful good"
+   "LG"
   ],
   "Chaotic Good": [
-   "CG",
-   "Chaotic good"
+   "CG"
   ],
   "Chaotic Neutral": [
-   "CN",
-   "Chaotic neutral"
+   "CN"
   ],
   "Neutral Good": [
-   "NG",
-   "Neutral good"
+   "NG"
   ],
   "Lawful Neutral": [
-   "LN",
-   "Lawful neutral"
+   "LN"
   ],
   "Large": [
    "L",
@@ -10875,30 +11845,24 @@
   ],
   "Strength": [
    "STR",
-   "Str",
    "Strenght"
   ],
   "Dexterity": [
    "DEX",
-   "Dex",
    "Agility"
   ],
   "Constitution": [
    "CON",
-   "Con",
    "Stamina"
   ],
   "Charisma": [
-   "CHA",
-   "Cha"
+   "CHA"
   ],
   "Wisdom": [
-   "WIS",
-   "Wis"
+   "WIS"
   ],
   "Intelligence": [
    "INT",
-   "Int",
    "Intellegence"
   ],
   "1 (alone)": [
@@ -11015,6 +11979,462 @@
    "Hyoid bone",
    "Throat bone",
    "Tongue bone"
-  ]
+  ],
+  "Titanium White": [
+   "white",
+   "titanium",
+   "titanium white paint"
+  ],
+  "Alizarin Crimson": [
+   "alizarin",
+   "crimson",
+   "alizarin crimson red"
+  ],
+  "Van Dyke Brown": [
+   "vandyke brown",
+   "van dyck brown",
+   "van dyke",
+   "brown"
+  ],
+  "Cadmium Yellow": [
+   "cadmium",
+   "yellow",
+   "cad yellow"
+  ],
+  "Yellow Ochre": [
+   "yellow ocher",
+   "ochre",
+   "ocher"
+  ],
+  "Phthalo Blue": [
+   "phthalo",
+   "pthalo blue",
+   "thalo blue",
+   "phthalocyanine blue"
+  ],
+  "Bright Red": [
+   "red"
+  ],
+  "Midnight Black": [
+   "black"
+  ],
+  "Sap Green": [
+   "green",
+   "sapgreen"
+  ],
+  "Indian Yellow": [
+   "indian yellow paint"
+  ],
+  "Dark Sienna": [
+   "sienna",
+   "burnt sienna"
+  ],
+  "Prussian Blue": [
+   "prussian",
+   "blue"
+  ],
+  "Phthalo Green": [
+   "pthalo green",
+   "thalo green",
+   "phthalocyanine green"
+  ],
+  "Black Gesso": [
+   "gesso"
+  ],
+  "Burnt Umber": [
+   "umber"
+  ],
+  "Liquid Clear": [
+   "clear",
+   "liquid white"
+  ],
+  "Liquid Black": [
+   "liquid black paint"
+  ],
+  "Indian Red": [
+   "indian red paint"
+  ],
+  "Trees": [
+   "tree",
+   "happy trees",
+   "happy little trees",
+   "pine trees",
+   "forest"
+  ],
+  "Clouds": [
+   "cloud",
+   "happy clouds",
+   "happy little clouds",
+   "sky"
+  ],
+  "Mountains": [
+   "mountain",
+   "snowy mountain"
+  ],
+  "A lake": [
+   "lake",
+   "lakes",
+   "pond"
+  ],
+  "A river": [
+   "river",
+   "stream",
+   "creek"
+  ],
+  "Snow": [
+   "winter",
+   "snowy"
+  ],
+  "A cabin": [
+   "cabin",
+   "log cabin",
+   "hut",
+   "house"
+  ],
+  "A path": [
+   "path",
+   "trail",
+   "road"
+  ],
+  "The sun": [
+   "sun",
+   "sunset",
+   "sunrise"
+  ],
+  "A waterfall": [
+   "waterfall",
+   "waterfalls",
+   "falls"
+  ],
+  "The ocean": [
+   "ocean",
+   "sea",
+   "seascape"
+  ],
+  "A beach": [
+   "beach",
+   "shore",
+   "coast"
+  ],
+  "A fence": [
+   "fence",
+   "fences"
+  ],
+  "A barn": [
+   "barn",
+   "barns"
+  ],
+  "Flowers": [
+   "flower",
+   "blooms"
+  ],
+  "Palm trees": [
+   "palm tree",
+   "palms",
+   "palm"
+  ],
+  "Wario Stadium": [
+   "wario",
+   "wario stadium track"
+  ],
+  "Toad's Turnpike": [
+   "toads turnpike",
+   "toad turnpike",
+   "toad’s turnpike"
+  ],
+  "Frappe Snowland": [
+   "frappe",
+   "frappé snowland",
+   "frappe snow land"
+  ],
+  "D.K.'s Jungle Parkway": [
+   "dk jungle parkway",
+   "dks jungle parkway",
+   "dk’s jungle parkway",
+   "jungle parkway",
+   "donkey kong jungle parkway"
+  ],
+  "Rainbow Road": [
+   "rainbow",
+   "rainbow rd"
+  ],
+  "Kalimari Desert": [
+   "kalamari desert",
+   "kalimari"
+  ],
+  "Mario Raceway": [
+   "mario race way"
+  ],
+  "Yoshi Valley": [
+   "yoshi"
+  ],
+  "Royal Raceway": [
+   "royal race way",
+   "peach raceway"
+  ],
+  "Choco Mountain": [
+   "chocolate mountain",
+   "choco mtn"
+  ],
+  "Luigi Raceway": [
+   "luigi race way",
+   "luigi circuit"
+  ],
+  "Sherbet Land": [
+   "sherbert land",
+   "sherbet"
+  ],
+  "Koopa Troopa Beach": [
+   "koopa beach",
+   "koopa troopa"
+  ],
+  "Banshee Boardwalk": [
+   "banshee"
+  ],
+  "Moo Moo Farm": [
+   "moo moo",
+   "moomoo farm"
+  ],
+  "Bowser's Castle": [
+   "bowsers castle",
+   "bowser castle",
+   "bowser’s castle"
+  ],
+  "Merchandise and licensing": [
+   "merchandise",
+   "merch",
+   "licensing",
+   "toys",
+   "retail",
+   "merchandising"
+  ],
+  "Video games and games": [
+   "video games",
+   "games",
+   "gaming"
+  ],
+  "Box office": [
+   "films",
+   "movies",
+   "cinema",
+   "film"
+  ],
+  "Comics and manga": [
+   "comics",
+   "manga",
+   "comic books"
+  ],
+  "Home video": [
+   "dvd",
+   "dvds",
+   "home entertainment",
+   "video",
+   "blu-ray"
+  ],
+  "TV": [
+   "television",
+   "tv rights"
+  ],
+  "Book sales": [
+   "books",
+   "novels"
+  ],
+  "Music": [
+   "soundtracks",
+   "records"
+  ],
+  "Pokémon": [
+   "pokemon",
+   "pokeman",
+   "pocket monsters"
+  ],
+  "Hello Kitty": [
+   "kitty",
+   "hello kitty sanrio"
+  ],
+  "Winnie the Pooh": [
+   "winnie-the-pooh",
+   "pooh",
+   "pooh bear",
+   "winnie"
+  ],
+  "Mickey Mouse & Friends": [
+   "mickey mouse",
+   "mickey",
+   "mickey and friends",
+   "mickey mouse and friends"
+  ],
+  "Anpanman": [
+   "anpan man",
+   "soreike! anpanman"
+  ],
+  "Disney Princess": [
+   "disney princesses",
+   "princesses"
+  ],
+  "Mario": [
+   "super mario",
+   "mario bros",
+   "super mario bros"
+  ],
+  "Shōnen Jump / Jump Comics": [
+   "shonen jump",
+   "jump comics",
+   "weekly shonen jump",
+   "shōnen jump"
+  ],
+  "Marvel Cinematic Universe": [
+   "mcu",
+   "marvel",
+   "marvel films"
+  ],
+  "Sonic the Hedgehog": [
+   "sonic"
+  ],
+  "Yu-Gi-Oh!": [
+   "yugioh",
+   "yu-gi-oh",
+   "yu gi oh"
+  ],
+  "Minecraft": [
+   "mine craft"
+  ],
+  "Dragon Ball": [
+   "dragonball",
+   "dragon ball z",
+   "dbz"
+  ],
+  "Digimon": [
+   "digital monsters"
+  ],
+  "Naruto": [
+   "naruto shippuden"
+  ],
+  "Spider-Man": [
+   "spiderman",
+   "spider man"
+  ],
+  "James Bond": [
+   "bond",
+   "007"
+  ],
+  "Angry Birds": [
+   "angrybirds"
+  ],
+  "The Lord of the Rings": [
+   "lord of the rings",
+   "lotr",
+   "middle-earth",
+   "middle earth"
+  ],
+  "Video game": [
+   "video games",
+   "games",
+   "game",
+   "gaming"
+  ],
+  "Book or novel": [
+   "book",
+   "novel",
+   "books",
+   "novels",
+   "literature"
+  ],
+  "Cartoon or animated film": [
+   "cartoon",
+   "animation",
+   "animated film",
+   "animated series",
+   "cartoons"
+  ],
+  "Live-action TV series": [
+   "tv",
+   "tv series",
+   "television",
+   "tv show"
+  ],
+  "Comic book or strip": [
+   "comic",
+   "comics",
+   "comic book",
+   "comic strip"
+  ],
+  "Live-action film": [
+   "film",
+   "movie",
+   "films",
+   "movies"
+  ],
+  "Anime": [
+   "japanese animation",
+   "anime series"
+  ],
+  "Greeting card": [
+   "greetings card",
+   "cards",
+   "greeting cards"
+  ],
+  "Digital pet": [
+   "virtual pet",
+   "toy",
+   "tamagotchi"
+  ],
+  "England": [
+   "eng",
+   "english"
+  ],
+  "West Indies": [
+   "wi",
+   "windies",
+   "west indies cricket"
+  ],
+  "Pakistan": [
+   "pak"
+  ],
+  "Sri Lanka": [
+   "sl",
+   "srilanka"
+  ],
+  "Bangladesh": [
+   "ban",
+   "bd"
+  ],
+  "Zimbabwe": [
+   "zim"
+  ],
+  "Afghanistan": [
+   "afg"
+  ],
+  "Ireland": [
+   "ire"
+  ],
+  "Ecuador": [],
+  "Nigeria": [
+   "naija"
+  ],
+  "Angola": [],
+  "Tanzania": [
+   "united republic of tanzania"
+  ],
+  "Guatemala": [],
+  "Dominican Republic": [
+   "dominican rep",
+   "dr",
+   "dominica republic"
+  ],
+  "Kenya": [],
+  "Israel": [],
+  "Haiti": [],
+  "Côte d'Ivoire": [
+   "ivory coast",
+   "cote divoire",
+   "cote d'ivoire",
+   "côte d’ivoire"
+  ],
+  "Ghana": [],
+  "Cameroon": [
+   "cameroun"
+  ],
+  "Sierra Leone": []
  }
 }
