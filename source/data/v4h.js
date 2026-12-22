@@ -333,3 +333,22 @@ function flagEm(cc){if(!cc)return"";if(cc.startsWith("GB-")){const t={"GB-ENG":"
 const FEC=new Map();function fE(c,name){try{if(!c||!/flag/i.test(c.q||"")||!name)return"";const q=c.did&&DIX[c.did];if(q&&q.pool&&!/country|nation|territor/i.test(q.pool))return"";if(!FEC.has(name))FEC.set(name,flagEm(iso2Of(name)));const f=FEC.get(name);return f?f+" ":""}catch(e){return""}}
 A.endm=()=>{try{if((S.rounds||[]).length)autoReport()}catch(e){}S.rounds=[];S.cur=null;UI.sheet="";S.screen="home";save();render();window.scrollTo(0,0);toast("Match over. Results sent. See you next time!")};
 setTimeout(()=>{try{const _ag=A.again;A.again=function(){try{if((S.rounds||[]).length)autoReport()}catch(e){}const r=_ag.apply(this,arguments);try{toast("Results sent. Rematch on!")}catch(e){}return r}}catch(e){}},0);
+
+/* ---------- Same player, same record: name hints on setup, merge on the handicap screen ---------- */
+function knownNames(){return(LEAGUE||[]).filter(p=>p&&p.name&&(p.rounds||0)>0).map(p=>String(p.name))}
+function nameHint(x){const a=nz(x);if(a.length<2)return"";const K=knownNames();if(K.some(k=>nz(k)===a))return"";let best="",bd=9;for(const k of K){const b=nz(k);if(!b)continue;let d=9;if(b.length>=2&&(a.startsWith(b)||b.startsWith(a)))d=0.5;else if(a.length>=4&&b.length>=4)d=hsLev(a,b);if(d<bd){bd=d;best=k}}return bd<=(a.length>=7?2:1)?best:""}
+function nameHintHtml(i){const x=S.names[i]||"",h=x&&nameHint(x);return h?`<div style="margin:-6px 0 10px 44px;font-size:13px"><span class="mute">Played before as</span> <button class="ghost sm" data-act="nmfix" data-i="${i}" data-n="${esc(h)}" style="min-height:30px;padding:0 10px;width:auto">${esc(h)}?</button></div>`:""}
+A.nmfix=el=>{const i=+el.dataset.i;S.names[i]=el.dataset.n;save();render()};
+document.addEventListener("change",e=>{const f=e.target&&e.target.dataset&&e.target.dataset.f||"";if(f.startsWith("name:")&&S.screen==="setup")render()});
+const lgKey=n=>nz(n).replace(/[^a-z0-9]+/g,"-").slice(0,40)||"player";
+function mergeHtml(){const L=hcapSorted();if(L.length<2)return"";if(!UI.mg)return`<button class="ghost sm" data-act="mgopen" style="width:100%;margin-top:4px">🔗 Same person, two names? Merge them</button>`;
+ const opt=(sel,skipAcc)=>L.filter(p=>!(skipAcc&&p.acc)).map(p=>`<option value="${esc(p.name)}" ${sel===p.name?"selected":""}>${esc(p.name)} (${p.rounds} rounds)</option>`).join("");
+ return`<div class="card"><b>🔗 Merge two players</b><div class="mute" style="font-size:13px;margin:2px 0 8px">The first one’s games move onto the second, and the first name disappears.</div><select data-f="mgfrom" aria-label="Merge this player" style="width:100%"><option value="">Pick a name…</option>${opt(UI.mg.from,1)}</select><div class="mute" style="text-align:center;margin:4px 0">into</div><select data-f="mginto" aria-label="Into this player" style="width:100%"><option value="">Pick a name…</option>${opt(UI.mg.into,0)}</select>${UI.mg.err?`<div class="err">${esc(UI.mg.err)}</div>`:""}<div class="row" style="gap:6px;margin-top:10px"><button class="ghost sm" data-act="mgclose" style="flex:1">Cancel</button><button class="go sm" data-act="mggo" style="flex:1">${UI.mg.sure?"Tap again to merge":"Merge"}</button></div></div>`}
+A.mgopen=()=>{UI.mg={from:"",into:""};render()};A.mgclose=()=>{UI.mg=null;render()};
+document.addEventListener("change",e=>{const f=e.target&&e.target.dataset&&e.target.dataset.f;if((f==="mgfrom"||f==="mginto")&&UI.mg){UI.mg[f==="mgfrom"?"from":"into"]=e.target.value;UI.mg.sure=0;UI.mg.err="";render()}});
+A.mggo=async()=>{const m=UI.mg;if(!m)return;if(!m.from||!m.into){m.err="Pick both names.";render();return}if(lgKey(m.from)===lgKey(m.into)){m.err="Those are the same player.";render();return}if(!m.sure){m.sure=1;render();return}
+ const L=LEAGUE||[],a=L.find(p=>p.name===m.from)||{},b=L.find(p=>p.name===m.into)||{};const fid=lgKey(m.from),tid=lgKey(m.into);const sum=k=>Math.round(((a[k]||0)+(b[k]||0))*10)/10;
+ const nx={name:b.name||m.into,games:sum("games"),wins:sum("wins"),rounds:sum("rounds"),off:sum("off"),roundWins:sum("roundWins"),bulls:sum("bulls"),last:Math.max(a.last||0,b.last||0)||Date.now()};
+ const loc=lgLocal();delete loc[fid];loc[tid]=nx;try{localStorage.setItem(LGK,JSON.stringify(loc))}catch(e){}
+ let db=null;try{db=await claude.use("db")}catch(e){}if(db){try{await db.doc("league/"+tid).set(nx);await db.doc("league/"+fid).delete()}catch(e){}}
+ UI.mg=null;LEAGUE=null;toast(`🔗 ${m.from} merged into ${nx.name}.`);leagueLoad();render()};

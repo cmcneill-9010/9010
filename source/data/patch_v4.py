@@ -259,5 +259,10 @@ _R4=[('<div class="row" style="gap:6px;flex-wrap:wrap"><a class="lnk" href="http
 ('text-decoration:none;font-size:15px}','text-decoration:none;font-size:15px}.lnkg{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lnkg .lnk,.lnkg button{padding:0 8px;font-size:14px;line-height:1.2;text-align:center;min-width:0}',1),]
 for _a,_b,_c in _R4:
     _n=s.count(_a);assert _n==_c,(_a[:60],_n);s=s.replace(_a,_b)
+_R5=[('enterkeyhint="${i<n-1?"next":"done"}"></div>${S.teams?','enterkeyhint="${i<n-1?"next":"done"}"></div>${S.teams?"":nameHintHtml(i)}${S.teams?',1),
+('<p class="mute" style="font-size:13px">Names must match from game to game to count as the same player.</p>`,dock(D("home","Back","ghost"))]}','<p class="mute" style="font-size:13px">Names must match from game to game to count as the same player.</p>${mergeHtml()}`,dock(D("home","Back","ghost"))]}',1)]
+for _a,_b,_c in _R5:
+    _n=s.count(_a);assert _n==_c,(_a[:60],_n);s=s.replace(_a,_b)
+
 
 open(p,'w').write(s); print('patched',len(s))
