@@ -1550,10 +1550,10 @@ const isJuicy=it=>Math.round(+it.p)===10;
 function typoTol(k){return k.length<3?0:k.length<4?1:k.length<6?2:k.length<10?3:4}
 setTimeout(()=>{try{matchItem=function(q,ans){const a=nz(ans);if(!a)return{};const C=[];
  for(const it of q.items){const ks=keysOf(it.n);if(ks.includes(a))return{it};let bd=99;for(const k of ks){if(!k)continue;const t=typoTol(k);let d=t?osa(a,k,t):99;if(d>t||d>Math.ceil(k.length/3)||(d>=2&&a[0]!==k[0]))d=99;if(a.length>=5&&k.startsWith(a)&&a.length>=k.length*.6)d=Math.min(d,Math.max(1,k.length-a.length>2?2:1));if(d<bd)bd=d}if(bd<99)C.push([bd,it])}
- if(!C.length)return{sug:[]};C.sort((x,y)=>x[0]-y[0]);const [d0,b]=C[0];
- if(isJuicy(b))return{spell:true};
- {const L=nz(b.n).length,lim=L>=8?2:L>=5?1:0;if(lim&&d0<=lim&&Math.abs(+b.p-10)>5&&C.filter(x=>x[0]<=lim).length===1)return{it:b,fuzzy:true}}
- return{dym:C.filter(x=>!isJuicy(x[1])).slice(0,3).map(x=>x[1].n)}}}catch(e){}},0);
+ if(!C.length){if(a.length>=4)for(const it of q.items)for(const k of keysOf(it.n)){if(!k||k.length<4)continue;const L=Math.max(a.length,k.length),mx=Math.floor(L*.4);if(osa(a,k,mx)<=mx)return{spell:true}}return{sug:[]}}C.sort((x,y)=>x[0]-y[0]);const [d0,b]=C[0];
+ if(isJuicy(b)||Math.abs(+b.p-10)<=5)return{spell:true};
+ {const L=nz(b.n).length,lim=L>=8?2:L>=5?1:0;if(lim&&d0<=lim&&C.filter(x=>x[0]<=lim).length===1)return{it:b,fuzzy:true}}
+ const dl=C.filter(x=>!isJuicy(x[1])&&Math.abs(+x[1].p-10)>5);return dl.length?{dym:dl.slice(0,3).map(x=>x[1].n)}:{spell:true}}}catch(e){}},0);
 setTimeout(()=>{try{const _ts=tableScore;tableScore=function(c){const q=DIX[c&&c.did];const pre=q?c.entries.map(e=>(!e.a.trim()||e.p!=="")?null:matchItem(q,e.a)):[];const r=_ts.apply(this,arguments);
  c.entries.forEach((e,i)=>{const m=pre[i];if(!m)return;if(m.spell){e.spell=1;e.dym=[];if(e.spa!==e.a){e.spa=e.a;e.spt=(e.spt||0)+1}}else{e.spell=0;e.dym=m.dym||[]}});return r};
  const _ls=leftScore;leftScore=function(c){const r=_ls.apply(this,arguments);c.entries.forEach(e=>{if(!e.rp)return;
@@ -1760,6 +1760,10 @@ setTimeout(()=>{try{["-troph","-troph-g","-cheats","-grant","-seasno","-dleague"
 A.acccode=async()=>{const el=document.getElementById("acccode"),t=el?el.value.replace(/\D/g,""):"";if(t.length<6){toast("Type the code from the email");return}ACC.busy=true;render();try{const{error}=await ACC.sb.auth.verifyOtp({email:ACC.mail,token:t,type:"email"});if(error)ACC.msg="That code didn’t work. Check it, or send a new one.";else{ACC.sent=0;ACC.msg=""}}catch(e){ACC.msg="That didn’t work. Try again in a moment."}ACC.busy=false;render()};
 
 A.idcopy=A.copyall;
+
+/* daily: one button per question. Submit scores and locks it in, then the next question appears */
+setTimeout(()=>{try{const _sc=A.score;A.score=function(){const r=_sc.apply(this,arguments);Promise.resolve(r).then(()=>{try{if(!S.daily&&S.cur&&S.cur.step==="rev"&&!(typeof RM!=="undefined"&&RM)&&!S.cur.rv)A.rvall()}catch(x){}try{if(S.daily&&S.cur&&S.cur.step==="rev"){const e=S.cur.entries[0];A.lock();const R=S.rounds[S.rounds.length-1],w=R&&R.rows&&R.rows[0];if(w)toast(w.pen?`${w.a||"No answer"}: scores ${fmt(w.diff)}`:`${w.a}: ${fmt(w.p)}% · ${fmt(w.diff)} off${w.diff===0?" 🍺":""}`)}}catch(x){}});return r};
+ const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{if(S.daily&&S.screen==="round"&&S.cur&&S.cur.step==="ans"){const bt=document.querySelector('#dock [data-act="score"]');if(bt)bt.textContent=S.rounds&&S.rounds.length>=4?"Submit, last one":"Submit answer"}}catch(x){}try{if(!S.daily&&S.screen==="round"&&S.cur){const sb=document.querySelector('#dock [data-act="score"]');if(sb&&S.cur.step==="ans")sb.textContent=sb.textContent.replace(/^Score answers/,"Submit answers");const lb=document.querySelector('#dock [data-act="lock"]');if(lb)lb.textContent=lb.textContent.replace(/^Lock in, next round/,"Next round").replace(/^Lock in/,"Next")}}catch(x){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
