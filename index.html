@@ -1286,7 +1286,7 @@ function guestResult(res){try{if(IS_HOST||!res||!Array.isArray(res.rows))return;
 function guestFinal(t){try{if(IS_HOST||!Array.isArray(t)||!t.length)return;const key=CODE+":"+JSON.stringify(t).slice(0,200);if(GFIN===key)return;GFIN=key;if(!t.some(x=>x.name&&nz(x.name)===nz(ME||"")))return;const n=GROUNDS;GROUNDS=0;GRSEEN={};guestTick(()=>{ST.games++;ST.long=Math.max(ST.long||0,n);if(t.length>=8)ST.big=1})}catch(e){}}
 
 /* ---------- Computer players: offline play against bots ---------- */
-const BOTS=[["🤖 Barfly Bob","easy","Easy. Knows his sport, food and pub games; lost on science and culture"],["🤖 Auntie Mags","mid","Medium. Strong on everyday life, TV, music and books; shaky on sport"],["🤖 The Professor","hard","Hard. Brilliant on science, places and history; clueless at the pub"]];
+const BOTS=[["🤖 Farndese Bob 🥴","easy","Easy. Knows his pubs, booze, sport and geography; lost on science and culture"],["🤖 Dinner Party Deb 🍷","mid","Medium. Strong on everyday life, TV, music and books; shaky on sport"],["🤖 The Professor 🐐","hard","Hard. Brilliant on science, places and history; clueless at the pub"]];
 const isBot=n=>/^🤖 /.test(String(n||""));
 function botLevel(n){const b=BOTS.find(x=>x[0]===String(n||"").trim());return b?b[1]:"mid"}
 function botRow(){if(S.teams)return"";const have=new Set(S.names.map(x=>String(x||"").trim()));const L=BOTS.filter(b=>!have.has(b[0]));if(!L.length)return"";return`<div class="lab" style="margin-top:12px">Play against the computer</div><div class="row" style="gap:6px;flex-wrap:wrap">${L.map(b=>`<button class="ghost sm" data-act="addbot" data-n="${esc(b[0])}" style="flex:0 0 auto;width:auto" title="${esc(b[2])}">${esc(b[0])} <span class="mute" style="font-size:12px">${b[1]==="easy"?"easy":b[1]==="mid"?"medium":"hard"}</span></button>`).join("")}</div>`}
@@ -1294,9 +1294,9 @@ A.addbot=el=>{const n=el.dataset.n;let i=S.names.findIndex(x=>!String(x||"").tri
 function gauss(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
 /* subject strengths: 1 = normal, below 1 = sharper, above 1 = shakier (filled in from Cameron's picks) */
 const BOTGROUPS={"World":["Places & flags","History & people","Travel & transport"],"Science":["Science & nature","Animals","Tech & brands"],"Culture":["TV, film & music","Books & words","Art & culture"],"Pub":["Sport","Games & play","Food & drink"],"Everyday":["Home & habits","Money & work"]};
-const BOTGSKILL={"🤖 Barfly Bob":{Pub:.5,Everyday:.8,World:1.1,Culture:1.9,Science:1.5},"🤖 Auntie Mags":{Everyday:.55,Culture:.65,World:1,Science:1.3,Pub:1.45},"🤖 The Professor":{Science:.6,World:.65,Culture:1.15,Everyday:1.25,Pub:2.6}};
+const BOTGSKILL={"🤖 Farndese Bob 🥴":{Pub:.5,World:.7,Everyday:1.1,Culture:1.9,Science:1.9},"🤖 Dinner Party Deb 🍷":{Everyday:.55,Culture:.65,World:1,Science:1.3,Pub:1.45},"🤖 The Professor 🐐":{Science:.6,World:.65,Culture:1.15,Everyday:1.25,Pub:2.6}};
 const BOTSKILL={};Object.entries(BOTGSKILL).forEach(([b,g])=>{BOTSKILL[b]={};Object.entries(g).forEach(([k,m])=>(BOTGROUPS[k]||[]).forEach(c=>BOTSKILL[b][c]=m))});
-const BOTSLIP={easy:{rand:.12,wrong:.06},mid:{rand:.09,wrong:.06},hard:{rand:.05,wrong:.03}};
+const BOTSLIP={easy:{rand:.13,wrong:.075},mid:{rand:.09,wrong:.06},hard:{rand:.05,wrong:.03}};
 function botBlind(n){if(!S.gameId)return"";S.botBlind=S.botBlind||{};if(S.botBlind.g!==S.gameId)S.botBlind={g:S.gameId};if(!(n in S.botBlind)){const cats=[...new Set((DQ||[]).map(q=>q.cat))];S.botBlind[n]=Math.random()<.45&&cats.length?cats[Math.floor(Math.random()*cats.length)]:""}return S.botBlind[n]}
 function botWrong(c,q,taken){try{const same=(DQ||[]).filter(x=>x.cat===q.cat&&x.id!==q.id);for(let t=0;t<20&&same.length;t++){const o=same[Math.floor(Math.random()*same.length)],it=(o.items||[])[Math.floor(Math.random()*(o.items||[]).length)];if(it&&it.n&&!(q.items||[]).some(x=>nz(x.n)===nz(it.n))&&!taken.has(nz(it.n)))return it.n}}catch(e){}return""}
 function botFill(c){try{if(!c||!S.players.some(isBot))return;const q=c.did&&DIX[c.did];const items=q&&!c.open?(q.items||[]).filter(x=>x&&x.n&&isFinite(+x.p)):[];const taken=new Set(c.entries.filter(e=>e.a&&e.a.trim()).map(e=>nz(e.a)));
@@ -1306,7 +1306,7 @@ function botFill(c){try{if(!c||!S.players.some(isBot))return;const q=c.did&&DIX[
   const sm=(blind?2:1)*Math.min(2.2,Math.max(.5,mult));if(r<sl.wrong*sm){const w=botWrong(c,q,taken);if(w){e.a=w;taken.add(nz(w));return}}
   if(!pickIt&&r<(sl.wrong+sl.rand)*sm)pickIt=av[Math.floor(Math.random()*av.length)];
   if(!pickIt&&lv==="easy"&&Math.random()<.2*mult){const top=av.slice().sort((a,b)=>b.p-a.p).slice(0,4);pickIt=top[Math.floor(Math.random()*top.length)]}
-  if(!pickIt){const sd=(lv==="easy"?9:lv==="mid"?6:2.5)*mult,tg=Math.max(0,10+gauss()*sd);pickIt=av.slice().sort((a,b)=>Math.abs(a.p-tg)-Math.abs(b.p-tg))[0]}
+  if(!pickIt){const sd=(lv==="easy"?10.5:lv==="mid"?6:2.5)*mult,tg=Math.max(0,10+gauss()*sd);pickIt=av.slice().sort((a,b)=>Math.abs(a.p-tg)-Math.abs(b.p-tg))[0]}
   e.a=pickIt.n;taken.add(nz(pickIt.n))})}catch(err){}}
 setTimeout(()=>{try{const _sc=A.score;A.score=function(){botFill(S.cur);return _sc.apply(this,arguments)}}catch(e){}},0);
 function botAnsRow(pi,k){return`<div class="pl"><span class="n">${k+1}</span><div style="flex:1"><div class="mute" style="font-size:13px">${esc(S.players[pi])}</div><div class="mute" style="padding:10px 0">Answers when you tap Score</div></div></div>`}
