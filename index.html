@@ -1322,6 +1322,23 @@ setTimeout(()=>{try{
  const _f=roomFinal;let lastFin="";roomFinal=function(){try{if(S.gameId&&lastFin!==S.gameId){lastFin=S.gameId;const b=S.players.filter(isBot).length;usage("finish",{mode:RM?"room":S.teams?"teams":b?"bots":"phone",players:S.players.length,rounds:S.rounds.length})}}catch(e){}return _f.apply(this,arguments)};
 }catch(e){}},0);
 
+/* ---------- Dracula vs Mr Penguinface ---------- */
+const PENG="🤖 Mr Penguinface 🐧";
+const DNEM=["We meet again, nemesis.","If it isn’t the stinky feathered snow pigeon."];
+const DWIFE=["CURSE YOU MR PENGUINFACE, BRING BACK MY WIFE!","A penguin stole my wife once. He’s sat right there.","I miss my wife. Ask the penguin where she is."];
+const DCHEER=[n=>`${n} beat the penguin! Drinks are on me. Red ones.`,n=>`Ha! Get wrecked, Penguinface. Nice one, ${n}.`,n=>`${n}, I could kiss you. On the neck.`,n=>`Down goes the snow pigeon! ${n}, you legend.`,n=>`That’s for my wife, you flightless fraud. Cheers, ${n}.`];
+const DCALL=["Penguinface wins? Check his flippers, he’s cheating.","Lucky waddle, bird brain.","Enjoy it while it lasts, fish breath.","You stole my wife AND the round? Unbelievable."];
+const pengIn=()=>DRAC&&(S.players||[]).includes(PENG);
+setTimeout(()=>{try{
+ const _st=A.start;A.start=function(){const r=_st.apply(this,arguments);if(pengIn())setTimeout(()=>{try{dracPop(dpick("nem",DNEM))}catch(e){}},1800);return r};
+ const _lk=A.lock;A.lock=function(...a){const n=S.rounds.length,r=_lk.apply(this,a);Promise.resolve(r).then(()=>{try{if(!pengIn()||S.rounds.length<=n)return;const rows=S.rounds[S.rounds.length-1].rows||[],pi=S.players.indexOf(PENG),pr=rows[pi];if(!pr)return;
+  const fin=S.screen==="final";
+  if(fin){const t=totals(),pw=t[0]&&t[0].name===PENG;setTimeout(()=>dracPop(pw?"He’s won. Lock up your wives.":`Penguinface beaten! ${t[0].name}, best night of my afterlife.`),2600);return}
+  const hum=rows.filter(x=>!isBot(x.name)&&!x.pen&&!x.writer&&x.diff!=null).sort((a,b)=>a.diff-b.diff);const pd=pr.pen||pr.diff==null?999:pr.diff;
+  let line=null;if(hum.length&&hum[0].diff<pd&&Math.random()<.8)line=dpick("cheer",DCHEER)(hum[0].name);else if(pd!==999&&pd<=bestD(rows))line=dpick("call",DCALL);else if(Math.random()<.25)line=dpick("wife",DWIFE);
+  if(line)setTimeout(()=>dracPop(line),2600)}catch(e){}});return r};
+}catch(e){}},0);
+
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
 function quickLine(){if(S.cur||S.rounds.length)return"";const{n,f,named}=quickNames(),len=S.limit?S.limit+" rounds":"play until you stop";
