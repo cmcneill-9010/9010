@@ -1432,6 +1432,9 @@ function acctOn(){try{return !window.claude&&!!accCfg()&&typeof ACC!=="undefined
 function acctBtn(){if(!acctOn())return"";const u=ACC.user;return`<button class="skbtn" data-act="acctscr" aria-label="${u?"Your account":"Log in"}" style="left:0;right:auto;width:auto;padding:0 14px;border-radius:22px;font-size:14px;font-weight:700">${u?"👤 "+esc((ACC.name||u.email||"Account").split("@")[0].slice(0,12)):"👤 Log in"}</button>`}
 A.acctscr=()=>{UI.sheet="";S.screen="acct";render();window.scrollTo(0,0)};
 function viewAcct(){return[`${head()}<h2 style="margin:4px 0 2px">👤 Your account</h2><p class="mute" style="font-size:14px;margin:0 0 6px">Optional. You can play without one.</p>${ACC.on?accCard():`<div class="card mute">Connecting to accounts… If this doesn’t change, check your signal and reopen the page.</div>`}`,dock(D("home","Back","ghost"))]}
+/* daily challenge: no "did you mean"; an answer that isn't on the list can be retried, 3 goes in all */
+try{document.head.insertAdjacentHTML("beforeend",`<style>body.dly [data-act="sug"]{display:none!important}</style>`)}catch(e){}
+setTimeout(()=>{try{const _sc=A.score;A.score=async function(){const r=await _sc.apply(this,arguments);try{const c=S.cur;if(S.daily&&c&&c.step==="rev"){const e=c.entries[0];const miss=e&&e.a&&e.a.trim()&&(e.p===""||isNaN(+e.p))&&!e.dq;if(miss){c.tries=(c.tries||0)+1;if(c.tries<3){const bad=e.a.trim();e.a="";e.p="";e.note="";e.sug=[];e.tid="";c.step="ans";c.rv=0;UI.err=`“${bad}” isn’t one of the answers we have. Try another: ${3-c.tries} go${3-c.tries===1?"":"es"} left before it scores as a miss.`;save();render();window.scrollTo(0,0)}}}}catch(err){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
