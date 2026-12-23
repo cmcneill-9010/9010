@@ -1762,8 +1762,49 @@ A.acccode=async()=>{const el=document.getElementById("acccode"),t=el?el.value.re
 A.idcopy=A.copyall;
 
 /* daily: one button per question. Submit scores and locks it in, then the next question appears */
-setTimeout(()=>{try{const _sc=A.score;A.score=function(){const r=_sc.apply(this,arguments);Promise.resolve(r).then(()=>{try{if(!S.daily&&S.cur&&S.cur.step==="rev"&&!(typeof RM!=="undefined"&&RM)&&!S.cur.rv)A.rvall()}catch(x){}try{if(S.daily&&S.cur&&S.cur.step==="rev"){const e=S.cur.entries[0];A.lock();const R=S.rounds[S.rounds.length-1],w=R&&R.rows&&R.rows[0];if(w)toast(w.pen?`${w.a||"No answer"}: scores ${fmt(w.diff)}`:`${w.a}: ${fmt(w.p)}% · ${fmt(w.diff)} off${w.diff===0?" 🍺":""}`)}}catch(x){}});return r};
+setTimeout(()=>{try{const _sc=A.score;A.score=function(){const r=_sc.apply(this,arguments);Promise.resolve(r).then(()=>{try{if(!S.daily&&S.cur&&S.cur.step==="rev"&&!(typeof RM!=="undefined"&&RM)&&!S.cur.rv)A.rvall()}catch(x){}try{if(S.daily&&S.cur&&S.cur.step==="rev"){A.lock();const R=S.rounds[S.rounds.length-1],w=R&&R.rows&&R.rows[0];if(w)dReveal(R,w,S.rounds.length)}}catch(x){}});return r};
  const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{if(S.daily&&S.screen==="round"&&S.cur&&S.cur.step==="ans"){const bt=document.querySelector('#dock [data-act="score"]');if(bt)bt.textContent=S.rounds&&S.rounds.length>=4?"Submit, last one":"Submit answer"}}catch(x){}try{if(!S.daily&&S.screen==="round"&&S.cur){const sb=document.querySelector('#dock [data-act="score"]');if(sb&&S.cur.step==="ans")sb.textContent=sb.textContent.replace(/^Score answers/,"Submit answers");const lb=document.querySelector('#dock [data-act="lock"]');if(lb)lb.textContent=lb.textContent.replace(/^Lock in, next round/,"Next round").replace(/^Lock in/,"Next")}}catch(x){}return r}}catch(e){}},0);
+
+/* daily: exciting reveal after each answer (the next question is already loaded underneath) */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.drv{position:fixed;inset:0;z-index:120;background:radial-gradient(120% 70% at 50% 30%,#3a0f18,#0a0305 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(24px + env(safe-area-inset-top,0px)) 22px calc(24px + env(safe-area-inset-bottom,0px));text-align:center;color:#f6f2ea;animation:drvin .25s ease-out}
+@keyframes drvin{from{opacity:0}to{opacity:1}}
+.drv .dq{font-size:14px;opacity:.75;max-width:440px;margin:0 0 18px}
+.drv .da{font:700 26px var(--ft);margin:0 0 6px;max-width:440px}
+.drv .dp{font:800 72px/1 var(--ft);color:var(--gold2);font-variant-numeric:tabular-nums;margin:6px 0 14px}
+.drv .dm{position:relative;width:min(340px,86vw);height:16px;border-radius:999px;background:rgba(255,255,255,.12);margin:0 0 26px}
+.drv .dm i{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#8a2433,var(--gold));width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.drv .dm b{position:absolute;top:-8px;bottom:-8px;width:3px;background:#f6f2ea;border-radius:2px}
+.drv .dm span{position:absolute;top:22px;transform:translateX(-50%);font-size:12px;opacity:.8}
+.drv .doff{font:800 40px var(--ft);opacity:0;transform:scale(.4);transition:opacity .3s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+.drv .doff.on{opacity:1;transform:scale(1)}
+.drv .dbest{font-size:14px;opacity:0;margin-top:12px;transition:opacity .4s .3s;max-width:440px}
+.drv .dbest.on{opacity:.85}
+.drv button{margin-top:28px;max-width:340px;width:100%;opacity:0;transition:opacity .3s .5s}
+.drv button.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.drv .dm i,.drv .doff,.drv .dbest,.drv button{transition:none}}
+</style>`)}catch(e){}
+function dReveal(R,w,n){try{document.querySelectorAll(".drv").forEach(x=>x.remove());const last=n>=5,pen=!!w.pen,p=pen?null:+w.p,diff=+w.diff;
+ const col=diff<0.05&&!pen?"#f5d36b":diff<=2&&!pen?"#5fd38a":diff<=5&&!pen?"#f1c84b":diff<=10&&!pen?"#f39a4b":"#ef5a5a";
+ const max=Math.max(30,Math.ceil(((p||0)*1.15)/10)*10),pos=v=>Math.min(100,v/max*100);
+ const el=document.createElement("div");el.className="drv";el.setAttribute("role","dialog");el.setAttribute("aria-label","Your answer");
+ el.innerHTML=`<div class="dq">${n}/5 · ${esc(R.q||"")}</div><div class="da">${esc(w.a||"No answer")}</div><div class="dp" aria-live="polite">${pen?"—":"0%"}</div>${pen?"":`<div class="dm"><i></i><b style="left:${pos(10)}%"></b><span style="left:${pos(10)}%">10%</span></div>`}<div class="doff" style="color:${col}">${pen?"Misfire · "+fmt(diff):diff<0.05?"🍺 Spot on!":fmt(diff)+" off"} ${pen?"":dEmoji(w)}</div>${R.best&&R.best.a&&nz(R.best.a)!==nz(w.a||"")?`<div class="dbest">Closest real answer: <b>${esc(R.best.a)}</b> ${fmt(R.best.p)}%</div>`:""}<button class="go" data-x="1">${last?"See your result":"Next question →"}</button>`;
+ document.body.appendChild(el);const P=el.querySelector(".dp"),bar=el.querySelector(".dm i"),off=el.querySelector(".doff"),bs=el.querySelector(".dbest"),bt=el.querySelector("button");
+ const red=matchMedia("(prefers-reduced-motion: reduce)").matches,dur=red?0:1100,t0=performance.now();
+ const fin=()=>{off.classList.add("on");if(bs)bs.classList.add("on");bt.classList.add("on");if(!pen&&diff<0.05)try{confetti()}catch(e){}else if(!pen&&diff<=2)try{confetti()}catch(e){}};
+ if(pen){setTimeout(fin,300)}else{requestAnimationFrame(()=>{if(bar)bar.style.width=pos(p)+"%"});const tick=t=>{const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);P.textContent=fmt(Math.round(p*e*10)/10)+"%";if(k<1)requestAnimationFrame(tick);else{P.textContent=fmt(p)+"%";fin()}};requestAnimationFrame(tick)}
+ const close=()=>{el.remove();document.removeEventListener("keydown",kd);if(last)setTimeout(dFinal,150)},kd=ev=>{if(ev.key==="Escape"||ev.key==="Enter")close()};document.addEventListener("keydown",kd);bt.onclick=close;setTimeout(()=>{try{bt.focus()}catch(e){}},dur+600)}catch(e){}}
+
+try{document.head.insertAdjacentHTML("beforeend",`<style>.drv .dg{font-size:40px;letter-spacing:6px;margin:8px 0 4px;min-height:52px}.drv .dg span{display:inline-block;opacity:0;transform:scale(.2) translateY(20px);transition:opacity .25s,transform .4s cubic-bezier(.3,1.7,.5,1)}.drv .dg span.on{opacity:1;transform:none}.drv .dlab{font-size:15px;opacity:.8;margin-top:4px}.drv .dw{font:700 20px var(--ft);color:var(--gold2);opacity:0;transition:opacity .4s;margin-top:10px}.drv .dw.on{opacity:1}.drv .row2{display:flex;gap:10px;width:100%;max-width:340px}.drv .row2 button{margin-top:22px}</style>`)}catch(e){}
+function dFinal(){try{const d=dailyDone();if(!d)return;document.querySelectorAll(".drv").forEach(x=>x.remove());const g=[...d.grid],sc=+d.score;
+ const word=sc<=10?"Pint-perfect. 🍺":sc<=20?"Sharp work.":sc<=35?"Solid round.":sc<=55?"Room for a refill.":"Tough one today.";
+ const el=document.createElement("div");el.className="drv";el.setAttribute("role","dialog");el.setAttribute("aria-label","Today’s result");
+ el.innerHTML=`<div class="dq">📅 Daily challenge · ${esc(new Date(d.day+"T12:00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"2-digit"}))}</div><div class="dlab">Today’s mental handicap</div><div class="dp" aria-live="polite">0</div><div class="dg">${g.map(x=>`<span>${x}</span>`).join("")}</div><div class="dw">${word}</div><div class="row2"><button class="ghost" data-x="c" style="background:transparent;color:#f6f2ea;border:1px solid rgba(232,205,130,.6)">Done</button><button class="go" data-x="s">📤 Share</button></div>`;
+ document.body.appendChild(el);const P=el.querySelector(".dp"),sp=el.querySelectorAll(".dg span"),bts=el.querySelectorAll("button"),red=matchMedia("(prefers-reduced-motion: reduce)").matches,dur=red?0:1400,t0=performance.now();
+ sp.forEach((x,i)=>setTimeout(()=>x.classList.add("on"),red?0:250+i*260));
+ const tick=t=>{const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);P.textContent=fmt(Math.round(sc*e*10)/10);if(k<1)requestAnimationFrame(tick);else{P.textContent=fmt(sc);el.querySelector(".dw").classList.add("on");bts.forEach(b=>b.classList.add("on"));if(sc<=20)try{confetti()}catch(e){}}};requestAnimationFrame(tick);
+ const close=()=>{el.remove();document.removeEventListener("keydown",kd)},kd=ev=>{if(ev.key==="Escape")close()};document.addEventListener("keydown",kd);
+ bts[0].onclick=close;bts[1].onclick=()=>{close();try{A.dshare()}catch(e){}}}catch(e){}}
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
