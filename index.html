@@ -372,7 +372,7 @@ function qCard(c){return`<div class="qp">${qMark(c)}${(c===UI.cand?UI.hard&&djOk
 function stepBar(st){const l=["Question","Answers","Results"],k=["pick","ans","rev"],i=k.indexOf(st);return`<div class="steps">${l.map((x,j)=>`<span class="${j===i?"on":j<i?"done":""}">${j<i?"✓ ":""}${x}</span>`).join("")}</div>`}
 function viewPick(c){const o=order(),who=S.players[o[0]],cand=UI.cand;if(c.w&&c.w.stage!=="idea"&&c.w.stage!=="locked")return[`${head()}${stepBar("pick")}<div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div><h2 style="margin:0 0 4px">${esc(who)} writes one</h2>${wyoHtml(c)}`,""];
 const fe=UI.err?`<div class="err">${esc(UI.err)}</div>`:"";
-return[`${head()}${stepBar("pick")}<div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div><h2 style="margin:0 0 12px">${esc(who)} picks</h2>
+return[`${head()}${stepBar("pick")}<div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div><h2 style="margin:0 0 12px">${esc(who)} picks</h2>${botPickNote()}
 <select data-f="cat" aria-label="Category">${catOpts()}</select>${themePick()}<div style="height:12px"></div>
 ${cand?qCard(cand):`<div class="card mute">No questions left here. Pick another category or write your own.</div>`}${fe}
 ${S.hardUsed||!djOk()?"":`<div class="mute" style="font-size:14px;margin:0 0 6px">Final round. ${esc(djWho())} is last, so it’s their call:</div><button class="ghost ${UI.hard?"hot":""}" data-act="hard" style="width:100%;margin-bottom:10px">${UI.hard?"⚡ Double Jeopardy on: everyone’s points count double. Tap to cancel":"⚡ Call Double Jeopardy"}</button>`}<div class="row"><button class="ghost" data-act="shuffle">🔀 Another</button><button class="ghost danger" data-act="bin" ${cand?"":"disabled"}>🗑 Bin it</button></div>
@@ -1289,14 +1289,14 @@ function guestFinal(t){try{if(IS_HOST||!Array.isArray(t)||!t.length)return;const
 const BOTS=[["🤖 Farndese Bob 🥴","easy","Easy. Knows his pubs, booze, sport and geography; lost on science and culture"],["🤖 Mr Penguinface 🐧","mid","Medium. Strong on everyday life, TV, music and books; shaky on sport"],["🤖 The Professor 🐐","hard","Hard. Brilliant on science, places and history; clueless at the pub"]];
 const isBot=n=>/^🤖 /.test(String(n||""));
 function botLevel(n){const b=BOTS.find(x=>x[0]===String(n||"").trim());return b?b[1]:"mid"}
-function botRow(){if(S.teams)return"";const have=new Set(S.names.map(x=>String(x||"").trim()));const L=BOTS.filter(b=>!have.has(b[0]));if(!L.length)return"";return`<div class="lab" style="margin-top:12px">Play against the computer</div><div class="row" style="gap:6px;flex-wrap:wrap">${L.map(b=>`<button class="ghost sm" data-act="addbot" data-n="${esc(b[0])}" style="flex:0 0 auto;width:auto" title="${esc(b[2])}">${esc(b[0])} <span class="mute" style="font-size:12px">${b[1]==="easy"?"easy":b[1]==="mid"?"medium":"hard"}</span></button>`).join("")}</div>`}
+function botRow(){if(S.teams)return"";const have=new Set(S.names.map(x=>String(x||"").trim()));const L=BOTS.filter(b=>!have.has(b[0])&&(b[1]!=="boss"||countUnlocked()));if(!L.length)return"";return`<div class="lab" style="margin-top:12px">Play against the computer</div><div class="row" style="gap:6px;flex-wrap:wrap">${L.map(b=>`<button class="ghost sm" data-act="addbot" data-n="${esc(b[0])}" style="flex:0 0 auto;width:auto" title="${esc(b[2])}">${esc(b[0])} <span class="mute" style="font-size:12px">${b[1]==="easy"?"easy":b[1]==="mid"?"medium":b[1]==="boss"?"???":"hard"}</span></button>`).join("")}</div>`}
 A.addbot=el=>{const n=el.dataset.n;let i=S.names.findIndex(x=>!String(x||"").trim());if(i<0){if(S.names.length>=10){toast("Ten players is the most");return}S.names.push("");i=S.names.length-1}S.names[i]=n;save();render()};
 function gauss(){let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
 /* subject strengths: 1 = normal, below 1 = sharper, above 1 = shakier (filled in from Cameron's picks) */
 const BOTGROUPS={"World":["Places & flags","History & people","Travel & transport"],"Science":["Science & nature","Animals","Tech & brands"],"Culture":["TV, film & music","Books & words","Art & culture"],"Pub":["Sport","Games & play","Food & drink"],"Everyday":["Home & habits","Money & work"]};
 const BOTGSKILL={"🤖 Farndese Bob 🥴":{Pub:.5,World:.7,Everyday:1.1,Culture:1.9,Science:1.9},"🤖 Mr Penguinface 🐧":{Everyday:.55,Culture:.65,World:1,Science:1.3,Pub:1.45},"🤖 The Professor 🐐":{Science:.6,World:.65,Culture:1.15,Everyday:1.25,Pub:2.6}};
 const BOTSKILL={};Object.entries(BOTGSKILL).forEach(([b,g])=>{BOTSKILL[b]={};Object.entries(g).forEach(([k,m])=>(BOTGROUPS[k]||[]).forEach(c=>BOTSKILL[b][c]=m))});
-const BOTSLIP={easy:{rand:.13,wrong:.075},mid:{rand:.09,wrong:.06},hard:{rand:.05,wrong:.03}};
+const BOTSLIP={boss:{rand:.025,wrong:.015},easy:{rand:.13,wrong:.075},mid:{rand:.09,wrong:.06},hard:{rand:.05,wrong:.03}};
 function botBlind(n){if(!S.gameId)return"";S.botBlind=S.botBlind||{};if(S.botBlind.g!==S.gameId)S.botBlind={g:S.gameId};if(!(n in S.botBlind)){const cats=[...new Set((DQ||[]).map(q=>q.cat))];S.botBlind[n]=Math.random()<.45&&cats.length?cats[Math.floor(Math.random()*cats.length)]:""}return S.botBlind[n]}
 function botWrong(c,q,taken){try{const same=(DQ||[]).filter(x=>x.cat===q.cat&&x.id!==q.id);for(let t=0;t<20&&same.length;t++){const o=same[Math.floor(Math.random()*same.length)],it=(o.items||[])[Math.floor(Math.random()*(o.items||[]).length)];if(it&&it.n&&!(q.items||[]).some(x=>nz(x.n)===nz(it.n))&&!taken.has(nz(it.n)))return it.n}}catch(e){}return""}
 function botFill(c){try{if(!c||!S.players.some(isBot))return;const q=c.did&&DIX[c.did];const items=q&&!c.open?(q.items||[]).filter(x=>x&&x.n&&isFinite(+x.p)):[];const taken=new Set(c.entries.filter(e=>e.a&&e.a.trim()).map(e=>nz(e.a)));
@@ -1306,7 +1306,7 @@ function botFill(c){try{if(!c||!S.players.some(isBot))return;const q=c.did&&DIX[
   const sm=(blind?2:1)*Math.min(2.2,Math.max(.5,mult));if(r<sl.wrong*sm){const w=botWrong(c,q,taken);if(w){e.a=w;taken.add(nz(w));return}}
   if(!pickIt&&r<(sl.wrong+sl.rand)*sm)pickIt=av[Math.floor(Math.random()*av.length)];
   if(!pickIt&&lv==="easy"&&Math.random()<.2*mult){const top=av.slice().sort((a,b)=>b.p-a.p).slice(0,4);pickIt=top[Math.floor(Math.random()*top.length)]}
-  if(!pickIt){const sd=(lv==="easy"?10.5:lv==="mid"?6:2.5)*mult,tg=Math.max(0,10+gauss()*sd);pickIt=av.slice().sort((a,b)=>Math.abs(a.p-tg)-Math.abs(b.p-tg))[0]}
+  if(!pickIt){const sd=(lv==="easy"?10.5:lv==="mid"?6:lv==="boss"?1.7:2.5)*mult,tg=Math.max(0,10+gauss()*sd);pickIt=av.slice().sort((a,b)=>Math.abs(a.p-tg)-Math.abs(b.p-tg))[0]}
   e.a=pickIt.n;taken.add(nz(pickIt.n))})}catch(err){}}
 setTimeout(()=>{try{const _sc=A.score;A.score=function(){botFill(S.cur);return _sc.apply(this,arguments)}}catch(e){}},0);
 function botAnsRow(pi,k){return`<div class="pl"><span class="n">${k+1}</span><div style="flex:1"><div class="mute" style="font-size:13px">${esc(S.players[pi])}</div><div class="mute" style="padding:10px 0">Answers when you tap Score</div></div></div>`}
@@ -1338,6 +1338,31 @@ setTimeout(()=>{try{
   let line=null;if(hum.length&&hum[0].diff<pd&&Math.random()<.8)line=dpick("cheer",DCHEER)(hum[0].name);else if(pd!==999&&pd<=bestD(rows))line=dpick("call",DCALL);else if(Math.random()<.25)line=dpick("wife",DWIFE);
   if(line)setTimeout(()=>dracPop(line),2600)}catch(e){}});return r};
 }catch(e){}},0);
+
+/* ---------- Beating the computer: awards, the secret Count, and computer pickers ---------- */
+const COUNT="🤖 Count Dracula 🧛";
+BOTS.push([COUNT,"boss","Very, very good. He has been waiting."]);
+BOTGSKILL[COUNT]={Culture:.7,World:.8,Science:.8,Everyday:1,Pub:1.2};BOTSKILL[COUNT]={};Object.entries(BOTGSKILL[COUNT]).forEach(([k,m])=>(BOTGROUPS[k]||[]).forEach(c=>BOTSKILL[COUNT][c]=m));
+function countUnlocked(){return !!(ST.all||((ST.bBob||0)>=1&&(ST.bPeng||0)>=1&&(ST.bProf||0)>=1))}
+ACH.push(
+ {id:"bbob",n:"Last orders",d:"Finish a game ahead of Farndese Bob 🥴",ok:s=>(s.bBob||0)>=1,pr:s=>s.bBob?"done":"not yet",r:null},
+ {id:"bpeng",n:"Penguin slayer",d:"Finish a game ahead of Mr Penguinface 🐧",ok:s=>(s.bPeng||0)>=1,pr:s=>s.bPeng?"done":"not yet",r:null},
+ {id:"bprof",n:"Schooled the Professor",d:"Finish a game ahead of The Professor 🐐",ok:s=>(s.bProf||0)>=1,pr:s=>s.bProf?"done":"not yet",r:null},
+ {id:"bsweep",n:"Clean sweep",d:"Beat Bob, Penguinface and the Professor in the same game",ok:s=>(s.bSweep||0)>=1,pr:s=>s.bSweep?"done":"not yet",r:null});
+let BENDG="";
+function botGameEnd(){try{if(!S.rounds||!S.rounds.length||!S.gameId||BENDG===S.gameId)return;const bots=S.players.filter(isBot);if(!bots.length||!S.players.some(n=>!isBot(n)))return;BENDG=S.gameId;
+ const t=totals().filter(x=>x.played>0),rank=n=>t.findIndex(x=>x.name===n);const best=Math.min(...t.filter(x=>!isBot(x.name)).map(x=>rank(x.name)));
+ const beat=n=>bots.includes(n)&&best<rank(n);const was=countUnlocked();
+ guestTick(()=>{if(beat("🤖 Farndese Bob 🥴"))ST.bBob=(ST.bBob||0)+1;if(beat(PENG))ST.bPeng=(ST.bPeng||0)+1;if(beat("🤖 The Professor 🐐"))ST.bProf=(ST.bProf||0)+1;if(beat("🤖 Farndese Bob 🥴")&&beat(PENG)&&beat("🤖 The Professor 🐐"))ST.bSweep=(ST.bSweep||0)+1;if(beat(COUNT))ST.bCount=(ST.bCount||0)+1});
+ if(!was&&countUnlocked())setTimeout(()=>toast("🧛 Something stirs in the dark… check who you can play against."),3200)}catch(e){}}
+setTimeout(()=>{try{const _rf=roomFinal;roomFinal=function(){try{botGameEnd()}catch(e){}return _rf.apply(this,arguments)}}catch(e){}},0);
+/* computer players pick the question when it's their turn, leaning to their best subjects */
+function botFav(n){const g=BOTGSKILL[n]||{};const ent=Object.entries(g).sort((a,b)=>a[1]-b[1]);return ent.length?ent[0][0]:""}
+function botPickFor(c){try{if(!c||c.step!=="pick"||c.botPick)return;const who=S.players[order()[0]];if(!isBot(who))return;const live=new Set((DQ||[]).filter(q=>!HIDE.has(q.id)).map(q=>q.cat));let cats;
+ if(Math.random()<.75){const g=Object.entries(BOTGSKILL[who]||{}).sort((a,b)=>a[1]-b[1]).slice(0,2).map(x=>x[0]);cats=g.flatMap(k=>BOTGROUPS[k]||[])}else cats=[...live];cats=cats.filter(k=>live.has(k));if(!cats.length)return;const cat=cats[Math.floor(Math.random()*cats.length)];
+ if(S.botPrevCat==null)S.botPrevCat=UI.cat||"";c.botPick={who,cat};UI.cat="@"+cat;setCand()}catch(e){}}
+function botPickNote(){const c=S.cur;if(!c||!c.botPick)return"";return`<div class="card" style="display:block;margin:-4px 0 12px"><b>${esc(c.botPick.who)}</b> chose <b>${esc(c.botPick.cat)}</b>.<div class="mute" style="font-size:13px">Tap Another for a different question, or change the category.</div></div>`}
+setTimeout(()=>{try{const _nr=newRound;newRound=function(){const r=_nr.apply(this,arguments);try{const c=S.cur,who=c&&S.players[order()[0]];if(c&&who&&!isBot(who)&&S.botPrevCat!=null){UI.cat=S.botPrevCat;S.botPrevCat=null;setCand()}}catch(e){}botPickFor(S.cur);return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
