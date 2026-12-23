@@ -1340,7 +1340,7 @@ setTimeout(()=>{try{
 }catch(e){}},0);
 
 /* ---------- Beating the computer: awards, the secret Count, and computer pickers ---------- */
-const COUNT="🤖 Count Dracula 🧛";
+const COUNT="🤖 The Dracula 🧛";
 BOTS.push([COUNT,"boss","Very, very good. He has been waiting."]);
 BOTGSKILL[COUNT]={Culture:.6,World:.7,Science:.7,Everyday:.85,Pub:1.05};BOTSKILL[COUNT]={};Object.entries(BOTGSKILL[COUNT]).forEach(([k,m])=>(BOTGROUPS[k]||[]).forEach(c=>BOTSKILL[COUNT][c]=m));
 function countUnlocked(){return !!(ST.all||((ST.bBob||0)>=1&&(ST.bPeng||0)>=1&&(ST.bProf||0)>=1))}
