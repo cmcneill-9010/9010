@@ -1788,10 +1788,10 @@ function dReveal(R,w,n){try{document.querySelectorAll(".drv").forEach(x=>x.remov
  const col=diff<0.05&&!pen?"#f5d36b":diff<=2&&!pen?"#5fd38a":diff<=5&&!pen?"#f1c84b":diff<=10&&!pen?"#f39a4b":"#ef5a5a";
  const max=Math.max(30,Math.ceil(((p||0)*1.15)/10)*10),pos=v=>Math.min(100,v/max*100);
  const el=document.createElement("div");el.className="drv";el.setAttribute("role","dialog");el.setAttribute("aria-label","Your answer");
- el.innerHTML=`<div class="dq">${n}/5 · ${esc(R.q||"")}</div><div class="da">${esc(w.a||"No answer")}</div><div class="dp" aria-live="polite">${pen?"—":"0%"}</div>${pen?"":`<div class="dm"><i></i><b style="left:${pos(10)}%"></b><span style="left:${pos(10)}%">10%</span></div>`}<div class="doff" style="color:${col}">${pen?"Misfire · "+fmt(diff):diff<0.05?"🍺 Spot on!":fmt(diff)+" off"} ${pen?"":dEmoji(w)}</div>${R.best&&R.best.a&&nz(R.best.a)!==nz(w.a||"")?`<div class="dbest">Closest real answer: <b>${esc(R.best.a)}</b> ${fmt(R.best.p)}%</div>`:""}<button class="go" data-x="1">${last?"See your result":"Next question →"}</button>`;
+ el.innerHTML=`<div class="dq">${n}/5 · ${esc(R.q||"")}</div><div class="da">${esc(w.a||"No answer")}</div><div class="dp" aria-live="polite">${pen?"—":"0%"}</div>${pen?"":`<div class="dm"><i></i><b style="left:${pos(10)}%"></b><span style="left:${pos(10)}%">10%</span></div>`}<div class="doff" style="color:${col}">${pen?"Misfire · "+fmt(diff):diff<0.05?"🍺 Spot on!":fmt(diff)+" off"} ${pen||diff<0.05?"":dEmoji(w)}</div>${R.best&&R.best.a&&nz(R.best.a)!==nz(w.a||"")?`<div class="dbest">Closest real answer: <b>${esc(R.best.a)}</b> ${fmt(R.best.p)}%</div>`:""}<button class="go" data-x="1">${last?"See your result":"Next question →"}</button>`;
  document.body.appendChild(el);const P=el.querySelector(".dp"),bar=el.querySelector(".dm i"),off=el.querySelector(".doff"),bs=el.querySelector(".dbest"),bt=el.querySelector("button");
  const red=matchMedia("(prefers-reduced-motion: reduce)").matches,dur=red?0:1100,t0=performance.now();
- const fin=()=>{off.classList.add("on");if(bs)bs.classList.add("on");bt.classList.add("on");if(!pen&&diff<0.05)try{confetti()}catch(e){}else if(!pen&&diff<=2)try{confetti()}catch(e){}};
+ const fin=()=>{off.classList.add("on");if(bs)bs.classList.add("on");bt.classList.add("on");if(!pen&&diff<0.05)setTimeout(()=>{try{bigJuicy(w.name||UI.dname||"You")}catch(e){try{confetti()}catch(x){}}},900);else if(!pen&&diff<=2)try{confetti()}catch(e){}};
  if(pen){setTimeout(fin,300)}else{requestAnimationFrame(()=>{if(bar)bar.style.width=pos(p)+"%"});const tick=t=>{const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);P.textContent=fmt(Math.round(p*e*10)/10)+"%";if(k<1)requestAnimationFrame(tick);else{P.textContent=fmt(p)+"%";fin()}};requestAnimationFrame(tick)}
  const close=()=>{el.remove();document.removeEventListener("keydown",kd);if(last)setTimeout(dFinal,150)},kd=ev=>{if(ev.key==="Escape"||ev.key==="Enter")close()};document.addEventListener("keydown",kd);bt.onclick=close;setTimeout(()=>{try{bt.focus()}catch(e){}},dur+600)}catch(e){}}
 
@@ -1805,6 +1805,8 @@ function dFinal(){try{const d=dailyDone();if(!d)return;document.querySelectorAll
  const tick=t=>{const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);P.textContent=fmt(Math.round(sc*e*10)/10);if(k<1)requestAnimationFrame(tick);else{P.textContent=fmt(sc);el.querySelector(".dw").classList.add("on");bts.forEach(b=>b.classList.add("on"));if(sc<=20)try{confetti()}catch(e){}}};requestAnimationFrame(tick);
  const close=()=>{el.remove();document.removeEventListener("keydown",kd)},kd=ev=>{if(ev.key==="Escape")close()};document.addEventListener("keydown",kd);
  bts[0].onclick=close;bts[1].onclick=()=>{close();try{A.dshare()}catch(e){}}}catch(e){}}
+
+try{document.head.insertAdjacentHTML("beforeend","<style>.juicy{z-index:140!important}</style>")}catch(e){}
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
