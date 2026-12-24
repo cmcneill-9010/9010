@@ -1807,6 +1807,25 @@ function dFinal(){try{const d=dailyDone();if(!d)return;document.querySelectorAll
  bts[0].onclick=close;bts[1].onclick=()=>{close();try{A.dshare()}catch(e){}}}catch(e){}}
 
 try{document.head.insertAdjacentHTML("beforeend","<style>.juicy{z-index:140!important}</style>")}catch(e){}
+/* one name everywhere: account, handicap list and daily challenge */
+function myNm(){try{return String((ACC&&ACC.name)||LSg("-me","")||"").trim()}catch(e){return""}}
+function setNm(v){v=String(v||"").trim().slice(0,20);try{ACC.name=v;localStorage.setItem(K+"-accname",v);LSs("-me",v)}catch(e){}UI.dname=v;try{if(ACC.user)accHcapPush()}catch(e){}}
+A.pnsave=()=>{const el=document.getElementById("pname"),v=el?el.value.trim():"";if(!v){toast("Type a name first");return}setNm(v);UI.nmEdit=0;render();toast("Name saved: "+v)};
+A.pnedit=()=>{UI.nmEdit=1;render();setTimeout(()=>{const el=document.getElementById("pname");if(el){el.focus();el.select()}},50)};
+A.dnmchg=()=>{UI.nmEdit=1;UI.sheet="";S.screen="acct";render();scrollTo(0,0);setTimeout(()=>{const el=document.getElementById("pname");if(el)el.focus()},60)};
+function profCard(){const n=myNm(),ed=UI.nmEdit||!n,u=ACC&&ACC.user;
+ return`<div class="card" style="display:block">${ed?`<div class="lab" style="margin-top:0">Your name</div><div class="row" style="gap:6px"><input id="pname" value="${esc(n)}" maxlength="20" autocomplete="nickname" placeholder="Name for the leaderboard" style="flex:1;min-width:0"><button class="go sm" data-act="pnsave">Save</button></div><div class="mute" style="font-size:12px;margin-top:4px">Used for the daily challenge and the leaderboard${u?", on every phone you sign in on":""}.</div>`:`<div style="display:flex;align-items:center;gap:10px"><div style="flex:1;min-width:0"><div class="mute" style="font-size:12px">Playing as</div><b style="font-size:22px;color:var(--gold2)">${esc(n)}</b></div><button class="ghost sm" data-act="pnedit" style="width:auto">✏️ Change</button></div>`}${u?`<div style="display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)"><span class="mute" style="flex:1;min-width:0;font-size:13px;overflow:hidden;text-overflow:ellipsis">✅ Signed in as ${esc(u.email||"")}</span><button class="ghost sm" data-act="accout" style="width:auto">Sign out</button></div>`:""}</div>`}
+setTimeout(()=>{try{const _va=viewAcct;viewAcct=function(){const r=_va.apply(this,arguments);try{const h=r[0],i1=h.indexOf('<h2 style="margin:4px 0 8px">👤 Your account</h2>'),i2=h.indexOf('<h2 style="margin:6px 0 6px">🏆 Leaderboard</h2>'),i3=h.indexOf('<h2 id="idsec"'),i4=h.indexOf('<h2 style="margin:18px 0 6px">🔐 Log in</h2>');
+  if(i1<0||i2<0||i3<0)return r;const top=h.slice(0,i1),board=h.slice(i2,i3),idp=h.slice(i3,i4>0?i4:h.length),rest=i4>0?h.slice(i4):"";
+  const idCard=idp.replace(/<h2 id="idsec"[^>]*>[\s\S]*?<\/h2>/,"");
+  let sign="";if(ACC.on&&!ACC.user){sign=accCard().replace("👤 Sign in to save to an account","🔐 Sign in with your email").replace(/Optional\. Keeps your level, badges and handicap on any phone, and puts your mental handicap on the shared list\. /,"Keeps your name, level, badges and handicap on any phone. ")}
+  r[0]=top+`<h2 style="margin:4px 0 8px">👤 Your account</h2>`+profCard()+sign+board.replace('<h2 style="margin:6px 0 6px">','<h2 style="margin:18px 0 6px">')+`<details id="idsec" style="margin-top:18px"${UI.idOpen?" open":""}><summary style="cursor:pointer;font:700 17px var(--ft);color:var(--gold2);padding:6px 0">🔑 Move to another phone without signing in</summary>${idCard}</details>`}catch(e){}return r}}catch(e){}
+ try{const _d=A.daily;A.daily=function(){const r=_d.apply(this,arguments);const n=myNm();if(n){UI.dname=n;render()}return r}}catch(e){}
+ try{const _g=A.dgo;A.dgo=function(){const n=myNm();if(n)UI.dname=n;else if(UI.dname)setNm(UI.dname);return _g.apply(this,arguments)}}catch(e){}
+ try{const _vd=viewDaily;viewDaily=function(){const r=_vd.apply(this,arguments);try{const n=myNm();if(n)r[0]=r[0].replace(/<div class="lab">Your name<\/div><input data-f="dname"[^>]*>/,`<div style="display:flex;align-items:center;gap:10px;margin-top:10px"><div style="flex:1;min-width:0"><div class="mute" style="font-size:12px">Playing as</div><b style="font-size:20px;color:var(--gold2)">${esc(n)}</b></div><button class="ghost sm" data-act="dnmchg" style="width:auto">Change</button></div>`)}catch(e){}return r}}catch(e){}
+ try{const _is=A.idscr;A.idscr=function(){UI.idOpen=1;return _is.apply(this,arguments)}}catch(e){}
+ try{const _so=A.accout;A.accout=async function(){await _so.apply(this,arguments);toast("Signed out. Your name and progress stay on this phone.")}}catch(e){}
+},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
