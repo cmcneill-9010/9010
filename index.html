@@ -1974,6 +1974,22 @@ let TYS=0;document.addEventListener("input",ev=>{try{if(typeof RM==="undefined"|
 
 try{document.head.insertAdjacentHTML("beforeend","<style>body.inroom #app{padding-bottom:70px}</style>")}catch(e){}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{document.body.classList.toggle("inroom",inRoomUI())}catch(x){}return r}}catch(e){}},0);
+/* sign in with email + password (works everywhere, including the home-screen app); email link kept as an extra */
+setTimeout(()=>{try{const _ac=accCard;accCard=function(){if(!ACC.on||ACC.user)return _ac.apply(this,arguments);const mode=UI.pwMode||"in",b=ACC.busy?"disabled":"";
+ return`<div class="card" style="margin-top:14px;display:block"><b>🔐 ${mode==="up"?"Create an account":"Sign in"}</b><div class="mute" style="font-size:13px;margin:2px 0 10px">Keeps your name, level, badges and handicap on any phone, and in the home-screen app.</div>
+ <input id="accmail" type="email" placeholder="you@example.com" autocomplete="email" value="${esc(ACC.mail||"")}" style="width:100%;margin-bottom:8px">
+ <input id="accpw" type="password" placeholder="${mode==="up"?"Choose a password (8+ characters)":"Password"}" autocomplete="${mode==="up"?"new-password":"current-password"}" style="width:100%;margin-bottom:8px">
+ <button class="go sm" data-act="${mode==="up"?"pwup":"pwin"}" ${b} style="width:100%">${mode==="up"?"Create account":"Sign in"}</button>
+ <button class="ghost sm" data-act="pwmode" style="width:100%;margin-top:8px;background:transparent;border:0;text-decoration:underline">${mode==="up"?"I already have an account":"New here? Create an account"}</button>
+ ${ACC.msg?`<div class="mute" style="font-size:13px;margin-top:6px">${esc(ACC.msg)}</div>`:""}
+ <details style="margin-top:8px"><summary class="mute" style="font-size:13px;cursor:pointer">Or email me a sign-in link</summary><div class="mute" style="font-size:12px;margin:6px 0">Works in the browser. On the home-screen app the link opens Safari instead, so use your password there.</div><button class="ghost sm" data-act="accgo" ${b} style="width:100%">📧 Send me a link</button></details></div>`}}catch(e){}},0);
+function pwVals(){const m=document.getElementById("accmail"),p=document.getElementById("accpw");const em=m?m.value.trim():"",pw=p?p.value:"";ACC.mail=em;return[em,pw]}
+A.pwmode=()=>{pwVals();UI.pwMode=UI.pwMode==="up"?"in":"up";ACC.msg="";render()};
+A.pwin=async()=>{const[em,pw]=pwVals();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){toast("Check the email address");return}if(!pw){toast("Type your password");return}ACC.busy=true;ACC.msg="";render();
+ try{const{error}=await ACC.sb.auth.signInWithPassword({email:em,password:pw});ACC.msg=error?(/confirm/i.test(error.message)?"That account still needs its email confirming.":"Wrong email or password. New here? Create an account below."):"";if(!error)toast("✅ Signed in")}catch(e){ACC.msg="That didn’t work. Try again in a moment."}ACC.busy=false;render()};
+A.pwup=async()=>{const[em,pw]=pwVals();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){toast("Check the email address");return}if(pw.length<8){toast("Use at least 8 characters");return}ACC.busy=true;ACC.msg="";render();
+ try{const{data,error}=await ACC.sb.auth.signUp({email:em,password:pw});if(error)ACC.msg=/registered|exists/i.test(error.message)?"There’s already an account with that email. Sign in instead.":"That didn’t work: "+error.message;else if(data&&data.session){toast("✅ Account made. You’re signed in.");UI.pwMode="in"}else ACC.msg="Account made. Check your email to confirm it, then sign in."}catch(e){ACC.msg="That didn’t work. Try again in a moment."}ACC.busy=false;render()};
+setTimeout(()=>{try{const _ag=A.accgo;A.accgo=async function(){pwVals();return _ag.apply(this,arguments)}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
