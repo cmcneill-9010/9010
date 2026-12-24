@@ -1235,7 +1235,10 @@ try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);a11yPas
 try{const _to=toast;toast=function(t){_to(t);const o=[...document.querySelectorAll(".toast")].pop();if(o){o.setAttribute("role","status");o.setAttribute("aria-live","polite")}}}catch(e){}
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&UI.sheet){UI.sheet="";render()}const t=e.target;if((e.key==="Enter"||e.key===" ")&&t&&t.matches&&t.matches(".drac svg")){e.preventDefault();t.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
 setTimeout(a11yPass,500);
-try{const _co=ctxOf;ctxOf=function(c){const q=c&&c.did&&DIX[c.did];const n=q&&q.note?[q.note]:[];return n.concat(_co(c).filter(x=>!n.includes(x))).slice(0,5)}}catch(e){}
+try{const _co=ctxOf;ctxOf=function(c){const q=c&&c.did&&DIX[c.did];const live=!c||c.step!=="rev";
+ if(live){const ws=new Set();((q&&q.items)||c.items||[]).forEach(it=>String(it.n||"").toLowerCase().split(/[^a-z\u00c0-\u024f]+/).forEach(w=>{if(w.length>=4){ws.add(w);ws.add(w.replace(/s$/,""))}}));
+  return _co(c).filter(x=>!/\d/.test(x)&&!x.toLowerCase().split(/[^a-z\u00c0-\u024f]+/).some(w=>w.length>=4&&(ws.has(w)||ws.has(w.replace(/s$/,""))))).slice(0,4)}
+ const n=q&&q.note?[q.note]:[];return n.concat(_co(c).filter(x=>!n.includes(x))).slice(0,5)}}catch(e){}
 
 function dracDefeated(){try{DRAC=false;localStorage.setItem(K+"-drac","0")}catch(e){}clearTimeout(DQT);DBUSY=0;document.querySelectorAll(".bat,.pbat,.drac:not(.big)").forEach(x=>x.remove());try{dracApply()}catch(e){}try{render()}catch(e){}try{toast("Dracula defeated. Back to normal… for now.")}catch(e){}}
 /* ---------- Flag emojis on flag questions ---------- */
