@@ -1761,8 +1761,10 @@ A.acccode=async()=>{const el=document.getElementById("acccode"),t=el?el.value.re
 
 A.idcopy=A.copyall;
 
+let SLOW=false;try{SLOW=localStorage.getItem(K+"-slow")==="1"}catch(e){}
+A.slowtog=()=>{SLOW=!SLOW;try{localStorage.setItem(K+"-slow",SLOW?"1":"0")}catch(e){}render();toast(SLOW?"🥁 Slow reveal on: scores come in one by one.":"Slow reveal off: all scores show at once.")};
 /* daily: one button per question. Submit scores and locks it in, then the next question appears */
-setTimeout(()=>{try{const _sc=A.score;A.score=function(){const r=_sc.apply(this,arguments);Promise.resolve(r).then(()=>{try{if(!S.daily&&S.cur&&S.cur.step==="rev"&&!(typeof RM!=="undefined"&&RM)&&!S.cur.rv)A.rvall()}catch(x){}try{if(S.daily&&S.cur&&S.cur.step==="rev"){A.lock();const R=S.rounds[S.rounds.length-1],w=R&&R.rows&&R.rows[0];if(w)dReveal(R,w,S.rounds.length)}}catch(x){}});return r};
+setTimeout(()=>{try{const _sc=A.score;A.score=function(){const r=_sc.apply(this,arguments);Promise.resolve(r).then(()=>{try{if(!SLOW&&!S.daily&&S.cur&&S.cur.step==="rev"&&!(typeof RM!=="undefined"&&RM)&&!S.cur.rv)A.rvall()}catch(x){}try{if(S.daily&&S.cur&&S.cur.step==="rev"){A.lock();const R=S.rounds[S.rounds.length-1],w=R&&R.rows&&R.rows[0];if(w)dReveal(R,w,S.rounds.length)}}catch(x){}});return r};
  const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{if(S.daily&&S.screen==="round"&&S.cur&&S.cur.step==="ans"){const bt=document.querySelector('#dock [data-act="score"]');if(bt)bt.textContent=S.rounds&&S.rounds.length>=4?"Submit, last one":"Submit answer"}}catch(x){}try{if(!S.daily&&S.screen==="round"&&S.cur){const sb=document.querySelector('#dock [data-act="score"]');if(sb&&S.cur.step==="ans")sb.textContent=sb.textContent.replace(/^Score answers/,"Submit answers");const lb=document.querySelector('#dock [data-act="lock"]');if(lb)lb.textContent=lb.textContent.replace(/^Lock in, next round/,"Next round").replace(/^Lock in/,"Next")}}catch(x){}return r}}catch(e){}},0);
 
 /* daily: exciting reveal after each answer (the next question is already loaded underneath) */
@@ -1847,6 +1849,9 @@ setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,ar
  if(S.daily&&S.screen==="round")app.querySelectorAll("p.mute").forEach(p=>{p.textContent=p.textContent.replace(" Press Enter to move to the next player.","")})}catch(e){}return r};
  const _nr=newRound;newRound=function(){UI.fx=0;return _nr.apply(this,arguments)}}catch(e){}},0);
 setTimeout(()=>{try{const _vf=viewFinal;viewFinal=function(){const r=_vf.apply(this,arguments);try{if(!S.daily&&!(typeof RM!=="undefined"&&RM))r[0]+=`<p class="mute" style="text-align:center;font-size:13px;margin:8px 0 0">🔁 Play again keeps the same players, robots, length and modes.</p>`}catch(e){}return r}}catch(e){}},0);
+
+setTimeout(()=>{try{const _vs=viewSheet;viewSheet=function(){let h=_vs.apply(this,arguments);try{if(typeof h==="string"&&h.includes('data-act="qrtog"'))h=h.replace(/<button([^>]*)data-act="qrtog"([^>]*)>[\s\S]*?<\/button>/,(m,a,b)=>`<button${a}data-act="slowtog"${b}><span>🥁 Slow reveal<br><span class="mute" style="font-size:12px">Show scores one by one, with a drumroll (and the Dracula’s heckles)</span></span><b style="color:${SLOW?"var(--gold2)":"inherit"}">${SLOW?"On":"Off"}</b></button>`)}catch(e){}return h}}catch(e){}},0);
+try{QR=false}catch(e){}
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
