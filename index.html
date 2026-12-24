@@ -1722,9 +1722,9 @@ setTimeout(()=>{try{const _vs=viewSheet;viewSheet=function(){if(UI.sheet==="leag
 setTimeout(()=>{try{const _vp=viewPick;viewPick=function(c){const r=_vp.apply(this,arguments);try{let h=r[0];if(c.w&&c.w.stage!=="idea"&&c.w.stage!=="locked")return r;
  const sel=(h.match(/<select data-f="cat"[\s\S]*?<\/select>/)||[""])[0],th=(h.match(/<details[^>]*><summary class="mute" style="font-size:14px;cursor:pointer">🔎 Play a theme<\/summary>[\s\S]*?<\/details>/)||[""])[0],bin=(h.match(/<button class="ghost danger" data-act="bin"[^>]*>🗑 Bin it<\/button>/)||[""])[0];
  if(sel)h=h.replace(sel,"");if(th)h=h.replace(th,"");if(bin)h=h.replace(bin,"");
- h=h.replace('<button class="ghost" data-act="shuffle">🔀 Another</button>','<button class="ghost" data-act="shuffle" style="width:100%">⏭ Skip this one</button>').replace("Tap Another to change it","Tap Skip to change it");
+ h=h.replace('<button class="ghost" data-act="shuffle">🔀 Another</button>','<button class="ghost" data-act="shuffle" style="width:100%">⏭ Next question</button>').replace("Tap Another to change it","Tap Skip to change it");
  const more=`<details class="mopt" style="display:block;margin:12px 0 0" ${UI.mopt?"open":""}><summary style="cursor:pointer;font-weight:700">More options</summary><div class="mute" style="font-size:13px;margin:8px 0 4px">Category</div>${sel}${th}<div style="margin-top:10px">${bin.replace('🗑 Bin it','🗑 Bin it: never show this question again')}</div></details>`;
- const k=h.indexOf('<div class="row">','');const anchor='style="width:100%">⏭ Skip this one</button></div>';const ai=h.indexOf(anchor);if(ai>=0){const at=ai+anchor.length;h=h.slice(0,at)+more+h.slice(at)}else h+=more;
+ const k=h.indexOf('<div class="row">','');const anchor='style="width:100%">⏭ Next question</button></div>';const ai=h.indexOf(anchor);if(ai>=0){const at=ai+anchor.length;h=h.slice(0,at)+more+h.slice(at)}else h+=more;
  r[0]=h;r[1]=String(r[1]||"").replace("Use this question","▶ Play this")}catch(e){}return r}}catch(e){}},0);
 document.addEventListener("toggle",ev=>{try{if(ev.target&&ev.target.classList&&ev.target.classList.contains("mopt"))UI.mopt=ev.target.open}catch(e){}},true);
 /* tappable mode chips */
@@ -1933,7 +1933,7 @@ function pickerName(){try{return S.players[order()[0]]||""}catch(e){return""}}
 function pkHandler(m){try{if(!IS_HOST)return;const d=m.data||{};if(!d.pk)return;const c=S.cur;if(S.screen!=="round"||!c||c.step!=="pick"||!UI.cand)return;if(nz(d.name||"")!==nz(pickerName()))return;
  if(d.pk==="skip"){A.shuffle();return}if(d.pk==="use"){A.use();setTimeout(()=>{try{if(UI.sheet==="ask"&&A.askyes)A.askyes()}catch(e){}},60)}}catch(e){}}
 setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{rm&&rm.on("ans",pkHandler)}catch(e){}return rm}})}}catch(e){}
- try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="pick"&&ME&&nz(p.who||"")===nz(ME)){r[0]=r[0].replace(/🔀 [^<]*is choosing…/,"🎯 Your pick!").replace("Shout if you want this one, or a skip. Answers open when it’s picked.","Play this one, or skip to another. Everyone can see it.");r[1]=dock(D("pkskip","⏭ Skip","ghost"),D("pkuse","▶ Play this","go"))}}catch(e){}return r}}catch(e){}
+ try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="pick"&&ME&&nz(p.who||"")===nz(ME)){r[0]=r[0].replace(/🔀 [^<]*is choosing…/,"🎯 Your pick!").replace("Shout if you want this one, or a skip. Answers open when it’s picked.","Play this one, or tap Next question for another. Everyone can see it.");r[1]=dock(D("pkskip","⏭ Next question","ghost"),D("pkuse","▶ Play this","go"))}}catch(e){}return r}}catch(e){}
  try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const c=S.cur;if(typeof RM!=="undefined"&&RM&&IS_HOST&&S.screen==="round"&&c&&c.step==="pick"){const who=pickerName(),live=guestNamesLive();const h=document.querySelector("#app h2");if(h&&live.includes(nz(who))&&!h.dataset.pk){h.dataset.pk=1;h.insertAdjacentHTML("afterend",`<p class="mute" style="margin:-6px 0 10px;font-size:14px">📱 ${esc(who)} is choosing on their phone. You can still pick for them.</p>`)}}}catch(x){}return r}}catch(e){}
 },0);
 A.pkuse=()=>{try{RM.emit("ans",{pk:"use",name:ME}).catch(()=>{});toast("▶ Picked. Get ready…")}catch(e){}};
@@ -2037,6 +2037,27 @@ function voteTally(m){try{if(IS_HOST)return;const d=m.data||{};if(PS&&PS.id===d.
 setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{if(rm){rm.on("ans",voteHandler);rm.on("vote",voteTally)}}catch(e){}return rm}})}}catch(e){}
  try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="rv"&&p.res&&(p.rv||0)>=(p.res.rows||[]).length){const voted=p.voted===p.id;r[1]=dock(D("pleave","Leave room","ghost"),D("vnext",voted?`✅ Voted${p.vneed?` (${p.vn||1}/${p.vneed})`:""}`:`⏭ Vote: next round${p.vneed?` (${p.vn||0}/${p.vneed})`:""}`,"go",voted?"disabled":""));r[0]=r[0].replace("Waiting for the next round…","Waiting for the host. If they’re away, vote to move on: more than half the room moves it on.")}}catch(e){}return r}}catch(e){}},0);
 A.vnext=()=>{try{const p=PS;if(!p||!RM)return;p.voted=p.id;RM.emit("ans",{vote:"next",id:p.id,name:ME}).catch(()=>{});render()}catch(e){}};
+/* matching: "piano" finds "Playing piano"; typos too ("Piamo") */
+const LEADW=new Set(["playing","play","going","go","to","the","a","an","doing","do","watching","watch","reading","eating","having","making","being","getting","visiting","listening","taking","learning","my","your","some"]);
+function wordsOf(n){return String(n||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]+/g," ").split(" ").filter(Boolean)}
+function coreKey(n){const w=wordsOf(n);while(w.length>1&&LEADW.has(w[0]))w.shift();return w.join("")}
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(!q||!q.items||(r&&r.it))return r;const a=coreKey(ans);if(!a||a.length<3)return r;
+ const aw=wordsOf(ans),geo=/^(country|state|city|capital|county|region|island|nation|province|territory)$/i.test(String(q.pool||""));const ex=q.items.filter(it=>{const w=wordsOf(it.n);if(coreKey(it.n)===a)return true;if(geo||!aw.length||w.length===aw.length)return false;return (w.length<=aw.length+2&&w.slice(-aw.length).join("")===aw.join(""))||(w.length<=aw.length+1&&w.slice(0,aw.length).join("")===aw.join(""))});
+ if(ex.length===1)return{it:ex[0],fuzzy:true};
+ if(a.length>=4){const C=[];q.items.forEach(it=>{const k=coreKey(it.n);const L=Math.max(a.length,k.length),mx=a.length<6?1:2;const d=osa(a,k,mx);if(d<=mx&&a[0]===k[0])C.push([d,it])});
+  if(C.length===1){const it=C[0][1];if(isJuicy(it)||Math.abs(+it.p-10)<=5)return{spell:true};return{it,fuzzy:true}}}}catch(e){}return r}}catch(e){}},0);
+/* fixing a score = link a missed answer to the right one on the list */
+try{document.head.insertAdjacentHTML("beforeend",`<style>#app.fx .card.res .acts .wsl,#app.fx .card.res .acts [data-act="dq"],#app.fx .card.res .acts input[data-f^="fig:"]{display:none!important}.lnk{width:100%;margin-top:8px;font-size:15px;min-height:44px}</style>`)}catch(e){}
+A.linkans=async el=>{try{const c=S.cur,i=+el.dataset.i,e=c&&c.entries[i],q=DIX[c&&c.did];if(!e||!q||!el.value)return;const it=q.items[+el.value];if(!it)return;e.a=it.n;e.p="";e.note="";e.sug=[];e.dym=[];e.spell=0;e.tid="";e.dq=false;e.kept=0;e.tr=0;UI.fx=0;render();await A.retry();toast(`🔗 Linked to ${it.n}`)}catch(x){}};
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const app=document.getElementById("app"),c=S.cur;if(!app||!c||S.screen!=="round"||c.step!=="rev")return r;
+ const fb=app.querySelector(".fxt");if(fb)fb.textContent=UI.fx?"✓ Done":"🔗 Fix a score: link a missed answer";
+ if(UI.fx){const q=DIX[c.did];if(!q)return r;const opts=q.items.map((it,k)=>[it.n,k]).sort((x,y)=>x[0].localeCompare(y[0]));
+  app.querySelectorAll(".card.res").forEach(card=>{const b=card.querySelector(".acts [data-i]");if(!b||card.querySelector(".lnk"))return;const i=+b.dataset.i,e=c.entries[i];if(!e||!e.a)return;
+   const s=document.createElement("select");s.className="lnk";s.dataset.i=i;s.setAttribute("aria-label",`Link ${S.players[i]}’s answer to one on the list`);s.innerHTML=`<option value="">🔗 Should “${esc(e.a)}” count as…</option>`+opts.map(([n,k])=>`<option value="${k}">${esc(n)}</option>`).join("");s.addEventListener("change",()=>A.linkans(s));card.querySelector(".acts").after(s)})}
+ const ed=document.querySelector('#dock [data-act="back3"]');if(ed)ed.textContent="✏️ Edit last round"}catch(x){}return r}}catch(e){}},0);
+/* online rooms: no Bin it (local games only) */
+try{document.head.insertAdjacentHTML("beforeend",`<style>body.online [data-act="bin"]{display:none!important}</style>`)}catch(e){}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{document.body.classList.toggle("online",typeof RM!=="undefined"&&!!RM)}catch(x){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
