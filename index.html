@@ -2011,6 +2011,32 @@ setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,ar
 setTimeout(()=>{try{const _rn=render;render=function(){const pre=myNm();try{if(pre&&S.screen==="setup"&&Array.isArray(S.names)){const n0=String(S.names[0]||"").trim();if(!n0||/^Player 1$/i.test(n0)||n0!==pre&&UI.nmLock!==false){S.names[0]=pre}}}catch(x){}
  const r=_rn.apply(this,arguments);try{if(pre){const el=document.querySelector('[data-f="name:0"]');if(el&&S.screen==="setup"){el.value=pre;el.readOnly=true;el.setAttribute("aria-label",`Player 1 is you, ${pre}. Change your name in Account.`);const row=el.parentNode;if(!(row.nextElementSibling&&row.nextElementSibling.classList.contains("nm0"))){const d=document.createElement("div");d.className="nm0 mute";d.style.cssText="font-size:12px;margin:-4px 0 10px 52px";d.innerHTML=`👤 That’s you. <button class="ghost sm" data-act="dnmchg" style="width:auto;min-height:28px;padding:2px 10px;font-size:12px;display:inline-block">Change in Account</button>`;row.after(d)}}
   const jn=document.getElementById("jn");if(jn){jn.value=pre;jn.readOnly=true;if(!jn.parentNode.querySelector(".nm0")){const d=document.createElement("div");d.className="nm0 mute";d.style.cssText="font-size:12px;margin:4px 0 8px";d.innerHTML=`Joining as ${esc(pre)}. <button class="ghost sm" data-act="dnmchg" style="width:auto;min-height:28px;padding:2px 10px;font-size:12px">Change in Account</button>`;jn.after(d)}}}}catch(x){}return r}}catch(e){}},0);
+/* rooms: only the picker chooses; everyone else nudges from under the reactions. Votes to move on if the host is away. */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+#shbar{position:fixed;right:12px;left:12px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:61;display:none;gap:8px}
+#shbar button{flex:1;min-height:40px;font-size:14px}
+body.shon #rxbar{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
+body.shon #typstrip{bottom:calc(190px + env(safe-area-inset-bottom,0px))}
+body.shon #app{padding-bottom:120px}
+body.pkwait #app details,body.pkwait #app .wyo,body.pkwait #dock [data-act="use"],body.pkwait #dock [data-act="shuffle"],body.pkwait #app [data-act="shuffle"],body.pkwait #app [data-act="use"]{display:none!important}
+</style>`)}catch(e){}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{
+ document.querySelectorAll(".shrow").forEach(x=>x.remove());
+ const p=PS||{},guestNon=S.screen==="player"&&p.phase==="pick"&&!(ME&&nz(p.who||"")===nz(ME));
+ const hostNon=IS_HOST&&typeof RM!=="undefined"&&RM&&S.screen==="round"&&S.cur&&S.cur.step==="pick"&&guestNamesLive().includes(nz(pickerName()))&&nz(pickerName())!==nz(myRoomName());
+ document.body.classList.toggle("pkwait",!!hostNon);
+ let sb=document.getElementById("shbar");if(!sb){sb=document.createElement("div");sb.id="shbar";sb.innerHTML=`<button class="ghost" data-act="shplay">🙋 Tell them: play it</button><button class="ghost" data-act="shskip">⏭ Tell them: skip it</button>`;document.body.appendChild(sb)}
+ const on=guestNon||hostNon;sb.style.display=on?"flex":"none";document.body.classList.toggle("shon",on);
+ if(hostNon){const h=document.querySelector("#app h2");const n=document.querySelector("#app .pkn");if(n)n.textContent=`📱 ${pickerName()} is choosing on their phone. Use the buttons at the bottom to nudge them.`;else{document.querySelectorAll("#app p.mute").forEach(x=>{if(/is choosing on their phone/.test(x.textContent)){x.classList.add("pkn");x.textContent=`📱 ${pickerName()} is choosing on their phone. Use the buttons at the bottom to nudge them.`}})}}
+}catch(x){}return r}}catch(e){}},0);
+/* vote to move on */
+const VOTES={};let VOTEID="";
+function roomSize(){try{return guestNamesLive().length+1}catch(e){return 1}}
+function voteHandler(m){try{const d=m.data||{};if(!d.vote||!d.name)return;if(IS_HOST){const c=S.cur;if(S.screen!=="round"||!c||c.step!=="rev"||d.id!==c.id)return;VOTES[c.id]=VOTES[c.id]||new Set();VOTES[c.id].add(nz(d.name));const n=VOTES[c.id].size,need=Math.floor(roomSize()/2)+1;RM.emit("vote",{id:c.id,n,need}).catch(()=>{});if(n>=need){toast(`⏭ The room voted to move on (${n} of ${roomSize()})`);setTimeout(()=>{if(S.cur===c&&c.step==="rev")A.lock()},600)}else toast(`⏭ ${d.name} wants the next round (${n}/${need} votes)`)}}catch(e){}}
+function voteTally(m){try{if(IS_HOST)return;const d=m.data||{};if(PS&&PS.id===d.id){PS.vn=d.n;PS.vneed=d.need;render()}}catch(e){}}
+setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{if(rm){rm.on("ans",voteHandler);rm.on("vote",voteTally)}}catch(e){}return rm}})}}catch(e){}
+ try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="rv"&&p.res&&(p.rv||0)>=(p.res.rows||[]).length){const voted=p.voted===p.id;r[1]=dock(D("pleave","Leave room","ghost"),D("vnext",voted?`✅ Voted${p.vneed?` (${p.vn||1}/${p.vneed})`:""}`:`⏭ Vote: next round${p.vneed?` (${p.vn||0}/${p.vneed})`:""}`,"go",voted?"disabled":""));r[0]=r[0].replace("Waiting for the next round…","Waiting for the host. If they’re away, vote to move on: more than half the room moves it on.")}}catch(e){}return r}}catch(e){}},0);
+A.vnext=()=>{try{const p=PS;if(!p||!RM)return;p.voted=p.id;RM.emit("ans",{vote:"next",id:p.id,name:ME}).catch(()=>{});render()}catch(e){}};
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
