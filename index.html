@@ -2092,6 +2092,9 @@ setTimeout(()=>{try{const _jg=A.jgo;A.jgo=async function(){const r=await _jg.app
  const fix=()=>{try{const ps=RM.peers().map(p=>p.presence||{}).filter(p=>p.name);const same=ps.filter(p=>nz(p.name)===nz(ME));const hostSame=same.some(p=>p.host);const older=same.some(p=>!p.host&&(p.t||0)<t0);
   if(hostSame||older){const taken=new Set(ps.map(p=>nz(p.name)));let k=2,nn=`${ME} ${k}`;while(taken.has(nz(nn))){k++;nn=`${ME.replace(/ \d+$/,"")} ${k}`}const old=ME;ME=nn;RM.presence({name:ME,bd:myBadge(),t:t0});toast(`There’s already a ${old} here, so you’re ${ME} in this room.`);render()}}catch(e){}};
  setTimeout(fix,1500);setTimeout(fix,4000)}catch(e){}return r}}catch(e){}},0);
+/* home dock: three buttons share the width equally */
+try{document.head.insertAdjacentHTML("beforeend",`<style>#dock.three button{flex:1 1 0!important;min-width:0!important;width:auto!important;padding-left:6px!important;padding-right:6px!important;font-size:16px;white-space:normal;line-height:1.15}</style>`)}catch(e){}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const d=document.getElementById("dock");if(d){const bs=[...d.querySelectorAll("button")].filter(b=>b.offsetParent!==null||getComputedStyle(b).display!=="none");d.classList.toggle("three",S.screen==="home"&&bs.length===3)}}catch(x){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
