@@ -1938,6 +1938,42 @@ setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr
 },0);
 A.pkuse=()=>{try{RM.emit("ans",{pk:"use",name:ME}).catch(()=>{});toast("▶ Picked. Get ready…")}catch(e){}};
 A.pkskip=()=>{try{RM.emit("ans",{pk:"skip",name:ME}).catch(()=>{})}catch(e){}};
+/* rooms: reactions, shouts while picking, and typing markers */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+#rxbar{position:fixed;right:12px;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:60;display:none;flex-direction:row;gap:6px;padding:4px;border-radius:999px;background:rgba(20,8,10,.7)}
+#rxbar button{width:38px;height:38px;min-height:38px;padding:0;border-radius:50%;font-size:22px;background:rgba(20,8,10,.85);border:1px solid rgba(232,205,130,.5);box-shadow:0 4px 12px rgba(0,0,0,.3)}
+#rxfly{position:fixed;inset:0;pointer-events:none;z-index:115;overflow:hidden}
+#rxfly span{position:absolute;bottom:120px;font-size:40px;text-align:center;animation:rxup 2.6s ease-out forwards}
+#rxfly span small{display:block;font:600 12px var(--ft);color:#f6f2ea;text-shadow:0 1px 3px #000}
+@keyframes rxup{0%{opacity:0;transform:translateY(0) scale(.5)}12%{opacity:1;transform:translateY(-20px) scale(1.1)}100%{opacity:0;transform:translateY(-360px) scale(1)}}
+#typstrip{position:fixed;left:12px;right:12px;bottom:calc(140px + env(safe-area-inset-bottom,0px));z-index:59;font-size:13px;color:var(--gold2);text-shadow:0 1px 2px #000;pointer-events:none}
+.shoutb{position:fixed;left:50%;top:calc(80px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:116;background:#f6f2ea;color:#2a0c12;font:700 16px var(--ft);padding:10px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.4);animation:shin .25s ease-out;white-space:nowrap}
+@keyframes shin{from{opacity:0;transform:translate(-50%,-10px)}to{opacity:1;transform:translate(-50%,0)}}
+@media (prefers-reduced-motion:reduce){#rxfly span{animation-duration:1.2s}}
+</style>`)}catch(e){}
+const RXE=["😂","🍺","🙈","👏","😱"];let RXT=0;const TYP={};
+function myRoomName(){try{if(!IS_HOST)return ME||"";const me=RM.peers().find(p=>p.presence&&p.presence.host);return(me&&me.presence.name)||(S.names&&S.names[0])||"Host"}catch(e){return ME||"Host"}}
+function inRoomUI(){return typeof RM!=="undefined"&&!!RM&&(S.screen==="player"||(IS_HOST&&(S.screen==="round"||S.screen==="final")))}
+function rxShow(em,name){try{let f=document.getElementById("rxfly");if(!f){f=document.createElement("div");f.id="rxfly";document.body.appendChild(f)}const s=document.createElement("span");s.style.left=(10+Math.random()*70)+"%";s.innerHTML=`${em}<small>${esc(String(name||"").slice(0,14))}</small>`;f.appendChild(s);setTimeout(()=>s.remove(),2700)}catch(e){}}
+function shoutShow(txt){try{document.querySelectorAll(".shoutb").forEach(x=>x.remove());const b=document.createElement("div");b.className="shoutb";b.setAttribute("role","status");b.textContent=txt;document.body.appendChild(b);setTimeout(()=>b.remove(),2400)}catch(e){}}
+function typPaint(){try{let t=document.getElementById("typstrip");const now=Date.now(),who=Object.keys(TYP).filter(k=>now-TYP[k]<3500&&k!==nz(myRoomName()));const c=S.cur;
+ if(!inRoomUI()||!who.length){if(t)t.textContent="";}else{if(!t){t=document.createElement("div");t.id="typstrip";t.setAttribute("aria-live","polite");document.body.appendChild(t)}const names=who.map(k=>TYPN[k]||k);t.textContent="✍️ "+(names.length>2?names.slice(0,2).join(", ")+" and others are":names.join(" and ")+(names.length>1?" are":" is"))+" typing…"}
+ if(IS_HOST&&c&&c.step==="ans")c.entries.forEach((e,i)=>{const el=document.querySelector(`[data-f="ans:${i}"]`);if(!el||!el.readOnly)return;const nm=S.players[i],ty=now-(TYP[nz(nm)]||0)<3500;el.placeholder=ty?`✍️ ${nm} is typing…`:`${nm} is answering on their phone…`})}catch(e){}}
+const TYPN={};setInterval(typPaint,1000);
+function socialHandler(m){try{const d=m.data||{};if(!d.name)return;if(d.rx&&RXE.includes(d.rx))rxShow(d.rx,d.name);if(d.shout)shoutShow(`${d.name}: ${d.shout==="play"?"🙋 Play it!":"⏭ Skip it!"}`);if(d.typing){TYP[nz(d.name)]=Date.now();TYPN[nz(d.name)]=String(d.name).slice(0,20);typPaint()}if(d.a!==undefined||d.pk){delete TYP[nz(d.name)];typPaint()}}catch(e){}}
+setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{rm&&rm.on("ans",socialHandler)}catch(e){}return rm}})}}catch(e){}
+ try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{let b=document.getElementById("rxbar");if(!b){b=document.createElement("div");b.id="rxbar";b.setAttribute("aria-label","Reactions");b.innerHTML=RXE.map(x=>`<button type="button" data-rx="${x}" aria-label="React ${x}">${x}</button>`).join("");b.addEventListener("click",ev=>{const t=ev.target.closest("[data-rx]");if(!t)return;A.rxsend(t.dataset.rx)});document.body.appendChild(b)}b.style.display=inRoomUI()?"flex":"none";
+  const p=PS||{},picking=(S.screen==="player"&&p.phase==="pick"&&!(ME&&nz(p.who||"")===nz(ME)));
+  const app=document.getElementById("app");if(picking&&app&&!app.querySelector(".shrow")){const q=app.querySelector(".qp");if(q)q.insertAdjacentHTML("afterend",`<div class="row shrow" style="gap:8px;margin:10px 0"><button class="ghost sm" data-act="shplay" style="flex:1">🙋 Play it!</button><button class="ghost sm" data-act="shskip" style="flex:1">⏭ Skip it!</button></div>`)}
+  typPaint()}catch(x){}return r}}catch(e){}
+},0);
+A.rxsend=em=>{try{if(!RM||Date.now()-RXT<700)return;RXT=Date.now();const n=myRoomName();rxShow(em,n);RM.emit("ans",{rx:em,name:n}).catch(()=>{})}catch(e){}};
+A.shplay=()=>{try{const n=myRoomName();shoutShow(`${n}: 🙋 Play it!`);RM.emit("ans",{shout:"play",name:n}).catch(()=>{})}catch(e){}};
+A.shskip=()=>{try{const n=myRoomName();shoutShow(`${n}: ⏭ Skip it!`);RM.emit("ans",{shout:"skip",name:n}).catch(()=>{})}catch(e){}};
+let TYS=0;document.addEventListener("input",ev=>{try{if(typeof RM==="undefined"||!RM||IS_HOST)return;if(!ev.target||ev.target.id!=="pa")return;if(Date.now()-TYS<1500)return;TYS=Date.now();RM.emit("ans",{typing:1,name:ME}).catch(()=>{})}catch(e){}});
+
+try{document.head.insertAdjacentHTML("beforeend","<style>body.inroom #app{padding-bottom:70px}</style>")}catch(e){}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{document.body.classList.toggle("inroom",inRoomUI())}catch(x){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
