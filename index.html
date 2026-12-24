@@ -1237,8 +1237,8 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&UI.sheet){UI.sheet=
 setTimeout(a11yPass,500);
 try{const _co=ctxOf;ctxOf=function(c){const q=c&&c.did&&DIX[c.did];const live=!c||c.step!=="rev";
  if(live){const ws=new Set();((q&&q.items)||c.items||[]).forEach(it=>String(it.n||"").toLowerCase().split(/[^a-z\u00c0-\u024f]+/).forEach(w=>{if(w.length>=4){ws.add(w);ws.add(w.replace(/s$/,""))}}));
-  return _co(c).filter(x=>!/\d/.test(x)&&!x.toLowerCase().split(/[^a-z\u00c0-\u024f]+/).some(w=>w.length>=4&&(ws.has(w)||ws.has(w.replace(/s$/,""))))).slice(0,4)}
- const n=q&&q.note?[q.note]:[];return n.concat(_co(c).filter(x=>!n.includes(x))).slice(0,5)}}catch(e){}
+  const inf=q&&q.info?[q.info]:[];return inf.concat(_co(c).filter(x=>!/\d/.test(x)&&!x.toLowerCase().split(/[^a-z\u00c0-\u024f]+/).some(w=>w.length>=4&&(ws.has(w)||ws.has(w.replace(/s$/,"")))))).slice(0,4)}
+ const n=(q&&q.info?[q.info]:[]).concat(q&&q.note?[q.note]:[]);return n.concat(_co(c).filter(x=>!n.includes(x))).slice(0,5)}}catch(e){}
 
 function dracDefeated(){try{DRAC=false;localStorage.setItem(K+"-drac","0")}catch(e){}clearTimeout(DQT);DBUSY=0;document.querySelectorAll(".bat,.pbat,.drac:not(.big)").forEach(x=>x.remove());try{dracApply()}catch(e){}try{render()}catch(e){}try{toast("Dracula defeated. Back to normal… for now.")}catch(e){}}
 /* ---------- Flag emojis on flag questions ---------- */
