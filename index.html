@@ -2135,6 +2135,19 @@ setTimeout(()=>{try{const _ph=pickHandler;pickHandler=function(m){const r=_ph.ap
   const box=mine?`<div class="qbank" style="margin:0 0 12px"><div class="mute" style="font-size:13px;margin:0 0 6px">📚 Question bank</div><select id="pkbank" aria-label="Question bank">${p.banks.map(b=>`<option value="${esc(b[0])}" ${b[0]===p.bank?"selected":""}>${esc(b[1])}</option>`).join("")}</select></div>`:`<p class="mute" style="font-size:13px;margin:0 0 10px">📚 Questions from: ${esc(cur[1])}</p>`;
   const qi=r[0].indexOf('<div class="qp');r[0]=qi>=0?r[0].slice(0,qi)+box+r[0].slice(qi):r[0]+box}}catch(e){}return r}}catch(e){}},0);
 document.addEventListener("change",e=>{try{if(e.target&&e.target.id==="pkbank"&&RM&&!IS_HOST){RM.emit("ans",{pk:"cat",v:e.target.value,name:ME}).catch(()=>{})}}catch(_){}});
+/* ---------- Surveys: looser answer matching ---------- */
+const SVSTOP=new Set("a an the my your our their his her some any of to for in on at and or with from by it its is be get go do".split(" "));
+function svStem(w){w=String(w).toLowerCase();if(w.length>5&&w.endsWith("ing"))w=w.slice(0,-3);else if(w.length>4&&w.endsWith("ies"))w=w.slice(0,-3)+"y";else if(w.length>4&&/(ches|shes|xes|sses)$/.test(w))w=w.slice(0,-2);else if(w.length>3&&w.endsWith("s")&&!w.endsWith("ss"))w=w.slice(0,-1);else if(w.length>4&&w.endsWith("ed"))w=w.slice(0,-2);return w}
+function svWords(s){return String(s||"").toLowerCase().replace(/[’']/g,"").replace(/[^a-z0-9à-ÿ ]+/g," ").split(/\s+/).filter(w=>w&&!SVSTOP.has(w)).map(svStem)}
+const SVX=[["pray","prayer","praying","prayers"],["rodent","rat","rats","mouse","mice"],["toilet","loo","bathroom","restroom","lavatory","wc"],["car","auto","automobile"],["phone","mobile","cellphone","cell"],["sweet","sweets","candy"],["film","movie","movies","films"],["holiday","vacation"],["rubbish","trash","garbage"],["mum","mom","mother","mommy","mummy"],["dad","father","daddy"],["tv","telly","television"],["biscuit","cookie"],["chips","fries"],["crisps","chips"],["shop","store"],["autumn","fall"],["queue","line"],["flat","apartment"],["lorry","truck"],["petrol","gas","gasoline"],["nappy","diaper"],["jumper","sweater"],["trousers","pants"]];
+function svSyn(w){try{for(const g of SVX.concat(SYNG)){if(g.some(x=>svStem(x)===w))return g.flatMap(x=>svWords(x))}}catch(e){}return[w]}
+function svEq(a,b){if(a===b)return true;if(a.length>=5&&b.length>=5&&typeof osa==="function"&&osa(a,b,1)<=1)return true;return svSyn(a).includes(b)||svSyn(b).includes(a)}
+function svMatch(q,ans){const aw=svWords(ans);if(!aw.length)return null;let best=[],bs=0;
+ (q.items||[]).forEach(it=>{const names=[it.n].concat(((typeof DATA!=="undefined"&&DATA&&DATA.aliases&&DATA.aliases[it.n])||[])).flatMap(n=>String(n).split("/"));let sc=0;
+  names.forEach(n=>{const iw=svWords(n);if(!iw.length)return;const hit=aw.filter(w=>iw.some(x=>svEq(w,x))).length;if(!hit)return;if(hit===aw.length||hit===iw.length){const s=hit*10-Math.abs(iw.length-aw.length);if(s>sc)sc=s}});
+  if(sc>bs){bs=sc;best=[it]}else if(sc&&sc===bs)best.push(it)});
+ return best.length===1?best[0]:null}
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(!q||!q.survey||(r&&r.it))return r;const it=svMatch(q,ans);if(it)return{it,fuzzy:true}}catch(e){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
