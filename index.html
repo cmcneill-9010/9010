@@ -1921,7 +1921,7 @@ setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,ar
 function guestNamesLive(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return[];return RM.peers().filter(p=>p.presence&&p.presence.name&&!p.presence.host).map(p=>nz(String(p.presence.name)))}catch(e){return[]}}
 let AUTOS=0,AUTOR=0;
 function roomAuto(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return;const c=S.cur;if(S.screen!=="round"||!c)return;
- if(c.step==="ans"){const all=c.entries.length&&c.entries.every(e=>e.a&&e.a.trim());if(all&&!AUTOS&&UI.busy!=="score"){AUTOS=setTimeout(()=>{AUTOS=0;const c2=S.cur;if(c2===c&&c.step==="ans"&&c.entries.every(e=>e.a&&e.a.trim())){toast("✅ Everyone’s in. Scoring…");A.score()}},1800)}else if(!all&&AUTOS){clearTimeout(AUTOS);AUTOS=0}}
+ if(c.step==="ans"){const all=c.entries.length&&c.entries.every(e=>e.a&&e.a.trim());if(all&&!AUTOS&&UI.busy!=="score"){toast("✅ Everyone’s in. Scoring in a few seconds…");AUTOS=setTimeout(()=>{AUTOS=0;const c2=S.cur;if(c2===c&&c.step==="ans"&&c.entries.every(e=>e.a&&e.a.trim()))A.score()},4000)}else if(!all&&AUTOS){clearTimeout(AUTOS);AUTOS=0}}
  if(c.step==="rev"&&!AUTOR){const n=S.players.length;if((c.rv||0)<n){AUTOR=setTimeout(()=>{AUTOR=0;const c2=S.cur;if(c2===c&&c.step==="rev"&&(c.rv||0)<n)A.rvall()},50)}}}catch(e){}}
 setInterval(()=>{try{roomAuto()}catch(e){}},700);
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const c=S.cur;if(typeof RM!=="undefined"&&RM&&IS_HOST&&S.screen==="round"&&c&&c.step==="ans"){const live=guestNamesLive();c.entries.forEach((e,i)=>{const nm=S.players[i];if(!live.includes(nz(nm||"")))return;const el=document.querySelector(`[data-f="ans:${i}"]`);if(!el)return;el.readOnly=true;el.tabIndex=-1;el.placeholder=`${nm} is answering on their phone…`;el.style.opacity=e.a?"1":".75";el.setAttribute("aria-label",`${nm}’s answer, typed on their phone`)});
@@ -2095,6 +2095,9 @@ setTimeout(()=>{try{const _jg=A.jgo;A.jgo=async function(){const r=await _jg.app
 /* home dock: three buttons share the width equally */
 try{document.head.insertAdjacentHTML("beforeend",`<style>#dock.three button{flex:1 1 0!important;min-width:0!important;width:auto!important;padding-left:6px!important;padding-right:6px!important;font-size:16px;white-space:normal;line-height:1.15}</style>`)}catch(e){}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const d=document.getElementById("dock");if(d){const bs=[...d.querySelectorAll("button")].filter(b=>b.offsetParent!==null||getComputedStyle(b).display!=="none");d.classList.toggle("three",S.screen==="home"&&bs.length===3)}}catch(x){}return r}}catch(e){}},0);
+/* rooms: change your answer after sending, right up until it's scored */
+A.pchange=()=>{try{const p=PS;if(!p||p.phase!=="q")return;p.sent=false;p.err="";RM.emit("ans",{id:p.id,name:ME,a:""}).catch(()=>{});render();setTimeout(()=>{const el=document.getElementById("pa");if(el){el.value=p.a||"";el.focus();el.select()}},60)}catch(e){}};
+setTimeout(()=>{try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="q"&&p.sent&&!(p.endsAt&&Date.now()>p.endsAt)){r[0]=r[0]+`<p class="mute" style="text-align:center;font-size:13px;margin-top:10px">Changed your mind? You can change it until the round is scored.</p>`;r[1]=dock(D("pleave","Leave room","ghost"),D("pchange","✏️ Change my answer","go"))}}catch(e){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
