@@ -471,7 +471,7 @@ if(s==="flag")return flagSheet();
 if(s==="pk")return pkSheet();
 if(s==="pres")return presSheet();
 if(s==="about")return aboutSheet();
-if(s==="ctx"){const c=(S.cur&&S.cur.q&&S.cur.step!=="pick")?S.cur:UI.cand;return`<div class="sheet" data-act="closesheet"><div class="p"><div class="lab">Info</div><div style="font-size:15px;margin:0 0 10px">${esc((c&&c.q)||"")}</div>${ctxOf(c).map(x=>`<p style="margin:0 0 10px;font-size:15px;line-height:1.4">${esc(x)}</p>`).join("")}<button class="ghost" data-act="closesheet" style="text-align:center">Got it</button></div></div>`}
+if(s==="ctx"){const c=(S.cur&&S.cur.q&&S.cur.step!=="pick")?S.cur:UI.cand;return`<div class="sheet" data-act="closesheet"><div class="p"><div class="lab">Info</div>${ctxOf(c).map(x=>`<p style="margin:0 0 10px;font-size:15px;line-height:1.4">${esc(x)}</p>`).join("")}<button class="ghost" data-act="closesheet" style="text-align:center">Got it</button></div></div>`}
 if(s==="menu"){const dd=S.bank.filter(x=>x.status==="discarded"||x.status==="retired");
 const mr=(act,ic,t,x)=>`<button class="mrow ${x||""}" data-act="${act}"><span class="mic" aria-hidden="true">${ic}</span><span>${t}</span></button>`,inG=S.rounds.length||S.screen!=="home";
 return`<div class="sheet" data-act="closesheet"><div class="p mnu"><div class="lab">Menu</div>
@@ -2163,9 +2163,9 @@ setTimeout(()=>{try{const _t=A.tut;A.tut=function(){UI.sheet="";return _t.apply(
 (()=>{const st=document.createElement("style");st.textContent=`body:has(.sheet) #rxbar,body:has(.sheet) #shbar,body:has(.sheet) #typstrip,body:has(.sheet) #cdbar,body:has(.sheet) #rxfly,body:has(.sheet) .rxpanel,body:has(.sheet) #rxall,body:has(.sheet) #rxmore{display:none!important}.sheet{z-index:130}`;document.head.appendChild(st)})();
 
 /* ---------- Rooms: Info for every phone ---------- */
-setTimeout(()=>{try{const _ph=pickHandler;pickHandler=function(m){const r=_ph.apply(this,arguments);try{const d=m.data||{};if(PS&&PS.phase==="pick")PS.ctx=Array.isArray(d.ctx)?d.ctx.slice(0,6):[]}catch(e){}return r}}catch(e){}
+setTimeout(()=>{try{const _ph=pickHandler;pickHandler=function(m){const r=_ph.apply(this,arguments);try{const d=m.data||{};if(PS&&PS.phase==="pick"){PS.ctx=Array.isArray(d.ctx)?d.ctx.slice(0,6):[];if(!(document.activeElement&&document.activeElement.id==="pkbank"))render()}}catch(e){}return r}}catch(e){}
  try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if((p.phase==="q"||p.phase==="pick")&&Array.isArray(p.ctx)&&p.ctx.length&&!/data-act="pctx"/.test(r[0])){const b=`<button class="ghost sm" data-act="pctx" style="margin-top:10px">ⓘ Info</button>`;const m=r[0].match(/<div class="qp[^>]*><div class="q">[\s\S]*?<\/div>/);if(m)r[0]=r[0].replace(m[0],m[0]+b);else r[0]+=b}}catch(e){}return r}}catch(e){}
- try{const _vs=viewSheet;viewSheet=function(){if(UI.sheet==="pctx"){const p=PS||{};return`<div class="sheet" data-act="closesheet"><div class="p"><div class="lab">Info</div><div style="font-size:15px;margin:0 0 10px">${esc(p.q||"")}</div>${(p.ctx||[]).map(x=>`<p style="font-size:15px;line-height:1.5;margin:0 0 8px">${esc(x)}</p>`).join("")}<button class="ghost" data-act="closesheet" style="text-align:center">Close</button></div></div>`}return _vs.apply(this,arguments)}}catch(e){}},0);
+ try{const _vs=viewSheet;viewSheet=function(){if(UI.sheet==="pctx"){const p=PS||{};return`<div class="sheet" data-act="closesheet"><div class="p"><div class="lab">Info</div>${(p.ctx||[]).map(x=>`<p style="font-size:15px;line-height:1.5;margin:0 0 8px">${esc(x)}</p>`).join("")}<button class="ghost" data-act="closesheet" style="text-align:center">Close</button></div></div>`}return _vs.apply(this,arguments)}}catch(e){}},0);
 A.pctx=()=>{UI.sheet="pctx";render()};
 /* ---------- Info closes the keyboard first ---------- */
 setTimeout(()=>{try{["ctx","pctx"].forEach(k=>{const f=A[k];if(f)A[k]=function(){try{document.activeElement&&document.activeElement.blur&&document.activeElement.blur()}catch(e){}return f.apply(this,arguments)}})}catch(e){}},0);
