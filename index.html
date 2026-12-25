@@ -1920,9 +1920,9 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>[data-act="vp"]{display
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const app=document.getElementById("app"),b=app&&app.querySelector(".fxt");if(b&&b.parentNode&&app.lastElementChild!==b){app.appendChild(b);b.style.marginTop="14px"}}catch(x){}return r}}catch(e){}},0);
 /* online rooms: each player writes only their own answer; auto-score when everyone's in; the reveal plays itself */
 function guestNamesLive(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return[];return RM.peers().filter(p=>p.presence&&p.presence.name&&!p.presence.host).map(p=>nz(String(p.presence.name)))}catch(e){return[]}}
-let AUTOS=0,AUTOR=0;
+let AUTOS=0,AUTOR=0,CDAT=0;const CDMS=10000;
 function roomAuto(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return;const c=S.cur;if(S.screen!=="round"||!c)return;
- if(c.step==="ans"){const all=c.entries.length&&c.entries.every(e=>e.a&&e.a.trim());if(all&&!AUTOS&&UI.busy!=="score"){toast("✅ Everyone’s in. Scoring in a few seconds…");AUTOS=setTimeout(()=>{AUTOS=0;const c2=S.cur;if(c2===c&&c.step==="ans"&&c.entries.every(e=>e.a&&e.a.trim()))A.score()},4000)}else if(!all&&AUTOS){clearTimeout(AUTOS);AUTOS=0}}
+ if(c.step==="ans"){const all=c.entries.length&&c.entries.every(e=>e.a&&e.a.trim());if(all&&!AUTOS&&UI.busy!=="score"){CDAT=Date.now()+CDMS;AUTOS=setTimeout(()=>{AUTOS=0;CDAT=0;const c2=S.cur;if(c2===c&&c.step==="ans"&&c.entries.every(e=>e.a&&e.a.trim()))A.score()},CDMS)}else if(!all&&AUTOS){clearTimeout(AUTOS);AUTOS=0;CDAT=0}}
  if(c.step==="rev"&&!AUTOR){const n=S.players.length;if((c.rv||0)<n){AUTOR=setTimeout(()=>{AUTOR=0;const c2=S.cur;if(c2===c&&c.step==="rev"&&(c.rv||0)<n)A.rvall()},50)}}}catch(e){}}
 setInterval(()=>{try{roomAuto()}catch(e){}},700);
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const c=S.cur;if(typeof RM!=="undefined"&&RM&&IS_HOST&&S.screen==="round"&&c&&c.step==="ans"){const live=guestNamesLive();c.entries.forEach((e,i)=>{const nm=S.players[i];if(!live.includes(nz(nm||"")))return;const el=document.querySelector(`[data-f="ans:${i}"]`);if(!el)return;el.readOnly=true;el.tabIndex=-1;el.placeholder=`${nm} is answering on their phone…`;el.style.opacity=e.a?"1":".75";el.setAttribute("aria-label",`${nm}’s answer, typed on their phone`)});
@@ -2104,6 +2104,26 @@ setTimeout(()=>{try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply
 function tenStyle(q){try{q=String(q||"");let m=q.match(/^(A|An) (.+?)[’']s? share of (.+)$/);if(m)return`Share of ${m[3]}: name ${m[1].toLowerCase()} ${m[2]}`;m=q.match(/^The share of (.+?) who (.+?) each (.+)$/);if(m)return`Name a ${m[3]} that 10% of ${m[1]} ${m[2]}`;if(/^(A|An) /.test(q)&&!/share/.test(q))return"Name "+q.charAt(0).toLowerCase()+q.slice(1);return q}catch(e){return q}}
 setTimeout(()=>{try{const _b=basicRewrite;basicRewrite=function(){const r=_b.apply(this,arguments);try{r.q=tenStyle(r.q)}catch(e){}return r}}catch(e){}
  try{const _c=claudeRewrite;claudeRewrite=async function(){const r=await _c.apply(this,arguments);try{if(r&&r.q)r.q=tenStyle(r.q)}catch(e){}return r}}catch(e){}},0);
+
+/* ---------- Rooms: everyone sees who's in, and a 10-second window to change answers ---------- */
+let STL="",STT=0;
+function stRows(){const c=S.cur;const now=Date.now();return order().map(i=>{const nm=S.players[i],e=c.entries[i]||{};const ty=typeof TYP!=="undefined"&&now-(TYP[nz(nm||"")]||0)<3500;return{name:nm,in:!!(e.a&&e.a.trim()),ty:!e.a&&ty}})}
+setInterval(()=>{try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return;const c=S.cur;if(S.screen!=="round"||!c||c.step!=="ans"){STL="";return}
+ const rows=stRows(),cd=CDAT?Math.max(0,CDAT-Date.now()):0,key=JSON.stringify(rows)+(cd?1:0);
+ if(key!==STL||Date.now()-STT>2500||cd){STL=key;STT=Date.now();RM.emit("st",{id:c.id,rows,cd}).catch(()=>{})}
+ cdPaint(cd)}catch(e){}},1000);
+document.addEventListener("input",e=>{try{const f=e.target&&e.target.dataset&&e.target.dataset.f||"";if(f.startsWith("ans:")&&AUTOS){clearTimeout(AUTOS);AUTOS=0;CDAT=0;cdPaint(0)}}catch(_){}});
+function cdPaint(ms){let b=document.getElementById("cdbar");if(!ms||!inRoomUI()){if(b)b.remove();return}
+ if(!b){b=document.createElement("div");b.id="cdbar";b.setAttribute("role","status");b.setAttribute("aria-live","polite");document.body.appendChild(b)}
+ const n=Math.ceil(ms/1000);b.innerHTML=`⏱️ Everyone’s in. Scoring in <b>${n}</b>s<br><small>${IS_HOST?"Edit an answer to wait":"Tap ✏️ Change my answer to wait"}</small>`}
+function stHandler(m){try{if(IS_HOST)return;const d=m.data||{};const p=PS;if(!p||p.phase!=="q")return;p.st=Array.isArray(d.rows)?d.rows:[];p.cdEnd=d.cd?Date.now()+d.cd:0;stPaint()}catch(e){}}
+function stPaint(){try{const p=PS;const el=document.getElementById("rmst");if(!p||p.phase!=="q"){cdPaint(0);return}
+ if(el&&p.st&&p.st.length){const done=p.st.filter(r=>r.in).length;el.innerHTML=`<div class="lab" style="margin:14px 0 6px">Answers in: ${done} of ${p.st.length}</div><div class="card" style="padding:6px 14px">${p.st.map(r=>`<div class="row" style="justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.06)"><b>${esc(r.name)}${nz(r.name||"")===nz(ME||"")?" (you)":""}</b><span>${r.in?"✅ In":r.ty?"✍️ Typing…":'<span class="mute">⏳ Thinking</span>'}</span></div>`).join("")}</div>`}
+ cdPaint(p.cdEnd?Math.max(0,p.cdEnd-Date.now()):0)}catch(e){}}
+setInterval(()=>{try{if(!IS_HOST&&PS&&PS.phase==="q"&&PS.cdEnd)stPaint();else if(!IS_HOST&&(!PS||PS.phase!=="q"))cdPaint(0)}catch(e){}},1000);
+setTimeout(()=>{try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="q"&&!/id="rmst"/.test(r[0])){r[0]+=`<div id="rmst"></div>`;setTimeout(stPaint,0)}}catch(e){}return r}}catch(e){}
+ try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{rm&&rm.on("st",stHandler)}catch(e){}return rm}})}}catch(e){}},0);
+(()=>{const st=document.createElement("style");st.textContent=`#cdbar{position:fixed;left:12px;right:12px;top:calc(64px + env(safe-area-inset-top,0px));z-index:120;background:#1d2a1a;border:1px solid var(--gold2);color:#fff;border-radius:14px;padding:10px 14px;text-align:center;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.45)}#cdbar small{color:var(--gold2);font-size:12px}`;document.head.appendChild(st)})();
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
