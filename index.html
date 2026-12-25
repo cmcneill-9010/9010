@@ -475,7 +475,7 @@ if(s==="ctx"){const c=(S.cur&&S.cur.q&&S.cur.step!=="pick")?S.cur:UI.cand;return
 if(s==="menu"){const dd=S.bank.filter(x=>x.status==="discarded"||x.status==="retired");
 const mr=(act,ic,t,x)=>`<button class="mrow ${x||""}" data-act="${act}"><span class="mic" aria-hidden="true">${ic}</span><span>${t}</span></button>`,inG=S.rounds.length||S.screen!=="home";
 return`<div class="sheet" data-act="closesheet"><div class="p mnu"><div class="lab">Menu</div>
-${inG?`<div class="mlab">This game</div><div class="mgrp">${S.rounds.length?mr("final","🏁","Standings and finish game"):""}${S.rounds.length?mr("undo","↩️","Undo last locked round"):""}${S.screen!=="home"?mr("home","🏠","Home"):""}${mr("reset","➕","New game","dang")}</div>`:""}<div class="mlab">You</div><div class="mgrp">${mr("acctscr","👤","Account")}${mr("achscr","🎨","Design")}${mr("statscr","📊","Your stats")}${mr("league","🧠","Mental handicaps")}</div>${(acctOn()||window.claude)?`<div class="mlab">Multiplayer</div><div class="mgrp">${acctOn()?mr("lgscr","🏟️","Leagues"):""}${mr("joinscr","📲","Join a game")}</div>`:""}<div class="mlab">Settings and questions</div><div class="mgrp">${mr("gamesheet","⚙️","Gameplay")}${mr("bankscr","📚","Question bank")}${mr("about","📖","Sources")}${mr("tut","🎓","Learn to play")}${chAny()?mr("cheats","🕹️","Cheats"):""}${inG?"":mr("reset","➕","New game")}</div><button class="ghost" data-act="closesheet" style="text-align:center;margin-top:4px">Close</button></div></div>`}
+${inG?`<div class="mlab">This game</div><div class="mgrp">${S.rounds.length?mr("final","🏁","Standings and finish game"):""}${S.rounds.length?mr("undo","↩️","Undo last locked round"):""}${S.screen!=="home"?mr("home","🏠","Home"):""}${mr("reset","➕","New game","dang")}</div>`:""}<div class="mlab">You</div><div class="mgrp">${mr("acctscr","👤","Account")}${mr("achscr","🎨","Design")}${mr("statscr","📊","Your stats")}${mr("league","🧠","Mental handicaps")}</div>${(acctOn()||window.claude)?`<div class="mlab">Multiplayer</div><div class="mgrp">${acctOn()?mr("lgscr","🏟️","Leagues"):""}${mr("joinscr","📲","Join a game")}</div>`:""}<div class="mlab">Settings and questions</div><div class="mgrp">${mr("gamesheet","⚙️","Gameplay")}${mr("bankscr","📚","Question bank")}${mr("about","📖","Sources")}${mr("tut","🎓","Learn to play")}${mr("haptog","📳",(window.HAPTIC&&HAPTIC.on())?"Vibration: on":"Vibration: off")}${chAny()?mr("cheats","🕹️","Cheats"):""}${inG?"":mr("reset","➕","New game")}</div><button class="ghost" data-act="closesheet" style="text-align:center;margin-top:4px">Close</button></div></div>`}
 if(s==="game")return gameSheet();
 if(s==="bank"){const dd=S.bank.filter(x=>x.status==="discarded"||x.status==="retired");
 return`<div class="sheet" data-act="closesheet"><div class="p"><div class="lab">Binned and vetoed questions</div>${dd.length?dd.map(x=>`<div class="card res"><div class="mute" style="font-size:15px;color:var(--ink)">${esc(x.q)}<br><span class="mute" style="font-size:13px">${x.status==="retired"?"Retired (always flat)":"Binned"}</span></div><button class="ghost sm" data-act="restore" data-q="${esc(x.q)}">Restore</button></div>`).join(""):`<p class="mute">Nothing binned yet.</p>`}<details><summary>Import questions</summary><div class="in"><textarea id="imp" placeholder="One per line: Question | what players name"></textarea><button class="ghost" data-act="import">Add them</button></div></details><button class="ghost" data-act="closesheet" style="text-align:center;margin-top:8px">Close</button></div></div>`}
@@ -2260,6 +2260,34 @@ document.addEventListener("keydown",e=>{if(e.key!=="Enter"||e.isComposing)return
  let box=t.closest(".card,.sheet,form,section")||document.body,b=null;
  for(let el=box;el&&!b;el=el.parentElement){b=[...el.querySelectorAll("button[data-act]")].find(x=>!x.disabled&&x.offsetParent&&(x.classList.contains("primary")||/submit|go|start|join|save|send|lock/i.test(x.dataset.act+" "+x.textContent)))}
  if(b){HAPTIC.go("submit");b.click()}},true);
+}catch(e){}})();
+
+;(function(){try{
+// Reverse reveal: plays the existing worst-to-best reveal automatically, about a second each
+const RK="9010-revauto";const on=()=>{try{return localStorage.getItem(RK)!=="off"}catch(e){return true}};
+const rm=matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;let tmr=null;
+function hidden(){return [...document.querySelectorAll(".card.mute")].find(x=>/still hidden\. Worst goes first/.test(x.textContent))}
+function step(){tmr=null;const c=S.cur;if(!c||!hidden()||typeof A.rvnext!=="function")return;A.rvnext();HAPTIC&&HAPTIC.go(((c.rv||0)>=S.players.length)?"win":"tick")}
+setInterval(()=>{const h=hidden();if(!h){if(tmr){clearTimeout(tmr);tmr=null}return}
+ if(!h.querySelector(".rvbar")){const d=document.createElement("div");d.className="rvbar";d.style.cssText="display:flex;gap:8px;justify-content:center;margin-top:8px";
+  d.innerHTML=`<button class="ghost sm" type="button" data-rv="skip">⏭ Skip to winner</button><button class="ghost sm" type="button" data-rv="tog">${on()?"⏸ Auto reveal on":"▶ Auto reveal off"}</button>`;h.appendChild(d);
+  d.onclick=e=>{const b=e.target.closest("[data-rv]");if(!b)return;e.stopPropagation();if(b.dataset.rv==="skip"){let n=0;while(hidden()&&n++<20)A.rvnext()}else{try{localStorage.setItem(RK,on()?"off":"on")}catch(x){}b.textContent=on()?"⏸ Auto reveal on":"▶ Auto reveal off"}}}
+ if(on()&&!tmr){const c=S.cur,left=S.players.length-(c&&c.rv||0);tmr=setTimeout(step,rm?350:(left===1?1800:1100))}},250);
+}catch(e){}})();
+
+;(function(){try{
+A.haptog=()=>{HAPTIC.set(!HAPTIC.on());if(HAPTIC.on())HAPTIC.go("tick");try{toast(HAPTIC.on()?"📳 Vibration on":"Vibration off")}catch(e){}render()};
+// Loading screen while the question bank downloads, with a retry if it fails
+const ready=()=>{try{return typeof DATA!=="undefined"&&DATA&&DATA.questions&&DATA.questions.length}catch(e){return false}};
+if(!ready()){const o=document.createElement("div");o.id="bankload";o.style.cssText="position:fixed;inset:0;z-index:400;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#1c0609;color:#f3e6c8;font:600 16px/1.4 system-ui;text-align:center;padding:24px";
+ o.innerHTML='<div style="font:800 44px/1 Georgia,serif">Ninety<i style="color:#d4a64a">10</i></div><div id="bltxt">Pouring the questions…</div><div style="width:200px;height:6px;border-radius:3px;background:#3a1418;overflow:hidden"><div style="width:40%;height:100%;background:#d4a64a;border-radius:3px;animation:blmove 1.2s ease-in-out infinite alternate"></div></div><style>@keyframes blmove{from{margin-left:0}to{margin-left:60%}}@media (prefers-reduced-motion:reduce){#bankload *{animation:none!important}}</style>';
+ document.body.appendChild(o);const t0=Date.now();
+ const iv=setInterval(()=>{if(ready()){clearInterval(iv);o.remove();return}if(Date.now()-t0>20000){clearInterval(iv);document.getElementById("bltxt").innerHTML=(navigator.onLine?"The questions didn’t load.":"You’re offline and the questions aren’t saved on this phone yet.")+'<br><button class="primary" style="margin-top:14px" onclick="location.reload()">Try again</button>';o.querySelector("div[style*=\'width:200px\']").remove()}},200)}
+// Rooms: clear message when the connection drops, gone again when it's back
+const bar=document.createElement("div");bar.id="netbar";bar.style.cssText="display:none;position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 8px);z-index:380;background:#7a1c1c;color:#fff;border-radius:12px;padding:10px 14px;font:600 14px system-ui;text-align:center";
+bar.innerHTML='📶 Can’t connect. Check your signal. <button class="ghost sm" style="margin-left:8px" onclick="location.reload()">Retry</button>';document.body.appendChild(bar);
+const net=()=>{bar.style.display=(!navigator.onLine&&typeof RM!=="undefined"&&RM)?"block":"none";if(navigator.onLine&&typeof roomResend==="function"&&typeof RM!=="undefined"&&RM){try{roomResend()}catch(e){}}};
+addEventListener("online",net);addEventListener("offline",net);setInterval(net,3000);
 }catch(e){}})();
 
 /* ---------- V4: write your own ---------- */
