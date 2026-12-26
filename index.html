@@ -509,6 +509,7 @@ function pick(cat,mode){const all0=pool(cat),np=(S.players&&S.players.length)||0
 let l=all.filter(x=>!(x.did&&SEEN[x.did])&&!S.seen[x.q]);l=feudFilter(l,cat);if(S.rounds.length>=2&&S.rounds.slice(-2).every(r=>r.level&&r.level.k==="hard")){const e=l.filter(x=>!x.hard&&!((DIX[x.did]||{}).diff==="hard"));if(e.length)l=e}
 if(!l.length){all.forEach(x=>{if(x.did)delete SEEN[x.did]});try{localStorage.setItem(K+"-seen",JSON.stringify(SEEN))}catch(e){}l=all.filter(x=>!S.seen[x.q]);if(!l.length)l=all}
 if(mode==="hard"){const h=l.filter(x=>x.hard);if(h.length)l=h;else{const h2=l.filter(x=>!x.broad&&x.did);if(h2.length)l=h2}}
+{const FK=x=>((x&&x.did&&DIX[x.did])||{}).fam;const rf=S.rounds.slice(-4).map(FK).filter(Boolean);if(S.cur&&S.cur.step!=="pick"&&FK(S.cur))rf.push(FK(S.cur));if(rf.length){const l2=l.filter(x=>!FK(x)||!rf.includes(FK(x)));if(l2.length)l=l2}}
 
 const hist=S.rounds.slice(-8).map(rInfo);if(S.cur&&S.cur.q&&S.cur.step!=="pick")hist.push(rInfo(S.cur));
 const sty=hist.map(h=>styleOf(h.q||"")),fam=hist.map(h=>h.fam),L1=hist[hist.length-1],RT=recentStyles(),nC=hist.filter(h=>styleOf(h.q||"")==="country").length,cap=Math.max(1,Math.ceil((S.rounds.length+1)/5));
