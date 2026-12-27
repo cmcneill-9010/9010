@@ -2231,11 +2231,14 @@ function fullList(q,mine){try{if(!q||!q.items||q.items.length<2)return"";const i
  return`<details class="card" style="display:block;margin-top:10px"><summary style="cursor:pointer;font-weight:700">📋 All ${its.length} answers by %</summary><div style="font-size:14px;margin-top:8px;max-height:60vh;overflow-y:auto">${rows}</div></details>`}catch(e){return""}}
 setTimeout(()=>{try{const _vr=viewRev;viewRev=function(c){const r=_vr.apply(this,arguments);try{const q=DIX[c&&c.did];if(q&&c.step==="rev"&&(c.rv||0)>=(c.entries||[]).length&&!/All \d+ answers by %/.test(r[0])){const picked=(c.entries||[]).map(e=>e.tid||"").filter(Boolean);const fl=fullList(q,picked);const k=r[0].lastIndexOf('<p class="mut');r[0]=k>0?r[0].slice(0,k)+fl+r[0].slice(k):r[0]+fl}}catch(e){}return r}}catch(e){}},0);
 
-/* a franchise or series word ("Pokemon", "Zelda", "Mario") that sits in several answers asks which one you mean, in every mode, even near 10% */
+/* lenient: a series word ("Zelda", "Pokemon") or a short form ("Smash Bros", "Zelda Breath of the Wild") counts as that answer; if it fits several, the biggest one counts */
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(!q||!q.items)return r;const ak=nz(ans);if(!ak||ak.length<4)return r;
  if(q.items.some(it=>keysOf(it.n).includes(ak)))return r;const aw=wordsOf(ans);if(!aw.length)return r;const j=aw.join("");
  const hit=q.items.filter(it=>{const w=wordsOf(it.n);if(w.length<=aw.length)return false;for(let i=0;i+aw.length<=w.length;i++)if(w.slice(i,i+aw.length).join("")===j)return true;return false});
- if(hit.length>=2)return{dym:hit.slice(0,4).map(it=>it.n)};if(hit.length===1&&!(r&&r.it))return{it:hit[0],fuzzy:true}}catch(e){}return r}}catch(e){}},0);
+ const geo=/^(country|countries|state|city|capital|county|region|island|nation|province|territory|council|place|area)/i.test(String(q.pool||""))||/^(World|Places)/.test(String(q.deck||q.cat||""));if(hit.length>=2&&geo)return{dym:hit.slice(0,4).map(it=>it.n)};
+ if(hit.length>=2){const top=hit.reduce((a,b)=>(+b.p>+a.p?b:a));return{it:top,fuzzy:true}}if(hit.length===1)return{it:hit[0],fuzzy:true};
+ if(r&&r.it)return r;const SW=new Set(["the","a","an","of","and","to","in","on"]);const cw=aw.filter(w=>!SW.has(w));if(!cw.length||cw.join("").length<4)return r;
+ const sub=q.items.filter(it=>{const w=new Set(wordsOf(it.n));return cw.every(x=>w.has(x))});if(sub.length){const top=sub.reduce((a,b)=>(+b.p>+a.p?b:a));return{it:top,fuzzy:true}}}catch(e){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
