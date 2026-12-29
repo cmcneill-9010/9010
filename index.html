@@ -505,19 +505,41 @@ let SEEN={};try{SEEN=JSON.parse(localStorage.getItem(K+"-seen"))||{}}catch(e){}
 function markSeen(id){if(!id||String(id).startsWith("own-"))return;SEEN[id]=1;try{if(DIX[id])noteStyle(DIX[id].q)}catch(e){}try{localStorage.setItem(K+"-seen",JSON.stringify(SEEN))}catch(e){}}
 function tplOf(q){return String(q||"").toLowerCase().replace(/[’']s\b/g,"").split(/\s+/).slice(0,3).join(" ")}
 function rInfo(r){const d=r.did&&DIX[r.did];return{q:r.q||"",cat:r.cat||"",fam:r.fam||famT(r.theme||r.q),tpl:tplOf(r.q),pool:String((d&&d.pool)||r.pool||"").toLowerCase()}}
-function pick(cat,mode){const all0=pool(cat),np=(S.players&&S.players.length)||0,fit=all0.filter(x=>!x.did||(x.n||0)>=Math.max(6,np)),all=fit.length?fit:all0;if(!all.length)return null;S.seen=S.seen||{};
+function pick(cat,mode){const all0=pool(cat),np=(S.players&&S.players.length)||0,fit=all0.filter(x=>!x.did||(x.n||0)>=Math.max(6,np)),all1=fit.length?fit:all0,allS=all1.filter(inSeason),all=allS.length?allS:all1;if(!all.length)return null;S.seen=S.seen||{};
 let l=all.filter(x=>!(x.did&&SEEN[x.did])&&!S.seen[x.q]);l=feudFilter(l,cat);if(S.rounds.length>=2&&S.rounds.slice(-2).every(r=>r.level&&r.level.k==="hard")){const e=l.filter(x=>!x.hard&&!((DIX[x.did]||{}).diff==="hard"));if(e.length)l=e}
 if(!l.length){all.forEach(x=>{if(x.did)delete SEEN[x.did]});try{localStorage.setItem(K+"-seen",JSON.stringify(SEEN))}catch(e){}l=all.filter(x=>!S.seen[x.q]);if(!l.length)l=all}
 if(mode==="hard"){const h=l.filter(x=>x.hard);if(h.length)l=h;else{const h2=l.filter(x=>!x.broad&&x.did);if(h2.length)l=h2}}
 {const FK=x=>((x&&x.did&&DIX[x.did])||{}).fam;const rf=S.rounds.slice(-4).map(FK).filter(Boolean);if(S.cur&&S.cur.step!=="pick"&&FK(S.cur))rf.push(FK(S.cur));if(rf.length){const l2=l.filter(x=>!FK(x)||!rf.includes(FK(x)));if(l2.length)l=l2}}
 
 const hist=S.rounds.slice(-8).map(rInfo);if(S.cur&&S.cur.q&&S.cur.step!=="pick")hist.push(rInfo(S.cur));
-const sty=hist.map(h=>styleOf(h.q||"")),fam=hist.map(h=>h.fam),L1=hist[hist.length-1],RT=recentStyles(),nC=hist.filter(h=>styleOf(h.q||"")==="country").length,cap=Math.max(1,Math.ceil((S.rounds.length+1)/5));
-const wt=x=>{const st=styleOf(x.q),fm=famOf(x);let w=x.broad?1.4:1;if(L1&&st===styleOf(L1.q||""))w*=.01;const i=sty.lastIndexOf(st);if(i>=0){const back=sty.length-i;w*=back<=3?.04:.3}if(fam.includes(fm))w*=.25;if(L1&&x.cat===L1.cat)w*=.6;if(L1&&String(x.pool||"").toLowerCase()===L1.pool)w*=.5;if(st==="country"&&nC>=cap)w*=.04;const r=RT.indexOf(st);if(r>=0)w*=.5+.5*(r/RT.length);return w};
-const ws=l.map(wt),tot=ws.reduce((a,b)=>a+b,0);let r=Math.random()*tot;for(let i=0;i<l.length;i++){r-=ws[i];if(r<=0)return l[i]}return l[l.length-1]}
+const H3=hist.slice(-3),L1=hist[hist.length-1],meas=hist.map(h=>measOf(h.q)),fam=hist.map(h=>h.fam),RT=recentStyles();
+const isC=x=>/^(country|nation|eu country|euro country|birth country|home country|host country)$/i.test(String((x&&x.pool)||"").trim());
+const isSv=x=>/survey:/i.test(String((x&&x.q)||""));const shp=x=>isSv(x)?"S":/^(in [^:]+: )?10% of/i.test(String((x&&x.q)||""))?"A":"B";
+const nC=hist.slice(-4).filter(isC).length,CS=catSizes();
+const wt=x=>{let w=x.broad?1.3:1;const me=measOf(x.q),fm=famOf(x);
+ w*=CS[x.cat]||1;
+ if(L1&&x.cat===L1.cat)w*=.3;else if(H3.some(h=>h.cat===x.cat))w*=.7;
+ if(me&&meas.slice(-3).includes(me))w*=.05;else if(me&&meas.includes(me))w*=.4;
+ if(fam.includes(fm))w*=.25;
+ if(L1&&String(x.pool||"").toLowerCase()===L1.pool)w*=.2;
+ if(isC(x)){if(L1&&isC(L1))w*=.05;else if(nC>=1)w*=.4}
+ if(isSv(x)&&L1&&isSv(L1))w*=.05;
+ if(H3.length===3&&H3.every(h=>shp(h)===shp(x)))w*=.4;
+ const r=RT.indexOf(me);if(r>=0)w*=.6+.4*(r/RT.length);
+ const dq=(x.did&&DIX[x.did])||{};if(S.rounds.length<2){if(dq.diff==="hard"||x.hard)w*=.2;if(x.broad)w*=1.5}
+ if(dq.added&&(Date.now()-Date.parse(dq.added))<14*864e5)w*=1.5;return w};
+let ws=l.map(wt),tot=ws.reduce((a,b)=>a+b,0);if(!tot){ws=l.map(()=>1);tot=l.length}let r=Math.random()*tot;for(let i=0;i<l.length;i++){r-=ws[i];if(r<=0)return l[i]}return l[l.length-1]}
+/* what a question measures, so the same measure (electricity, population, chart weeks…) doesn't come round again too soon */
+function measOf(q){let s=String(q||"").toLowerCase().replace(/[‘’']/g,"’").replace(/^in [^:]+: /,"");if(/survey:/.test(s))return"survey:"+s.split("survey:")[1].trim().split(" ").slice(0,4).join(" ");
+ let m=s.match(/10% of (.+?)(?:,? by [^,]+)?$/);let t=m?m[1]:s;t=t.replace(/^(the |all |all the |their |of )+/,"").replace(/\b[a-z.\- ]+’s? /,"").replace(/\b(in|of|from|at|on|for) .*$/,"").replace(/\d+/g,"").trim();
+ const K=["electricity","population","people","economy","land","medal","gold","title","win","oscar","chart week","song","review","vote","seat","goal","box office","sale","emission","energy","oil","gas","coal","power","flag","border","languag","eat","food","cheese","airport","passenger","visit","museum","castle","noodle","pokémon","word","line","letter","name","rain","sunshine","birth","job","worker","graduate","shop","restaurant","car","household","spending","commut"];
+ for(const k of K)if(t.includes(k))return k;return t.split(" ").slice(0,2).join(" ")}
+let _CS=null;function catSizes(){if(_CS)return _CS;const c={};(DQ||[]).forEach(q=>{c[q.cat]=(c[q.cat]||0)+1});const v=Object.values(c),avg=v.reduce((a,b)=>a+b,0)/(v.length||1);_CS={};Object.keys(c).forEach(k=>_CS[k]=Math.sqrt(avg/c[k]));return _CS}
+/* seasonal questions only in their season: Christmas 1 Dec–6 Jan, Halloween in October */
+function inSeason(x){try{const q=x&&x.did&&DIX[x.did];const d=String((q&&q.deck)||x.deck||"");if(!/^(Christmas|Halloween)$/.test(d))return true;const n=new Date(),mo=n.getMonth()+1,dy=n.getDate();if(d==="Christmas")return mo===12||(mo===1&&dy<=6);return mo===10}catch(e){return true}}
 function styleOf(q){const s=String(q||"").toLowerCase().replace(/[‘’']/g,"’");let m=s.match(/’s? share of (?:a|an) (?:european |african |asian |american |)(?:country|us state)’s (.+?)(?: in the americas)?$/);if(m)return"poll:"+m[1];if(/^a country’s share of/.test(s))return"country";m=s.match(/^an? ([a-z -]+?)’s? share of (.+)$/);if(m){const t=m[2].replace(/^(?:the |all |all the )?[^’]*’s? /,"").replace(/,? \d{4}.*$/,"");return"of:"+t.split(" ").slice(0,3).join(" ")}return tplOf(q)}
 function recentStyles(){try{return JSON.parse(localStorage.getItem(K+"-rsty"))||[]}catch(e){return[]}}
-function noteStyle(q){try{const L=recentStyles().filter(x=>x!==styleOf(q));L.push(styleOf(q));localStorage.setItem(K+"-rsty",JSON.stringify(L.slice(-40)))}catch(e){}}
+function noteStyle(q){try{const L=recentStyles().filter(x=>x!==measOf(q));L.push(measOf(q));localStorage.setItem(K+"-rsty",JSON.stringify(L.slice(-40)))}catch(e){}}
 /* ---------- V4: context ---------- */
 const TERMS=[
 [/French Open|Roland[- ]Garros/i,"French Open: the Grand Slam tennis tournament played on clay in Paris each May–June."],
@@ -2241,6 +2263,8 @@ setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.ap
  const sub=q.items.filter(it=>{const w=new Set(wordsOf(it.n));return cw.every(x=>w.has(x))});if(sub.length){const top=sub.reduce((a,b)=>(+b.p>+a.p?b:a));return{it:top,fuzzy:true}}}catch(e){}return r}}catch(e){}},0);
 /* an answer that is exactly an item's own name always counts as that item, even if another item lists it as a nickname */
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){try{if(q&&q.items){const a=nz(ans);if(a){const own=q.items.find(it=>nz(it.n)===a);if(own)return{it:own}}}}catch(e){}return _mi.apply(this,arguments)}}catch(e){}},0);
+/* random picks use only sourced questions once the bank has loaded: the old built-in list (no answer tables, old wording) is kept only as an offline fallback or when its own category is chosen */
+setTimeout(()=>{try{const _p=pool;pool=function(cat){const r=_p.apply(this,arguments);try{if(!DATA||!Array.isArray(r)||(cat&&!String(cat).startsWith("@")&&cat[0]!=="#"))return r;const f=r.filter(x=>x.did||x.play||x.lkey||x.cat==="My questions");return f.length?f:r}catch(e){return r}}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
