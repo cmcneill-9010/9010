@@ -2239,6 +2239,8 @@ setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.ap
  if(hit.length>=2){const top=hit.reduce((a,b)=>(+b.p>+a.p?b:a));return{it:top,fuzzy:true}}if(hit.length===1)return{it:hit[0],fuzzy:true};
  if(r&&r.it)return r;const SW=new Set(["the","a","an","of","and","to","in","on"]);const cw=aw.filter(w=>!SW.has(w));if(!cw.length||cw.join("").length<4)return r;
  const sub=q.items.filter(it=>{const w=new Set(wordsOf(it.n));return cw.every(x=>w.has(x))});if(sub.length){const top=sub.reduce((a,b)=>(+b.p>+a.p?b:a));return{it:top,fuzzy:true}}}catch(e){}return r}}catch(e){}},0);
+/* an answer that is exactly an item's own name always counts as that item, even if another item lists it as a nickname */
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){try{if(q&&q.items){const a=nz(ans);if(a){const own=q.items.find(it=>nz(it.n)===a);if(own)return{it:own}}}}catch(e){}return _mi.apply(this,arguments)}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
