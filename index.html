@@ -526,7 +526,7 @@ const wt=x=>{let w=x.broad?1.3:1;const me=measOf(x.q),fm=famOf(x);
  if(isSv(x)&&L1&&isSv(L1))w*=.05;
  if(H3.length===3&&H3.every(h=>shp(h)===shp(x)))w*=.4;
  const r=RT.indexOf(me);if(r>=0)w*=.6+.4*(r/RT.length);
- const dq=(x.did&&DIX[x.did])||{};if(S.rounds.length<2){if(dq.diff==="hard"||x.hard)w*=.2;if(x.broad)w*=1.5}
+ const dq=(x.did&&DIX[x.did])||{};{const ni=(dq.items||[]).length,np=S.players.length;if(ni){if(np>=6){if(ni<8)w*=.25;else if(ni>=12)w*=1.4}else if(np>=4&&ni<6)w*=.6}}if(S.rounds.length<2){if(dq.diff==="hard"||x.hard)w*=.2;if(x.broad)w*=1.5}
  if(dq.added&&(Date.now()-Date.parse(dq.added))<14*864e5)w*=1.5;return w};
 let ws=l.map(wt),tot=ws.reduce((a,b)=>a+b,0);if(!tot){ws=l.map(()=>1);tot=l.length}let r=Math.random()*tot;for(let i=0;i<l.length;i++){r-=ws[i];if(r<=0)return l[i]}return l[l.length-1]}
 /* what a question measures, so the same measure (electricity, population, chart weeks…) doesn't come round again too soon */
@@ -1950,7 +1950,7 @@ function guestNamesLive(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return[
 let AUTOS=0,AUTOR=0,CDAT=0;const CDMS=2500;
 function roomAuto(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return;const c=S.cur;if(S.screen!=="round"||!c)return;
  if(c.step==="ans"){const all=c.entries.length&&c.entries.every(e=>e.a&&e.a.trim());if(all&&!AUTOS&&UI.busy!=="score"){CDAT=Date.now()+CDMS;AUTOS=setTimeout(()=>{AUTOS=0;CDAT=0;const c2=S.cur;if(c2===c&&c.step==="ans"&&c.entries.every(e=>e.a&&e.a.trim()))A.score()},CDMS)}else if(!all&&AUTOS){clearTimeout(AUTOS);AUTOS=0;CDAT=0}}
- if(c.step==="rev"&&!AUTOR){const n=S.players.length;if((c.rv||0)<n){AUTOR=setTimeout(()=>{AUTOR=0;const c2=S.cur;if(c2===c&&c.step==="rev"&&(c.rv||0)<n)A.rvall()},50)}}}catch(e){}}
+ if(c.step==="rev"&&!AUTOR){const n=S.players.length;if((c.rv||0)<n){AUTOR=setTimeout(()=>{const c2=S.cur;if(!(c2===c&&c.step==="rev"&&(c.rv||0)<n)){AUTOR=0;return}if(n>1&&(c.rv||0)<n-1){c.rv=n-1;save();render();try{toast("🍺 And the closest to 10% is…")}catch(e){}}setTimeout(()=>{AUTOR=0;const c3=S.cur;if(c3===c&&c.step==="rev"&&(c.rv||0)<n)A.rvall()},1300)},50)}}}catch(e){}}
 setInterval(()=>{try{roomAuto()}catch(e){}},700);
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const c=S.cur;if(typeof RM!=="undefined"&&RM&&IS_HOST&&S.screen==="round"&&c&&c.step==="ans"){const live=guestNamesLive();c.entries.forEach((e,i)=>{const nm=S.players[i];if(!live.includes(nz(nm||"")))return;const el=document.querySelector(`[data-f="ans:${i}"]`);if(!el)return;el.readOnly=true;el.tabIndex=-1;el.placeholder=`${nm} is answering on their phone…`;el.style.opacity=e.a?"1":".75";el.setAttribute("aria-label",`${nm}’s answer, typed on their phone`)});
    const sb=document.querySelector('#dock [data-act="score"]');if(sb&&c.entries.every(e=>e.a&&e.a.trim()))sb.textContent="✅ All in, scoring…"}}catch(x){}roomAuto();return r}}catch(e){}
@@ -2298,11 +2298,11 @@ setTimeout(()=>{try{const _s=A.score;A.score=async function(){try{const c=S.cur;
  try{const _ps=A.psend;A.psend=function(){const p=PS;try{if(p&&!p.sent&&p.phase==="q"&&!(p.endsAt&&Date.now()>p.endsAt)){const a=String(p.a||"").trim();const q=roomQ(p);if(!a){p.err="Type an answer first.";render();return}
   if(a&&q&&q.items){const k=ansKeys(q,a);
    if(k){const mine=nz(ME||"");const other=(p.ans||[]).find(x=>x&&x.a&&nz(x.name||"")!==mine&&(()=>{const o=ansKeys(q,x.a);return o&&o.keys.some(y=>k.keys.includes(y))})());
-    if(other){p.err=`“${k.it.n.replace(/ \(.*\)$/,"")}” is already ${other.name}’s answer. No doubling up: pick another. This doesn’t use a go.`;p.a="";render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}}
+    p.ok=`✅ Counted as ${k.it.n.replace(/ \(.*\)$/,"")}`;if(other){p.ok="";p.err=`“${k.it.n.replace(/ \(.*\)$/,"")}” is already ${other.name}’s answer. No doubling up: pick another. This doesn’t use a go.`;p.a="";render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}}
    else{const m=matchItem(q,a)||{};const amb=(m.dym||[]).length>1&&(m.dym||[]).every(n=>nz(n).includes(nz(a)));if(amb){p.err=`“${a}” could be more than one answer: ${(m.dym||[]).slice(0,4).join(" or ")}? Type the one you mean. This doesn’t use a go.`;p.a="";render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}p.tries=(p.tries||0)+1;if(p.tries<3){const left=`${3-p.tries} go${3-p.tries===1?"":"es"} left before it’s a misfire`;const dym=(m.dym||[]).slice(0,4);
      p.err=m.spell?`✍️ Check your spelling: “${a}” isn’t quite right. ${left}.`:dym.length?(dym.every(n=>nz(n).includes(nz(a)))?`“${a}” could be more than one answer: ${dym.join(" or ")}? ${left}.`:`“${a}” isn’t in the data set as typed. Did you mean ${dym.join(" or ")}? ${left}.`):`“${a}” isn’t in the data set. Try another: ${left}.`;
      p.a="";render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}
-    p.sent=true;p.err="";RM.emit("ans",{id:p.id,name:ME,a,mf:1}).catch(()=>{p.sent=false;render()});render();return}}}}catch(x){}return _ps.apply(this,arguments)}}catch(e){}
+    p.ok="❌ Sent: it’ll score as a misfire";p.sent=true;p.err="";RM.emit("ans",{id:p.id,name:ME,a,mf:1}).catch(()=>{p.sent=false;render()});render();return}}}}catch(x){}return _ps.apply(this,arguments)}}catch(e){}
 },0);
 /* host: a guest whose three goes ran out keeps their answer as a misfire; and a clash that slipped through (two sent at once) goes back to the later one */
 setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{rm&&rm.on("ans",m=>{try{if(!IS_HOST)return;const d=m.data||{},c=S.cur;if(!c||d.id!==c.id||c.step!=="ans"||!d.name)return;const i=S.players.indexOf(d.name);if(i<0)return;const e=c.entries[i];if(!e)return;
@@ -2324,7 +2324,7 @@ setInterval(()=>{try{if(!(roomOn()&&IS_HOST&&RTIM))return;const c=S.cur;if(S.scr
 function hostSeat(){try{return S.players.indexOf(ME)}catch(e){return -1}}
 function hostCheck(i){try{const c=S.cur;if(!(roomOn()&&IS_HOST)||S.screen!=="round"||!c||c.step!=="ans")return;const e=c.entries[i];const a=String(e&&e.a||"").trim();const q=DIX[c.did];if(!a||!q||!q.items||e.kept)return;
  const k=ansKeys(q,a);e.msg="";e.mdym=[];
- if(k){const j=c.entries.findIndex((o,jj)=>jj!==i&&o&&o.a&&o.a.trim()&&(()=>{const ok=ansKeys(q,o.a);return ok&&ok.keys.some(y=>k.keys.includes(y))})());if(j>=0){e.msg=`“${k.it.n.replace(/ \(.*\)$/,"")}” is already ${S.players[j]}’s answer. No doubling up: pick another. This doesn’t use a go.`;e.a=""}}
+ if(k){const j=c.entries.findIndex((o,jj)=>jj!==i&&o&&o.a&&o.a.trim()&&(()=>{const ok=ansKeys(q,o.a);return ok&&ok.keys.some(y=>k.keys.includes(y))})());if(j>=0){e.msg=`“${k.it.n.replace(/ \(.*\)$/,"")}” is already ${S.players[j]}’s answer. No doubling up: pick another. This doesn’t use a go.`;e.a=""}else e.msg=`✅ Counted as ${k.it.n.replace(/ \(.*\)$/,"")}`}
  else{const m=matchItem(q,a)||{};const dym=(m.dym||[]).slice(0,4);const amb=dym.length>1&&dym.every(n=>nz(n).includes(nz(a)));if(!amb)e.htr=(e.htr||0)+1;
   if(!amb&&e.htr>=3){e.kept=1;e.tr=3;e.msg="";}else{const left=`${3-(e.htr||0)} go${3-(e.htr||0)===1?"":"es"} left before it’s a misfire`;e.msg=amb?`“${a}” could be more than one answer: ${dym.join(" or ")}? Picking one doesn’t use a go.`:m.spell?`✍️ Check your spelling: “${a}” isn’t quite right. ${left}.`:dym.length?`“${a}” isn’t in the data set as typed. Did you mean ${dym.join(" or ")}? ${left}.`:`“${a}” isn’t in the data set. Try another: ${left}.`;e.mdym=m.spell?[]:dym;e.a=""}}
  save();render();roomState();const el=document.querySelector(`[data-f="ans:${i}"]`);if(el&&!e.a)el.focus()}catch(x){}}
@@ -2357,6 +2357,11 @@ setTimeout(()=>{try{
  /* leaving the room puts the guest's own setting back */
  const _pl=A.pleave;if(_pl)A.pleave=function(){const r=_pl.apply(this,arguments);try{if(DRAC_OWN!==null){DRAC=DRAC_OWN;DRAC_OWN=null;document.querySelectorAll(".bat,.pbat,.drac:not(.big)").forEach(x=>x.remove());dracApply();DNEXT=Date.now()+12000;render()}}catch(e){}return r};
 }catch(e){}},0);
+
+/* rooms: after sending, show what your answer counted as */
+setTimeout(()=>{try{const _ps=A.psend;A.psend=function(){const p=PS;try{if(p&&!p.sent)p.ok=""}catch(e){}return _ps.apply(this,arguments)};
+ const _pc=A.pchange;A.pchange=function(){try{if(PS)PS.ok=""}catch(e){}return _pc.apply(this,arguments)};
+ const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="q"&&p.sent&&p.ok&&r&&typeof r[0]==="string")r[0]=r[0]+`<p style="text-align:center;font-size:16px;margin:12px 0 0;color:var(--gold2)"><b>${esc(p.ok)}</b></p>`}catch(e){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
