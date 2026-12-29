@@ -1947,7 +1947,7 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>[data-act="vp"]{display
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const app=document.getElementById("app"),b=app&&app.querySelector(".fxt");if(b&&b.parentNode&&app.lastElementChild!==b){app.appendChild(b);b.style.marginTop="14px"}}catch(x){}return r}}catch(e){}},0);
 /* online rooms: each player writes only their own answer; auto-score when everyone's in; the reveal plays itself */
 function guestNamesLive(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return[];return RM.peers().filter(p=>p.presence&&p.presence.name&&!p.presence.host).map(p=>nz(String(p.presence.name)))}catch(e){return[]}}
-let AUTOS=0,AUTOR=0,CDAT=0;const CDMS=10000;
+let AUTOS=0,AUTOR=0,CDAT=0;const CDMS=2500;
 function roomAuto(){try{if(!(typeof RM!=="undefined"&&RM&&IS_HOST))return;const c=S.cur;if(S.screen!=="round"||!c)return;
  if(c.step==="ans"){const all=c.entries.length&&c.entries.every(e=>e.a&&e.a.trim());if(all&&!AUTOS&&UI.busy!=="score"){CDAT=Date.now()+CDMS;AUTOS=setTimeout(()=>{AUTOS=0;CDAT=0;const c2=S.cur;if(c2===c&&c.step==="ans"&&c.entries.every(e=>e.a&&e.a.trim()))A.score()},CDMS)}else if(!all&&AUTOS){clearTimeout(AUTOS);AUTOS=0;CDAT=0}}
  if(c.step==="rev"&&!AUTOR){const n=S.players.length;if((c.rv||0)<n){AUTOR=setTimeout(()=>{AUTOR=0;const c2=S.cur;if(c2===c&&c.step==="rev"&&(c.rv||0)<n)A.rvall()},50)}}}catch(e){}}
@@ -2283,7 +2283,34 @@ setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.ap
  if(r&&r.it&&keysOf(r.it.n).includes(a))return r;
  const hit=q.items.filter(it=>mem.includes(nz(it.n))||keysOf(it.n).some(k=>mem.includes(k)&&k===nz(it.n)));if(hit.length<2)return hit.length?{it:hit[0],fuzzy:true}:(r&&r.it&&!r.fuzzy?r:{sug:[]});
  if(q.structure==="poll"||q.survey)return r;
- const p=Math.round(hit.reduce((s,it)=>s+(+it.p||0),0)*10)/10;return{it:{n:String(ans).trim().replace(/^./,c=>c.toUpperCase())+" ("+hit.map(it=>it.n.toLowerCase()).join(" + ")+")",p,v:null,group:true},fuzzy:true}}catch(e){}return r}}catch(e){}},0);
+ const p=Math.round(hit.reduce((s,it)=>s+(+it.p||0),0)*10)/10;return{it:{n:String(ans).trim().replace(/^./,c=>c.toUpperCase())+" ("+hit.map(it=>it.n.toLowerCase()).join(" + ")+")",p,v:null,group:true,parts:hit.map(it=>it.n)},fuzzy:true}}catch(e){}return r}}catch(e){}},0);
+
+/* ---------- No duplicate answers, and instant answer checks in online rooms ---------- */
+function ansKeys(q,a){try{const m=matchItem(q,a);if(!m||!m.it)return null;return{it:m.it,keys:(m.it.parts||[m.it.n]).map(nz)}}catch(e){return null}}
+let QBYT=null;function roomQ(p){try{if(!p)return null;if(p.did&&DIX[p.did])return DIX[p.did];if(!QBYT){QBYT={};Object.values(DIX).forEach(q=>{QBYT[nz(q.q)]=q})}return QBYT[nz(p.q||"")]||null}catch(e){return null}}
+/* everyone: two players can't give the same answer; the later seat picks again, and it doesn't use a go */
+setTimeout(()=>{try{const _s=A.score;A.score=async function(){try{const c=S.cur;if(!S.daily&&c&&c.step==="ans"){const q=DIX[c.did];if(q&&q.items){const own={};const bad=[];
+  c.entries.forEach((e,i)=>{if(!e||!e.a||!e.a.trim()||(typeof isBot==="function"&&isBot(S.players[i])))return;const k=ansKeys(q,e.a);if(!k)return;const hit=k.keys.find(x=>own[x]!=null);if(hit!=null){bad.push([i,own[hit],k.it.n])}else k.keys.forEach(x=>own[x]=i)});
+  if(bad.length){bad.forEach(([i,j,n])=>{const e=c.entries[i];e.msg=`“${n.replace(/ \(.*\)$/,"")}” is already ${S.players[j]}’s answer. No doubling up: pick another. This doesn’t use a go.`;e.mdym=[];e.a=""});save();render();
+   try{if(typeof RM!=="undefined"&&RM&&IS_HOST)bad.forEach(([i])=>RM.emit("fix",{name:S.players[i],msg:c.entries[i].msg,dup:1}).catch(()=>{}))}catch(x){}
+   const el=document.querySelector(`[data-f="ans:${bad[0][0]}"]`);if(el){el.scrollIntoView({block:"center"});el.focus()}return}}}}catch(x){}return _s.apply(this,arguments)}}catch(e){}
+/* rooms, on each guest's own phone: check the answer the moment it's sent, so only that player sees the problem and nobody waits */
+ try{const _ps=A.psend;A.psend=function(){const p=PS;try{if(p&&!p.sent&&p.phase==="q"&&!(p.endsAt&&Date.now()>p.endsAt)){const a=String(p.a||"").trim();const q=roomQ(p);if(!a){p.err="Type an answer first.";render();return}
+  if(a&&q&&q.items){const k=ansKeys(q,a);
+   if(k){const mine=nz(ME||"");const other=(p.ans||[]).find(x=>x&&x.a&&nz(x.name||"")!==mine&&(()=>{const o=ansKeys(q,x.a);return o&&o.keys.some(y=>k.keys.includes(y))})());
+    if(other){p.err=`“${k.it.n.replace(/ \(.*\)$/,"")}” is already ${other.name}’s answer. No doubling up: pick another. This doesn’t use a go.`;p.a="";render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}}
+   else{p.tries=(p.tries||0)+1;if(p.tries<3){const m=matchItem(q,a)||{};const left=`${3-p.tries} go${3-p.tries===1?"":"es"} left before it’s a misfire`;const dym=(m.dym||[]).slice(0,4);
+     p.err=m.spell?`✍️ Check your spelling: “${a}” isn’t quite right. ${left}.`:dym.length?(dym.every(n=>nz(n).includes(nz(a)))?`“${a}” could be more than one answer: ${dym.join(" or ")}? ${left}.`:`“${a}” isn’t in the data set as typed. Did you mean ${dym.join(" or ")}? ${left}.`):`“${a}” isn’t in the data set. Try another: ${left}.`;
+     p.a="";render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}
+    p.sent=true;p.err="";RM.emit("ans",{id:p.id,name:ME,a,mf:1}).catch(()=>{p.sent=false;render()});render();return}}}}catch(x){}return _ps.apply(this,arguments)}}catch(e){}
+},0);
+/* host: a guest whose three goes ran out keeps their answer as a misfire; and a clash that slipped through (two sent at once) goes back to the later one */
+setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{rm&&rm.on("ans",m=>{try{if(!IS_HOST)return;const d=m.data||{},c=S.cur;if(!c||d.id!==c.id||c.step!=="ans"||!d.name)return;const i=S.players.indexOf(d.name);if(i<0)return;const e=c.entries[i];if(!e)return;
+  if(d.mf){e.kept=1;e.tr=3}else if(d.a===""||d.chg){e.kept=0}
+  const q=DIX[c.did];if(!q||!q.items||!d.a)return;const k=ansKeys(q,d.a);if(!k)return;
+  const j=c.entries.findIndex((o,jj)=>jj!==i&&o&&o.a&&o.a.trim()&&(()=>{const ok=ansKeys(q,o.a);return ok&&ok.keys.some(y=>k.keys.includes(y))})());
+  if(j>=0){const msg=`“${k.it.n.replace(/ \(.*\)$/,"")}” is already ${S.players[j]}’s answer. No doubling up: pick another. This doesn’t use a go.`;e.a="";const el=document.getElementById("a"+i);if(el)el.value="";save();render();rm.emit("fix",{name:d.name,msg,dup:1}).catch(()=>{})}
+  roomState()}catch(x){}})}catch(e){}return rm}})}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
