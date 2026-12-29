@@ -2278,7 +2278,7 @@ const BROAD={meat:["beef","pork","poultry","chicken","lamb","lambandgoat","mutto
 function broadOf(a){let v=BROAD[a];if(typeof v==="string")v=BROAD[v];return v||null}
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(!q||!q.items)return r;const a=nz(ans);const mem=broadOf(a);if(!mem)return r;
  if(r&&r.it&&keysOf(r.it.n).includes(a))return r;
- const hit=q.items.filter(it=>mem.includes(nz(it.n))||keysOf(it.n).some(k=>mem.includes(k)&&k===nz(it.n)));if(hit.length<2)return hit.length?{it:hit[0],fuzzy:true}:r;
+ const hit=q.items.filter(it=>mem.includes(nz(it.n))||keysOf(it.n).some(k=>mem.includes(k)&&k===nz(it.n)));if(hit.length<2)return hit.length?{it:hit[0],fuzzy:true}:(r&&r.it&&!r.fuzzy?r:{sug:[]});
  if(q.structure==="poll"||q.survey)return r;
  const p=Math.round(hit.reduce((s,it)=>s+(+it.p||0),0)*10)/10;return{it:{n:String(ans).trim().replace(/^./,c=>c.toUpperCase())+" ("+hit.map(it=>it.n.toLowerCase()).join(" + ")+")",p,v:null,group:true},fuzzy:true}}catch(e){}return r}}catch(e){}},0);
 
