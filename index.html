@@ -2274,7 +2274,10 @@ const BROAD={meat:["beef","pork","poultry","chicken","lamb","lambandgoat","mutto
  grain:["wheat","rice","maize","corn","barley","oats","cereals","grains","cerealsandgrains","othercereals"],grains:"grain",cereal:"grain",cereals:"grain",carbs:["wheat","rice","maize","corn","potatoes","starchyroots","cereals","bread","pasta"],
  renewables:["hydro","wind","solar","bioenergy","otherrenewables","geothermal","tidal","wave"],renewable:"renewables",greenenergy:"renewables",
  fossilfuels:["coal","gas","oil","naturalgas","petroleum","lignite"],fossilfuel:"fossilfuels",
- alcohol:["beer","wine","spirits","cider","alcoholicdrinks"],booze:"alcohol",drink:"alcohol"};
+ alcohol:["beer","wine","spirits","cider","alcoholicdrinks"],booze:"alcohol",drink:"alcohol",
+ rock:["rock","hardrockmetal","indiealternativerock","bluesbluesrock","classicrock","punkrock","punk","alternativerock","softrock","hardrock","heartlandrock","singersongwriterheartlandrock"],
+ sweets:["sweets","chocolate","chocolates","confectionery","candy","sugarconfectionery"],
+ pets:["dogs","cats","rabbits","hamsters","guineapigs","indoorbirds","fish","tortoisesandturtles","lizards","snakes"]};
 function broadOf(a){let v=BROAD[a];if(typeof v==="string")v=BROAD[v];return v||null}
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(!q||!q.items)return r;const a=nz(ans);const mem=broadOf(a);if(!mem)return r;
  if(r&&r.it&&keysOf(r.it.n).includes(a))return r;
