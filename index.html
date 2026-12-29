@@ -2265,6 +2265,22 @@ setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.ap
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){try{if(q&&q.items){const a=nz(ans);if(a){const own=q.items.find(it=>nz(it.n)===a);if(own)return{it:own}}}}catch(e){}return _mi.apply(this,arguments)}}catch(e){}},0);
 /* random picks use only sourced questions once the bank has loaded: the old built-in list (no answer tables, old wording) is kept only as an offline fallback or when its own category is chosen */
 setTimeout(()=>{try{const _p=pool;pool=function(cat){const r=_p.apply(this,arguments);try{if(!DATA||!Array.isArray(r)||(cat&&!String(cat).startsWith("@")&&cat[0]!=="#"))return r;const f=r.filter(x=>x.did||x.play||x.lkey||x.cat==="My questions");return f.length?f:r}catch(e){return r}}}catch(e){}},0);
+/* a broad answer ("meat", "fish", "dairy", "veg", "renewables", "booze") that covers several answers on the list counts as all of them added together */
+const BROAD={meat:["beef","pork","poultry","chicken","lamb","lambandgoat","mutton","goat","turkey","duck","venison","bovinemeat","pigmeat","sheepandgoatmeat","othermeat","meat"],meats:"meat",redmeat:["beef","pork","lamb","lambandgoat","mutton","goat","bovinemeat","pigmeat","sheepandgoatmeat"],whitemeat:["poultry","chicken","turkey"],
+ fish:["fish","seafood","fishandseafood","shellfish","freshwaterfish","demersalfish","pelagicfish","crustaceans","molluscs"],seafood:"fish",
+ dairy:["milkandcheese","milk","cheese","butter","yoghurt","cream","dairy"],
+ veg:["vegetables","potatoes","starchyroots","pulses","beansandpulses","tomatoes","onions","peas","beans"],vegetables:"veg",vegetable:"veg",
+ fruit:["fruit","fruits","bananas","apples","oranges","citrusfruit","grapes"],
+ grain:["wheat","rice","maize","corn","barley","oats","cereals","grains","cerealsandgrains","othercereals"],grains:"grain",cereal:"grain",cereals:"grain",carbs:["wheat","rice","maize","corn","potatoes","starchyroots","cereals","bread","pasta"],
+ renewables:["hydro","wind","solar","bioenergy","otherrenewables","geothermal","tidal","wave"],renewable:"renewables",greenenergy:"renewables",
+ fossilfuels:["coal","gas","oil","naturalgas","petroleum","lignite"],fossilfuel:"fossilfuels",
+ alcohol:["beer","wine","spirits","cider","alcoholicdrinks"],booze:"alcohol",drink:"alcohol"};
+function broadOf(a){let v=BROAD[a];if(typeof v==="string")v=BROAD[v];return v||null}
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(!q||!q.items)return r;const a=nz(ans);const mem=broadOf(a);if(!mem)return r;
+ if(r&&r.it&&keysOf(r.it.n).includes(a))return r;
+ const hit=q.items.filter(it=>mem.includes(nz(it.n))||keysOf(it.n).some(k=>mem.includes(k)&&k===nz(it.n)));if(hit.length<2)return hit.length?{it:hit[0],fuzzy:true}:r;
+ if(q.structure==="poll"||q.survey)return r;
+ const p=Math.round(hit.reduce((s,it)=>s+(+it.p||0),0)*10)/10;return{it:{n:String(ans).trim().replace(/^./,c=>c.toUpperCase())+" ("+hit.map(it=>it.n.toLowerCase()).join(" + ")+")",p,v:null,group:true},fuzzy:true}}catch(e){}return r}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
