@@ -2338,6 +2338,25 @@ setTimeout(()=>{try{const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply
 setTimeout(()=>{try{const _di=dailyIds;dailyIds=function(day){try{const tag=(DQ||[]).filter(q=>q.daily===day).map(q=>q.id).sort();if(tag.length>=3)return tag.slice(0,5);
  const pool=(DQ||[]).filter(q=>q.method!=="protoqa"&&!q.survey&&!q.daily&&!/survey:/i.test(q.q||"")&&(q.items||[]).length>=7&&(q.items||[]).some(i=>Math.abs(i.p-10)<=4)&&(typeof inSeason!=="function"||inSeason({deck:q.deck}))&&q.diff!=="hard"&&(()=>{const t=String(q.q||"").toLowerCase(),n=new Date(),mo=n.getMonth()+1,dy=n.getDate();if(/valentine/.test(t))return mo===2&&dy<=14;if(/christmas|santa|festive/.test(t))return mo===12||(mo===1&&dy<=6);if(/halloween/.test(t))return mo===10;if(/bonfire night|guy fawkes/.test(t))return mo===11;if(/thanksgiving/.test(t))return mo===11;if(/\b(19|20)\d\d\b/.test(t)&&/sport|cup|league|olympic|personality|final/.test(t))return false;return true})()).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
  if(pool.length<20)return _di.apply(this,arguments);const r=seedRand("9010-daily-"+day),out=[],cats=new Set();let g=0;while(out.length<5&&g++<3000){const q=pool[Math.floor(r()*pool.length)];if(!q||out.includes(q.id)||cats.has(q.cat))continue;out.push(q.id);cats.add(q.cat)}return out.length>=5?out:_di.apply(this,arguments)}catch(e){return _di.apply(this,arguments)}}}catch(e){}},0);
+/* ---------- Dracula mode in online rooms: the host's Dracula is everyone's Dracula ---------- */
+let DRAC_OWN=null;function inRoomGuest(){return typeof RM!=="undefined"&&!!RM&&!IS_HOST}
+function dracSend(o){try{if(typeof RM!=="undefined"&&RM&&IS_HOST)RM.emit("fix",Object.assign({drk:1},o)).catch(()=>{})}catch(e){}}
+setTimeout(()=>{try{
+ /* host: say every line, and the on/off state, to the room */
+ const _dp=dracPop;dracPop=function(line,die,fl,_q){const was=DRAC;const r=_dp.apply(this,arguments);try{if((was||die)&&!_q&&typeof RM!=="undefined"&&RM&&IS_HOST)dracSend({line:String(line||""),die:die?1:0})}catch(e){}return r};
+ const _dt=A.dractog;A.dractog=function(){const r=_dt.apply(this,arguments);dracSend({on:DRAC?1:0});return r};
+ let DSL=0,DSV=null;const _rs=roomState;roomState=function(){const r=_rs.apply(this,arguments);if(DSV!==DRAC||Date.now()-DSL>5000){DSV=DRAC;DSL=Date.now();dracSend({on:DRAC?1:0})}return r};
+ /* guest: garlic on a guest's phone kills the room's Dracula, via the host */
+ const _dg=dracGarlic;dracGarlic=function(){if(inRoomGuest()){try{if(S.cur&&S.cur.dracDead)return;RM.emit("ans",{dg:1,name:ME}).catch(()=>{})}catch(e){}return}return _dg.apply(this,arguments)};
+ const _gr=getRoom;getRoom=async function(){const r=await _gr.apply(this,arguments);if(!r||!r.join)return r;const _j=r.join.bind(r);return Object.assign(Object.create(r),{join:async function(){const rm=await _j.apply(null,arguments);try{
+  rm.on("fix",m=>{try{if(IS_HOST)return;const d=m.data||{};if(!d.drk)return;
+   if(d.on!=null){const on=!!d.on;if(DRAC_OWN===null)DRAC_OWN=DRAC;if(on!==DRAC){DRAC=on;if(!on){document.querySelectorAll(".bat,.pbat,.drac:not(.big)").forEach(x=>x.remove())}try{dracApply()}catch(e){}render()}DNEXT=Date.now()+1e9}
+   if(d.line){if(!DRAC&&!d.die){DRAC=true;try{dracApply()}catch(e){}}DNEXT=Date.now()+1e9;_dp(d.line,!!d.die,true,1)}}catch(e){}});
+  rm.on("ans",m=>{try{if(!IS_HOST)return;const d=m.data||{};if(d.dg&&DRAC&&!(S.cur&&S.cur.dracDead)){toast(`🧄 ${d.name||"Someone"} brought garlic`);_dg()}}catch(e){}});
+ }catch(e){}return rm}})};
+ /* leaving the room puts the guest's own setting back */
+ const _pl=A.pleave;if(_pl)A.pleave=function(){const r=_pl.apply(this,arguments);try{if(DRAC_OWN!==null){DRAC=DRAC_OWN;DRAC_OWN=null;document.querySelectorAll(".bat,.pbat,.drac:not(.big)").forEach(x=>x.remove());dracApply();DNEXT=Date.now()+12000;render()}}catch(e){}return r};
+}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
