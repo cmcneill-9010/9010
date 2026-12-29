@@ -2362,6 +2362,9 @@ setTimeout(()=>{try{
 setTimeout(()=>{try{const _ps=A.psend;A.psend=function(){const p=PS;try{if(p&&!p.sent)p.ok=""}catch(e){}return _ps.apply(this,arguments)};
  const _pc=A.pchange;A.pchange=function(){try{if(PS)PS.ok=""}catch(e){}return _pc.apply(this,arguments)};
  const _vp=viewPlayer;viewPlayer=function(){const r=_vp.apply(this,arguments);try{const p=PS||{};if(p.phase==="q"&&p.sent&&p.ok&&r&&typeof r[0]==="string")r[0]=r[0]+`<p style="text-align:center;font-size:16px;margin:12px 0 0;color:var(--gold2)"><b>${esc(p.ok)}</b></p>`}catch(e){}return r}}catch(e){}},0);
+/* Christmas: the Dracula wears a Santa hat (1 Dec to 6 Jan) */
+function xmasNow(){const n=new Date(),m=n.getMonth()+1,d=n.getDate();return m===12||(m===1&&d<=6)}
+setTimeout(()=>{try{const _ds=dracSvg;dracSvg=function(){const s=_ds.apply(this,arguments);try{if(!xmasNow())return s;const hat=`<g class="xhat" shape-rendering="geometricPrecision"><polygon points="4,4.4 20.5,4.4 23.2,1.6 17,-.2 9,.3" fill="#d4202c"/><polygon points="9,.3 17,-.2 23.2,1.6 21,2.2 15,1.2" fill="#b0141f"/><rect x="3" y="3.6" width="18.6" height="1.9" rx=".9" fill="#f4f1ea"/><circle cx="23.6" cy="1.9" r="1.45" fill="#f4f1ea"/></g>`;return s.replace("</svg>",hat+"</svg>")}catch(e){return s}}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
