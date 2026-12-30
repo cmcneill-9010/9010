@@ -679,18 +679,18 @@ const ACH=[
  {id:"first",n:"First round's on me",d:"Finish your first game",ok:s=>s.games>=1,pr:s=>`${Math.min(s.games,1)}/1`,r:["glass","curved"]},
  {id:"reg",n:"Regular",d:"Finish 5 games",ok:s=>s.games>=5,pr:s=>`${Math.min(s.games,5)}/5`,r:["glass","flagon"]},
  {id:"milk",n:"Ooooft, that’s a bad miss",d:"Someone guesses 40 or more points off 10%",ok:s=>(s.wild||0)>=1,pr:s=>s.wild?"done":"not yet",r:["glass","milk"]},
- {id:"steady",n:"Steady hand",d:"Win a game (5+ rounds) averaging under 3 points a round",ok:s=>(s.bestAvg??99)<3,pr:s=>s.bestAvg!=null?`best ${s.bestAvg.toFixed(1)}`:"not yet",r:["glass","venom"]},
+ {id:"steady",n:"Steady hand",d:"Win a game (5+ rounds) averaging under 5 points a round",ok:s=>(s.bestAvg??99)<5,pr:s=>s.bestAvg!=null?`best ${s.bestAvg.toFixed(1)}`:"not yet",r:["glass","venom"]},
  {id:"badger",n:"Seasoned regular",d:"Finish 10 games",ok:s=>s.games>=10,pr:s=>`${Math.min(s.games,10)}/10`,r:["glass","badger"]},
  {id:"bull",n:"Bang on",d:"Someone hits exactly 10%",ok:s=>s.juicy>=1,pr:s=>s.juicy?"done":"not yet",r:["glass","baby"]},
- {id:"meld",n:"Hive mind",d:"Whole table (3+ players, 5+ rounds) averages under 4 points a round",ok:s=>(s.tableAvg??99)<4,pr:s=>s.tableAvg!=null?`best ${s.tableAvg.toFixed(1)}`:"not yet",r:["glass","smurf"]},
- {id:"boot",n:"Marathon session",d:"Finish a game of 20 rounds or more",ok:s=>(s.long||0)>=20,pr:s=>s.long?`best ${s.long}`:"not yet",r:["glass","boot"]},
- {id:"fine",n:"Finishing touch",d:"Win a game (5+ rounds) averaging under 2 points a round",ok:s=>(s.bestAvg??99)<2,pr:s=>s.bestAvg!=null?`best ${s.bestAvg.toFixed(1)}`:"not yet",r:["glass","irn"]},
+ {id:"meld",n:"Hive mind",d:"Whole table (3+ players, 5+ rounds) averages under 6 points a round",ok:s=>(s.tableAvg??99)<6,pr:s=>s.tableAvg!=null?`best ${s.tableAvg.toFixed(1)}`:"not yet",r:["glass","smurf"]},
+ {id:"boot",n:"Marathon session",d:"Finish a game of 15 rounds or more",ok:s=>(s.long||0)>=15,pr:s=>s.long?`best ${s.long}`:"not yet",r:["glass","boot"]},
+ {id:"fine",n:"Finishing touch",d:"Win a game (5+ rounds) averaging under 3.5 points a round",ok:s=>(s.bestAvg??99)<3.5,pr:s=>s.bestAvg!=null?`best ${s.bestAvg.toFixed(1)}`:"not yet",r:["glass","irn"]},
  {id:"bomb",n:"Centurion",d:"Play 100 rounds",ok:s=>s.rounds>=100,pr:s=>`${Math.min(s.rounds,100)}/100`,r:["glass","preg"]},
- {id:"surgeon",n:"Surgeon",d:"Win a game (5+ rounds) averaging under 1 point a round",ok:s=>(s.bestAvg??99)<1,pr:s=>s.bestAvg!=null?`best ${s.bestAvg.toFixed(1)}`:"not yet",r:["glass","velvet"]},
+ {id:"surgeon",n:"Surgeon",d:"Win a game (5+ rounds) averaging under 2 points a round",ok:s=>(s.bestAvg??99)<2,pr:s=>s.bestAvg!=null?`best ${s.bestAvg.toFixed(1)}`:"not yet",r:["glass","velvet"]},
  {id:"drac",n:"???",d:"Beat Dracula mode (spooky)",ok:s=>(s.drac||0)>=1,pr:s=>s.drac?"done":"not yet",r:["glass","blood"]},
- {id:"close",n:"Close shave",d:"Land within 1 point of 10% ten times",ok:s=>s.close>=10,pr:s=>`${Math.min(s.close,10)}/10`,r:null},
- {id:"crowd",n:"Full house",d:"Finish a game with 8 or more players",ok:s=>!!s.big,pr:s=>s.big?"done":"not yet",r:null},
- {id:"long",n:"Lock-in",d:"Finish a game of 15 rounds or more",ok:s=>(s.long||0)>=15,pr:s=>s.long?`best ${s.long}`:"not yet",r:null},
+ {id:"close",n:"Close shave",d:"Land within 1 point of 10% five times",ok:s=>s.close>=5,pr:s=>`${Math.min(s.close,5)}/5`,r:null},
+ {id:"crowd",n:"Full house",d:"Finish a game with 6 or more players",ok:s=>!!s.big,pr:s=>s.big?"done":"not yet",r:null},
+ {id:"long",n:"Lock-in",d:"Finish a game of 12 rounds or more",ok:s=>(s.long||0)>=12,pr:s=>s.long?`best ${s.long}`:"not yet",r:null},
  {id:"writer",n:"Quizmaster",d:"Play a round with a question you wrote",ok:s=>(s.writ||0)>=1,pr:s=>s.writ?"done":"not yet",r:null},
  {id:"dj",n:"Double or nothing",d:"Win a Double Jeopardy final",ok:s=>s.dj>=1,pr:s=>s.dj?"done":"not yet",r:null},
  {id:"plat",n:"Platinum service",d:"Play 50 rounds",ok:s=>s.rounds>=50,pr:s=>`${Math.min(s.rounds,50)}/50`,r:null}];
@@ -1310,7 +1310,7 @@ function roomPeople(){if(typeof RM==="undefined"||!RM)return"";let L=[];try{L=[.
 function guestTick(fn){const _b=lifeSnap();const before=Object.keys(UNL).filter(isUnl),bA=ACH.filter(a=>a.ok(ST)).map(a=>a.id);try{fn()}finally{saveST();lifeAdd(_b)}const nu=Object.keys(UNL).filter(k=>isUnl(k)&&!before.includes(k)),nA=ACH.filter(a=>a.ok(ST)&&!bA.includes(a.id)).map(a=>a.n),msg=[...nA.map(n=>"🏅 "+n),...nu.map(k=>"🎨 "+SKN[k])];if(msg.length)setTimeout(()=>toast(msg.map(m=>(/^🏅/.test(m)?"New achievement: ":"New design: ")+m).join(" · ")),900)}
 let GRSEEN={},GROUNDS=0,GFIN="";
 function guestResult(res){try{if(IS_HOST||!res||!Array.isArray(res.rows))return;const key=JSON.stringify(res.rows.map(x=>[x.name,x.a,x.diff])).slice(0,300);if(GRSEEN[key])return;GRSEEN[key]=1;const me=res.rows.find(x=>x.name&&nz(x.name)===nz(ME||""));if(!me)return;GROUNDS++;guestTick(()=>{ST.rounds++;if(!me.pen&&me.diff!=null){if(me.diff<=1)ST.close++;if(me.diff===0)ST.juicy++;if(me.diff>=40)ST.wild=(ST.wild||0)+1}const sn=skinFor(new Date());if(sn)ST.seasons[sn]=1})}catch(e){}}
-function guestFinal(t){try{if(IS_HOST||!Array.isArray(t)||!t.length)return;const key=CODE+":"+JSON.stringify(t).slice(0,200);if(GFIN===key)return;GFIN=key;if(!t.some(x=>x.name&&nz(x.name)===nz(ME||"")))return;const n=GROUNDS;GROUNDS=0;GRSEEN={};guestTick(()=>{ST.games++;ST.long=Math.max(ST.long||0,n);if(t.length>=8)ST.big=1})}catch(e){}}
+function guestFinal(t){try{if(IS_HOST||!Array.isArray(t)||!t.length)return;const key=CODE+":"+JSON.stringify(t).slice(0,200);if(GFIN===key)return;GFIN=key;if(!t.some(x=>x.name&&nz(x.name)===nz(ME||"")))return;const n=GROUNDS;GROUNDS=0;GRSEEN={};guestTick(()=>{ST.games++;ST.long=Math.max(ST.long||0,n);if(t.length>=6)ST.big=1})}catch(e){}}
 
 /* ---------- Computer players: offline play against bots ---------- */
 const BOTS=[["🤖 Farndese Bob 🥴","easy","Easy. Knows his pubs, booze, sport and geography; lost on science and culture"],["🤖 Mr Penguinface 🐧","mid","Medium. Strong on everyday life, TV, music and books; shaky on sport"],["🤖 The Professor 🐐","hard","Hard. Brilliant on science, places and history; clueless at the pub"]];
@@ -2393,6 +2393,23 @@ document.addEventListener("keydown",e=>{try{if((e.key==="Enter"||e.key===" ")&&e
 function nextUp(){try{if(typeof ACH==="undefined"||typeof ST==="undefined")return"";const L=[];ACH.forEach(a=>{try{if(a.ok(ST))return;const p=String(a.pr(ST)||"");const m=p.match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);if(!m)return;const x=+m[1],y=+m[2];if(!y||x>=y)return;L.push({a,x,y,f:x/y})}catch(e){}});if(!L.length)return"";L.sort((p,q)=>q.f-p.f);
  return`<div class="card" style="display:block;margin:8px 0"><b>🎯 Next up</b>${L.slice(0,2).map(({a,x,y,f})=>`<div style="margin-top:8px"><div style="display:flex;justify-content:space-between;font-size:14px"><span>${esc(a.n)}</span><span class="mute">${fmt(x)}/${fmt(y)}</span></div><div class="mute" style="font-size:12px">${esc(a.d)}${a.r&&typeof GLASSES!=="undefined"&&GLASSES[a.r[1]]?` · unlocks ${esc(GLASSES[a.r[1]])}`:""}</div><div style="height:8px;border-radius:5px;background:rgba(128,128,128,.25);margin-top:4px;overflow:hidden" role="progressbar" aria-valuemin="0" aria-valuemax="${y}" aria-valuenow="${x}" aria-label="${esc(a.n)}"><div style="height:100%;width:${Math.round(f*100)}%;background:var(--gold)"></div></div></div>`).join("")}</div>`}catch(e){return""}}
 setTimeout(()=>{try{const _th=tutHome;tutHome=function(){return _th.apply(this,arguments)+nextUp()}}catch(e){}},0);
+/* ---------- Visual polish: calmer question screen, colour-coded points, a bigger winner ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+body.st-ans .qp .q small,body.st-ans .qp .qm{display:none!important}
+body.st-ans .qp .q{font-size:clamp(24px,6.4vw,34px);line-height:1.18}
+.card.res .mute[data-src]{display:none}
+.card.res .big.chip{display:inline-block;min-width:76px;text-align:center;padding:6px 12px;border-radius:999px;font-weight:800;line-height:1.1}
+.big.chip.cg{background:#1f9d55;color:#fff}.big.chip.ca{background:#e0a100;color:#1b1300}.big.chip.cr{background:#c62f2f;color:#fff}.big.chip.cj{background:linear-gradient(180deg,#fff6d9 0 26%,#1a0f08 26%);color:#fff6d9;box-shadow:0 0 0 2px #e8c76a}
+.card.res.win{position:relative;padding:20px 16px 16px!important;border-width:2px!important;border-color:var(--gold)!important;box-shadow:0 6px 26px rgba(232,199,106,.28);overflow:hidden}
+.card.res.win::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:linear-gradient(90deg,#f5ebcf,#fff9e8,#f5ebcf);opacity:.95}
+.card.res.win>div:first-child>b{font-size:1.32em}
+.card.res.win>div:first-child>.mute:first-of-type{font-size:1.08em;color:var(--ink)!important;opacity:1}
+.card.res.win .big.chip{font-size:1.5em;padding:8px 16px}
+html.a-mot .card.res.win{box-shadow:none}
+</style>`)}catch(e){}
+setTimeout(()=>{try{const _r=render;render=function(){const x=_r.apply(this,arguments);try{const c=S.cur;document.body.classList.toggle("st-ans",S.screen==="round"&&!!c&&c.step==="ans");document.body.classList.toggle("st-rev",S.screen==="round"&&!!c&&c.step==="rev");
+ document.querySelectorAll(".card.res .big").forEach(el=>{const m=(el.textContent||"").match(/(-?\d+(?:\.\d+)?)\s*off/);if(!m)return;const v=Math.abs(+m[1]);el.classList.add("chip");el.classList.remove("cg","ca","cr","cj");el.classList.add(v===0?"cj":v<=5?"cg":v<=15?"ca":"cr")});
+ document.querySelectorAll(".card.res .mute").forEach(el=>{if(/^From the answer table\.?$/.test((el.textContent||"").trim()))el.setAttribute("data-src","1")})}catch(e){}return x}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
@@ -2551,7 +2568,7 @@ function isUnl(k){return ST.all||!UNL[k]||UNL[k][1](ST)}
 function saveST(){try{localStorage.setItem(K+"-stats",JSON.stringify(ST))}catch(e){}}
 function statTick(){const _b=lifeSnap();try{statTick0()}finally{lifeAdd(_b)}}
 function statTick0(){const r=S.rounds[S.rounds.length-1];if(!r)return;const before=Object.keys(UNL).filter(isUnl),bA=(typeof ACH!=="undefined"?ACH:[]).filter(a=>a.ok(ST)).map(a=>a.id);ST.rounds++;const ok=(r.rows||[]).filter(x=>!x.pen&&!x.writer&&x.diff!=null&&!isBot(x.name));if(ok.some(x=>x.diff<=1))ST.close++;if(ok.some(x=>x.diff===0))ST.juicy++;if(ok.some(x=>x.diff>=40))ST.wild=(ST.wild||0)+1;const sn=skinFor(new Date());if(sn)ST.seasons[sn]=1;
-if((r.rows||[]).some(x=>x.writer))ST.writ=(ST.writ||0)+1;if(S.limit&&S.rounds.length===S.limit){ST.games++;ST.long=Math.max(ST.long||0,S.rounds.length);if(S.dracWin){ST.drac=(ST.drac||0)+1;S.dracWin=0}if(S.players.length>=8)ST.big=1;if(S.rounds.length>=5){const tt=totals().filter(x=>x.played>=5&&!isBot(x.name));if(tt.length){const wa=tt[0].total/tt[0].played,ta=tt.reduce((a,x)=>a+x.total,0)/tt.reduce((a,x)=>a+x.played,0);ST.bestAvg=Math.min(ST.bestAvg??99,Math.round(wa*100)/100);if(tt.length>=3)ST.tableAvg=Math.min(ST.tableAvg??99,Math.round(ta*100)/100)}}if(r.hard){const t=totals();const w=t[0]&&t[0].name,dj=(r.rows||[]).filter(x=>!x.pen).sort((a,b)=>a.diff-b.diff)[0];if(dj&&dj.name===w)ST.dj++}}
+if((r.rows||[]).some(x=>x.writer))ST.writ=(ST.writ||0)+1;if(S.limit&&S.rounds.length===S.limit){ST.games++;ST.long=Math.max(ST.long||0,S.rounds.length);if(S.dracWin){ST.drac=(ST.drac||0)+1;S.dracWin=0}if(S.players.length>=6)ST.big=1;if(S.rounds.length>=5){const tt=totals().filter(x=>x.played>=5&&!isBot(x.name));if(tt.length){const wa=tt[0].total/tt[0].played,ta=tt.reduce((a,x)=>a+x.total,0)/tt.reduce((a,x)=>a+x.played,0);ST.bestAvg=Math.min(ST.bestAvg??99,Math.round(wa*100)/100);if(tt.length>=3)ST.tableAvg=Math.min(ST.tableAvg??99,Math.round(ta*100)/100)}}if(r.hard){const t=totals();const w=t[0]&&t[0].name,dj=(r.rows||[]).filter(x=>!x.pen).sort((a,b)=>a.diff-b.diff)[0];if(dj&&dj.name===w)ST.dj++}}
 saveST();const nu=Object.keys(UNL).filter(k=>isUnl(k)&&!before.includes(k));const nA=ACH.filter(a=>a.ok(ST)&&!bA.includes(a.id)).map(a=>a.n);const msg=[...nA.map(n=>"🏅 "+n),...nu.map(k=>"🎨 "+SKN[k])];if(msg.length)setTimeout(()=>toast(msg.map(m=>(/^🏅/.test(m)?"New achievement: ":"New design: ")+m).join(" · ")),900)}
 function codeHash(t){let h=5381;for(const c of String(t).trim().toUpperCase())h=((h<<5)+h+c.charCodeAt(0))>>>0;return h}
 A.skcode=()=>{const v=(UI.skc||"").trim();if(codeHash(v)===3928058339){ST.all=true;saveST();UI.skc="";toast("🎨 Everything unlocked");render()}else{toast("That code doesn’t work")}};
