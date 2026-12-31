@@ -2317,10 +2317,10 @@ setTimeout(()=>{try{const _gr=getRoom;getRoom=async function(){const r=await _gr
 
 /* ---------- Rooms: host's own answer checked instantly, optional answer timer, who's in ---------- */
 function roomOn(){return typeof RM!=="undefined"&&!!RM}
-let RTIM=true;try{RTIM=localStorage.getItem(K+"-rtim")!=="0"}catch(e){}
+let RTIM=false; /* online rooms: no answer timer (host has Submit all) */
 function RTIMS(){return RTIM?45:86400}
 A.rtimtog=()=>{RTIM=!RTIM;try{localStorage.setItem(K+"-rtim",RTIM?"1":"0")}catch(e){}render();toast(RTIM?"⏱ Online answer timer on: 45 seconds, then a misfire.":"Online answer timer off: the round waits for everyone.")};
-setTimeout(()=>{try{const _vs=viewSheet;viewSheet=function(){let h=_vs.apply(this,arguments);try{if(typeof h==="string"&&h.includes('data-act="slowtog"')&&!h.includes('data-act="rtimtog"'))h=h.replace(/(<button[^>]*data-act="slowtog"[\s\S]*?<\/button>)/,(m)=>m+m.replace('data-act="slowtog"','data-act="rtimtog"').replace(/<span>🥁 Slow reveal<br><span class="mute" style="font-size:12px">[^<]*<\/span><\/span><b style="color:[^"]*">(On|Off)<\/b>/,`<span>⏱ Online answer timer<br><span class="mute" style="font-size:12px">45 seconds to answer in online rooms, then it’s a misfire</span></span><b style="color:${RTIM?"var(--gold2)":"inherit"}">${RTIM?"On":"Off"}</b>`))}catch(e){}return h}}catch(e){}},0);
+setTimeout(()=>{try{const _vs=viewSheet;viewSheet=function(){let h=_vs.apply(this,arguments);try{if(typeof h==="string"&&false&&h.includes('data-act="slowtog"')&&!h.includes('data-act="rtimtog"'))h=h.replace(/(<button[^>]*data-act="slowtog"[\s\S]*?<\/button>)/,(m)=>m+m.replace('data-act="slowtog"','data-act="rtimtog"').replace(/<span>🥁 Slow reveal<br><span class="mute" style="font-size:12px">[^<]*<\/span><\/span><b style="color:[^"]*">(On|Off)<\/b>/,`<span>⏱ Online answer timer<br><span class="mute" style="font-size:12px">45 seconds to answer in online rooms, then it’s a misfire</span></span><b style="color:${RTIM?"var(--gold2)":"inherit"}">${RTIM?"On":"Off"}</b>`))}catch(e){}return h}}catch(e){}},0);
 /* host: when time's up, score with whatever is in (blanks are misfires) */
 setInterval(()=>{try{if(!(roomOn()&&IS_HOST&&RTIM))return;const c=S.cur;if(S.screen!=="round"||!c||c.step!=="ans"||!c.endsAt||UI.busy==="score")return;if(Date.now()>c.endsAt+1500&&!c.toFired){c.toFired=1;toast("⏱ Time’s up");A.score()}}catch(e){}},1000);
 /* host's own answer: checked the moment they press Enter or leave the box, like everyone else's */
@@ -2659,6 +2659,12 @@ function onList(q,c){try{const ck=keysOf(c);const nc=nz(c);return q.items.some(i
 function tailHit(q,t){try{if(!q||q.structure!=="partition"||q.tail==null)return null;const c=canonOf(t);if(!c||!inUni(q,c)||onList(q,c))return null;return{n:c,p:+q.tail,tail:1}}catch(e){return null}}
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,a){const m=_mi.apply(this,arguments);try{if(!(m&&m.it)){const h=tailHit(q,a);if(h)return{it:h,tail:1}}}catch(e){}return m};
  const _ts=tableScore;tableScore=function(c){const r=_ts.apply(this,arguments);try{const q=DIX[c&&c.did];if(q&&q.tail!=null)c.entries.forEach(e=>{if(e&&e.a&&tailHit(q,e.a))e.note=`${canonOf(e.a)} isn’t on the list, so it gets the most any country left off could have: ${fmt(+q.tail)}%.`})}catch(e){}return r}}catch(e){}},45);
+
+/* online rooms: hide the countdown, the round waits for everyone */
+(()=>{const hide=()=>{try{const on=(typeof RM!=="undefined"&&RM)||(typeof PS!=="undefined"&&PS&&PS.phase);if(!on)return;["ptm","tm"].forEach(id=>{const t=document.getElementById(id);if(!t)return;const cd=t.closest(".card");const box=(cd&&!cd.querySelector("input,button,textarea"))?cd:(t.closest(".row")||t.parentElement);if(box&&box.style.display!=="none")box.style.display="none";const bar=document.querySelector(id==="ptm"?"#pfill":"#tf");const tb=bar&&bar.closest(".tbar");if(tb)tb.style.display="none"})}catch(e){}};try{new MutationObserver(hide).observe(document.documentElement,{childList:true,subtree:true})}catch(e){}})();
+/* no answer timer anywhere: rounds wait for everyone */
+try{document.head.insertAdjacentHTML("beforeend",`<style>[data-act="timer"],[data-act="rtimtog"]{display:none!important}</style>`)}catch(e){}
+setTimeout(()=>{try{A.timer=()=>{}}catch(e){}},0);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
