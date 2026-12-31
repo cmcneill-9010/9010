@@ -2486,7 +2486,7 @@ window.NCOLI=function(e,sz){try{e=String(e||"").replace(/\uFE0F/g,"");if(e==="âš
 /* ---------- Daily: show the answer furthest from 10% as a sense of scale ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>.dex{margin-top:8px;font-size:14px;line-height:1.35;color:#5a2a2f}.dex b{color:#2a0d12}</style>`)}catch(e){}
 function dexPass(){try{const qp0=document.querySelector(".qp");const o0=qp0&&qp0.querySelector(".dex");const id=S.daily&&S.cur&&S.daily.ids?S.daily.ids[S.rounds.length]:null;if(!id||!S.cur||S.cur.did!==id||(typeof dailyDone==="function"&&dailyDone())){if(o0)o0.remove();return}const q=DIX[id];const qp=qp0;if(!q||!qp)return;const old=qp.querySelector(".dex");if(old&&old.dataset.id===id)return;if(old)old.remove();const it=(q.items||[]).filter(i=>i&&i.n&&i.p!=null);if(it.length<3)return;const top=it.slice().sort((a,b)=>b.p-a.p)[0];const f=top.p>=15?top:it.slice().sort((a,b)=>Math.abs(b.p-10)-Math.abs(a.p-10))[0];const d=document.createElement("div");d.className="dex";d.dataset.id=id;d.innerHTML=`For scale: <b>${esc(f.n)}</b> is ${fmt(f.p)}%.`;qp.appendChild(d)}catch(e){}}
-setTimeout(()=>{try{const _r=render;render=function(){const r=_r.apply(this,arguments);dexPass();return r}}catch(e){}},0);
+/* for-scale line removed (gave too much away) */
 
 /* ---------- Flag a daily question from the review ---------- */
 setTimeout(()=>{try{const _ft=flagTarget;flagTarget=function(){if(UI.flagQ)return UI.flagQ;return _ft.apply(this,arguments)};const _fs=A.fsend;A.fsend=async function(){const r=await _fs.apply(this,arguments);UI.flagQ=null;return r};const _cs=A.closesheet;if(_cs)A.closesheet=function(){UI.flagQ=null;return _cs.apply(this,arguments)}}catch(e){}},0);
