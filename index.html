@@ -2547,6 +2547,27 @@ setTimeout(()=>{try{BGS.gstout="Stout and cream";RINGC.gstout=["#8a1f30","#f3ead
  }catch(e){}},120);
 try{new MutationObserver(()=>{document.querySelectorAll("small").forEach(x=>{if(x.textContent==="Prestige undefined")x.textContent="Land exactly 10% in the daily challenge"})}).observe(document.body,{childList:true,subtree:true})}catch(e){}
 
+/* ---------- Smarter matching: learned links from players, decades, sound-alikes ---------- */
+let ALEARN={};
+function pKey(x){let s=String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z]/g,"");if(s.length<3)return"";
+ s=s.replace(/^kn/,"n").replace(/^wr/,"r").replace(/^wh/,"w").replace(/^ps/,"s").replace(/sch/g,"sk").replace(/ph/g,"f").replace(/ght/g,"t").replace(/gh/g,"g").replace(/ck/g,"k").replace(/qu/g,"kw").replace(/q/g,"k").replace(/x/g,"ks").replace(/dg/g,"j").replace(/c(?=[eiy])/g,"s").replace(/c/g,"k").replace(/z/g,"s").replace(/v/g,"f").replace(/y/g,"i").replace(/([bcdfgjklmnpqrstvwxz])h/g,"$1");
+ const f=s[0];let r=f+s.slice(1).replace(/[aeiouh]/g,"");r=r.replace(/(.)\1+/g,"$1");return r}
+const DEC={twenties:2,thirties:3,forties:4,fifties:5,sixties:6,seventies:7,eighties:8,nineties:9,noughties:0,tens:1};
+function decVariants(ans){const a=String(ans||"").toLowerCase().trim().replace(/^the\s+/,"").replace(/[’']/g,"");let m=a.match(/^(\d{2})?(\d)0s$/);if(m){const d=m[2];return m[1]?[m[1]+d+"0s"]:["19"+d+"0s","20"+d+"0s"]}m=a.match(/^(19|20)?(\d)0$/);if(m&&a.length>=3)return m[1]?[a+"s"]:[];const w=DEC[a];if(w!=null)return w===0?["2000s"]:w===1?["2010s"]:["19"+w+"0s","20"+w+"0s"];return[]}
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){try{if(q&&q.items){const L=ALEARN[q.id]||ALEARN[q.src_id]||(q.did&&ALEARN[q.did]);const a=nz(ans);if(L&&a&&L[a]){const it=q.items.find(x=>x.n===L[a]);if(it)return{it,fuzzy:true}}
+ const dv=decVariants(ans);if(dv.length){const hit=q.items.filter(it=>dv.some(v=>nz(it.n)===nz(v)));if(hit.length===1)return{it:hit[0],fuzzy:true}}}}catch(e){}
+ const r=_mi.apply(this,arguments);try{if(!q||!q.items||(r&&(r.it||(r.dym&&r.dym.length)||(r.sug&&r.sug.length))))return r;const k=pKey(ans);if(!k||k.length<3)return r;
+  const C=q.items.filter(it=>[it.n].concat(DATA&&DATA.aliases&&DATA.aliases[it.n]||[]).some(n=>pKey(n)===k));
+  if(C.length===1){const it=C[0];if((typeof isJuicy==="function"&&isJuicy(it))||Math.abs(+it.p-10)<=5)return{spell:true};return{sug:[it.n]}}}catch(e){}return r}}catch(e){}},0);
+/* learn from players: a "did you mean" they accept, or an answer linked with Fix answers, is logged; once two different players make the same link it counts for everyone */
+function logLink(qid,typed,ans){try{const c=accCfg();if(!c||!qid||!typed||!ans)return;const t=String(typed).trim();if(nz(t)===nz(ans)||t.length<2||t.length>40)return;fetch(c.supabaseUrl+"/rest/v1/alias_votes",{method:"POST",headers:Object.assign({},sbH(c),{Prefer:"return=minimal"}),body:JSON.stringify({qid:String(qid).slice(0,60),typed:t,answer:String(ans).slice(0,80),dev:devId()})}).catch(()=>{})}catch(e){}}
+setTimeout(()=>{try{const c=accCfg();if(c)fetch(c.supabaseUrl+"/rest/v1/alias_learned?select=qid,typed,answer&limit=5000",{headers:sbH(c)}).then(r=>r.json()).then(L=>{if(Array.isArray(L))L.forEach(x=>{(ALEARN[x.qid]=ALEARN[x.qid]||{})[x.typed]=x.answer})}).catch(()=>{})}catch(e){}},1500);
+setTimeout(()=>{try{
+ const _sg=A.sug;A.sug=async function(el){try{const c=S.cur,e=c&&c.entries[+el.dataset.i];if(e)logLink(c.did,e.a,e.sug[+el.dataset.j])}catch(x){}return _sg.apply(this,arguments)};
+ const _dy=A.dym;A.dym=function(el){try{const c=S.cur;if(c&&c.dym)logLink(c.did,c.entries[0].a,c.dym[+el.dataset.j])}catch(x){}return _dy.apply(this,arguments)};
+ const _md=A.mdym;A.mdym=function(el){try{const c=S.cur,e=c&&c.entries[+el.dataset.i];if(e&&e.mdym)logLink(c.did,e.a,e.mdym[+el.dataset.j])}catch(x){}return _md.apply(this,arguments)};
+ const _la=A.linkans;A.linkans=async function(el){try{const c=S.cur,e=c&&c.entries[+el.dataset.i],q=DIX[c&&c.did];const it=q&&q.items[+el.value];if(e&&it)logLink(c.did,e.a,it.n)}catch(x){}return _la.apply(this,arguments)}}catch(e){}},0);
+
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
 function quickLine(){if(S.cur||S.rounds.length)return"";const{n,f,named}=quickNames(),len=S.limit?S.limit+" rounds":"play until you stop";
