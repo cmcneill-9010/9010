@@ -2537,6 +2537,16 @@ try{GLASSES.gmajor="G Major";const _gs=glassSVG;glassSVG=function(g,id){return g
  ACH.push({id:"gmajor",n:"Split the G",d:"Land exactly 10% in the daily challenge",ok:s=>(s.dsplit||0)>=1,pr:s=>s.dsplit?"done":"not yet",r:["glass","gmajor"]})}catch(e){}
 setTimeout(()=>{try{const _df=dFinal;dFinal=function(){try{const d=dailyDone();if(d&&(d.rows||[]).some(x=>!x.pen&&x.diff!=null&&+x.diff<0.05)){const k="-dsplit-"+d.day;if(!LSg(k,0)){LSs(k,1);ST.dsplit=(ST.dsplit||0)+1;saveST();setTimeout(()=>{try{toast("🏅 Split the G! G Major badge unlocked.")}catch(e){}},2500)}}}catch(e){}return _df.apply(this,arguments)}}catch(e){}},0);
 
+/* ---------- "Stout and cream" background: black disc, cream inner ring, maroon outer ring with gold sparkles (goes with G Major) ---------- */
+setTimeout(()=>{try{BGS.gstout="Stout and cream";RINGC.gstout=["#8a1f30","#f3ead7"];
+ const _bg=bgSVG;bgSVG=function(b,id){if(b==="gstout")return`<circle cx="95" cy="95" r="86" fill="#0f0808"/>`;return _bg.apply(this,arguments)};
+ const _hi=hasItem;hasItem=function(kind,k){if(kind==="bg"&&k==="gstout")return ST.all||(ST.dsplit||0)>=1;return _hi.apply(this,arguments)};
+ const star=(x,y,r,c)=>`<path d="M${x} ${y-r}Q${x+r*.18} ${y-r*.18} ${x+r} ${y}Q${x+r*.18} ${y+r*.18} ${x} ${y+r}Q${x-r*.18} ${y+r*.18} ${x-r} ${y}Q${x-r*.18} ${y-r*.18} ${x} ${y-r}Z" fill="${c}"/>`;
+ const SP=[[-60,9,"#e6c24a"],[-25,5,"#f3ead7"],[20,7,"#e6c24a"],[70,5,"#f3ead7"],[125,8,"#e6c24a"],[165,5,"#f3ead7"],[215,6,"#e6c24a"],[260,5,"#f3ead7"]].map(([a,r,c])=>{const t=a*Math.PI/180;return star(Math.round((95+88*Math.cos(t))*10)/10,Math.round((95+88*Math.sin(t))*10)/10,r,c)}).join("");
+ const _b0=badgeSVG0;badgeSVG0=function(sz,g,b){let v=_b0.apply(this,arguments);try{const bb=b||(hasItem("bg",BADGE.bg)?BADGE.bg:"classic");if(bb==="gstout"){v=v.replace(/(<circle cx="95" cy="95" r="88" fill="none" stroke=")[^"]*(" stroke-width=")3(")/,'$1#8a1f30$24$3');v=v.replace("</svg>",SP+"</svg>")}}catch(e){}return v};
+ }catch(e){}},120);
+try{new MutationObserver(()=>{document.querySelectorAll("small").forEach(x=>{if(x.textContent==="Prestige undefined")x.textContent="Land exactly 10% in the daily challenge"})}).observe(document.body,{childList:true,subtree:true})}catch(e){}
+
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
 function quickLine(){if(S.cur||S.rounds.length)return"";const{n,f,named}=quickNames(),len=S.limit?S.limit+" rounds":"play until you stop";
