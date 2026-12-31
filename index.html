@@ -2588,7 +2588,7 @@ setTimeout(()=>{try{const _rv=A.drevw;A.drevw=async function(){const r=await _rv
 /* ---------- Log turned-down attempts (for the weekly sweep), and say what kind of answer the list uses ---------- */
 const MISSED=new Set();
 function logMiss(q,typed){try{const c=accCfg();if(!c||!q||!q.id)return;const t=String(typed||"").trim();if(t.length<2||t.length>40)return;const k=q.id+"|"+nz(t);if(MISSED.has(k))return;MISSED.add(k);fetch(c.supabaseUrl+"/rest/v1/answer_misses",{method:"POST",headers:Object.assign({},sbH(c),{Prefer:"return=minimal"}),body:JSON.stringify({qid:String(q.src_id||q.id).slice(0,60),typed:t,dev:devId(),daily:!!S.daily})}).catch(()=>{})}catch(e){}}
-setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(q&&q.items&&(!r||!r.it)&&!(r&&r.dym&&r.dym.length)&&!UI.noMiss)logMiss(q,ans)}catch(e){}return r}}catch(e){}},10);
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);try{if(q&&q.items&&(!r||!r.it)&&!(r&&r.dym&&r.dym.length)&&!UI.noMiss)logMiss(q,ans)}catch(e){}return r}}catch(e){}},40);
 setTimeout(()=>{try{const _rs=dRescore;dRescore=function(){UI.noMiss=1;try{return _rs.apply(this,arguments)}finally{UI.noMiss=0}}}catch(e){}},20);
 function plur(w){w=String(w||"").trim();if(!w)return"";if(/(s|sh|ch|x)$/i.test(w))return w+"es";if(/[^aeiou]y$/i.test(w))return w.slice(0,-1)+"ies";return w+"s"}
 function ansType(q){try{const p=String(q&&q.pool||"").trim();if(!p||/^answers?$/i.test(p)||p.split(" ").length>3)return"";return plur(p)}catch(e){return""}}
@@ -2599,6 +2599,30 @@ try{new MutationObserver(()=>{const q=curQ();const t=ansType(q);if(!t)return;doc
 const AMB=new WeakMap();
 function ambOf(q){let m=AMB.get(q);if(m)return m;m={};try{const own=new Set(q.items.map(it=>nz(it.n)));const o={};q.items.forEach(it=>{new Set(keysOf(it.n)).forEach(k=>{if(!k||k.length<2||own.has(k))return;(o[k]=o[k]||[]).push(it.n)})});for(const k in o)if(o[k].length>1)m[k]=o[k]}catch(e){}AMB.set(q,m);return m}
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){try{if(q&&q.items){const a=nz(ans);const m=ambOf(q);if(a&&m[a]){const L=m[a];if(L.some(n=>{const it=q.items.find(x=>x.n===n);return it&&(isJuicy(it)||Math.abs(+it.p-10)<=5)})&&S.daily)return{dym:L.slice(0,4)};return{dym:L.slice(0,4)}}}}catch(e){}return _mi.apply(this,arguments)}}catch(e){}},30);
+
+/* ---------- Matcher v2: keyboard-aware typos, typo shortcut table, better sound-alikes, one confidence score.
+   To switch off: set M2_ON=false here (or localStorage "<K>-m2" = "0" on a device). Everything else stays as it was. ---------- */
+let M2_ON=true;try{if(localStorage.getItem(K+"-m2")==="0")M2_ON=false}catch(e){}
+const KB=["qwertyuiop","asdfghjkl","zxcvbnm"];const KPOS={};KB.forEach((r,y)=>[...r].forEach((c,x)=>KPOS[c]=[x+y*.5,y]));
+function kAdj(a,b){const p=KPOS[a],q=KPOS[b];if(!p||!q)return false;return Math.abs(p[0]-q[0])<=1.01&&Math.abs(p[1]-q[1])<=1}
+function wDist(a,b,mx){const n=a.length,m=b.length;if(Math.abs(n-m)>mx+0.01)return 99;let p2=null,p=[];for(let j=0;j<=m;j++)p.push(j);for(let i=1;i<=n;i++){const c=[i];let lo=i;for(let j=1;j<=m;j++){const ai=a[i-1],bj=b[j-1];const sub=ai===bj?0:kAdj(ai,bj)?.5:/[aeiouy]/.test(ai)&&/[aeiouy]/.test(bj)?.75:1;
+ const del=(i>1&&a[i-2]===ai)?.5:1,ins=(j>1&&b[j-2]===bj)?.5:1;let v=Math.min(p[j]+del,c[j-1]+ins,p[j-1]+sub);if(p2&&i>1&&j>1&&ai===b[j-2]&&a[i-2]===bj)v=Math.min(v,p2[j-2]+.75);c.push(v);if(v<lo)lo=v}if(lo>mx+0.01)return 99;p2=p;p=c}return p[m]}
+function pKey2(x){let s=String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z]/g,"");if(s.length<3)return"";
+ s=s.replace(/^(kn|gn|pn|ps|wr)/,m=>m[1]).replace(/mb$/,"m").replace(/tch/g,"ch").replace(/sch/g,"sk").replace(/ch/g,"x").replace(/sh/g,"x").replace(/tio/g,"xo").replace(/ph/g,"f").replace(/gh(?=[^aeiou]|$)/g,"").replace(/gh/g,"g").replace(/dg(?=[eiy])/g,"j").replace(/ck/g,"k").replace(/qu/g,"kw").replace(/q/g,"k").replace(/x(?!$)/g,"x").replace(/c(?=[eiy])/g,"s").replace(/c/g,"k").replace(/z/g,"s").replace(/v/g,"f").replace(/w(?=[^aeiou]|$)/g,"").replace(/y/g,"i").replace(/([bdfgjklmnpqrstvwz])h/g,"$1").replace(/^h/,"");
+ return (s[0]+s.slice(1).replace(/[aeiouh]/g,"")).replace(/(.)\1+/g,"$1")}
+function dels(w,d){const out=new Set([w]);let f=[w];for(let k=0;k<d;k++){const nx=[];f.forEach(x=>{for(let i=0;i<x.length;i++){const y=x.slice(0,i)+x.slice(i+1);if(!out.has(y)){out.add(y);nx.push(y)}}});f=nx}return out}
+const M2C=new WeakMap();
+function m2Index(q){let ix=M2C.get(q);if(ix)return ix;ix={del:new Map(),ph:new Map(),keys:[]};q.items.forEach(it=>{new Set(keysOf(it.n)).forEach(k=>{if(!k||k.length<3)return;ix.keys.push([k,it]);dels(k,k.length>=7?2:1).forEach(d=>{let L=ix.del.get(d);if(!L)ix.del.set(d,L=[]);L.push([k,it])});const ph=pKey2(k);if(ph&&ph.length>=3){let L=ix.ph.get(ph);if(!L)ix.ph.set(ph,L=[]);L.push(it)}})});M2C.set(q,ix);return ix}
+function m2Thr(L){return L<4?0:L<6?1:L<9?1.5:L<13?2:2.5}
+function m2(q,ans){const a=nz(ans);if(a.length<3)return null;const ix=m2Index(q);const cand=new Map();
+ dels(a,a.length>=7?2:1).forEach(d=>{(ix.del.get(d)||[]).forEach(([k,it])=>{const w=wDist(a,k,3);if(w<99){const c=cand.get(it.n);if(!c||w<c.w)cand.set(it.n,{it,w,k})}})});
+ const C=[...cand.values()].sort((x,y)=>x.w-y.w);const near=it=>isJuicy(it)||Math.abs(+it.p-10)<=5;
+ if(C.length){const b=C[0],s2=C[1]?C[1].w:99,L=b.k.length,thr=m2Thr(L),clear=s2-b.w>=.75;
+  if(clear&&b.w<=thr){if(!near(b.it)||b.w<=1)return{it:b.it,fuzzy:true}}
+  if(clear&&b.w<=thr+1&&b.k[0]===a[0]){return near(b.it)?{spell:true}:{sug:[b.it.n]}}}
+ const ph=pKey2(a);if(ph&&ph.length>=3){const P=[...new Set((ix.ph.get(ph)||[]).map(it=>it.n))];if(P.length===1){const it=q.items.find(x=>x.n===P[0]);return near(it)?{spell:true}:{sug:[it.n]}}}
+ return null}
+setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.apply(this,arguments);if(!M2_ON)return r;try{if(!q||!q.items||(r&&r.it)||(r&&r.dym&&r.dym.length))return r;const v=m2(q,ans);if(v)return v}catch(e){}return r}}catch(e){}},25);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
