@@ -3580,7 +3580,9 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .endr{display:flex;align-items:center;justify-content:space-between;gap:10px}.endr>.lab{margin:0}
 #app .endg{width:auto;flex:none;min-height:44px;margin:-6px 0;padding:0 4px 0 14px;background:none;border:0;box-shadow:none;color:var(--gold2);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 </style>`);
-A.endgame=()=>{const n=(S.rounds||[]).length;ask(n?`End the game now? You’ll see the standings after ${n} round${n===1?"":"s"}.`:"End the game? No rounds have been played, so nothing is scored.",n?"End and see standings":"End game",()=>{S.cur=null;UI.cand=null;UI.sheet="";if(n)A.final();else{const t=toast;toast=()=>{};try{A.endm()}finally{toast=t}toast("Game ended.")}})};
+A.endgame=()=>{const scored=()=>!!(S.cur&&S.cur.step==="rev"),n=(S.rounds||[]).length+(scored()?1:0);ask(n?`End the game now? You’ll see the standings after ${n} round${n===1?"":"s"}.`:"End the game? No rounds have been played, so nothing is scored.",n?"End and see standings":"End game",async()=>{
+ if(scored()){try{await A.lock()}catch(e){}} /* the round on the Results screen counts */
+ if(S.screen==="final")return;S.cur=null;UI.cand=null;UI.sheet="";if((S.rounds||[]).length)A.final();else{const t=toast;toast=()=>{};try{A.endm()}finally{toast=t}toast("Game ended.")}})};
 function endBtn(){if(S.screen!=="round"||S.daily||S.tut)return;const app=document.getElementById("app");if(!app||app.querySelector(".endg"))return;const b=`<button class="endg" data-act="endgame">End game</button>`;
  const l=[...app.querySelectorAll(".lab")].find(x=>/^\s*Round \d/i.test(x.textContent));if(l){const w=document.createElement("div");w.className="endr";l.replaceWith(w);w.appendChild(l);w.insertAdjacentHTML("beforeend",b);return}
  const sb=app.querySelector(".steps,.stepbar,.sbar")||(app.querySelector(".top")||{}).nextElementSibling;if(sb)sb.insertAdjacentHTML("afterend",`<div class="endr"><div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div>${b}</div>`)}
@@ -3595,6 +3597,12 @@ setTimeout(()=>{try{const bp=()=>S.screen==="round"&&S.cur&&S.cur.step==="pick"&
  const _rn=render;render=function(){try{const c=S.cur;if(S.screen==="round"&&c&&c.step==="pick"&&!UI.hard&&!c.botPick&&!(c.w&&c.w.stage&&c.w.stage!=="idea"&&c.w.stage!=="locked")&&isBot(S.players[order()[0]]||"")){botPickFor(c);if(c.botPick)save()}}catch(e){}
   const p=bp();if(p){const w="@"+p.cat;UI.tpOpen=false;UI.ownMode=false;if(UI.cat!==w){if(S.botPrevCat==null)S.botPrevCat=UI.cat||"";UI.cat=w;try{setCand()}catch(e){}}}
   const r=_rn.apply(this,arguments);if(p){const row=document.querySelector("#app .pkrow");if(row&&!row.classList.contains("botcat")){row.classList.add("botcat");const b=row.querySelector(".tpbtn");if(b){b.tabIndex=-1;b.removeAttribute("aria-expanded");b.setAttribute("aria-disabled","true")}}}return r};render()}catch(e){console.log("botcat",e)}},106);
+
+/* ---------- End game in the menu too, directly under Home ---------- */
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{if(S.screen==="round"&&!S.daily&&!S.tut){const h=document.querySelector('.mgrp [data-act="home"]');if(h&&!h.parentElement.querySelector('[data-act="endgame"]')){const b=h.cloneNode(true);b.dataset.act="endgame";b.removeAttribute("aria-label");
+ const tw=document.createTreeWalker(b,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode())if(n.data.trim()==="Home")n.data="End game";
+ const ic=b.querySelector(".mi,.mic,.ico")||b.firstElementChild;if(ic&&ic.textContent.trim()!=="End game")ic.textContent="🚩";b.setAttribute("data-endrow","1");
+ h.insertAdjacentElement("afterend",b)}}}catch(e){}return r};render()}catch(e){console.log("menuend",e)}},107);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
