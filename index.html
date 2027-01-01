@@ -3071,6 +3071,118 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>
 </style>`)}catch(e){}
 function tidyPie(){try{document.querySelectorAll("#app .pie").forEach(pc=>{const p=pc.parentElement&&pc.parentElement.querySelector("p.mute");if(p&&!p.dataset.t){p.dataset.t="1";p.innerHTML=p.innerHTML.replace("Red text marks items nobody named.","Faded rows are answers nobody gave.")}})}catch(e){}}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyPie()}catch(e){}return r}}catch(e){}},106);
+/* ---------- Game-style icons for every UI emoji (same 40x40 look: black outline, flat fills) ---------- */
+(function(){const O='stroke="#0f0808" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"';
+const f=(d,c)=>`<path d="${d}" fill="${c}" ${O}/>`,l=(d,w)=>`<path d="${d}" fill="none" ${O}${w?` stroke-width="${w}"`:""}/>`,c=(x,y,r,col)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${col}" ${O}/>`,r=(x,y,w,h,col,rx)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx||0}" fill="${col}" ${O}/>`;
+const G="#d9ad52",CR="#f2e8d1",RD="#dd4b45",GN="#4fb874",YL="#e6c24a",BL="#4f8fe0",OR="#e8843a",GY="#b9bfc8",DK="#3c1219",BR="#9a6a3a",PK="#e77aa3",PU="#8a5cc7";
+const medal=(col)=>f("M13 3h5l3 10h-5zM27 3h-5l-3 10h5z",RD)+c(20,25,10,col)+c(20,25,6,"none");
+const I={
+"🏅":medal(G),"🥇":medal(G),"🥈":medal(GY),"🥉":medal(OR),
+"🔑":c(12,20,7,G)+c(12,20,2.5,DK)+f("M18 18h17v4h-3v4h-4v-4h-10z",G),
+"⚡":f("M23 3L8 23h10l-3 14 17-21H21z",YL),
+"✨":f("M17 5l2.5 8.5L28 16l-8.5 2.5L17 27l-2.5-8.5L6 16l8.5-2.5z",YL)+f("M30 24l1.3 4 4 1.3-4 1.3-1.3 4-1.3-4-4-1.3 4-1.3z",CR),
+"☁️":f("M11 31a7 7 0 0 1-1-14 9 9 0 0 1 17-3 7 7 0 0 1 4 17z",CR),
+"⛳":l("M14 35V5",2)+f("M14 5l15 5-15 6z",RD)+f("M6 35c4-3 20-3 28 0z",GN),
+"🔎":c(17,17,10,"#9fd0f5")+f("M24.5 24.5l9 9-3 3-9-9z",BR),
+"▶":f("M12 7l20 13-20 13z",G),"▶️":f("M12 7l20 13-20 13z",G),
+"🆕":r(3,11,34,18,BL,4)+`<text x="20" y="24.5" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">NEW</text>`,
+"©":c(20,20,15,"none")+l("M25 15a7 7 0 1 0 0 10"),
+"🙏":f("M19 6l-6 14-3 14h9zM21 6l6 14 3 14h-9z",YL),
+"🔗":f("M17 23l-5 5a5 5 0 0 1-7-7l5-5a5 5 0 0 1 7 0l-2 2a2 2 0 0 0-3 0l-5 5a2 2 0 0 0 3 3l5-5z",GY)+f("M23 17l5-5a5 5 0 0 1 7 7l-5 5a5 5 0 0 1-7 0l2-2a2 2 0 0 0 3 0l5-5a2 2 0 0 0-3-3l-5 5z",GY)+l("M15 25l10-10",2.4),
+"🌐":c(20,20,15,BL)+l("M5 20h30M20 5c-6 8-6 22 0 30M20 5c6 8 6 22 0 30M8 12h24M8 28h24"),
+"✅":r(5,5,30,30,GN,6)+`<path d="M12 20l6 6 11-12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`,
+"❌":r(5,5,30,30,RD,6)+`<path d="M13 13l14 14M27 13L13 27" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>`,
+"✍️":f("M8 32l3-9 16-16 6 6-16 16z",YL)+f("M8 32l3-9 6 6z",CR)+l("M24 10l6 6"),
+"✏️":f("M8 32l3-9 16-16 6 6-16 16z",YL)+f("M8 32l3-9 6 6z",CR)+f("M27 7l6 6 2-2a2 2 0 0 0 0-3l-3-3a2 2 0 0 0-3 0z",PK),
+"💡":f("M20 4a11 11 0 0 0-6 20v5h12v-5a11 11 0 0 0-6-20z",YL)+r(14,29,12,6,GY,2),
+"🏁":l("M9 36V5",2)+f("M9 6h24v16H9z",CR)+`<path d="M9 6h6v4H9zM21 6h6v4h-6zM15 10h6v4h-6zM27 10h6v4h-6zM9 14h6v4H9zM21 14h6v4h-6zM15 18h6v4h-6zM27 18h6v4h-6z" fill="#0f0808"/>`,
+"🔄":l("M30 14a11 11 0 0 0-20 2M10 26a11 11 0 0 0 20-2",2.6)+f("M30 6v9h-9z",G)+f("M10 34v-9h9z",G),
+"🔁":l("M8 18v-3a4 4 0 0 1 4-4h18M32 22v3a4 4 0 0 1-4 4H10",2.6)+f("M27 6l6 5-6 5z",G)+f("M13 24l-6 5 6 5z",G),
+"🔀":l("M5 12h6c8 0 10 16 18 16h4M5 28h6c3 0 5-2 7-5M22 16c2-2 4-4 7-4h4",2.6)+f("M31 7l5 5-5 5z",G)+f("M31 23l5 5-5 5z",G),
+"⏭":f("M6 9l12 11-12 11zM18 9l12 11-12 11z",G)+r(31,9,4,22,G,1),
+"⏭️":f("M6 9l12 11-12 11zM18 9l12 11-12 11z",G)+r(31,9,4,22,G,1),
+"📸":r(4,11,32,22,"#2b2b33",4)+f("M13 11l3-5h8l3 5z",GY)+c(20,22,7,"#6fb6ff"),
+"🏔️":f("M3 34L16 10l6 10 4-6 11 20z",GY)+f("M16 10l-4 7 4-2 3 3z",CR),
+"🎉":f("M6 35l7-21 14 14z",YL)+l("M22 8l2-4M28 14l5-2M25 11l6-6")+c(31,23,2,RD)+c(16,6,2,BL),
+"🎩":f("M12 6h16v22H12z",DK)+r(12,22,16,4,RD)+f("M5 28h30v5H5z",DK),
+"🧤":f("M10 36V18l-3-6 3-2 3 5V6h3v10-12h3v12V6h3v10l2-6h3l-2 12v14z",BL),
+"🤝":f("M3 15l8-3 9 5 9-5 8 3v10l-8 6-9-5-9 5-8-6z",YL)+l("M14 22l4 3M18 20l4 3M22 18l4 3"),
+"🥄":c(20,11,7,GY)+f("M18.5 17h3l1 19h-5z",GY),
+"🗄️":r(8,4,24,32,GY,2)+l("M8 15h24M8 26h24")+r(17,8,6,3,DK)+r(17,19,6,3,DK)+r(17,30,6,3,DK),
+"👑":f("M5 14l7 6 8-12 8 12 7-6-3 18H8z",G)+c(20,8,2,RD),
+"💀":f("M20 4C11 4 6 10 6 17c0 5 3 8 5 9v6h18v-6c2-1 5-4 5-9 0-7-5-13-14-13z",CR)+c(14,18,3.5,"#0f0808")+c(26,18,3.5,"#0f0808")+l("M16 32v-4M20 32v-4M24 32v-4"),
+"🎲":r(5,5,30,30,CR,6)+c(13,13,2.4,"#0f0808")+c(20,20,2.4,RD)+c(27,27,2.4,"#0f0808")+c(27,13,2.4,"#0f0808")+c(13,27,2.4,"#0f0808"),
+"⏱":c(20,22,13,CR)+r(17,3,6,4,G,1)+l("M20 22V14M20 22l6 3",2.2),
+"⏱️":c(20,22,13,CR)+r(17,3,6,4,G,1)+l("M20 22V14M20 22l6 3",2.2),
+"⏳":f("M9 4h22v4c0 6-7 8-7 12s7 6 7 12v4H9v-4c0-6 7-8 7-12s-7-6-7-12z",CR)+f("M14 33c2-4 10-4 12 0z",YL),
+"🔤":r(3,8,34,24,BL,5)+`<text x="20" y="25" text-anchor="middle" font-size="13" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">abc</text>`,
+"🎬":r(5,15,30,20,"#2b2b33",2)+f("M5 8l29-5 1 7-29 5z",CR)+l("M12 7l4 6M20 5.5l4 6M28 4l4 6"),
+"🔓":f("M12 18v-6a8 8 0 0 1 15-3",GY)+l("M12 18v-6a8 8 0 0 1 15-3",2.6)+r(7,18,26,18,G,3)+c(20,26,2.6,DK),
+"🕹️":r(6,26,28,9,DK,3)+f("M18 14h4v12h-4z",GY)+c(20,12,6,RD),
+"🎄":f("M20 3l8 10h-4l7 9h-5l8 10H6l8-10H9l7-9h-4z",GN)+r(17,32,6,5,BR)+c(20,3.5,2.4,YL),
+"🎃":f("M20 9c-9 0-15 5-15 13s6 13 15 13 15-5 15-13-6-13-15-13z",OR)+l("M14 11c-3 5-3 18 0 22M26 11c3 5 3 18 0 22")+f("M19 9c0-4 2-6 4-6",GN),
+"🐣":f("M8 20c0 9 5 15 12 15s12-6 12-15z",CR)+l("M8 20l4-3 4 3 4-3 4 3 4-3 4 3")+c(20,13,7,YL)+c(18,12,1.2,"#0f0808")+f("M22 14l4 1-4 1z",OR),
+"🥃":f("M8 10h24l-3 24H11z",CR)+f("M9.5 20h21l-1.8 14H11.3z",OR),
+"💘":f("M20 34S5 25 5 15a7.5 7.5 0 0 1 15-2 7.5 7.5 0 0 1 15 2c0 10-15 19-15 19z",RD)+l("M4 30L36 8",2)+f("M33 6l5 0-2 4z",G),
+"☘️":c(14,14,6,GN)+c(26,14,6,GN)+c(20,23,6,GN)+l("M20 23c0 6 2 10 5 13",2.4),
+"🎆":l("M20 20L20 4M20 20L32 8M20 20L36 20M20 20L32 32M20 20L20 36M20 20L8 32M20 20L4 20M20 20L8 8",1.8)+c(20,20,3,YL)+c(20,4,2,RD)+c(36,20,2,BL)+c(20,36,2,GN)+c(4,20,2,PK),
+"🥂":f("M7 5h10l-1 10a4 4 0 0 1-8 0z",CR)+f("M23 5h10l-1 10a4 4 0 0 1-8 0z",CR)+l("M12 19v13M28 19v13M8 33h8M24 33h8"),
+"🍂":f("M8 32C6 18 16 6 33 6c1 16-9 27-25 26z",OR)+l("M8 32L26 14M15 25l-1-6M20 20l5 1"),
+"🎮":f("M11 12h18a7 7 0 0 1 7 7l1 9a4 4 0 0 1-7 2l-3-4H13l-3 4a4 4 0 0 1-7-2l1-9a7 7 0 0 1 7-7z",GY)+l("M12 17v6M9 20h6",2.2)+c(27,18,1.8,RD)+c(30,22,1.8,BL),
+"🏟️":f("M3 16c0-5 8-8 17-8s17 3 17 8v12c0 4-8 7-17 7S3 32 3 28z",GY)+f("M9 18c0-3 5-4 11-4s11 1 11 4-5 5-11 5-11-2-11-5z",GN),
+"🗑":f("M9 12h22l-2 23H11z",GY)+r(6,8,28,4,GY,1)+r(16,4,8,4,GY,1)+l("M16 16v15M20 16v15M24 16v15"),
+"🗑️":f("M9 12h22l-2 23H11z",GY)+r(6,8,28,4,GY,1)+r(16,4,8,4,GY,1)+l("M16 16v15M20 16v15M24 16v15"),
+"📦":f("M4 12l16-8 16 8v17l-16 8-16-8z",BR)+l("M4 12l16 8 16-8M20 20v17M12 8l16 8"),
+"📋":r(8,6,24,30,BR,3)+r(11,10,18,23,CR,1)+r(15,3,10,6,GY,2)+l("M14 17h12M14 22h12M14 27h8"),
+"📧":r(4,9,32,22,CR,3)+l("M4 11l16 11 16-11"),
+"↩️":l("M15 10L7 17l8 7",2.6)+l("M7 17h15a9 9 0 0 1 0 18h-6",2.6),"↩":l("M15 10L7 17l8 7",2.6)+l("M7 17h15a9 9 0 0 1 0 18h-6",2.6),
+"🌙":f("M26 5a15 15 0 1 0 9 22A12 12 0 0 1 26 5z",YL),
+"⚠️":f("M20 4l17 31H3z",YL)+`<path d="M20 15v10" stroke="#0f0808" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="30" r="1.8" fill="#0f0808"/>`,
+"⚠":f("M20 4l17 31H3z",YL)+`<path d="M20 15v10" stroke="#0f0808" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="30" r="1.8" fill="#0f0808"/>`,
+"⛔":c(20,20,15,RD)+r(10,17,20,6,"#fff",2),
+"👥":c(14,13,5,CR)+f("M4 33c0-7 4-11 10-11s10 4 10 11z",BL)+c(27,12,5,CR)+f("M22 22c2-1 3-1 5-1 6 0 10 4 10 11H25",PU),
+"👀":f("M4 20c3-6 7-9 9-9s6 3 9 9c-3 6-7 9-9 9s-6-3-9-9z",CR)+c(14,20,3.5,"#0f0808")+f("M18 20c3-6 7-9 9-9s6 3 9 9c-3 6-7 9-9 9s-6-3-9-9z",CR)+c(28,20,3.5,"#0f0808"),
+"🌍":c(20,20,15,BL)+f("M11 9c4 0 6 3 5 6s-5 3-5 7 3 5 2 9c-5-2-8-7-8-11s2-8 6-11zM24 7c4 1 9 5 9 10-3 0-4-3-7-2s-1 5-4 6-3-4-1-7-1-5 3-7z",GN),
+"🏛️":f("M4 13L20 4l16 9z",CR)+r(7,15,4,15,CR)+r(14,15,4,15,CR)+r(22,15,4,15,CR)+r(29,15,4,15,CR)+r(4,31,32,4,CR),
+"🔬":f("M17 4h6v5l-2 14h-2l-2-14z",GY)+c(16,27,6,"none")+r(6,33,28,3,DK)+l("M20 23v6M12 31h16"),
+"🐾":c(20,27,6,BR)+c(10,18,3.5,BR)+c(16,11,3.5,BR)+c(24,11,3.5,BR)+c(30,18,3.5,BR),
+"⚽":c(20,20,15,"#fff")+f("M20 13l6 4-2 7h-8l-2-7z","#0f0808")+l("M20 5v8M26 17l8-3M24 24l5 7M16 24l-5 7M14 17l-8-3"),
+"🍔":f("M6 17a14 11 0 0 1 28 0z",OR)+r(5,17,30,4,GN,2)+r(6,21,28,5,BR,2)+f("M6 26h28a3 3 0 0 1-3 5H9a3 3 0 0 1-3-5z",OR),
+"💷":r(3,10,34,20,GN,3)+c(20,20,6,"#d8f2df")+`<text x="20" y="24" text-anchor="middle" font-size="10" font-weight="800" fill="#1f5a35" font-family="system-ui,sans-serif">£</text>`,
+"✈️":f("M36 18c0-2-1-3-3-3h-9L15 3h-4l5 12H8l-3-4H3l2 9-2 9h2l3-4h8l-5 12h4l9-12h9c2 0 3-1 3-3z",GY),
+"🏠":f("M5 19L20 6l15 13v16H5z",CR)+f("M3 20L20 5l17 15",RD)+r(16,25,8,10,BR),
+"🧭":c(20,20,15,CR)+f("M20 8l4 12-4 12-4-12z",RD)+c(20,20,2,"#0f0808"),
+"⚔️":l("M6 6l22 22M34 6L12 28",2.6)+l("M24 30l6-6M10 24l6 6",3)+l("M29 29l5 5M11 29l-5 5",3),
+"🔥":f("M20 3c3 7 11 11 11 20a11 11 0 0 1-22 0c0-5 3-8 5-10 0 4 2 6 4 6-2-6 0-11 2-16z",OR)+f("M20 20c2 3 5 5 5 9a5 5 0 0 1-10 0c0-3 3-5 5-9z",YL),
+"🍺":null,"🧠":null,
+"🍻":f("M5 11h12v20a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3z",YL)+f("M4 8h14v5H4z",CR)+f("M23 11h12v20a3 3 0 0 1-3 3h-6a3 3 0 0 1-3-3z",YL)+f("M22 8h14v5H22z",CR),
+"💬":f("M5 7h30v20H17l-8 6v-6H5z",CR),
+"🏴":l("M9 36V4",2)+f("M9 5h24v17H9z","#0f0808"),
+"💥":f("M20 3l4 9 10-3-6 9 9 5-10 2 2 11-9-7-9 7 2-11-10-2 9-5-6-9 10 3z",OR)+f("M20 12l2 5 5-1-3 4 4 3-5 1 1 5-4-3-4 3 1-5-5-1 4-3-3-4 5 1z",YL),
+"🔔":f("M20 5a10 10 0 0 0-10 10v9l-4 5h28l-4-5v-9A10 10 0 0 0 20 5z",YL)+c(20,33,3,YL),
+"📌":c(20,12,8,RD)+l("M20 20v16",2.4),
+"🗓️":r(4,7,32,28,CR,3)+f("M4 10a3 3 0 0 1 3-3h26a3 3 0 0 1 3 3v5H4z",RD)+l("M12 4v6M28 4v6",2.2),
+"🧩":f("M6 10h8a3 3 0 1 1 6 0h8v8a3 3 0 1 1 0 6v8h-8a3 3 0 1 0-6 0H6z",GN),
+"🥊":f("M10 8c0-3 3-5 7-5h6c6 0 10 5 10 11v6c0 4-3 7-7 7H16l-6-4z",RD)+r(12,27,16,9,CR,2),
+"🛑":f("M14 4h12l10 10v12L26 36H14L4 26V14z",RD),
+"⭐":f("M20 3l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z",YL),
+"🎤":r(14,3,12,20,GY,6)+l("M9 17a11 11 0 0 0 22 0M20 28v8M14 36h12",2),
+"☀️":c(20,20,7,YL)+l("M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.5 3.5M28.5 28.5L32 32M8 32l3.5-3.5M28.5 11.5L32 8",2.2),
+"📶":r(5,26,6,9,GY,1)+r(14,19,6,16,GY,1)+r(23,12,6,23,GY,1)+r(32,5,4,30,GY,1),
+"🌟":f("M20 3l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z",YL),
+};
+Object.keys(I).forEach(k=>{if(I[k]==null)delete I[k]});
+window.NCOL=window.NCOL||{};Object.keys(I).forEach(k=>{const b=k.replace(/\uFE0F/g,"");if(!window.NCOL[b]&&!window.NCOL[k]){window.NCOL[b]=I[k]}});
+/* Character emojis stay as emojis (bots, Dracula mode, reactions); flags too */
+const KEEP=new Set(["🤖","🥴","🐧","🐐","🧛","🦇","😂","🫣","🤡","🤏","🤥","🧂","🙄","🫡","🙈","👏","😱","🙋","🧄","🟢","🟡","🟠","🔴"]);
+const RX=/(\p{Extended_Pictographic}\uFE0F?)/gu;
+const SKIP="INPUT,TEXTAREA,SCRIPT,STYLE,SVG,svg,OPTION,SELECT,TITLE,CODE,PRE";
+function pass(root){try{if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest(SKIP.split(",").map(x=>x.toLowerCase()).join(",")+",.keepemo,[contenteditable],.dg,.dgrid"))return NodeFilter.FILTER_REJECT;RX.lastIndex=0;return RX.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});const L=[];let n;while(n=w.nextNode())L.push(n);
+ L.forEach(t=>{const s=t.nodeValue;RX.lastIndex=0;if(!s.match(RX).some(e=>{const b=e.replace(/\uFE0F/g,"");return !KEEP.has(b)&&(b==="🍺"?window.NPINT:window.NCOL[b])}))return;const frag=document.createDocumentFragment();let last=0;s.replace(RX,(m,e,i)=>{const b=e.replace(/\uFE0F/g,"");const h=!KEEP.has(b)&&window.NCOLI&&NCOLI(b,"1.2em");if(!h)return m;if(i>last)frag.appendChild(document.createTextNode(s.slice(last,i)));const sp=document.createElement("span");sp.className="nic";sp.setAttribute("aria-hidden","true");sp.innerHTML=h;frag.appendChild(sp);last=i+m.length;return m});if(last===0)return;if(last<s.length)frag.appendChild(document.createTextNode(s.slice(last)));t.replaceWith(frag)})}catch(e){}}
+window.iconPass=pass;
+let q=0;const run=()=>{q=0;pass(document.body)};const mo=new MutationObserver(()=>{if(!q)q=requestAnimationFrame(run)});
+const start=()=>{run();mo.observe(document.body,{childList:true,subtree:true,characterData:true})};if(document.body)start();else document.addEventListener("DOMContentLoaded",start);
+})();
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
