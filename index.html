@@ -2953,8 +2953,8 @@ setTimeout(()=>{try{const _ac3=accCard;accCard=function(){if(!ACC.on||ACC.user)r
  <input class="sgi" id="accmail" name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="username email" value="${esc(ACC.mail||"")}">
  <input class="sgi" id="accpw" name="password" type="password" placeholder="Password${up?" (8+ characters)":""}" aria-label="Password" autocomplete="${up?"new-password":"current-password"}">
  ${msg}<button type="submit" class="go" ${b} style="width:100%;margin:4px 0 0;min-height:48px">${up?"Create account":"Sign in"}</button></form>
- <div class="sgl">${up?`<button data-act="sgopen" data-m="in">I already have an account</button>`:`<button data-act="pwforgot">Forgot password?</button><button data-act="accgo" ${b}>Email me a sign-in link</button>`}</div>
- ${up?"":`<div class="mute sgn-note">Signed in with a link before? Tap Forgot password to set one.</div>`}</div></div>`}}catch(e){}},100);
+ <div class="sgl">${up?`<button data-act="sgopen" data-m="in">I already have an account</button>`:`<button data-act="pwforgot" ${b}>Forgot password, or never set one?</button>`}</div>
+</div></div>`}}catch(e){}},100);
 /* ---------- Home 2: New and Join side by side up top, Daily and Next achievement as two small tiles ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 .hpint>svg{width:96px!important}
@@ -3550,6 +3550,26 @@ setTimeout(()=>{try{
  if(S.screen==="final")render();
 }catch(e){console.log("recapskin",e)}},180);
 
+/* ---------- Every panel, pop-up, text box and the status bar follow the chosen background ---------- */
+(function(){try{
+ const TK=K+"-tint",R=document.documentElement;
+ const put=o=>{for(const k in o)R.style.setProperty(k,o[k]);R.style.background=o["--deep"];let m=document.querySelector('meta[name="theme-color"]');if(!m){m=document.createElement("meta");m.name="theme-color";document.head.appendChild(m)}if(m.content!==o["--deep"])m.content=o["--deep"]};
+ try{const o=JSON.parse(localStorage.getItem(TK)||"null");if(o&&o["--deep"])put(o)}catch(e){}
+ const hex=c=>"#"+c.map(x=>Math.max(0,Math.min(255,Math.round(x))).toString(16).padStart(2,"0")).join("");const mix=(a,b,t)=>a.map((x,i)=>x*t+b[i]*(1-t));
+ let last="";function tint(){try{const bg=getComputedStyle(document.body).backgroundImage;if(bg===last)return;const C=[...bg.matchAll(/rgba?\(([^)]+)\)/g)].map(m=>m[1].split(",").map(Number)).filter(c=>c.length<4||c[3]>=.95).map(c=>c.slice(0,3));if(!C.length)return;last=bg;
+  const lum=c=>c[0]*.3+c[1]*.59+c[2]*.11;const hi=/at 50% 1[01]\d%/.test(bg)?C[C.length-2]:C.slice().sort((a,b)=>lum(b)-lum(a))[0],lo=C[C.length-1];
+  const o={"--deep":hex(lo),"--sheet":hex(mix(hi,lo,.28)),"--field":hex(mix(lo,[0,0,0],.72)),"--tile":hex(mix(hi,lo,.55)),"--glow":hex(mix(hi,lo,.8))};put(o);localStorage.setItem(TK,JSON.stringify(o))}catch(e){}}
+ new MutationObserver(tint).observe(document.body,{attributes:true,attributeFilter:["class"]});setTimeout(tint,0);setTimeout(tint,400);
+ document.head.insertAdjacentHTML("beforeend",`<style>
+.sheet .p,.sgov .sgc{background:var(--sheet,#2a0c11)!important;border-color:var(--gold)!important}
+input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{background-color:var(--field,#16070a)}
+input:-webkit-autofill,input:-webkit-autofill:focus{-webkit-text-fill-color:var(--ink)!important;-webkit-box-shadow:0 0 0 1000px var(--field,#16070a) inset!important;caret-color:var(--ink)}
+.mrow .mic.bm{background:var(--tile,#3c1219)}.pl .n,.paper li em{background:var(--deep,#2a1008)}
+.juicy{background:radial-gradient(circle at 50% 42%,var(--glow,#4a1a1f) 0%,var(--field,#14050a) 70%)!important}
+#bankload{background:var(--deep,#1c0609)!important}#cdbar{background:var(--sheet,#1d2a1a)!important}
+</style>`);
+}catch(e){console.log("tint",e)}})();
+
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
 function quickLine(){if(S.cur||S.rounds.length)return"";const{n,f,named}=quickNames(),len=S.limit?S.limit+" rounds":"play until you stop";
@@ -3577,8 +3597,9 @@ if(_v)navigator.vibrate=function(p){if(!HAPTIC.on())return false;try{return _v(p
 let _lastEnter=0;
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"||e.isComposing)return;const t=e.target;if(!t||t.tagName!=="INPUT"||/^(checkbox|radio|range|button|submit)$/i.test(t.type||""))return;
  if(t.closest("#chatpop"))return;e.preventDefault();if(!String(t.value||"").trim())return;const now=Date.now();if(now-_lastEnter<700)return;_lastEnter=now;
+ const fm=t.closest("form");if(fm){const sb=fm.querySelector('button[type="submit"]');if(sb){if(!sb.disabled){HAPTIC.go("submit");sb.click()}return}}
  let box=t.closest(".card,.sheet,form,section")||document.body,b=null;
- for(let el=box;el&&!b;el=el.parentElement){b=[...el.querySelectorAll("button[data-act]")].find(x=>!x.disabled&&x.offsetParent&&(x.classList.contains("primary")||/submit|go|start|join|save|send|lock/i.test(x.dataset.act+" "+x.textContent)))}
+ for(let el=box;el&&!b;el=el.parentElement){b=[...el.querySelectorAll("button[data-act]")].find(x=>!x.disabled&&x.offsetParent&&!/forgot|close|cancel|back|delete|flag|accout/i.test(x.dataset.act)&&(x.classList.contains("primary")||/submit|go|start|join|save|send|lock/i.test(x.dataset.act+" "+x.textContent)))}
  if(b){HAPTIC.go("submit");b.click()}},true);
 }catch(e){}})();
 
