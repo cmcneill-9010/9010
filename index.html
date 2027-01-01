@@ -2393,8 +2393,15 @@ setTimeout(()=>{try{const _r=render;render=function(){const x=_r.apply(this,argu
 document.addEventListener("keydown",e=>{try{if((e.key==="Enter"||e.key===" ")&&e.target&&e.target.getAttribute&&e.target.getAttribute("role")==="button"&&e.target.dataset&&e.target.dataset.act){e.preventDefault();e.target.click()}}catch(x){}});
 
 /* ---------- Next up: the closest achievements to unlocking, with a progress bar ---------- */
-function nextUp(){try{if(typeof ACH==="undefined"||typeof ST==="undefined")return"";const L=[];ACH.forEach(a=>{try{if(a.ok(ST))return;const p=String(a.pr(ST)||"");const m=p.match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);if(!m)return;const x=+m[1],y=+m[2];if(!y||x>=y)return;L.push({a,x,y,f:x/y})}catch(e){}});if(!L.length)return"";L.sort((p,q)=>q.f-p.f);
- return`<div class="card nxu" style="display:block;margin:8px 0"><b>🏅 Next up</b>${L.slice(0,2).map(({a,x,y,f})=>`<div style="margin-top:8px"><div style="display:flex;justify-content:space-between;font-size:14px"><span>${esc(a.n)}</span><span class="mute">${fmt(x)}/${fmt(y)}</span></div><div class="mute" style="font-size:12px">${esc(a.d)}${a.r&&typeof GLASSES!=="undefined"&&GLASSES[a.r[1]]?` · unlocks ${esc(GLASSES[a.r[1]])}`:""}</div><div style="height:8px;border-radius:5px;background:rgba(128,128,128,.25);margin-top:4px;overflow:hidden" role="progressbar" aria-valuemin="0" aria-valuemax="${y}" aria-valuenow="${x}" aria-label="${esc(a.n)}"><div style="height:100%;width:${Math.round(f*100)}%;background:var(--gold)"></div></div></div>`).join("")}</div>`}catch(e){return""}}
+function nextUp(){try{if(typeof ACH==="undefined"||typeof ST==="undefined")return"";const C=[],N=[];
+ const add=(a,t,x,y)=>{if(y&&x<y)C.push({a,x,y,f:x/y});else N.push({a,t,best:/^best/.test(t)?1:0})};
+ ACH.forEach(a=>{try{if(ST.all||a.ok(ST))return;const p=String(a.pr(ST)||"");const m=p.match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);const need={long:12,boot:15}[a.id];if(m)add(a,p,+m[1],+m[2]);else if(need)add(a,p,+ST.long||0,need);else if(a.id!=="drac")add(a,p)}catch(e){}});
+ Object.keys(UNL).forEach(k=>{try{if(isUnl(k))return;const a={n:(SKN[k]||k)+" background",d:UNL[k][0]};const p=String(UNL[k][2]?UNL[k][2](ST):"");const m=p.match(/(\d+)\s*\/\s*(\d+)/);if(m)add(a,p,+m[1],+m[2])}catch(e){}});
+ C.sort((p,q)=>q.f-p.f);N.sort((p,q)=>q.best-p.best);
+ let L=C.slice(0,2);L=L.concat(N.slice(0,3-L.length));
+ if(!L.length){const[d,t]=achDone();L=[{a:d>=t?{n:"Ready to prestige",d:`All ${t} achievements done`}:{n:"Nearly there",d:`${d} of ${t} achievements done`}}]}
+ window.NXD=L[0].y?"":L[0].a.d;
+ return`<div class="card nxu" style="display:block;margin:8px 0"><b>🏅 Next up</b>${L.map(({a,x,y,f,t,best})=>`<div style="margin-top:8px"><div style="display:flex;justify-content:space-between;font-size:14px"><span>${esc(a.n)}</span><span class="mute">${y?fmt(x)+"/"+fmt(y):""}</span></div><div class="mute" style="font-size:12px">${esc(a.d)}${best?` · your ${esc(t)}`:""}${a.r&&typeof GLASSES!=="undefined"&&GLASSES[a.r[1]]?` · unlocks ${esc(GLASSES[a.r[1]])}`:""}</div>${y?`<div style="height:8px;border-radius:5px;background:rgba(128,128,128,.25);margin-top:4px;overflow:hidden" role="progressbar" aria-valuemin="0" aria-valuemax="${y}" aria-valuenow="${x}" aria-label="${esc(a.n)}"><div style="height:100%;width:${Math.round(f*100)}%;background:var(--gold)"></div></div>`:""}</div>`).join("")}</div>`}catch(e){return""}}
 setTimeout(()=>{try{const _th=tutHome;tutHome=function(){return _th.apply(this,arguments)+nextUp()}}catch(e){}},0);
 /* ---------- Visual polish: calmer question screen, colour-coded points, a bigger winner ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>
@@ -2969,7 +2976,7 @@ function tidyHome2(){
  pair.insertAdjacentHTML("beforeend",`<button class="ghost" data-act="joinscr">Join a game</button>`);act.appendChild(pair);
  const tiles=document.createElement("div");tiles.className="htiles";
  if(daily){const d=(typeof dailyDone==="function")?dailyDone():null;daily.className="ghost htile";daily.removeAttribute("style");daily.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("📅","1.2em"))||"📅"}</span> Daily</b><span class="hs">${d?`Done · ${esc(fmt(d.score))} off`:"5 questions, new today"}</span>${d?`<span class="hs" style="opacity:.7">See the leaderboard</span>`:""}`;daily.setAttribute("aria-label",d?`Daily challenge, done today, ${fmt(d.score)} off. See the leaderboard`:"Daily challenge, 5 questions, new today");tiles.appendChild(daily)}
- if(nx){const lab=nx.getAttribute("aria-label")||"";const m=lab.match(/^Next achievement: (.*?)(?:, (\d+) of (\d+))?$/);const nm=m?m[1]:"",a=m&&m[2]?+m[2]:0,t=m&&m[3]?+m[3]:0;nx.className="ghost htile";nx.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("🏅","1.2em"))||"🏅"}</span> Next up</b><span class="hs">${esc(nm)}${t?` · ${a} of ${t}`:""}</span>${t?`<span class="hpb" aria-hidden="true"><i style="width:${Math.min(100,Math.round(a/t*100))}%"></i></span>`:""}`;tiles.appendChild(nx)}
+ if(nx){const lab=nx.getAttribute("aria-label")||"";const m=lab.match(/^Next achievement: (.*?)(?:, (\d+) of (\d+))?$/);const nm=m?m[1]:"",a=m&&m[2]?+m[2]:0,t=m&&m[3]?+m[3]:0;nx.className="ghost htile";nx.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("🏅","1.2em"))||"🏅"}</span> Next up</b><span class="hs">${esc(nm)}${t?` · ${a} of ${t}`:""}</span>${!t&&window.NXD?`<span class="hs" style="opacity:.7">${esc(window.NXD)}</span>`:""}${t?`<span class="hpb" aria-hidden="true"><i style="width:${Math.min(100,Math.round(a/t*100))}%"></i></span>`:""}`;tiles.appendChild(nx)}
  if(tiles.children.length)act.appendChild(tiles);if(pop)act.appendChild(pop);
  try{if(typeof swapIcons==="function")swapIcons(act)}catch(e){}
 }
@@ -3089,7 +3096,6 @@ const I={
 "🔎":c(17,17,10,"#9fd0f5")+f("M24.5 24.5l9 9-3 3-9-9z",BR),
 "▶":f("M12 7l20 13-20 13z",G),"▶️":f("M12 7l20 13-20 13z",G),
 "🆕":r(3,11,34,18,BL,4)+`<text x="20" y="24.5" text-anchor="middle" font-size="10" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">NEW</text>`,
-"©":c(20,20,15,"none")+l("M25 15a7 7 0 1 0 0 10"),
 "🙏":f("M19 6l-6 14-3 14h9zM21 6l6 14 3 14h-9z",YL),
 "🔗":f("M17 23l-5 5a5 5 0 0 1-7-7l5-5a5 5 0 0 1 7 0l-2 2a2 2 0 0 0-3 0l-5 5a2 2 0 0 0 3 3l5-5z",GY)+f("M23 17l5-5a5 5 0 0 1 7 7l-5 5a5 5 0 0 1-7 0l2-2a2 2 0 0 0 3 0l5-5a2 2 0 0 0-3-3l-5 5z",GY)+l("M15 25l10-10",2.4),
 "🌐":c(20,20,15,BL)+l("M5 20h30M20 5c-6 8-6 22 0 30M20 5c6 8 6 22 0 30M8 12h24M8 28h24"),
