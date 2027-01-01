@@ -2785,7 +2785,7 @@ function tidyHome(){
  hero.insertAdjacentElement("afterend",act);if(daily)act.appendChild(daily);{const hn=hero.querySelector(".hnext2");if(hn){act.appendChild(hn);const np=hero.querySelector("#nxpop");if(np)act.appendChild(np)}}
  const jn=document.createElement("button");jn.className="hjoin";jn.dataset.act="joinscr";jn.textContent="Join a game with a code";act.insertAdjacentElement("afterend",jn);
  const trow=app.querySelector('[data-act="tuthide"]');if(trow&&trow.parentElement)trow.parentElement.remove();
- const paper=app.querySelector(".paper");if(paper){const det=document.createElement("details");det.className="htp";let seen=false;try{seen=!!localStorage.getItem(K+"-htpseen")||((typeof ST!=="undefined"&&ST.games)>0)}catch(e){}if(!seen)det.open=true;det.innerHTML=`<summary><span aria-hidden="true">🎓</span> How to play</summary><div class="htpin"><button class="ghost" data-act="tut" style="width:100%;margin:6px 0 10px;min-height:48px">Try 3 practice rounds</button></div>`;const inn=det.querySelector(".htpin");paper.insertAdjacentElement("beforebegin",det);let n=paper;while(n){const nx2=n.nextElementSibling;const stop=/Lowest total wins/.test(n.textContent||"");inn.appendChild(n);if(stop)break;n=nx2;if(n&&/©/.test(n.textContent||""))break}}
+ const paper=app.querySelector(".paper");if(paper){const det=document.createElement("details");det.className="htp";let seen=false;try{seen=!!localStorage.getItem(K+"-htpseen")||((typeof ST!=="undefined"&&ST.games)>0)}catch(e){}if(!seen)det.open=true;det.innerHTML=`<summary>How to play</summary><div class="htpin"><button class="ghost" data-act="tut" style="width:100%;margin:6px 0 10px;min-height:48px">Try 3 practice rounds</button></div>`;const inn=det.querySelector(".htpin");paper.insertAdjacentElement("beforebegin",det);let n=paper;while(n){const nx2=n.nextElementSibling;const stop=/Lowest total wins/.test(n.textContent||"");inn.appendChild(n);if(stop)break;n=nx2;if(n&&/©/.test(n.textContent||""))break}}
 }
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyHome()}catch(e){}return r};["new","cont","daily"].forEach(n=>{const f=A[n];if(typeof f!=="function")return;A[n]=function(){try{localStorage.setItem(K+"-htpseen","1")}catch(e){}return f.apply(this,arguments)}});tidyHome()}catch(e){}},95);
 /* ---------- First visit: How to play pop-up, with an optional tour ---------- */
@@ -3211,6 +3211,10 @@ setTimeout(()=>{try{const _vf=viewFinal;viewFinal=function(){const r=_vf.apply(t
 
 /* 🧠 uses the game icon too */
 (function(){const _n=window.NCOLI;window.NCOLI=function(e,sz){const k=String(e||"").replace(/\uFE0F/g,"");if(k==="🧠"&&window.NCOL["🧠"])return`<svg viewBox="0 0 40 40" width="${sz||"1.3em"}" height="${sz||"1.3em"}" aria-hidden="true" style="vertical-align:-.28em;margin-right:.3em">${window.NCOL["🧠"]}</svg>`;return _n(e,sz)}})();
+
+/* Achievements use the trophy; How to play title centred */
+try{if(window.NCOL&&window.NCOL["🏆"])window.NCOL["🏅"]=window.NCOL["🏆"]}catch(e){}
+try{document.head.insertAdjacentHTML("beforeend",`<style>details.htp>summary{justify-content:center!important;text-align:center;position:relative}details.htp>summary::after{position:absolute;right:16px;margin:0}</style>`)}catch(e){}
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
