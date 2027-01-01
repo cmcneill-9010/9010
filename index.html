@@ -3500,6 +3500,50 @@ setTimeout(()=>{try{matchItem=function(q,a){const r=MX.match(q,a);try{if(q&&q.it
   try{const p=PS;if(p&&p.phase==="q"&&!p.sent&&(p.dl||[]).length&&!document.querySelector(".pdl")){const el=document.getElementById("pa");if(el){const d=document.createElement("div");d.className="row pdl";d.style.cssText="gap:6px;flex-wrap:wrap;margin:8px 0";d.innerHTML=p.dl.map((n,j)=>`<button class="ghost sm" data-act="pdym" data-j="${j}" style="width:auto">${esc(n)}</button>`).join("")+`<button class="ghost sm" data-act="pdym" data-k="1" style="width:auto">No, keep “${esc(p.la)}”</button>`;const er=[...document.querySelectorAll(".err")].find(x=>x.textContent.includes("Did you mean")||x.textContent.includes("Which one"));(er||el).after(d)}}}catch(x){}return r};
  }catch(e){console.log("matcher",e)}},170);
 
+/* ---------- Recap card: painted with whatever background is on, game-style icons, no dead space ---------- */
+setTimeout(()=>{try{
+ const split=s=>{const o=[];let d=0,c="";for(const ch of s){if(ch==="(")d++;if(ch===")")d--;if(ch===","&&!d){o.push(c.trim());c=""}else c+=ch}if(c.trim())o.push(c.trim());return o};
+ /* paints the page's own CSS gradients on the card; k = card pixels per screen pixel */
+ function paintBg(g,W,H){const k=W/390,cs=getComputedStyle(document.body),L=split(cs.backgroundImage||"").filter(x=>/gradient/.test(x)).reverse();if(!L.length)return false;
+  g.fillStyle="#120407";g.fillRect(0,0,W,H);
+  for(const l of L){const rep=/^repeating-/.test(l),rad=/radial/.test(l),A=split(l.slice(l.indexOf("(")+1,l.lastIndexOf(")")));const head=/^(rgb|#)/.test(A[0])?"":A.shift();
+   const st=A.map(s=>{const m=s.match(/^(rgba?\([^)]*\)|#\w+)\s*(?:([-\d.]+)(px|%))?/);return m?{c:m[1],v:m[2]==null?null:+m[2],u:m[3]}:null}).filter(Boolean);if(st.length<2)continue;
+   g.save();
+   if(rad){const m=head.match(/([\d.]+)%\s+([\d.]+)%\s+at\s+([-\d.]+)%\s+([-\d.]+)%/)||[0,120,55,50,-4];const rx=W*m[1]/100,ry=H*m[2]/100;st.forEach((s,i)=>{s.p=s.v==null?i/(st.length-1):s.u==="%"?s.v/100:s.v*k/rx});
+    g.translate(W*m[3]/100,H*m[4]/100);g.scale(1,ry/rx);const gr=g.createRadialGradient(0,0,0,0,0,rx);st.forEach(s=>gr.addColorStop(Math.max(0,Math.min(1,s.p)),s.c));g.fillStyle=gr;const q=(W+H)*Math.max(2,2*rx/ry);g.fillRect(-q,-q,2*q,2*q)}
+   else{const deg=parseFloat(head)||0,hz=deg===90||deg===270;
+    if(rep){const per=Math.max(...st.map(s=>s.v||0))*k,len=hz?W:H;if(!(per>1)){g.restore();continue}for(let o=0;o<len;o+=per)for(let i=0;i+1<st.length;i++){const a=st[i].v*k,b=st[i+1].v*k;if(st[i].c!==st[i+1].c||b<=a||/, 0\)$/.test(st[i].c))continue;g.fillStyle=st[i].c;hz?g.fillRect(o+a,0,b-a,H):g.fillRect(0,H-o-b,W,b-a)}}
+    else{const gr=hz?g.createLinearGradient(0,0,W,0):g.createLinearGradient(0,0,0,H);st.forEach((s,i)=>gr.addColorStop(s.u==="%"?Math.max(0,Math.min(1,s.v/100)):i/(st.length-1),s.c));g.fillStyle=gr;g.fillRect(0,0,W,H)}}
+   g.restore()}
+  return true}
+ const IC={};const ico=e=>{e=String(e||"").replace(/\uFE0F/g,"");if(IC[e])return IC[e].ok?IC[e]:null;let h=window.NCOLI&&NCOLI(e,"64px");if(!h||!/^\s*<svg/.test(h))return false;const im=new Image();IC[e]=im;im.onload=()=>{im.ok=1;clearTimeout(ico.t);ico.t=setTimeout(()=>{if(S.screen==="final")render()},60)};
+  h=h.replace(/<svg([^>]*)>/,(m,a)=>`<svg${a.replace(/\s(width|height|style|xmlns|class)="[^"]*"/g,"")} xmlns="http://www.w3.org/2000/svg" width="64" height="64">`);im.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(h);return null};
+ const _old=recapCanvas;
+ recapCanvas=function(){try{
+  const W=1080,t=totals(),JM=juicyList(),PRI=["Best call","Biggest miss","Wooden spoon","Round king","Comeback","Big Juicy","Steady Eddie","Rollercoaster"];
+  const rows=t.slice(0,JM.length?5:7);let AW=awards().filter(a=>!(JM.length&&a.t==="Big Juicy")).sort((a,b)=>PRI.indexOf(a.t)-PRI.indexOf(b.t));
+  const top=580+rows.length*62+30,foot=JM.length?330:60;AW=AW.slice(0,Math.max(0,Math.floor((1350-foot-top)/92)+1));
+  const H=Math.min(1350,Math.max(900,top+AW.length*92-20+foot));
+  const cv=document.createElement("canvas");cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  if(!paintBg(g,W,H)){const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,"#2a0b10");gr.addColorStop(1,"#120407");g.fillStyle=gr;g.fillRect(0,0,W,H)}
+  const cs=getComputedStyle(document.body),v=(n,d)=>(cs.getPropertyValue(n)||"").trim()||d;const gold=v("--gold2","#e8cd82"),ink=v("--ink","#f3ead7"),mute=v("--mute","#c9b8a0"),ln=v("--line","rgba(232,205,130,.2)"),ft=v("--ft","Georgia, serif"),fb="-apple-system,Segoe UI,Helvetica,Arial,sans-serif";
+  try{const bi=badgeImg();if(bi&&bi.width)g.drawImage(bi,40,34,150,150*bi.height/bi.width)}catch(e){}
+  const fit=(s,w)=>{s=String(s);if(g.measureText(s).width<=w)return s;while(s.length>1&&g.measureText(s+"…").width>w)s=s.slice(0,-1);return s.replace(/[\s,·]+$/,"")+"…"};
+  const T=(s,x,y,c,f,al)=>{g.fillStyle=c;g.font=f;g.textAlign=al||"left";g.fillText(s,x,y)};
+  T("Ninety10",W/2,170,gold,"700 120px "+ft,"center");
+  const n=S.rounds.length;T(new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})+" · "+n+" round"+(n===1?"":"s"),W/2,230,ink,"400 34px "+fb,"center");
+  T("WINNER",W/2,330,mute,"600 36px "+fb,"center");g.font="700 96px "+ft;T(t.length?fit(t[0].name,W-160):"",W/2,430,"#ffffff","700 96px "+ft,"center");
+  if(t.length)T(fmt(t[0].total)+(t[0].total<0?" points, bonuses and all":" points off"),W/2,485,gold,"400 36px "+fb,"center");
+  let y=580;rows.forEach((p,i)=>{const c=i?ink:gold,f=(i?"500 ":"700 ")+"44px "+fb;g.font=f;T(fit((i+1)+".  "+p.name,W-420),120,y,c,f);T(fmt(p.total),W-120,y,c,f,"right");y+=62});
+  y+=30;if(AW.length){g.strokeStyle=ln;g.lineWidth=2;g.beginPath();g.moveTo(120,y-50);g.lineTo(W-120,y-50);g.stroke()}
+  AW.forEach(a=>{const im=ico(a.e);if(im)g.drawImage(im,118,y-27,36,36);else if(im===false)T(a.e,120,y,mute,"600 26px "+fb);T(a.t.toUpperCase(),168,y,mute,"600 26px "+fb);g.font="600 34px "+fb;T(fit(a.n+"  ·  "+a.w,W-240),120,y+42,"#ffffff","600 34px "+fb);y+=92});
+  g.textAlign="left";const _f=g.fillText.bind(g);g.fillText=(s,x,y)=>{if(/^🍺/.test(s)){const im=ico("🍺");if(im)g.drawImage(im,x-4,y-31,40,40);if(im!==false)return _f(String(s).replace(/^🍺\s*/,""),x+46,y)}_f(s,x,y)};juicyPanel(g,W,H,fb,ft,JM);return cv}catch(e){console.log("recap",e);return _old.apply(this,arguments)}};
+ /* if the background changes after the card was drawn, redraw it */
+ let last="";const _r=render;render=function(){const r=_r.apply(this,arguments);try{if(S.screen==="final"){const im=document.querySelector("img.recap"),k=getComputedStyle(document.body).backgroundImage;if(im&&k!==last){last=k;im.src=RECAP=recapCanvas().toDataURL("image/jpeg",.9)}}else last=""}catch(e){}return r};
+ document.head.insertAdjacentHTML("beforeend","<style>img.recap{border:1.5px solid var(--line)}</style>");
+ if(S.screen==="final")render();
+}catch(e){console.log("recapskin",e)}},180);
+
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
 function quickLine(){if(S.cur||S.rounds.length)return"";const{n,f,named}=quickNames(),len=S.limit?S.limit+" rounds":"play until you stop";
