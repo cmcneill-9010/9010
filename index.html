@@ -2987,6 +2987,18 @@ details.ulk>summary{background:none!important;border:0!important;padding:0!impor
 details.ulk>summary::-webkit-details-marker{display:none}details.ulk>summary::after{content:"▾";margin-left:auto}details.ulk[open]>summary::after{transform:rotate(180deg)}
 details.ulk>.bdgrid,details.ulk>.skgrid{margin-bottom:10px}
 </style>`)}catch(e){}
+/* ---------- Picker made clearer: big name with a round initial, topic controls on their own row ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.pkhd{display:flex;align-items:center;gap:14px;margin:4px 0 14px}
+.pkav{flex:0 0 64px;width:64px;height:64px;border-radius:50%;background:#cfa84f;color:#2a0e12;display:flex;align-items:center;justify-content:center;font:800 30px var(--fh,Georgia,serif);box-shadow:0 0 0 3px rgba(207,168,79,.3)}
+.pknm{font:700 36px/1.05 var(--fh,Georgia,serif);color:var(--gold2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pksub{font-size:15px;opacity:.8;margin-top:2px}
+.pkhd>div:last-child{min-width:0}
+.pkrow.pk2 h2{display:none}.pkrow.pk2 .tpbtn{flex:1 1 auto;max-width:none}
+</style>`)}catch(e){}
+function tidyPick3(){if(S.screen!=="round")return;const row=document.querySelector("#app .pkrow:not(.pk2)");if(!row)return;const h2=row.querySelector("h2");if(!h2)return;const m=h2.textContent.trim().match(/^(.*)\s+picks$/);if(!m)return;const nm=m[1];row.classList.add("pk2");
+ const hd=document.createElement("div");hd.className="pkhd";hd.innerHTML=`<div class="pkav" aria-hidden="true">${esc((nm.match(/\p{L}|\p{N}/u)||["?"])[0].toUpperCase())}</div><div><div class="pknm">${esc(nm)}</div><div class="pksub">picks the question</div></div>`;hd.setAttribute("role","heading");hd.setAttribute("aria-level","2");hd.setAttribute("aria-label",`${nm} picks the question`);row.insertAdjacentElement("beforebegin",hd)}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyPick3()}catch(e){}return r};tidyPick3()}catch(e){}},103);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
