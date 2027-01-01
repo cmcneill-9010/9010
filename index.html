@@ -3244,6 +3244,7 @@ function tidyDaily2(){try{if(S.screen!=="daily"||!dailyDone())return;const app=d
  if(rv){rv.style.margin="0";rv.style.width="100%";pair.appendChild(rv)}if(score){score.style.margin="10px 0 0";pair.appendChild(score)}
 }catch(e){}}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyDaily2()}catch(e){}return r}}catch(e){}},109);
+try{document.head.insertAdjacentHTML("beforeend",`<style>.rdot{margin:0 .2em!important}</style>`)}catch(e){}
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
