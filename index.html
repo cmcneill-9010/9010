@@ -2923,7 +2923,7 @@ function qFill(){try{const qp=document.querySelector(".qp");if(!qp||S.screen!=="
  qp.style.minHeight="";const nav=document.querySelector(".qnav");const dk=document.getElementById("dock");const r=qp.getBoundingClientRect();const top=r.top+window.scrollY;
  const navH=nav?nav.getBoundingClientRect().height+14:0;const dr=dk?dk.getBoundingClientRect():null;const btm=dr&&dr.height?Math.min(window.innerHeight,dr.top+ (parseFloat(getComputedStyle(dk).paddingTop)||0)):window.innerHeight;const avail=btm-r.top-navH-16;
  if(avail>r.height+20){qp.style.minHeight=Math.round(avail)+"px";qp.classList.add("qfill")}}catch(e){}}
-setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);requestAnimationFrame(qFill);return r};window.addEventListener("resize",()=>requestAnimationFrame(qFill));qFill()}catch(e){}},99);
+/* qFill switched off: the stretched card looked wrong */
 /* ---------- Sign in / Create account: two buttons, each opens its own pop-up ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 .sg2{display:flex;gap:10px;margin-top:14px}.sg2 button{flex:1;margin:0;min-height:52px}
