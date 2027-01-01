@@ -3246,6 +3246,98 @@ function tidyDaily2(){try{if(S.screen!=="daily"||!dailyDone())return;const app=d
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyDaily2()}catch(e){}return r}}catch(e){}},109);
 try{document.head.insertAdjacentHTML("beforeend",`<style>.rdot{margin:0 .2em!important}</style>`)}catch(e){}
 
+/* ---------- Design review picks: new vessels and crest frames ---------- */
+(function(){
+let UID=0;const uid=p=>p+(UID++);
+const CR="#f3ead7",ST="#14080a",GD="#d9ad52",GD2="#f0d48a",BK="#0f0808";
+// ----- vessel geometry (190 box) -----
+const PINT="M58 40H132L123 150Q122 158 114 158H76Q68 158 67 150Z";
+const GUIN="M62 38H128C130 48 133 58 133 70C133 90 122 110 119 130Q117 158 106 158H84Q73 158 71 130C68 110 57 90 57 70C57 58 60 48 62 38Z";const NONIC="M60 38H130C130 60 121 74 121 92C121 110 127 122 125 140Q124 158 111 158H79Q66 158 65 140C63 122 69 110 69 92C69 74 60 60 60 38Z";
+const MUG="M54 46H126V146Q126 158 114 158H66Q54 158 54 146Z";
+const BOOT="M66 28H112V96C112 108 118 116 132 120C150 125 156 134 150 146Q146 158 128 158H76Q66 158 66 146Z";
+const GOBLET="M56 36H134C134 74 118 96 100 100V140H122V156H68V140H90V100C72 96 56 74 56 36Z";
+const TANK="M56 46H124V146Q124 158 112 158H68Q56 158 56 146Z";
+const CUP="M54 44H136L128 146Q126 158 112 158H78Q64 158 62 146Z";
+const BABY="M76 80H114L109 146Q108 152 103 152H87Q82 152 81 146Z";
+const V={
+ pint:{n:"Big Tasty",d:PINT,head:[40,58]},
+ curved:{n:"Good Mud",d:GUIN,head:[38,58]},
+ flagon:{n:"Auld Jar",d:MUG,head:[46,62],handle:"M126 70Q156 70 156 100Q156 130 126 130",dimples:1},
+ milk:{n:"Dairy Queen",d:PINT,head:[40,50],liq:"#f7f4ee",headc:"#ffffff"},
+ venom:{n:"Venom",d:PINT,head:[40,58],bands:[[112,160,"#a6e22e"]]},
+ badger:{n:"Badger",d:PINT,head:[40,58],bands:[[118,160,"#f1f3f4"]],bandSoft:1},
+ baby:{n:"Wee One",d:BABY,head:[80,92]},
+ smurf:{n:"Smurf",d:PINT,head:[40,58],bands:[[112,160,"#1e8fff"]],bandSoft:1,bandGlow:"#8fd0ff"},
+ boot:{n:"Das Boot",d:BOOT,head:[28,44]},
+ irn:{n:"Irn Man",d:PINT,head:[40,58],bands:[[112,160,"#ff8c1a"]]},
+ blood:{n:"Vampiric Brew",d:GOBLET,head:[36,44],liq:"#7a0b18",headc:"#b3172b",nostem:0},
+ tankard:{n:"Tankard",d:TANK,head:[44,58],metal:1,handle:"M124 68Q154 68 154 100Q154 132 124 132"},
+ racing:{n:"Racing pint",d:PINT,head:[40,58],checker:1},
+ upside:{n:"Upside-down",d:PINT,head:[40,58],flip:1},
+ perfect:{n:"Perfect pour",d:PINT,head:[40,58],arrows:1},
+ tophat:{n:"Top hat",d:PINT,head:[40,58],hat:1},
+ wooden:{n:"Wooden cup",d:CUP,head:[44,58],wood:1},
+ landlord:{n:"Landlord",d:PINT,head:[40,58],crown:1,goldrim:1},
+ gmajor:{n:"G Major",d:PINT,head:[66,76],g:1,empty:1}
+};
+const bandRect=(y0,y1,c)=>`<rect x="30" y="${y0}" width="130" height="${y1-y0}" fill="${c}"/>`;
+function extras(v,s,st){let o="";const sw=st==="C"?4:2.4,ln=st==="D"?GD:BK;
+ if(v.hat)o+=`<g ${st==="D"?`fill="none" stroke="${GD}" stroke-width="2.4"`:`stroke="${BK}" stroke-width="${st==="C"?4:0}"`}><rect x="66" y="30" width="58" height="9" rx="3" fill="${st==="D"?"none":"#111"}"/><rect x="77" y="2" width="36" height="30" rx="2" fill="${st==="D"?"none":"#111"}"/><rect x="77" y="22" width="36" height="6" fill="${st==="D"?"none":"#a3242f"}"/></g>`;
+ if(v.crown)o+=`<path d="M72 34L78 14L88 26L95 10L102 26L112 14L118 34Z" fill="${st==="D"?"none":"#e6c24a"}" stroke="${st==="D"?GD:(st==="C"?BK:"#a8862e")}" stroke-width="${st==="C"?4:2}" stroke-linejoin="round"/>`+(st==="D"?"":`<circle cx="95" cy="26" r="3" fill="#dd4b45"/><circle cx="80" cy="28" r="2" fill="#4f8fe0"/><circle cx="110" cy="28" r="2" fill="#4fb874"/>`);
+ if(v.arrows)o+=`<path d="M40 58l12-7v14zM150 58l-12-7v14z" fill="${GD}" ${st==="C"?`stroke="${BK}" stroke-width="3"`:""}/><rect x="57" y="56.5" width="76" height="3" fill="${GD}"/>`;
+ if(v.g)o+=`<text x="95" y="87" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="30" fill="${st==="D"?"none":GD}" stroke="${st==="D"?GD:"none"}" stroke-width="1.4">G</text>`;
+ return o}
+function glass(v,st,opt){opt=opt||{};const id=uid("g"),cp=`${id}c`;const d=v.d,[h0,h1]=v.head;const liq=v.liq||ST,headc=v.headc||CR;
+ let defs=`<clipPath id="${cp}"><path d="${d}"/></clipPath>`;let body="",fillL=liq,fillH=headc;
+ if(st==="B"){defs+=`<linearGradient id="${id}l" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".35" stop-color="${liq}"/><stop offset=".55" stop-color="${v.liq?liq:"#3a1410"}"/><stop offset="1" stop-color="#000"/></linearGradient><linearGradient id="${id}h" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="${v.headc?headc:"#e3d3b2"}"/></linearGradient>`;fillL=`url(#${id}l)`;fillH=`url(#${id}h)`}
+ if(v.metal){defs+=`<linearGradient id="${id}m" x1="0" x2="1"><stop offset="0" stop-color="#8d939a"/><stop offset=".45" stop-color="#f4f6f8"/><stop offset="1" stop-color="#8d939a"/></linearGradient>`;fillL=`url(#${id}m)`}
+ if(v.wood){defs+=`<linearGradient id="${id}w" x1="0" x2="1"><stop offset="0" stop-color="#6e4524"/><stop offset=".5" stop-color="#b07c48"/><stop offset="1" stop-color="#6e4524"/></linearGradient>`;fillL=st==="B"||st==="E"?`url(#${id}w)`:"#9b6a3c"}
+ const D=st==="D";
+ let inner="";
+ if(D){inner+=`<pattern id="${id}p" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#120607"/><line x1="0" y1="0" x2="0" y2="6" stroke="${GD}" stroke-width="1" opacity=".35"/></pattern>`;defs+=inner;inner="";
+  body+=`<g clip-path="url(#${cp})"><rect x="30" y="0" width="130" height="190" fill="url(#${id}p)"/><rect x="30" y="${h0-2}" width="130" height="${h1-h0+2}" fill="#120607"/>${[0,1,2].map(i=>`<line x1="40" y1="${h0+4+i*5}" x2="150" y2="${h0+4+i*5}" stroke="${GD}" stroke-width="1" opacity=".7"/>`).join("")}${(v.bands||[]).map(([a,b,c])=>`<rect x="30" y="${a}" width="130" height="${b-a}" fill="none"/><line x1="30" y1="${a}" x2="160" y2="${a}" stroke="${c}" stroke-width="2"/>`).join("")}</g>`}
+ else{body+=`<g clip-path="url(#${cp})"><rect x="20" y="0" width="150" height="190" fill="${fillL}"/>`;
+  if(!v.metal&&!v.wood)(v.bands||[]).forEach(([a,b,c])=>{body+=st==="B"?`<rect x="20" y="${a}" width="150" height="${b-a}" fill="${c}" opacity="${v.bandSoft?1:.9}"/><rect x="20" y="${a}" width="150" height="${b-a}" fill="url(#${id}l)" opacity="${v.bandSoft?.16:.35}"/>${v.bandGlow?`<rect x="20" y="${a}" width="150" height="6" fill="${v.bandGlow}" opacity=".7"/>`:""}${v.bandSoft&&!v.bandGlow?`<rect x="20" y="${a}" width="150" height="4" fill="#c9cfd4" opacity=".8"/>`:""}`:bandRect(a,b,c)});
+  if(v.checker)body+=Array.from({length:14},(_,i)=>`<rect x="${52+i*6}" y="${i%2?104:98}" width="6" height="6" fill="#fff"/><rect x="${52+i*6}" y="${i%2?98:104}" width="6" height="6" fill="#111"/>`).join("");
+  if(v.wood)body+=`<path d="M76 62Q82 100 74 150M95 60Q89 104 96 156M116 62Q122 100 114 150" fill="none" stroke="#5a3a1e" stroke-width="2.5" opacity=".8"/>`;
+  if(v.metal)body+=`<rect x="20" y="88" width="150" height="5" fill="#8d939a" opacity=".7"/><rect x="20" y="122" width="150" height="5" fill="#8d939a" opacity=".7"/>`;
+  if(v.empty)body+=`<rect x="20" y="0" width="150" height="${h0-1}" fill="#3a2a2c" opacity=".55"/>`;body+=`<rect x="20" y="${h0-2}" width="150" height="${h1-h0+2}" fill="${fillH}"/>`;
+  if(st==="E"||st==="B")body+=`<path d="M20 ${h1}Q40 ${h1+3} 60 ${h1}T100 ${h1}T140 ${h1}T180 ${h1}V${h1+2}H20Z" fill="${fillH}" opacity=".9"/>`;
+  if(st==="E"&&!v.metal&&!v.wood&&!v.liq)body+=Array.from({length:12},(_,i)=>{const x=70+((i*37)%50),y=h1+14+((i*53)%90),r=.8+((i*7)%3)*.5;return`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".25"/>`}).join("");
+  // glint
+  if(st==="A")body+=`<path d="M70 ${h1+6}L74 ${h1+6}L70 148L67 148Z" fill="#fff" opacity=".14"/>`;
+  if(st==="B")body+=`<path d="M68 ${h0+2}C64 80 66 120 72 150L78 150C72 118 71 82 75 ${h0+2}Z" fill="#fff" opacity=".28"/><path d="M118 ${h1+10}C121 90 120 120 116 146" fill="none" stroke="#fff" stroke-width="2" opacity=".18"/>`;
+  if(st==="C")body+=`<path d="M72 ${h1+8}L72 ${h1+40}" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5"/>`;
+  if(st==="E")body+=`<path d="M69 ${h1+6}C66 90 68 120 72 148" fill="none" stroke="#fff" stroke-width="3" opacity=".22" stroke-linecap="round"/>`+Array.from({length:9},(_,i)=>{const x=i%2?116-(i%3)*4:66+(i%3)*3,y=70+i*9;return`<ellipse cx="${x}" cy="${y}" rx="1.4" ry="2.2" fill="#fff" opacity=".45"/>`}).join("");
+  body+=`</g>`}
+ let outline="";const so=st==="C"?`stroke="${BK}" stroke-width="5"`:st==="D"?`stroke="${GD}" stroke-width="2.6"`:st==="B"?`stroke="rgba(255,255,255,.55)" stroke-width="2.2"`:`stroke="${v.goldrim?GD:"#e8d7a8"}" stroke-width="${v.goldrim?4:2.6}"`;
+ outline=`<path d="${d}" fill="none" ${so} stroke-linejoin="round"/>`;
+ if(st==="B")outline+=`<path d="${d}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="1" transform="translate(1.2 1.2)"/>`;
+ let handle="";if(v.handle){const hc=v.metal?"#aab1b9":v.wood?"#8a5a34":(D?GD:(st==="C"?BK:"#e8d7a8"));handle=st==="C"?`<path d="${v.handle}" fill="none" stroke="${BK}" stroke-width="15" stroke-linecap="round"/><path d="${v.handle}" fill="none" stroke="${v.metal?"#c9ccd1":"#e8d7a8"}" stroke-width="8" stroke-linecap="round"/>`:`<path d="${v.handle}" fill="none" stroke="${hc}" stroke-width="${v.metal?10:7}" stroke-linecap="round"/>`}
+ let dimp="";if(v.dimples&&!D)dimp=`<g clip-path="url(#${cp})" fill="none" stroke="${st==="C"?BK:"#e8d7a8"}" stroke-width="1.5" opacity=".45">${[0,1,2].map(r=>[0,1,2].map(c=>`<ellipse cx="${70+c*20}" cy="${80+r*24}" rx="7" ry="9"/>`).join("")).join("")}</g>`;
+ let shadow=st==="A"||st==="E"||st==="B"?`<ellipse cx="95" cy="${v===V.baby?154:161}" rx="34" ry="4" fill="#000" opacity=".35"/>`:"";
+ let g=`<defs>${defs}</defs>${shadow}${handle}${body}${dimp}${outline}${extras(v,opt,st)}`;
+ if(v.flip)g=`<g transform="rotate(180 95 99)">${g}</g>`;
+ return g}
+function crestFr(b,st,ringc){const GDc=(ringc&&ringc[0])||GD,GD2c=(ringc&&ringc[1])||GD2;const id=uid("c");let inner="";try{inner=bgSVG(b,id)}catch(e){inner=`<circle cx="95" cy="95" r="86" fill="#1f0a0d"/>`}
+ // interior clipped to r 80 for frames with wide rims
+ const clip=`<clipPath id="${id}k"><circle cx="95" cy="95" r="${st==="B"?78:st==="E"?80:84}"/></clipPath>`;
+ const I=`<g clip-path="url(#${id}k)">${inner}</g>`;
+ let fr="";
+ if(st==="A")fr=`<circle cx="95" cy="95" r="86" fill="none" stroke="${GDc}" stroke-width="3.5"/><circle cx="95" cy="95" r="79" fill="none" stroke="${GD2c}" stroke-width="1" opacity=".6"/><path d="M40 52A68 68 0 0 1 150 52" fill="none" stroke="#fff" stroke-width="3" opacity=".12" stroke-linecap="round"/>`;
+ if(st==="B")fr=`<defs><linearGradient id="${id}r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="${GDc}"/><stop offset=".65" stop-color="#8a6a22"/><stop offset="1" stop-color="#f0d48a"/></linearGradient></defs><circle cx="95" cy="95" r="84" fill="none" stroke="url(#${id}r)" stroke-width="12"/><circle cx="95" cy="95" r="78" fill="none" stroke="rgba(0,0,0,.45)" stroke-width="2"/><circle cx="95" cy="95" r="90" fill="none" stroke="rgba(0,0,0,.5)" stroke-width="1.5"/><path d="M34 70A64 64 0 0 1 120 33" fill="none" stroke="#fff" stroke-width="6" opacity=".18" stroke-linecap="round"/>`;
+ if(st==="C")fr=`<circle cx="95" cy="95" r="85" fill="none" stroke="${BK}" stroke-width="8"/><circle cx="95" cy="95" r="85" fill="none" stroke="${GDc}" stroke-width="3.5"/>`;
+ if(st==="D"){let lv="";for(let i=0;i<26;i++){const a=(i/26)*Math.PI*2-Math.PI/2;if(Math.abs(Math.cos(a))<.18&&Math.sin(a)<0)continue;const x=95+84*Math.cos(a),y=95+84*Math.sin(a),rot=a*180/Math.PI+(i%2?60:120);lv+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="6" ry="2.6" transform="rotate(${rot.toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})" fill="${GD}" stroke="#7a5a1a" stroke-width=".8"/>`}fr=`<circle cx="95" cy="95" r="80" fill="none" stroke="${GD}" stroke-width="2"/>${lv}<path d="M86 6l9 6 9-6-3 8h-12z" fill="${GD}"/>`}
+ if(st==="E"){let sc="";const N=40;for(let i=0;i<N;i++){const a=i/N*Math.PI*2;sc+=`${i?"L":"M"}${(95+90*Math.cos(a)).toFixed(1)} ${(95+90*Math.sin(a)).toFixed(1)}L${(95+85*Math.cos(a+Math.PI/N)).toFixed(1)} ${(95+85*Math.sin(a+Math.PI/N)).toFixed(1)}`}let bd="";for(let i=0;i<48;i++){const a=i/48*Math.PI*2;bd+=`<circle cx="${(95+82.5*Math.cos(a)).toFixed(1)}" cy="${(95+82.5*Math.sin(a)).toFixed(1)}" r="1.3" fill="${GD2}"/>`}fr=`<path d="${sc}Z" fill="none" stroke="${GD}" stroke-width="3" stroke-linejoin="round"/>${bd}`}
+ return`<defs>${clip}</defs>${st==="B"?`<circle cx="95" cy="95" r="90" fill="#2a1a0a"/>`:""}${I}${fr}`}
+
+const VP={pint:"A",flagon:"A",milk:"A",venom:"B",badger:"B",smurf:"B",irn:"B",tankard:"A",racing:"A",upside:"A",tophat:"A",wooden:"A",landlord:"A",gmajor:"A"};
+const CP={classic:"A",burst:"C",emerald:"B",night:"A",ruby:"B",copper:"D",gold:"E",platinum:"E",diamond:"B",tartan:"D",royal:"A",legend:"A",black:"B",finish:"D",mountain:"A",publights:"A",pitch:"A",split:"A",trophyroom:"A",gstout:"D"};
+window.VPICK=VP;window.CPICK=CP;window.NVES=V;window.nGlass=glass;
+setTimeout(()=>{try{const _gs=glassSVG;glassSVG=function(gk,id){if(VP[gk]&&V[gk])return`<g transform="translate(95 98) scale(.98) translate(-95 -98)">${glass(V[gk],VP[gk])}</g>`;return _gs.apply(this,arguments)};
+ const _b0=badgeSVG0;badgeSVG0=function(s,gk,b){try{const bb=b||(hasItem("bg",BADGE.bg)?BADGE.bg:"classic");const st=CP[bb];if(!st)return _b0.apply(this,arguments);gk=gk||(hasItem("glass",BADGE.glass)?BADGE.glass:"pint");const rc=(typeof RINGC!=="undefined"&&RINGC[bb])||null;return`<svg width="${s}" height="${s}" viewBox="0 0 190 190" aria-hidden="true">${crestFr(bb,st,rc)}${glassSVG(gk,"bd"+(GID++))}</svg>`}catch(e){return _b0.apply(this,arguments)}}}catch(e){}},1200);
+})();
+
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
 function quickLine(){if(S.cur||S.rounds.length)return"";const{n,f,named}=quickNames(),len=S.limit?S.limit+" rounds":"play until you stop";
