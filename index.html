@@ -2743,7 +2743,7 @@ function tidyMenus(){
   const lab=[...sh.querySelectorAll(".mlab")].find(x=>/Settings/.test(x.textContent));if(lab)lab.textContent="Settings"}
  const g=ov&&ov.querySelector('.sheet[aria-label="Gameplay"] .p');
  if(g&&!g.dataset.tidy){g.dataset.tidy="1";const l=g.querySelector(".lab");if(l)l.textContent="Game settings";const row=(act,em,t,sub,on)=>`<button class="ghost" data-act="${act}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left"><span>${em} ${t}${sub?`<br><span class="mute" style="font-size:12px">${sub}</span>`:""}</span>${on==null?"":`<b style="color:${on?"var(--gold2)":"inherit"}">${on?"On":"Off"}</b>`}</button>`;
-  const hon=!!(window.HAPTIC&&HAPTIC.on());const anim=g.querySelector('[data-act="animtog"]');const h=row("haptog","📳","Vibration","A buzz when you tap and score",hon)+row("tut","🎓","Learn to play","A quick guide to the rules",null)+((typeof chAny==="function"&&chAny())?row("cheats","🕹️","Cheats","Codes you’ve unlocked",null):"");
+  const hon=!!(window.HAPTIC&&HAPTIC.on());const anim=g.querySelector('[data-act="animtog"]');const h=row("haptog","📳","Vibration","A buzz when you tap and score",hon)+row("tut","🎓","Learn to play","A quick guide to the rules",null)+row("tourgo","🧭","Show me around","A quick tour of the home screen",null)+((typeof chAny==="function"&&chAny())?row("cheats","🕹️","Cheats","Codes you’ve unlocked",null):"");
   if(anim)anim.insertAdjacentHTML("afterend",h)}
  if(UI.sheet==="qsrc"&&ov&&!ov.querySelector(".qsrcp")){ov.innerHTML=`<div class="sheet" data-act="closesheet" role="dialog" aria-modal="true" aria-label="Questions and sources"><div class="p mnu qsrcp"><div class="lab">Questions and sources</div><div class="mgrp"><button class="mrow" data-act="bankscr"><span class="mic bm" aria-hidden="true">📚</span><span>Question bank<br><span class="mute" style="font-size:12px">Find, pack, write and review questions</span></span></button><button class="mrow" data-act="about"><span class="mic bm" aria-hidden="true">📖</span><span>Sources<br><span class="mute" style="font-size:12px">Where every figure comes from</span></span></button></div><button class="ghost" data-act="closesheet" style="text-align:center;margin-top:4px">Close</button></div></div>`}
  if(S.screen==="stats"){const h2=document.querySelector("#app h2");if(h2&&!document.getElementById("mhlink")){h2.insertAdjacentHTML("afterend",`<button id="mhlink" class="ghost" data-act="league" style="width:100%;margin:0 0 12px;display:flex;align-items:center;gap:10px;min-height:48px"><span aria-hidden="true">🧠</span><span style="flex:1;text-align:left">Mental handicaps</span><span aria-hidden="true">›</span></button>`)}}
@@ -2754,7 +2754,7 @@ setTimeout(()=>{try{["bankscr","about","league","tut","cheats","statscr","acctsc
 /* ---------- Tidier home: icon bar, smaller pint, clear main actions, How to play folded ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 body.hmt #dock{display:none!important}
-.hbar{display:flex;justify-content:flex-end;gap:10px;margin:0 0 4px}
+.hbar{display:flex;gap:10px;margin:0 0 4px;align-items:center}
 .hbar .ibtn{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;margin:0;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(207,168,79,.55);background:#4a1219;color:#f2e8d1;font-size:22px}
 .hbar .ibtn svg{width:24px;height:24px}
 .hpint{display:block;margin:0 auto;background:none;border:0;padding:0;width:auto;min-height:0;cursor:pointer}
@@ -2774,8 +2774,8 @@ function tidyHome(){
  document.body.classList.toggle("hmt",S.screen==="home");
  if(S.screen!=="home")return;const app=document.getElementById("app");if(!app||app.dataset.ht===String(UI._hr))return;
  const hero=app.querySelector(".hero");if(!hero||hero.querySelector(".hbar"))return;
- const top=hero.firstElementChild;const menuSvg=(top.querySelector('[data-act="menu"] .nic')||{}).innerHTML||"☰";
- const bar=document.createElement("div");bar.className="hbar";bar.innerHTML=`<button class="ibtn" data-act="achopen" aria-label="Achievements" title="Achievements"><span aria-hidden="true">🏅</span></button><button class="ibtn" data-act="menu" aria-label="Menu" title="Menu">${menuSvg}</button>`;top.replaceWith(bar);
+ const top=hero.firstElementChild;const menuSvg=(top.querySelector('[data-act="menu"] .nic')||{}).innerHTML||"☰";const ab=top.querySelector('[data-act="acctscr"]');const acSvg=(ab&&ab.querySelector('.nic')||{}).innerHTML||"👤";const acLab=(ab&&ab.getAttribute('aria-label'))||'Your account';
+ const bar=document.createElement("div");bar.className="hbar";bar.innerHTML=`<button class="ibtn" data-act="acctscr" aria-label="${esc(acLab)}" title="Account" style="margin-right:auto">${acSvg}</button><button class="ibtn" data-act="achopen" aria-label="Achievements" title="Achievements"><span aria-hidden="true">🏅</span></button><button class="ibtn" data-act="menu" aria-label="Menu" title="Menu">${menuSvg}</button>`;top.replaceWith(bar);
  hero.querySelectorAll('button[data-act="menu"][style*="display:none"]').forEach(b=>b.remove());
  const pint=[...hero.children].find(e=>e.tagName&&e.tagName.toLowerCase()==="svg");if(pint){const b=document.createElement("button");b.className="hpint";b.dataset.act="achopen";b.setAttribute("aria-label","Your pint and achievements");pint.replaceWith(b);b.appendChild(pint)}
  const nx=app.querySelector(".card.nxu");if(nx){const it=nx.querySelector('div[style*="margin-top:8px"]');if(it){const nm=(it.querySelector("span")||{}).textContent||"";const pr=(it.querySelectorAll("span")[1]||{}).textContent||"";const b=document.createElement("button");b.className="hnext";b.dataset.act="achopen";b.textContent=`Next achievement: ${nm}${pr?`, ${pr.replace("/"," of ")}`:""}`;hero.appendChild(b)}nx.remove()}
@@ -2788,6 +2788,39 @@ function tidyHome(){
  const paper=app.querySelector(".paper");if(paper){const det=document.createElement("details");det.className="htp";let seen=false;try{seen=!!localStorage.getItem(K+"-htpseen")||((typeof ST!=="undefined"&&ST.games)>0)}catch(e){}if(!seen)det.open=true;det.innerHTML=`<summary><span aria-hidden="true">🎓</span> How to play</summary><div class="htpin"><button class="ghost" data-act="tut" style="width:100%;margin:6px 0 10px;min-height:48px">Try 3 practice rounds</button></div>`;const inn=det.querySelector(".htpin");paper.insertAdjacentElement("beforebegin",det);let n=paper;while(n){const nx2=n.nextElementSibling;const stop=/Lowest total wins/.test(n.textContent||"");inn.appendChild(n);if(stop)break;n=nx2;if(n&&/©/.test(n.textContent||""))break}}
 }
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyHome()}catch(e){}return r};["new","cont","daily"].forEach(n=>{const f=A[n];if(typeof f!=="function")return;A[n]=function(){try{localStorage.setItem(K+"-htpseen","1")}catch(e){}return f.apply(this,arguments)}});tidyHome()}catch(e){}},95);
+/* ---------- First visit: How to play pop-up, with an optional tour ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.wsh .steps3{list-style:none;padding:0;margin:10px 0 12px;text-align:left;display:grid;gap:10px}
+.wsh .steps3 li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.4}
+.wsh .steps3 em{flex:0 0 30px;height:30px;border-radius:50%;background:#cfa84f;color:#2a0e12;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center}
+.wsh .wex{border:1.5px solid rgba(207,168,79,.5);border-radius:14px;padding:10px 12px;margin:0 0 14px;text-align:left;font-size:14px;line-height:1.45}
+.wsh .wex b{color:var(--gold2)}
+.tour{position:fixed;inset:0;z-index:400;pointer-events:none}
+.tour .ring{position:fixed;border-radius:16px;box-shadow:0 0 0 3px #cfa84f,0 0 0 9999px rgba(8,4,6,.78);transition:all .25s ease;pointer-events:none}
+.tour .tcard{position:fixed;left:16px;right:16px;max-width:520px;margin:0 auto;background:#2a0e12;border:2px solid #cfa84f;border-radius:18px;padding:16px;color:#f2e8d1;pointer-events:auto;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.tour .tcard h3{margin:0 0 6px;font-size:18px}.tour .tcard p{margin:0 0 12px;font-size:15px;line-height:1.45}
+.tour .trow{display:flex;gap:8px;align-items:center}.tour .trow button{margin:0;min-height:48px;flex:1}.tour .tdots{font-size:13px;opacity:.75;flex:0 0 auto;padding:0 4px}
+@media (prefers-reduced-motion:reduce){.tour .ring{transition:none}}
+</style>`)}catch(e){}
+welcomeSheet=function(){return`<div class="sheet"><div class="p wsh" style="text-align:center"><div class="logo" style="font-size:40px;margin:4px 0 2px">Ninety<i style="margin:0">10</i></div><h2 style="margin:6px 0 0;font-size:22px">How to play</h2>
+<ol class="steps3"><li><em>1</em><span>Read out the question.</span></li><li><em>2</em><span>Everyone names an answer.</span></li><li><em>3</em><span>Closest to <b>10%</b> wins the round. Points are how far off you were, and the <b>lowest total</b> wins.</span></li></ol>
+<div class="wex">“Name a country with 10% of the world’s land.”<br><b>Russia</b> is 11.5%, so it’s 1.5 off and wins. The UK is 0.2%, so 9.8 off.</div>
+<button class="go" data-act="wtour" style="width:100%;text-align:center">Show me around</button><button class="ghost" data-act="wclose" style="width:100%;text-align:center;margin-top:8px">Let me in</button><button class="hjoin" data-act="wtut" style="margin-top:6px">Try 3 practice rounds</button></div></div>`};
+const TOUR=[[".hbar [data-act='acctscr']","Your account","Sign in to keep your stats and achievements on every phone, and to join leagues."],[".hact [data-act='new'],.hact [data-act='cont']","Start a game","Play on one phone passed round the table, or online with everyone on their own phone."],[".hact [data-act='daily']","Daily challenge","Five new questions every day, the same for everyone. See how you compare."],[".hjoin[data-act='joinscr']","Join a game","Got a code from a friend? Tap here to join their game."],[".hbar [data-act='achopen']","Achievements","Your pint, badges and everything you can unlock."],[".hbar [data-act='menu']","Menu","Your stats, game settings, the question bank and where the figures come from."],["details.htp","How to play","The rules and practice rounds are always here if you need them."]];
+let TI=0;
+function tourShow(){let o=document.getElementById("tour");if(!o){o=document.createElement("div");o.id="tour";o.className="tour";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Tour of the app");o.innerHTML=`<div class="ring"></div><div class="tcard" aria-live="polite"></div>`;document.body.appendChild(o)}
+ let st=TOUR[TI],el=st&&document.querySelector(st[0]);while(st&&!el){TI++;st=TOUR[TI];el=st&&document.querySelector(st[0])}if(!st){tourEnd();return}
+ try{el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}catch(e){}
+ setTimeout(()=>{const r=el.getBoundingClientRect(),ring=o.querySelector(".ring"),c=o.querySelector(".tcard");const p=8;ring.style.left=(r.left-p)+"px";ring.style.top=(r.top-p)+"px";ring.style.width=(r.width+2*p)+"px";ring.style.height=(r.height+2*p)+"px";
+  const last=TI>=TOUR.length-1;c.innerHTML=`<h3>${esc(st[1])}</h3><p>${esc(st[2])}</p><div class="trow"><button class="ghost" data-tour="skip">${last?"Close":"Skip"}</button><span class="tdots" aria-label="Step ${TI+1} of ${TOUR.length}">${TI+1} / ${TOUR.length}</span><button class="go" data-tour="next">${last?"Let’s play":"Next"}</button></div>`;
+  const below=r.bottom+p+190<innerHeight;c.style.top=below?(r.bottom+p+14)+"px":"auto";c.style.bottom=below?"auto":(innerHeight-r.top+p+14)+"px";if(!below&&r.top<220){c.style.bottom="16px";c.style.top="auto"}
+  const nb=c.querySelector('[data-tour="next"]');if(nb)nb.focus()},260)}
+function tourEnd(){const o=document.getElementById("tour");if(o)o.remove();try{localStorage.setItem(K+"-toured","1")}catch(e){}}
+document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest("[data-tour]");if(!b)return;ev.stopPropagation();if(b.dataset.tour==="next"){if(TI>=TOUR.length-1){tourEnd();return}TI++;tourShow()}else tourEnd()},true);
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"&&document.getElementById("tour"))tourEnd()});
+addEventListener("resize",()=>{if(document.getElementById("tour"))tourShow()});
+A.wtour=()=>{try{welcome1()}catch(e){}UI.sheet="";render();TI=0;setTimeout(tourShow,120)};
+A.tourgo=()=>{UI.sheet=null;if(S.screen!=="home")A.home();else render();TI=0;setTimeout(tourShow,150)};
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
