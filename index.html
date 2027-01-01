@@ -2917,6 +2917,35 @@ function tidyPick2(){
 }
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyPick2()}catch(e){}return r};tidyPick2()}catch(e){}},98);
 A.owntog=()=>{if(UI.ownMode){UI.ownMode=false;render()}else A.ownpick()};
+/* ---------- Pick screen: question card fills the spare room, Previous/Next sit just above Play this ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>.qp.qfill{display:flex;flex-direction:column;align-items:stretch}.qp.qfill>.q{flex:1;display:flex;flex-direction:column}.qp.qfill [data-act="ctx"]{margin-top:auto!important;align-self:flex-start;width:auto}</style>`)}catch(e){}
+function qFill(){try{const qp=document.querySelector(".qp");if(!qp||S.screen!=="round"||document.body.classList.contains("ownm")){if(qp){qp.style.minHeight="";qp.classList.remove("qfill")}return}
+ qp.style.minHeight="";const nav=document.querySelector(".qnav");const dk=document.getElementById("dock");const r=qp.getBoundingClientRect();const top=r.top+window.scrollY;
+ const navH=nav?nav.getBoundingClientRect().height+14:0;const dr=dk?dk.getBoundingClientRect():null;const btm=dr&&dr.height?Math.min(window.innerHeight,dr.top+ (parseFloat(getComputedStyle(dk).paddingTop)||0)):window.innerHeight;const avail=btm-r.top-navH-16;
+ if(avail>r.height+20){qp.style.minHeight=Math.round(avail)+"px";qp.classList.add("qfill")}}catch(e){}}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);requestAnimationFrame(qFill);return r};window.addEventListener("resize",()=>requestAnimationFrame(qFill));qFill()}catch(e){}},99);
+/* ---------- Sign in / Create account: two buttons, each opens its own pop-up ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.sg2{display:flex;gap:10px;margin-top:14px}.sg2 button{flex:1;margin:0;min-height:52px}
+.sgov{position:fixed;inset:0;z-index:500;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:20px}
+.sgov .sgc{width:100%;max-width:420px;background:var(--bg2,#1a1216);border:1.5px solid #cfa84f;border-radius:20px;padding:18px 18px 16px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.sgov .sgh{display:flex;align-items:center;gap:8px;margin-bottom:12px}.sgov .sgh b{flex:1;font-size:20px}
+.sgov .sgx{width:40px;min-height:40px;height:40px;padding:0;margin:0}
+.qp.qfill>.q{justify-content:center}
+</style>`)}catch(e){}
+A.sgopen=(el)=>{pwVals&&document.getElementById("accmail")&&pwVals();UI.pwMode=(el&&el.dataset&&el.dataset.m)==="up"?"up":"in";UI.sgPop=true;ACC.msg="";render();setTimeout(()=>{const i=document.getElementById("accmail");if(i)i.focus()},60)};
+A.sgclose=()=>{UI.sgPop=false;ACC.msg="";render()};
+setTimeout(()=>{try{const _ac3=accCard;accCard=function(){if(!ACC.on||ACC.user)return _ac3.apply(this,arguments);const b=ACC.busy?"disabled":"";const up=UI.pwMode==="up";
+ const btns=`<div class="sg2"><button class="go" data-act="sgopen" data-m="in">Sign in</button><button class="ghost" data-act="sgopen" data-m="up">Create account</button></div>`;
+ if(!UI.sgPop)return btns;
+ const msg=ACC.msg?`<div role="alert" aria-live="assertive" style="font-size:14px;line-height:1.45;margin:0 0 10px;padding:10px 12px;border-radius:10px;${/^❌|didn|Too many|Type |Use at least|Check the/.test(ACC.msg)?"background:#5a1018;border:2px solid #ef5a5a;color:#ffe3e3;font-weight:600":"background:rgba(232,205,130,.16);border:1px solid rgba(232,205,130,.6);color:#f6f2ea"}">${esc(ACC.msg)}</div>`:"";
+ return btns+`<div class="sgov sgn" role="dialog" aria-modal="true" aria-label="${up?"Create account":"Sign in"}"><div class="sgc"><div class="sgh"><b>${up?"Create account":"Sign in"}</b><button class="ghost sgx" data-act="sgclose" aria-label="Close">✕</button></div>
+ <form id="pwform" action="#" method="post" autocomplete="on" onsubmit="event.preventDefault();A.${up?"pwup":"pwin"}();return false">
+ <input class="sgi" id="accmail" name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="username email" value="${esc(ACC.mail||"")}">
+ <input class="sgi" id="accpw" name="password" type="password" placeholder="Password${up?" (8+ characters)":""}" aria-label="Password" autocomplete="${up?"new-password":"current-password"}">
+ ${msg}<button type="submit" class="go" ${b} style="width:100%;margin:4px 0 0;min-height:48px">${up?"Create account":"Sign in"}</button></form>
+ <div class="sgl">${up?`<button data-act="sgopen" data-m="in">I already have an account</button>`:`<button data-act="pwforgot">Forgot password?</button><button data-act="accgo" ${b}>Email me a sign-in link</button>`}</div>
+ ${up?"":`<div class="mute sgn-note">Signed in with a link before? Tap Forgot password to set one.</div>`}</div></div>`}}catch(e){}},100);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
