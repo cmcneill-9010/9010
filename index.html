@@ -2806,7 +2806,7 @@ welcomeSheet=function(){return`<div class="sheet"><div class="p wsh" style="text
 <ol class="steps3"><li><em>1</em><span>Read out the question.</span></li><li><em>2</em><span>Everyone names an answer.</span></li><li><em>3</em><span>Closest to <b>10%</b> wins the round. Points are how far off you were, and the <b>lowest total</b> wins.</span></li></ol>
 <div class="wex">“Name a country with 10% of the world’s land.”<br><b>Russia</b> is 12.8%, so it’s 2.8 off and wins. The USA is 7%, just behind at 3 off. The UK is 0.2%, so 9.8 off.</div>
 <button class="go" data-act="wtour" style="width:100%;text-align:center">Show me around</button><button class="ghost" data-act="wclose" style="width:100%;text-align:center;margin-top:8px">Let me in</button><button class="hjoin" data-act="wtut" style="margin-top:6px">Try 3 practice rounds</button></div></div>`};
-const TOUR=[[".hbar [data-act='acctscr']","Your account","Sign in to keep your stats and achievements on every phone, and to join leagues."],[".hact [data-act='new'],.hact [data-act='cont']","Start a game","Play on one phone passed round the table, or online with everyone on their own phone."],[".hact [data-act='daily']","Daily challenge","Five new questions every day, the same for everyone. See how you compare."],[".hjoin[data-act='joinscr']","Join a game","Got a code from a friend? Tap here to join their game."],[".hbar [data-act='achopen']","Achievements","Your pint, badges and everything you can unlock."],[".hbar [data-act='menu']","Menu","Your stats, game settings, the question bank and where the figures come from."],["details.htp","How to play","The rules and practice rounds are always here if you need them."]];
+const TOUR=[[".hbar [data-act='acctscr']","Your account","Sign in to keep your stats and achievements on every phone, and to join leagues."],[".hact [data-act='new'],.hact [data-act='cont']","Start a game","Play on one phone passed round the table, or online with everyone on their own phone."],[".hact [data-act='daily']","Daily challenge","Five new questions every day, the same for everyone. See how you compare."],[".[data-act='joinscr']","Join a game","Got a code from a friend? Tap here to join their game."],[".hbar [data-act='achopen']","Achievements","Your pint, badges and everything you can unlock."],[".hbar [data-act='menu']","Menu","Your stats, game settings, the question bank and where the figures come from."],["details.htp","How to play","The rules and practice rounds are always here if you need them."]];
 let TI=0;
 function tourShow(){let o=document.getElementById("tour");if(!o){o=document.createElement("div");o.id="tour";o.className="tour";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Tour of the app");o.innerHTML=`<div class="ring"></div><div class="tcard" aria-live="polite"></div>`;document.body.appendChild(o)}
  let st=TOUR[TI],el=st&&document.querySelector(st[0]);while(st&&!el){TI++;st=TOUR[TI];el=st&&document.querySelector(st[0])}if(!st){tourEnd();return}
@@ -2946,6 +2946,37 @@ setTimeout(()=>{try{const _ac3=accCard;accCard=function(){if(!ACC.on||ACC.user)r
  ${msg}<button type="submit" class="go" ${b} style="width:100%;margin:4px 0 0;min-height:48px">${up?"Create account":"Sign in"}</button></form>
  <div class="sgl">${up?`<button data-act="sgopen" data-m="in">I already have an account</button>`:`<button data-act="pwforgot">Forgot password?</button><button data-act="accgo" ${b}>Email me a sign-in link</button>`}</div>
  ${up?"":`<div class="mute sgn-note">Signed in with a link before? Tap Forgot password to set one.</div>`}</div></div>`}}catch(e){}},100);
+/* ---------- Home 2: New and Join side by side up top, Daily and Next achievement as two small tiles ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.hpint>svg{width:96px!important}
+.hact2{display:grid;gap:10px;margin:14px 0 6px}
+.hpair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hpair>button{margin:0!important;min-height:60px;width:100%}
+.htiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.htile{margin:0!important;width:100%;display:flex!important;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:12px 14px!important;min-height:84px}
+.htile b{font-size:16px;display:flex;align-items:center;gap:6px}.htile .hs{font-size:13px;opacity:.85;line-height:1.3}
+.htile .hpb{width:100%;height:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden;margin-top:auto}.htile .hpb i{display:block;height:100%;background:#cfa84f}
+.hact2 .nxpop{margin:0!important}
+</style>`)}catch(e){}
+function tidyHome2(){
+ if(S.screen!=="home")return;const app=document.getElementById("app");const act=app&&app.querySelector(".hact");if(!act||act.dataset.h2)return;act.dataset.h2="1";act.classList.add("hact2");
+ const cont=act.querySelector('[data-act="cont"]'),nw=act.querySelector('[data-act="new"]'),daily=act.querySelector('[data-act="daily"]'),nx=act.querySelector(".hnext2"),pop=act.querySelector("#nxpop");
+ const jn=app.querySelector(".hjoin");if(jn)jn.remove();
+ act.innerHTML="";if(cont)act.appendChild(cont);
+ const pair=document.createElement("div");pair.className="hpair";if(nw){nw.className=cont?"ghost":"go";nw.textContent="New game";pair.appendChild(nw)}
+ pair.insertAdjacentHTML("beforeend",`<button class="ghost" data-act="joinscr">Join a game</button>`);act.appendChild(pair);
+ const tiles=document.createElement("div");tiles.className="htiles";
+ if(daily){const d=(typeof dailyDone==="function")?dailyDone():null;daily.className="ghost htile";daily.removeAttribute("style");daily.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("📅","1.2em"))||"📅"}</span> Daily</b><span class="hs">${d?`Done · ${esc(fmt(d.score))} off`:"5 questions, new today"}</span>${d?`<span class="hs" style="opacity:.7">See the leaderboard</span>`:""}`;daily.setAttribute("aria-label",d?`Daily challenge, done today, ${fmt(d.score)} off. See the leaderboard`:"Daily challenge, 5 questions, new today");tiles.appendChild(daily)}
+ if(nx){const lab=nx.getAttribute("aria-label")||"";const m=lab.match(/^Next achievement: (.*?)(?:, (\d+) of (\d+))?$/);const nm=m?m[1]:"",a=m&&m[2]?+m[2]:0,t=m&&m[3]?+m[3]:0;nx.className="ghost htile";nx.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("🏅","1.2em"))||"🏅"}</span> Next up</b><span class="hs">${esc(nm)}${t?` · ${a} of ${t}`:""}</span>${t?`<span class="hpb" aria-hidden="true"><i style="width:${Math.min(100,Math.round(a/t*100))}%"></i></span>`:""}`;tiles.appendChild(nx)}
+ if(tiles.children.length)act.appendChild(tiles);if(pop)act.appendChild(pop);
+ try{if(typeof swapIcons==="function")swapIcons(act)}catch(e){}
+}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyHome2()}catch(e){}return r};tidyHome2()}catch(e){}},101);
+/* Badge tab shows the pint and the badge rings together */
+setTimeout(()=>{try{const _cb=cbody;cbody=function(T0,body){if(T0==="glass")return body;return _cb.apply(this,arguments)}}catch(e){}},1);
+/* No emoji on the Design screen's title */
+function tidyDesTitle(){if(S.screen!=="ach")return;const h=[...document.querySelectorAll("#app h1,#app h2")].find(x=>/^\s*\S*\s*(Design|Achievements)\s*$/.test(x.textContent));if(!h||h.dataset.ne)return;h.dataset.ne="1";h.querySelectorAll(".nic,img,svg").forEach(e=>e.remove());h.textContent=h.textContent.replace(/^[^A-Za-z]+/,"").trim()}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyDesTitle()}catch(e){}return r}}catch(e){}},102);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
