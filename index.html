@@ -2822,7 +2822,7 @@ addEventListener("resize",()=>{if(document.getElementById("tour"))tourShow()});
 A.wtour=()=>{try{welcome1()}catch(e){}UI.sheet="";render();TI=0;setTimeout(tourShow,120)};
 A.tourgo=()=>{UI.sheet=null;if(S.screen!=="home")A.home();else render();TI=0;setTimeout(tourShow,150)};
 /* ---------- Design screen: what you have first, then what's still to unlock ---------- */
-function tidyUnlocks(){if(S.screen!=="ach")return;document.querySelectorAll("#app .bdgrid:not([data-split]),#app .skgrid:not([data-split])").forEach(g=>{const kids=[...g.children];const have=kids.filter(k=>!k.classList.contains("lk")&&!k.disabled),not=kids.filter(k=>k.classList.contains("lk")||k.disabled);g.dataset.split="1";if(!not.length||!have.length)return;const mk=(t,n)=>{const d=document.createElement("div");d.className="mute";d.style.cssText="font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:12px 2px 6px";d.textContent=`${t} (${n})`;return d};const g2=g.cloneNode(false);g2.dataset.split="1";have.forEach(k=>g.appendChild(k));not.forEach(k=>g2.appendChild(k));g.insertAdjacentElement("beforebegin",mk("Yours",have.length));g.insertAdjacentElement("afterend",g2);g2.insertAdjacentElement("beforebegin",mk("Still to unlock",not.length))})}
+function tidyUnlocks(){if(S.screen!=="ach")return;document.querySelectorAll("#app .bdgrid:not([data-split]),#app .skgrid:not([data-split])").forEach(g=>{const kids=[...g.children];const have=kids.filter(k=>!k.classList.contains("lk")&&!k.disabled),not=kids.filter(k=>k.classList.contains("lk")||k.disabled);g.dataset.split="1";if(!not.length||!have.length)return;const mk=(t,n)=>{const d=document.createElement("div");d.className="mute";d.style.cssText="font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:12px 2px 6px";d.textContent=`${t} (${n})`;return d};const g2=g.cloneNode(false);g2.dataset.split="1";have.forEach(k=>g.appendChild(k));not.forEach(k=>g2.appendChild(k));g.insertAdjacentElement("beforebegin",mk("Yours",have.length));const det=document.createElement("details");det.className="ulk";const key=(g.classList.contains("skgrid")?"sk":"bd")+[...document.querySelectorAll("#app .bdgrid,#app .skgrid")].indexOf(g);UI.ulkOpen=UI.ulkOpen||{};if(UI.ulkOpen[key])det.open=true;det.addEventListener("toggle",()=>{UI.ulkOpen[key]=det.open});det.innerHTML=`<summary><span aria-hidden="true">🔒</span> Still to unlock (${not.length})</summary>`;det.appendChild(g2);g.insertAdjacentElement("afterend",det)})}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyUnlocks()}catch(e){}return r}}catch(e){}},96);
 /* ---------- Cleaner Design screen: Badge | Background, fewer words on tiles, seasonal themes folded ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>
@@ -2977,6 +2977,16 @@ setTimeout(()=>{try{const _cb=cbody;cbody=function(T0,body){if(T0==="glass")retu
 /* No emoji on the Design screen's title */
 function tidyDesTitle(){if(S.screen!=="ach")return;const h=[...document.querySelectorAll("#app h1,#app h2")].find(x=>/^\s*\S*\s*(Design|Achievements)\s*$/.test(x.textContent));if(!h||h.dataset.ne)return;h.dataset.ne="1";h.querySelectorAll(".nic,img,svg").forEach(e=>e.remove());h.textContent=h.textContent.replace(/^[^A-Za-z]+/,"").trim()}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyDesTitle()}catch(e){}return r}}catch(e){}},102);
+
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+#app .bdgrid,#app .skgrid{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:100%}
+#app .bdgrid>*,#app .skgrid>*{min-width:0;max-width:100%;overflow:hidden}
+#app .bdgrid small,#app .skgrid small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+details.ulk{margin:12px 0 18px;border:1.5px solid rgba(207,168,79,.35);border-radius:14px;padding:0 10px}
+details.ulk>summary{background:none!important;border:0!important;padding:0!important;margin:0!important;box-shadow:none!important;width:100%;min-height:48px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--gold2);cursor:pointer;list-style:none}
+details.ulk>summary::-webkit-details-marker{display:none}details.ulk>summary::after{content:"▾";margin-left:auto}details.ulk[open]>summary::after{transform:rotate(180deg)}
+details.ulk>.bdgrid,details.ulk>.skgrid{margin-bottom:10px}
+</style>`)}catch(e){}
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
