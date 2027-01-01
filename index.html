@@ -2855,7 +2855,7 @@ details.acd .acin{padding:0 0 12px}
 .hbar .ibtn svg{display:block;margin:0!important;width:24px;height:24px}
 </style>`)}catch(e){}
 function tidyAcct(){if(S.screen!=="acct")return;const app=document.getElementById("app");if(!app||app.dataset.acct==="1"&&app.querySelector("details.acd"))return;
- const mail=app.querySelector("#accmail");if(mail){const c=mail.closest(".card");if(c&&!c.dataset.tidy){c.dataset.tidy="1";const b=c.querySelector("b");if(b)b.textContent="🔐 Sign in";const m=c.querySelector(".mute");if(m)m.textContent="Keep your progress on any phone. We’ll email you a sign-in link.";mail.setAttribute("aria-label","Your email address")}}
+ const mail=app.querySelector("#accmail");if(mail&&!mail.closest(".sgn")){const c=mail.closest(".card");if(c&&!c.dataset.tidy){c.dataset.tidy="1";const b=c.querySelector("b");if(b)b.textContent="🔐 Sign in";const m=c.querySelector(".mute");if(m)m.textContent="Keep your progress on any phone. We’ll email you a sign-in link.";mail.setAttribute("aria-label","Your email address")}}
  const lh=[...app.querySelectorAll("h2")].find(h=>/Leaderboard/.test(h.textContent));const id=app.querySelector("#idsec");
  if(lh&&!app.querySelector("details.lbd")){const det=document.createElement("details");det.className="acd lbd";if(UI.lbOpen)det.open=true;det.addEventListener("toggle",()=>{UI.lbOpen=det.open});det.innerHTML=`<summary><span aria-hidden="true">🏆</span> Daily leaderboard</summary><div class="acin"></div>`;const inn=det.querySelector(".acin");let n=lh.nextElementSibling;lh.replaceWith(det);while(n&&n!==id&&n.id!=="idsec"){const nx=n.nextElementSibling;if(n.tagName==="P"&&/Daily challenge scores/.test(n.textContent)){n.remove()}else inn.appendChild(n);n=nx}}
  if(id&&!id.classList.contains("acd")){id.classList.add("acd");const s=id.querySelector("summary");if(s){s.removeAttribute("style");s.innerHTML=`<span aria-hidden="true">🔑</span> Move to another phone`}const inn=document.createElement("div");inn.className="acin";[...id.children].forEach(ch=>{if(ch.tagName!=="SUMMARY")inn.appendChild(ch)});id.appendChild(inn);const t=inn.querySelector(".card .mute");if(t)t.textContent="Copy this ID, then paste it on your other phone to bring everything with you."}
@@ -2864,6 +2864,24 @@ setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,ar
 
 A.nxtog=()=>{UI.nxOpen=!UI.nxOpen;render()};
 try{document.head.insertAdjacentHTML("beforeend",`<style>.nxpop{text-align:left;margin:10px 0 0!important;border:1.5px solid #cfa84f!important;background:#2a0e12!important}.nxpop[hidden]{display:none!important}</style>`)}catch(e){}
+/* ---------- Sign in as a fold-out: email, password, Sign in / Create account, small links ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.sgn .sgi{width:100%;margin:0 0 8px;min-height:44px;padding:8px 12px;font-size:16px}
+.sgn .sgb{display:flex;gap:8px;margin-top:4px}.sgn .sgb button{flex:1;margin:0;min-height:48px}
+.sgn .sgl{display:flex;justify-content:center;gap:18px;margin-top:10px;flex-wrap:wrap}
+.sgn .sgl button{background:none!important;border:0!important;padding:4px 2px;min-height:40px;width:auto;margin:0;font-size:14px;color:var(--gold2);text-decoration:underline;text-underline-offset:3px}
+.sgn .sgn-note{font-size:12px;text-align:center;margin-top:4px}
+</style>`)}catch(e){}
+A.pwcreate=()=>{pwVals();UI.pwMode="up";UI.sgOpen=true;try{A.pwup()}catch(e){render()}};
+setTimeout(()=>{try{const _ac2=accCard;accCard=function(){if(!ACC.on||ACC.user)return _ac2.apply(this,arguments);const b=ACC.busy?"disabled":"";const up=UI.pwMode==="up";const open=UI.sgOpen||!!ACC.msg;
+ return`<details class="acd sgn"${open?" open":""} ontoggle="UI.sgOpen=this.open"><summary><span aria-hidden="true">🔐</span> Sign in or create an account</summary><div class="acin">
+ <form id="pwform" action="#" method="post" autocomplete="on" onsubmit="event.preventDefault();UI.pwMode='in';A.pwin();return false">
+ <input class="sgi" id="accmail" name="email" type="email" placeholder="Email" aria-label="Email" autocomplete="username email" value="${esc(ACC.mail||"")}">
+ <input class="sgi" id="accpw" name="password" type="password" placeholder="Password${up?" (8+ characters)":""}" aria-label="Password" autocomplete="${up?"new-password":"current-password"}">
+ ${ACC.msg?`<div role="alert" aria-live="assertive" style="font-size:14px;line-height:1.45;margin:0 0 10px;padding:10px 12px;border-radius:10px;${/^❌|didn|Too many|Type |Use at least|Check the/.test(ACC.msg)?"background:#5a1018;border:2px solid #ef5a5a;color:#ffe3e3;font-weight:600":"background:rgba(232,205,130,.16);border:1px solid rgba(232,205,130,.6);color:#f6f2ea"}">${esc(ACC.msg)}</div>`:""}
+ <div class="sgb"><button type="submit" class="go" ${b}>Sign in</button><button type="button" class="ghost" data-act="pwcreate" ${b}>Create account</button></div></form>
+ <div class="sgl"><button data-act="pwforgot">Forgot password?</button><button data-act="accgo" ${b}>Email me a sign-in link</button></div>
+ <div class="mute sgn-note">Signed in with a link before? Tap Forgot password to set one.</div></div></details>`}}catch(e){}},99);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
