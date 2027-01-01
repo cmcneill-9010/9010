@@ -424,7 +424,7 @@ const st=gameStats();y+=30;g.strokeStyle="#5a2a30";g.lineWidth=2;g.beginPath();g
 const fit=(t,w)=>{t=String(t);if(g.measureText(t).width<=w)return t;while(t.length>1&&g.measureText(t+"…").width>w)t=t.slice(0,-1);return t.replace(/[\s,·]+$/,"")+"…"};const line=(lab,txt,sub)=>{g.fillStyle="#c9b79c";g.font="600 30px "+fb;g.fillText(lab,120,y);y+=46;g.fillStyle="#ffffff";g.font="600 38px "+fb;g.fillText(fit(txt,W-240),120,y);y+=42;g.fillStyle="#c9b79c";g.font="400 28px "+fb;g.fillText(fit(sub,W-240),120,y);y+=64};
 const PRI=["Best call","Biggest miss","Wooden spoon","Round king","Comeback","Big Juicy","Steady Eddie","Rollercoaster"],AW=awards().filter(a=>!(JM.length&&a.t==="Big Juicy")).sort((a,b)=>PRI.indexOf(a.t)-PRI.indexOf(b.t));if(AW.length){AW.forEach(a=>{if(y>(JM.length?H-330:H-70))return;g.fillStyle="#c9b79c";g.font="600 26px "+fb;g.fillText(a.e+"  "+a.t.toUpperCase(),120,y);g.fillStyle="#ffffff";g.font="600 34px "+fb;g.fillText(fit(a.n+"  ·  "+a.w,W-240),120,y+40);y+=92})}else{if(st.best)line("BEST CALL",st.best.name+": "+st.best.a+", "+fmt(st.best.p)+"%",fmt(st.best.diff)+" off · "+st.best.q);
 if(st.worst&&st.worst!==st.best)line("WORST MISS",st.worst.name+": "+st.worst.a+", "+fmt(st.worst.p)+"%",fmt(st.worst.diff)+" off · "+st.worst.q);
-const bl=Object.entries(st.bulls);if(bl.length){g.fillStyle="#7fc4ad";g.font="600 32px "+fb;g.fillText("🍺 Big Juicys: "+bl.map(([n,k])=>n+(k>1?" ×"+k:"")).join(", "),120,Math.min(y,H-70))}}
+const bl=Object.entries(st.bulls);if(bl.length){g.fillStyle="#7fc4ad";g.font="600 32px "+fb;g.fillText("Big Juicys: "+bl.map(([n,k])=>n+(k>1?" ×"+k:"")).join(", "),120,Math.min(y,H-70))}}
 juicyPanel(g,W,H,fb,ft,JM);return cv}
 let RECAP="";
 function dlBlob(b,fn){try{const u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=fn;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);return true}catch(e){return false}}
@@ -1834,7 +1834,7 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>.drv .dg{font-size:40px
 function dFinal(){try{const d=dailyDone();if(!d)return;document.querySelectorAll(".drv").forEach(x=>x.remove());const g=[...d.grid],sc=+d.score;
  const word=sc<=10?"Pint-perfect. 🍺":sc<=20?"Sharp work.":sc<=35?"Solid round.":sc<=55?"Room for a refill.":"Tough one today.";
  const el=document.createElement("div");el.className="drv";el.setAttribute("role","dialog");el.setAttribute("aria-label","Today’s result");
- el.innerHTML=`<div class="dq">📅 Daily challenge · ${esc(new Date(d.day+"T12:00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"2-digit"}))}</div><div class="dlab">Today’s mental handicap</div><div class="dp" aria-live="polite">0</div><div class="dg">${g.map(x=>`<span>${x}</span>`).join("")}</div>${(()=>{try{const R=dailyRank(d);return R?`<div class="dcv" style="width:100%;max-width:340px;opacity:0;transition:opacity .5s"><div style="font:700 17px var(--ft);color:var(--gold2);margin-top:6px">🎯 Top ${R.topS}% of the answers on offer</div>${dailyCurve(R)}</div>`:""}catch(e){return""}})()}${dSumRows(d)}<div class="dw">${word}</div><div class="row2"><button class="ghost" data-x="c" style="background:transparent;color:#f6f2ea;border:1px solid rgba(232,205,130,.6)">Done</button><button class="go" data-x="s">📤 Share</button></div><button class="ghost" data-x="r" style="background:transparent;color:#f6f2ea;border:0;text-decoration:underline;margin-top:6px">📋 Review the answers</button>`;
+ el.innerHTML=`<div class="dq">📅 Daily challenge · ${esc(new Date(d.day+"T12:00:00").toLocaleDateString("en-GB",{day:"2-digit",month:"2-digit"}))}</div><div class="dlab">Today’s mental handicap</div><div class="dp" aria-live="polite">0</div><div class="dg">${g.map(x=>`<span>${x}</span>`).join("")}</div>${(()=>{try{const R=dailyRank(d);return R?`<div class="dcv" style="width:100%;max-width:340px;opacity:0;transition:opacity .5s"><div style="font:700 17px var(--ft);color:var(--gold2);margin-top:6px">🎯 Your answers were in the top ${R.topS}% of all possible answers</div>${dailyCurve(R)}</div>`:""}catch(e){return""}})()}${dSumRows(d)}<div class="dw">${word}</div><div class="row2"><button class="ghost" data-x="c" style="background:transparent;color:#f6f2ea;border:1px solid rgba(232,205,130,.6)">Done</button><button class="go" data-x="s">📤 Share</button></div><button class="ghost" data-x="r" style="background:transparent;color:#f6f2ea;border:0;text-decoration:underline;margin-top:6px">📋 Review the answers</button>`;
  document.body.appendChild(el);const P=el.querySelector(".dp"),sp=el.querySelectorAll(".dg span"),bts=el.querySelectorAll("button"),red=matchMedia("(prefers-reduced-motion: reduce)").matches,dur=red?0:1400,t0=performance.now();
  sp.forEach((x,i)=>setTimeout(()=>x.classList.add("on"),red?0:250+i*260));
  const tick=t=>{const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);P.textContent=fmt(Math.round(sc*e*10)/10);if(k<1)requestAnimationFrame(tick);else{P.textContent=fmt(sc);el.querySelector(".dw").classList.add("on");const cv=el.querySelector(".dcv");if(cv)cv.style.opacity=1;const sr=el.querySelector(".dsum");if(sr)sr.style.opacity=1;bts.forEach(b=>b.classList.add("on"));if(sc<=20)try{confetti()}catch(e){}}};requestAnimationFrame(tick);
@@ -2975,7 +2975,7 @@ setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,ar
 /* Badge tab shows the pint and the badge rings together */
 setTimeout(()=>{try{const _cb=cbody;cbody=function(T0,body){if(T0==="glass")return body;return _cb.apply(this,arguments)}}catch(e){}},1);
 /* No emoji on the Design screen's title */
-function tidyDesTitle(){if(S.screen!=="ach")return;const h=[...document.querySelectorAll("#app h1,#app h2")].find(x=>/^\s*\S*\s*(Design|Achievements)\s*$/.test(x.textContent));if(!h||h.dataset.ne)return;h.dataset.ne="1";h.querySelectorAll(".nic,img,svg").forEach(e=>e.remove());h.textContent=h.textContent.replace(/^[^A-Za-z]+/,"").trim()}
+function tidyDesTitle(){if(S.screen!=="ach"&&S.screen!=="daily")return;const h=[...document.querySelectorAll("#app h1,#app h2")].find(x=>/^\s*\S*\s*(Design|Achievements|Daily challenge)\s*$/.test(x.textContent));if(!h||h.dataset.ne)return;h.dataset.ne="1";h.querySelectorAll(".nic,img,svg").forEach(e=>e.remove());h.textContent=h.textContent.replace(/^[^A-Za-z]+/,"").trim()}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyDesTitle()}catch(e){}return r}}catch(e){}},102);
 
 try{document.head.insertAdjacentHTML("beforeend",`<style>
@@ -3025,7 +3025,7 @@ function tidyDaily(){try{if(S.screen!=="daily")return;const d=dailyDone();if(!d)
  let after=null;
  if(leg){const det=mk("🎯","How scoring works",UI.dScoreOpen,"dScoreOpen");det.classList.add("dtidy");leg.replaceWith(det);det.querySelector(".dfin").appendChild(leg);leg.style.textAlign="left";const f=leg.firstChild;if(f&&f.nodeType===3)f.nodeValue=f.nodeValue.replace(/^\s*Points off per question:?\s*/,"Points off per question:");after=det}
  /* spread graph under the score */
- try{const R=dailyRank(d);if(R&&typeof dailyCurve==="function"){const w=document.createElement("div");w.className="dcvh";w.innerHTML=`<div style="font:700 16px var(--ft);color:var(--gold2);text-align:center">🎯 Top ${R.topS}% of the answers on offer</div>${dailyCurve(R)}`;if(after)after.insertAdjacentElement("beforebegin",w)}}catch(e){}
+ try{const R=dailyRank(d);if(R&&typeof dailyCurve==="function"){const w=document.createElement("div");w.className="dcvh";w.innerHTML=`<div style="font:700 16px var(--ft);color:var(--gold2);text-align:center"><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("🎯","1.2em"))||""}</span>Your answers were in the top ${R.topS}% of all possible answers</div>${dailyCurve(R)}<div class="mute" style="font-size:12px;text-align:center;margin-top:2px">Each dot is one of your answers, set against every answer on the lists.</div>`;if(after)after.insertAdjacentElement("beforebegin",w)}}catch(e){}
  /* one leaderboard fold */
  const la=app.querySelector('[data-act="dlgans"]'),lb=[...app.querySelectorAll('[data-act="acctscr"]')].find(b=>/leaderboard/i.test(b.textContent));
  if(la||lb){const det=mk("🏆","Leaderboard",UI.dLbOpen,"dLbOpen");det.classList.add("dtidy");const anchor=lb||la;anchor.insertAdjacentElement("beforebegin",det);const inn=det.querySelector(".dfin");
@@ -3166,6 +3166,29 @@ const I={
 "🥊":f("M10 8c0-3 3-5 7-5h6c6 0 10 5 10 11v6c0 4-3 7-7 7H16l-6-4z",RD)+r(12,27,16,9,CR,2),
 "🛑":f("M14 4h12l10 10v12L26 36H14L4 26V14z",RD),
 "⭐":f("M20 3l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1z",YL),
+"🥁":f("M6 14h28v16a14 5 0 0 1-28 0z",RD)+`<ellipse cx="20" cy="14" rx="14" ry="5" fill="${CR}" ${O}/>`+l("M6 18l7 12 7-12 7 12 7-12")+l("M14 3l5 10M27 3l-5 10",2.4),
+"🟢":c(20,20,13,GN),"🟡":c(20,20,13,YL),"🟠":c(20,20,13,OR),"🔴":c(20,20,13,RD),
+"🙋":c(20,12,6,CR)+f("M9 36c0-9 5-15 11-15s11 6 11 15z",BL)+f("M27 24l5-19 3 1-4 20z",CR),
+"🤖":r(8,10,24,22,GY,5)+c(15,20,3,"#6fb6ff")+c(25,20,3,"#6fb6ff")+l("M15 27h10")+l("M20 10V5")+c(20,4,2,RD)+r(4,17,4,8,GY,1)+r(32,17,4,8,GY,1),
+"🥴":c(20,20,15,YL)+l("M11 17l5 2M24 19l5-3")+l("M12 27c3-2 5 2 8 0s5 2 8 0"),
+"🐧":f("M20 4c-7 0-10 7-10 14v10c0 5 4 8 10 8s10-3 10-8V18c0-7-3-14-10-14z","#2b2b33")+f("M20 12c-4 0-6 5-6 10v5c0 4 3 6 6 6s6-2 6-6v-5c0-5-2-10-6-10z",CR)+c(17,12,1.4,"#fff")+c(23,12,1.4,"#fff")+f("M18 15h4l-2 3z",OR),
+"🐐":f("M12 14c0-5 3-8 8-8s8 3 8 8v8c0 6-4 10-8 10s-8-4-8-10z",CR)+f("M13 9c-3-2-6-2-8 0 3 0 5 1 7 3M27 9c3-2 6-2 8 0-3 0-5 1-7 3",GY)+c(16,17,1.4,"#0f0808")+c(24,17,1.4,"#0f0808")+f("M17 31l3 6 3-6z",CR),
+"🧛":f("M6 36c0-9 6-14 14-14s14 5 14 14z",DK)+f("M6 36l6-14 8 6 8-6 6 14",RD)+c(20,15,9,CR)+f("M11 12l9-6 9 6-9-2z","#0f0808")+c(17,15,1.3,RD)+c(23,15,1.3,RD)+f("M17 19l1 3 1-3M21 19l1 3 1-3","#fff"),
+"🦇":f("M20 14c-2 0-3 2-3 4-4-4-9-5-14-2 4 1 6 4 6 8 3-2 6-1 8 1 1-1 2-2 3-2s2 1 3 2c2-2 5-3 8-1 0-4 2-7 6-8-5-3-10-2-14 2 0-2-1-4-3-4z","#2b2b33")+c(18.5,17,.8,RD)+c(21.5,17,.8,RD),
+"😂":c(20,20,15,YL)+l("M10 15l5 2-5 2M30 15l-5 2 5 2")+f("M11 23h18a9 9 0 0 1-18 0z","#5a1a1a")+f("M6 18c-3 2-3 6 0 7M34 18c3 2 3 6 0 7","#6fb6ff"),
+"🫣":c(20,20,15,YL)+c(24,17,2,"#0f0808")+f("M6 22h13v12H8z",OR)+f("M21 30h13v6H21z",OR),
+"🤡":c(20,21,14,CR)+c(20,23,3.5,RD)+c(14,17,1.8,"#0f0808")+c(26,17,1.8,"#0f0808")+l("M13 28c4 4 10 4 14 0")+c(8,10,5,RD)+c(32,10,5,RD)+c(20,7,4,RD),
+"🤏":f("M14 34V18l-4-5 3-2 5 4V9h3v12",YL)+f("M21 14c4-2 8-2 10 1l-6 3",YL)+l("M21 10v0M27 9l-1 2",2),
+"🤥":c(18,20,14,YL)+c(13,17,1.6,"#0f0808")+c(21,17,1.6,"#0f0808")+f("M20 21h17v3H20z",OR)+l("M12 28h10"),
+"🧂":f("M12 12h16l-2 24H14z",CR)+f("M12 12c0-5 3-8 8-8s8 3 8 8z",GY)+c(18,8,.8,"#0f0808")+c(22,8,.8,"#0f0808"),
+"🙄":c(20,20,15,YL)+c(14,16,4,"#fff")+c(26,16,4,"#fff")+c(14,13.5,1.6,"#0f0808")+c(26,13.5,1.6,"#0f0808")+l("M14 28h12"),
+"🫡":c(20,20,15,YL)+c(14,18,1.6,"#0f0808")+c(24,18,1.6,"#0f0808")+l("M14 27c4 2 8 2 12 0")+f("M22 3l14 8-3 4-13-7z",OR),
+"🙈":c(20,21,14,BR)+f("M11 17c2-5 16-5 18 0v10c-2 5-16 5-18 0z","#e8c8a0")+f("M5 14h13v10H7zM22 14h13l-2 10H22z",BR)+l("M15 29c3 2 7 2 10 0"),
+"👏":f("M10 34l-4-13 3-2 3 5-2-10 3-1 3 9V8h3v14",YL)+f("M22 30l8-14 3 2-3 6 5-5 2 2-10 11z",OR)+l("M30 6l2-3M34 9l3-1M26 5V2",1.6),
+"😱":c(20,20,15,YL)+f("M9 8c-3 4-3 12 0 16M31 8c3 4 3 12 0 16","#6fb6ff")+c(14,16,3,"#fff")+c(26,16,3,"#fff")+f("M20 23c3 0 4 3 4 6s-1 5-4 5-4-2-4-5 1-6 4-6z","#5a1a1a"),
+"🧄":f("M20 6c-2 4-10 8-10 17a10 10 0 0 0 20 0c0-9-8-13-10-17z",CR)+l("M20 14v20M15 18c-1 5-1 11 1 15M25 18c1 5 1 11-1 15")+f("M19 2h2v5h-2z",GN),
+"🧠":f("M12 30c-5 0-8-4-7-8-3-2-2-7 1-8 0-5 5-8 9-6 2-3 8-3 10 0 4-2 9 1 9 6 3 1 4 6 1 8 1 4-2 8-7 8z",PK)+l("M20 8v22M13 15c2 1 3 3 2 5M27 15c-2 1-3 3-2 5M12 24c2 0 4 1 4 3M28 24c-2 0-4 1-4 3"),
+
 "🎤":r(14,3,12,20,GY,6)+l("M9 17a11 11 0 0 0 22 0M20 28v8M14 36h12",2),
 "☀️":c(20,20,7,YL)+l("M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.5 3.5M28.5 28.5L32 32M8 32l3.5-3.5M28.5 11.5L32 8",2.2),
 "📶":r(5,26,6,9,GY,1)+r(14,19,6,16,GY,1)+r(23,12,6,23,GY,1)+r(32,5,4,30,GY,1),
@@ -3174,7 +3197,7 @@ const I={
 Object.keys(I).forEach(k=>{if(I[k]==null)delete I[k]});
 window.NCOL=window.NCOL||{};Object.keys(I).forEach(k=>{const b=k.replace(/\uFE0F/g,"");if(!window.NCOL[b]&&!window.NCOL[k]){window.NCOL[b]=I[k]}});
 /* Character emojis stay as emojis (bots, Dracula mode, reactions); flags too */
-const KEEP=new Set(["🤖","🥴","🐧","🐐","🧛","🦇","😂","🫣","🤡","🤏","🤥","🧂","🙄","🫡","🙈","👏","😱","🙋","🧄","🟢","🟡","🟠","🔴"]);
+const KEEP=new Set([]);
 const RX=/(\p{Extended_Pictographic}\uFE0F?)/gu;
 const SKIP="INPUT,TEXTAREA,SCRIPT,STYLE,SVG,svg,OPTION,SELECT,TITLE,CODE,PRE";
 function pass(root){try{if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest(SKIP.split(",").map(x=>x.toLowerCase()).join(",")+",.keepemo,[contenteditable],.dg,.dgrid"))return NodeFilter.FILTER_REJECT;RX.lastIndex=0;return RX.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});const L=[];let n;while(n=w.nextNode())L.push(n);
@@ -3183,6 +3206,11 @@ window.iconPass=pass;
 let q=0;const run=()=>{q=0;pass(document.body)};const mo=new MutationObserver(()=>{if(!q)q=requestAnimationFrame(run)});
 const start=()=>{run();mo.observe(document.body,{childList:true,subtree:true,characterData:true})};if(document.body)start();else document.addEventListener("DOMContentLoaded",start);
 })();
+/* Local games with real people (no robots, not the daily) earn multiplayer trophies too; prestige still doesn't need them */
+setTimeout(()=>{try{const _vf=viewFinal;viewFinal=function(){const r=_vf.apply(this,arguments);try{if(!(typeof roomOn==="function"&&roomOn())){const h=trophFinal();if(h&&Array.isArray(r)&&typeof r[0]==="string"&&!r[0].includes("Trophies this game"))r[0]+=h}}catch(e){}return r}}catch(e){}},107);
+
+/* 🧠 uses the game icon too */
+(function(){const _n=window.NCOLI;window.NCOLI=function(e,sz){const k=String(e||"").replace(/\uFE0F/g,"");if(k==="🧠"&&window.NCOL["🧠"])return`<svg viewBox="0 0 40 40" width="${sz||"1.3em"}" height="${sz||"1.3em"}" aria-hidden="true" style="vertical-align:-.28em;margin-right:.3em">${window.NCOL["🧠"]}</svg>`;return _n(e,sz)}})();
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
