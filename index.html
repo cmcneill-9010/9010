@@ -2886,7 +2886,8 @@ setTimeout(()=>{try{const _ac2=accCard;accCard=function(){if(!ACC.on||ACC.user)r
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 .pkrow{display:flex;align-items:center;gap:10px;margin:0 0 12px}
 .pkrow h2{flex:1;min-width:0;margin:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pkrow .tpbtn{width:auto;flex:0 1 auto;max-width:58%;min-height:40px;padding:6px 12px;gap:6px;font-size:14px;border-width:1.5px;border-radius:999px}
+.pkrow .pkown{flex:0 0 40px;width:40px;height:40px;min-height:40px;padding:0;margin:0;border-radius:50%;border:1.5px solid #cfa84f;background:#2a0e12;color:var(--gold2);display:inline-flex;align-items:center;justify-content:center}.pkrow .pkown svg{width:20px;height:20px}.pkrow .pkown[aria-pressed="true"]{background:#cfa84f;color:#2a0e12}
+.pkrow .tpbtn{width:auto;flex:0 1 auto;max-width:50%;min-height:40px;padding:6px 12px;gap:6px;font-size:14px;border-width:1.5px;border-radius:999px}
 .pkrow .tpbtn .te{font-size:17px}.pkrow .tpbtn .tl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.pkrow .tpbtn .tc{display:none}.pkrow .tpbtn .car{font-size:12px;margin-left:2px}
 .tpk.tpk2{margin:0 0 12px}.tpk.tpk2:empty{display:none}
 body:not(.ownm) #own.ownh{display:none}
@@ -2908,12 +2909,14 @@ function tidyPick2(){
  const tpk=app.querySelector(".tpk");const h2=tpk&&[...app.querySelectorAll("h2")].find(h=>/picks/.test(h.textContent));
  if(tpk&&h2&&!app.querySelector(".pkrow")){const row=document.createElement("div");row.className="pkrow";h2.replaceWith(row);row.appendChild(h2);const btn=tpk.querySelector(".tpbtn");
   if(btn){if(UI.ownMode){const te=btn.querySelector(".te"),tl=btn.querySelector(".tl");if(te)te.textContent="✏️";if(tl)tl.textContent="Your own"}else{const tl=btn.querySelector(".tl");if(tl)tl.textContent=tl.textContent.replace(" (Claude checks)","")}btn.setAttribute("aria-label","Topic: "+(btn.querySelector(".tl")||{}).textContent+". Change topic");row.appendChild(btn)}
+  {const pe=document.createElement("button");pe.className="pkown";pe.dataset.act="owntog";pe.setAttribute("aria-label","Write your own question");pe.setAttribute("aria-pressed",UI.ownMode?"true":"false");pe.title="Write your own question";pe.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>`;row.insertBefore(pe,row.querySelector(".tpbtn"))}
   tpk.classList.add("tpk2");row.insertAdjacentElement("afterend",tpk);
   const sp=tpk.previousElementSibling&&tpk.previousElementSibling.previousElementSibling;[...app.children].forEach(c=>{if(c.tagName==="DIV"&&!c.className&&c.getAttribute("style")==="height:12px"&&!c.children.length)c.remove()});
   const g=tpk.querySelector(".tpg");if(g&&!g.querySelector('[data-act="ownpick"]')){g.insertAdjacentHTML("afterbegin",`<div class="tsec">Your own</div><button class="tpt" data-act="ownpick" aria-pressed="${UI.ownMode?"true":"false"}"><span class="te" aria-hidden="true">✏️</span><span>Write your own<small>Make one up</small></span></button>${g.firstElementChild&&g.firstElementChild.classList.contains("tsec")?"":`<div class="tsec">Mixes</div>`}`);if(UI.ownMode)g.querySelectorAll('[data-act="tpset"]').forEach(b=>b.setAttribute("aria-pressed","false"))}}
  const own=document.getElementById("own");if(own){own.classList.add("ownh");if(UI.ownMode){own.open=true;const anchor=app.querySelector(".tpk2")||app.querySelector(".pkrow");if(anchor&&own.previousElementSibling!==anchor)anchor.insertAdjacentElement("afterend",own)}}
 }
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyPick2()}catch(e){}return r};tidyPick2()}catch(e){}},98);
+A.owntog=()=>{if(UI.ownMode){UI.ownMode=false;render()}else A.ownpick()};
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
