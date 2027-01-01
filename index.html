@@ -2737,6 +2737,7 @@ function tidyMenus(){
  if(sh&&sh.querySelector(".mnu")&&!sh.dataset.tidy){sh.dataset.tidy="1";
   ["reset","joinscr","league","haptog","about","tut","cheats"].forEach(a=>{const b=sh.querySelector(`.mrow[data-act="${a}"]`);if(b)b.remove()});
   sh.querySelectorAll(".mgrp").forEach(g=>{if(!g.querySelector(".mrow")){const l=g.previousElementSibling;if(l&&l.classList.contains("mlab"))l.remove();g.remove()}});
+  const st=sh.querySelector('.mrow[data-act="statscr"]');if(st&&!sh.querySelector('.mrow[data-act="achopen"]')){st.insertAdjacentHTML('beforebegin',`<button class="mrow" data-act="achopen"><span class="mic bm" aria-hidden="true">🏅</span><span>Achievements</span></button>`)}
   const gs=sh.querySelector('.mrow[data-act="gamesheet"] span:last-child');if(gs)gs.textContent="Game settings";
   const bk=sh.querySelector('.mrow[data-act="bankscr"]');if(bk){bk.dataset.act="qsrc";const t=bk.querySelector("span:last-child");if(t)t.textContent="Questions and sources"}
   const lab=[...sh.querySelectorAll(".mlab")].find(x=>/Settings/.test(x.textContent));if(lab)lab.textContent="Settings"}
@@ -2750,6 +2751,43 @@ function tidyMenus(){
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyMenus()}catch(e){}return r}}catch(e){}},85);
 /* menu buttons always close the menu first */
 setTimeout(()=>{try{["bankscr","about","league","tut","cheats","statscr","acctscr","achscr","home"].forEach(n=>{const f=A[n];if(typeof f!=="function"||f._cl)return;const w=function(){if(UI.sheet==="qsrc"||UI.sheet==="menu")UI.sheet=null;return f.apply(this,arguments)};w._cl=1;A[n]=w})}catch(e){}},90);
+/* ---------- Tidier home: icon bar, smaller pint, clear main actions, How to play folded ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+body.hmt #dock{display:none!important}
+.hbar{display:flex;justify-content:flex-end;gap:10px;margin:0 0 4px}
+.hbar .ibtn{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;margin:0;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(207,168,79,.55);background:#4a1219;color:#f2e8d1;font-size:22px}
+.hbar .ibtn svg{width:24px;height:24px}
+.hpint{display:block;margin:0 auto;background:none;border:0;padding:0;width:auto;min-height:0;cursor:pointer}
+.hpint>svg{width:118px!important;height:auto!important}
+.hero .logo{font-size:clamp(38px,12vw,52px)!important;margin-top:2px!important}
+.hnext{display:block;margin:10px auto 0;background:none;border:0;min-height:40px;padding:4px 10px;color:var(--gold2);font-size:14px;font-weight:600;width:auto;text-decoration:underline;text-underline-offset:3px}
+.hact{display:grid;gap:10px;margin:14px 0 6px}.hact button{margin:0;min-height:56px;width:100%}
+.hact .go{font-size:20px}.hact .sub{display:block;font-size:13px;font-weight:500;opacity:.85;margin-top:2px}
+.hjoin{display:block;margin:4px auto 0;background:none;border:0;color:var(--gold2);font-weight:700;min-height:44px;width:auto;text-decoration:underline;text-underline-offset:3px;font-size:15px}
+details.htp{margin:14px 0;border:1.5px solid rgba(207,168,79,.45);border-radius:16px;padding:0 14px;background:rgba(0,0,0,.15)}
+details.htp>summary{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;color:inherit;min-height:52px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;cursor:pointer;list-style:none}
+details.htp>summary::-webkit-details-marker{display:none}details.htp>summary::after{content:"▾";margin-left:auto;transition:transform .2s}details.htp[open]>summary::after{transform:rotate(180deg)}
+details.htp .htpin{padding:0 0 14px}details.htp .htpin>h2{font-size:18px;margin:12px 0 8px}
+</style>`)}catch(e){}
+A.achopen=()=>{try{UI.sheet=null;A.achscr();setTimeout(()=>{try{const b=document.querySelector('[data-act="ctab"][data-k="ach"]');if(b)b.click()}catch(e){}},30)}catch(e){}};
+function tidyHome(){
+ document.body.classList.toggle("hmt",S.screen==="home");
+ if(S.screen!=="home")return;const app=document.getElementById("app");if(!app||app.dataset.ht===String(UI._hr))return;
+ const hero=app.querySelector(".hero");if(!hero||hero.querySelector(".hbar"))return;
+ const top=hero.firstElementChild;const menuSvg=(top.querySelector('[data-act="menu"] .nic')||{}).innerHTML||"☰";
+ const bar=document.createElement("div");bar.className="hbar";bar.innerHTML=`<button class="ibtn" data-act="achopen" aria-label="Achievements" title="Achievements"><span aria-hidden="true">🏅</span></button><button class="ibtn" data-act="menu" aria-label="Menu" title="Menu">${menuSvg}</button>`;top.replaceWith(bar);
+ hero.querySelectorAll('button[data-act="menu"][style*="display:none"]').forEach(b=>b.remove());
+ const pint=[...hero.children].find(e=>e.tagName&&e.tagName.toLowerCase()==="svg");if(pint){const b=document.createElement("button");b.className="hpint";b.dataset.act="achopen";b.setAttribute("aria-label","Your pint and achievements");pint.replaceWith(b);b.appendChild(pint)}
+ const nx=app.querySelector(".card.nxu");if(nx){const it=nx.querySelector('div[style*="margin-top:8px"]');if(it){const nm=(it.querySelector("span")||{}).textContent||"";const pr=(it.querySelectorAll("span")[1]||{}).textContent||"";const b=document.createElement("button");b.className="hnext";b.dataset.act="achopen";b.textContent=`Next achievement: ${nm}${pr?`, ${pr.replace("/"," of ")}`:""}`;hero.appendChild(b)}nx.remove()}
+ const dk=document.getElementById("dock");const hasCont=!!(dk&&dk.querySelector('[data-act="cont"]'));const gon=[...app.querySelectorAll(".card")].find(c=>/Game on/.test(c.textContent));const gsub=gon?(gon.querySelector(".mute")||{}).textContent||"":"";if(gon)gon.remove();
+ const daily=app.querySelector('[data-act="daily"]');const act=document.createElement("div");act.className="hact";
+ act.innerHTML=(hasCont?`<button class="go" data-act="cont">Continue game<span class="sub">${esc(gsub)}</span></button><button class="ghost" data-act="new">New game</button>`:`<button class="go" data-act="new">New game</button>`);
+ hero.insertAdjacentElement("afterend",act);if(daily)act.appendChild(daily);
+ const jn=document.createElement("button");jn.className="hjoin";jn.dataset.act="joinscr";jn.textContent="Join a game with a code";act.insertAdjacentElement("afterend",jn);
+ const trow=app.querySelector('[data-act="tuthide"]');if(trow&&trow.parentElement)trow.parentElement.remove();
+ const paper=app.querySelector(".paper");if(paper){const det=document.createElement("details");det.className="htp";let seen=false;try{seen=!!localStorage.getItem(K+"-htpseen")||((typeof ST!=="undefined"&&ST.games)>0)}catch(e){}if(!seen)det.open=true;det.innerHTML=`<summary><span aria-hidden="true">🎓</span> How to play</summary><div class="htpin"><button class="ghost" data-act="tut" style="width:100%;margin:6px 0 10px;min-height:48px">Try 3 practice rounds</button></div>`;const inn=det.querySelector(".htpin");paper.insertAdjacentElement("beforebegin",det);let n=paper;while(n){const nx2=n.nextElementSibling;const stop=/Lowest total wins/.test(n.textContent||"");inn.appendChild(n);if(stop)break;n=nx2;if(n&&/©/.test(n.textContent||""))break}}
+}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyHome()}catch(e){}return r};["new","cont","daily"].forEach(n=>{const f=A[n];if(typeof f!=="function")return;A[n]=function(){try{localStorage.setItem(K+"-htpseen","1")}catch(e){}return f.apply(this,arguments)}});tidyHome()}catch(e){}},95);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
