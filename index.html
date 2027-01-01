@@ -3031,6 +3031,7 @@ function tidyDaily(){try{if(S.screen!=="daily")return;const d=dailyDone();if(!d)
  if(la||lb){const det=mk("🏆","Leaderboard",UI.dLbOpen,"dLbOpen");det.classList.add("dtidy");const anchor=lb||la;anchor.insertAdjacentElement("beforebegin",det);const inn=det.querySelector(".dfin");
   try{if(typeof boardBlock==="function"){const t=document.createElement("div");t.innerHTML=boardBlock(d);const h=t.querySelector("h2");if(h)h.remove();inn.appendChild(t)}}catch(e){}
   if(la){la.innerHTML=`${esc(la.textContent.replace(/^\s*\S+\s+/,"").trim())}`;la.className="ghost";la.style.cssText="width:100%;margin:10px 0 0";if(UI.dtab==="lg"&&dLeague())inn.appendChild(la);else la.remove()}
+  try{if(UI.dtab==="lg"&&dLeague()){const cards=[...inn.querySelectorAll(".card")];const bc=cards[cards.length-1];if(bc){[...bc.children].filter(r=>/\d/.test(r.textContent)).forEach(r=>{r.style.cursor="pointer";r.setAttribute("role","button");r.setAttribute("tabindex","0");r.setAttribute("aria-label","See "+r.textContent.trim().replace(/\s+/g," ")+": their answers");r.addEventListener("click",()=>{try{A.dlgans()}catch(e){}})});bc.insertAdjacentHTML("afterend",`<div class="mute" style="font-size:12px;text-align:center;margin-top:6px">Tap a name to see their answers</div>`)}}}catch(e){}
   if(lb)lb.remove();
   if(!det.parentElement.closest(".card")){}}
  if(!app.querySelector(".dtidy")){const m=document.createElement("i");m.className="dtidy";m.hidden=true;app.appendChild(m)}
