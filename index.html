@@ -3378,11 +3378,6 @@ setTimeout(()=>{try{const _sc=A.score;A.score=async function(){const c0=S.cur;tr
 /* ---------- Not-counted notes in Info ---------- */
 setTimeout(()=>{try{const _c=ctxOf;ctxOf=function(c){let r=[];try{r=_c.apply(this,arguments)||[]}catch(e){r=[]}try{const q=c&&(c.did&&DIX[c.did]||(c.id&&DIX[c.id]));if(q&&q.nc&&!r.includes(q.nc))r=r.concat([q.nc])}catch(e){}return r}}catch(e){}},1400);
 
-/* ---------- New logo: the pint is the 1, the gold ring is the 0 ---------- */
-const LOGO10=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="82 100 374 312" width=".89em" height=".74em" aria-hidden="true" style="vertical-align:0"><g transform="translate(256 256) scale(1.0) translate(-256 -256)"> <defs><linearGradient id="lgd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d98f"/><stop offset="1" stop-color="#c99a3e"/></linearGradient> <linearGradient id="llq" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a0d0a"/><stop offset=".55" stop-color="#2a140f"/><stop offset="1" stop-color="#120806"/></linearGradient></defs> <path d="M92 112H242L226 376Q224 402 198 402H136Q110 402 108 376Z" fill="url(#llq)"/> <path d="M98 120H236L234 150H100Z" fill="#f3ead7"/> <path d="M92 112H242L226 376Q224 402 198 402H136Q110 402 108 376Z" fill="none" stroke="url(#lgd)" stroke-width="12" stroke-linejoin="round"/> <path d="M124 176L130 350" stroke="#ffffff" stroke-opacity=".10" stroke-width="10" stroke-linecap="round"/> <ellipse cx="354" cy="257" rx="74" ry="133" fill="none" stroke="url(#lgd)" stroke-width="40"/> </g></svg>`;
-(function(){const st=document.createElement("style");st.textContent=`.logo i.l10{font-style:normal;display:inline-block;margin-left:.06em!important}.logo i.l10 svg{display:inline-block}`;document.head.appendChild(st);
-const run=()=>{try{document.querySelectorAll(".logo i:not(.l10)").forEach(i=>{if(i.textContent.trim()!=="10")return;i.className="l10";i.setAttribute("role","img");i.setAttribute("aria-label","10");i.innerHTML=LOGO10})}catch(e){}};
-try{new MutationObserver(run).observe(document.documentElement,{childList:true,subtree:true})}catch(e){}setTimeout(run,0)})();
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
