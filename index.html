@@ -3008,8 +3008,8 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>
 .pkrow.pk2 h2{display:none}.pkrow.pk2 .tpbtn{flex:1 1 auto;max-width:none}
 </style>`)}catch(e){}
 function tidyPick3(){if(S.screen!=="round")return;const row=document.querySelector("#app .pkrow:not(.pk2)");if(!row)return;const h2=row.querySelector("h2");if(!h2)return;const m=h2.textContent.trim().match(/^(.*)\s+picks$/);if(!m)return;const nm=m[1];row.classList.add("pk2");
- const hd=document.createElement("div");hd.className="pkhd";const EM=/[\p{Extended_Pictographic}\uFE0F\u200D]/gu;const clean=nm.replace(EM,"").replace(/\s+/g," ").trim()||nm;const wd=clean.split(" ").filter(w=>/[\p{L}\p{N}]/u.test(w)).map(w=>w.match(/[\p{L}\p{N}]/u)[0].toUpperCase());const ini=(wd.length>1?wd[0]+wd[wd.length-1]:wd[0]||"?");
- hd.innerHTML=`<div class="pkav${ini.length>1?" pk22":""}" aria-hidden="true">${esc(ini)}</div><div style="flex:1"><div class="pknm">${esc(clean)}</div><div class="pksub">picks the question</div></div>`;hd.setAttribute("role","heading");hd.setAttribute("aria-level","2");hd.setAttribute("aria-label",`${clean} picks the question`);row.insertAdjacentElement("beforebegin",hd);
+ const hd=document.createElement("div");hd.className="pkhd";const EM=/[\p{Extended_Pictographic}\uFE0F\u200D]/gu;const clean=nm.replace(EM,"").replace(/\s+/g," ").trim()||nm;const bp=S.cur&&S.cur.botPick;const wd=clean.split(" ").filter(w=>/[\p{L}\p{N}]/u.test(w)).map(w=>w.match(/[\p{L}\p{N}]/u)[0].toUpperCase());const ini=(wd.length>1?wd[0]+wd[wd.length-1]:wd[0]||"?");
+ hd.innerHTML=`<div class="pkav${ini.length>1?" pk22":""}" aria-hidden="true">${esc(ini)}</div><div style="flex:1"><div class="pknm">${esc(clean)}</div><div class="pksub">${bp?"picked the category. You choose the question.":"picks the question"}</div></div>`;hd.setAttribute("role","heading");hd.setAttribute("aria-level","2");hd.setAttribute("aria-label",bp?`${clean} picked ${bp.cat}. You choose the question.`:`${clean} picks the question`);row.insertAdjacentElement("beforebegin",hd);
  /* shrink a long name until it fits: one line if it can, two at most, never cut short */
  const el=hd.querySelector(".pknm");let z=36;el.style.fontSize=z+"px";while(z>24&&el.scrollWidth>el.clientWidth+1){z-=2;el.style.fontSize=z+"px"}if(el.scrollWidth>el.clientWidth+1)el.classList.add("pk2l")}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyPick3()}catch(e){}return r};tidyPick3()}catch(e){}},103);
@@ -3586,6 +3586,15 @@ function endBtn(){if(S.screen!=="round"||S.daily||S.tut)return;const app=documen
  const sb=app.querySelector(".steps,.stepbar,.sbar")||(app.querySelector(".top")||{}).nextElementSibling;if(sb)sb.insertAdjacentHTML("afterend",`<div class="endr"><div class="lab">Round ${S.rounds.length+1}${S.limit?" of "+S.limit:""}</div>${b}</div>`)}
 setTimeout(()=>{try{botPickNote=function(){return""};const _tt=tutTip;tutTip=function(k){return k==="pick"?"":_tt.apply(this,arguments)};
  const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{endBtn()}catch(e){}return r};render()}catch(e){console.log("endg",e)}},104);
+
+/* ---------- Computer player's turn: they set the category, the people at the table choose the question from it ---------- */
+document.head.insertAdjacentHTML("beforeend",`<style>.pkrow.botcat .pkown,.pkrow.botcat .car{display:none!important}.pkrow.botcat .tpbtn{pointer-events:none;border-color:var(--line)!important;background:none!important}</style>`);
+setTimeout(()=>{try{const bp=()=>S.screen==="round"&&S.cur&&S.cur.step==="pick"&&!UI.hard&&S.cur.botPick||null;
+ ["tptog","owntog","ownpick"].forEach(k=>{const f=A[k];if(f)A[k]=function(){if(bp())return;return f.apply(this,arguments)}});
+ const _nr=newRound;newRound=function(){UI.qhist=[];UI.qfwd=[];return _nr.apply(this,arguments)}; /* Previous never goes back past this round */
+ const _rn=render;render=function(){try{const c=S.cur;if(S.screen==="round"&&c&&c.step==="pick"&&!UI.hard&&!c.botPick&&!(c.w&&c.w.stage&&c.w.stage!=="idea"&&c.w.stage!=="locked")&&isBot(S.players[order()[0]]||"")){botPickFor(c);if(c.botPick)save()}}catch(e){}
+  const p=bp();if(p){const w="@"+p.cat;UI.tpOpen=false;UI.ownMode=false;if(UI.cat!==w){if(S.botPrevCat==null)S.botPrevCat=UI.cat||"";UI.cat=w;try{setCand()}catch(e){}}}
+  const r=_rn.apply(this,arguments);if(p){const row=document.querySelector("#app .pkrow");if(row&&!row.classList.contains("botcat")){row.classList.add("botcat");const b=row.querySelector(".tpbtn");if(b){b.tabIndex=-1;b.removeAttribute("aria-expanded");b.setAttribute("aria-disabled","true")}}}return r};render()}catch(e){console.log("botcat",e)}},106);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
