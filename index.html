@@ -2695,7 +2695,7 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>
 .qflag svg{width:20px;height:20px}.qp .q{padding-right:44px}
 .qnav{display:flex;gap:10px;margin-top:12px}.qnav button{flex:1;margin:0;min-height:48px;font-weight:700}
 .qnav button[disabled]{opacity:.4}
-.tpk{margin:0 0 12px}.tpbtn{width:100%;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;border-radius:14px;border:2px solid #cfa84f;background:#2a0e12;color:#f2e8d1;font-weight:700;text-align:left;margin:0}
+.tpk{margin:0 0 12px}.tpbtn{width:100%;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;border-radius:14px;border:2px solid #cfa84f;background:var(--btn);color:#f2e8d1;font-weight:700;text-align:left;margin:0}
 .tpbtn .te{font-size:22px}.tpbtn .tl{flex:1}.tpbtn .tc{font-size:13px;opacity:.75;font-weight:600}.tpbtn .car{transition:transform .2s}.tpbtn[aria-expanded="true"] .car{transform:rotate(180deg)}
 .tpg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.tpg .tsec{grid-column:1/-1;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:6px 2px 0}
 .tpt{display:flex;align-items:center;gap:8px;min-height:52px;padding:8px 10px;border-radius:12px;border:1.5px solid rgba(207,168,79,.5);background:rgba(207,168,79,.08);color:inherit;text-align:left;font-size:14px;font-weight:600;margin:0;line-height:1.2}
@@ -2755,7 +2755,7 @@ setTimeout(()=>{try{["bankscr","about","league","tut","cheats","statscr","acctsc
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 body.hmt #dock{display:none!important}
 .hbar{display:flex;gap:10px;margin:0 0 4px;align-items:center}
-.hbar .ibtn{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;margin:0;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(207,168,79,.55);background:#4a1219;color:#f2e8d1;font-size:22px}
+.hbar .ibtn{width:48px;height:48px;min-height:48px;border-radius:50%;padding:0;margin:0;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(207,168,79,.55);background:var(--btn);color:#f2e8d1;font-size:22px}
 .hbar .ibtn svg{width:24px;height:24px}
 .hpint{display:block;margin:0 auto;background:none;border:0;padding:0;width:auto;min-height:0;cursor:pointer}
 .hpint>svg{width:118px!important;height:auto!important}
@@ -2797,7 +2797,7 @@ try{document.head.insertAdjacentHTML("beforeend",`<style>
 .wsh .wex b{color:var(--gold2)}
 .tour{position:fixed;inset:0;z-index:400;pointer-events:none}
 .tour .ring{position:fixed;border-radius:16px;box-shadow:0 0 0 3px #cfa84f,0 0 0 9999px rgba(8,4,6,.78);transition:all .25s ease;pointer-events:none}
-.tour .tcard{position:fixed;left:16px;right:16px;max-width:520px;margin:0 auto;background:#2a0e12;border:2px solid #cfa84f;border-radius:18px;padding:16px;color:#f2e8d1;pointer-events:auto;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.tour .tcard{position:fixed;left:16px;right:16px;max-width:520px;margin:0 auto;background:var(--btn);border:2px solid #cfa84f;border-radius:18px;padding:16px;color:#f2e8d1;pointer-events:auto;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .tour .tcard h3{margin:0 0 6px;font-size:18px}.tour .tcard p{margin:0 0 12px;font-size:15px;line-height:1.45}
 .tour .trow{display:flex;gap:8px;align-items:center}.tour .trow button{margin:0;min-height:48px;flex:1}.tour .tdots{font-size:13px;opacity:.75;flex:0 0 auto;padding:0 4px}
 @media (prefers-reduced-motion:reduce){.tour .ring{transition:none}}
@@ -2831,7 +2831,7 @@ body.dsn .bdt .tpr,body.dsn .skt .tpr{display:block!important;font-size:12px;opa
 .swrow{display:flex!important;width:100%;align-items:center;justify-content:space-between;gap:10px;min-height:52px;margin:0 0 8px}
 .sw{width:50px;height:30px;border-radius:15px;background:rgba(255,255,255,.18);position:relative;flex:0 0 auto;transition:background .2s}
 .sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#f2e8d1;transition:left .2s}
-.sw.on{background:#cfa84f}.sw.on::after{left:23px;background:#2a0e12}
+.sw.on{background:#cfa84f}.sw.on::after{left:23px;background:var(--btn)}
 details.seas{margin:0 0 14px;border:1.5px solid rgba(207,168,79,.4);border-radius:14px;padding:0 12px}
 details.seas>summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer;list-style:none;background:none!important;border:0!important;padding:0!important;margin:0!important;color:inherit}
 details.seas>summary::-webkit-details-marker{display:none}details.seas>summary::after{content:"▾";margin-left:auto}details.seas[open]>summary::after{transform:rotate(180deg)}
@@ -2863,7 +2863,7 @@ function tidyAcct(){if(S.screen!=="acct")return;const app=document.getElementByI
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{const a=document.getElementById("app");if(a)a.dataset.acct="";tidyAcct()}catch(e){}return r}}catch(e){}},98);
 
 A.nxtog=()=>{UI.nxOpen=!UI.nxOpen;render()};
-try{document.head.insertAdjacentHTML("beforeend",`<style>.nxpop{text-align:left;margin:10px 0 0!important;border:1.5px solid #cfa84f!important;background:#2a0e12!important}.nxpop[hidden]{display:none!important}</style>`)}catch(e){}
+try{document.head.insertAdjacentHTML("beforeend",`<style>.nxpop{text-align:left;margin:10px 0 0!important;border:1.5px solid #cfa84f!important;background:var(--btn)!important}.nxpop[hidden]{display:none!important}</style>`)}catch(e){}
 /* ---------- Sign in as a fold-out: email, password, Sign in / Create account, small links ---------- */
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 .sgn .sgi{width:100%;margin:0 0 8px;min-height:44px;padding:8px 12px;font-size:16px}
@@ -2886,7 +2886,7 @@ setTimeout(()=>{try{const _ac2=accCard;accCard=function(){if(!ACC.on||ACC.user)r
 try{document.head.insertAdjacentHTML("beforeend",`<style>
 .pkrow{display:flex;align-items:center;gap:10px;margin:0 0 12px}
 .pkrow h2{flex:1;min-width:0;margin:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.pkrow .pkown{flex:0 0 40px;width:40px;height:40px;min-height:40px;padding:0;margin:0;border-radius:50%;border:1.5px solid #cfa84f;background:#2a0e12;color:var(--gold2);display:inline-flex;align-items:center;justify-content:center}.pkrow .pkown svg{width:20px;height:20px}.pkrow .pkown[aria-pressed="true"]{background:#cfa84f;color:#2a0e12}
+.pkrow .pkown{flex:0 0 40px;width:40px;height:40px;min-height:40px;padding:0;margin:0;border-radius:50%;border:1.5px solid #cfa84f;background:var(--btn);color:var(--gold2);display:inline-flex;align-items:center;justify-content:center}.pkrow .pkown svg{width:20px;height:20px}.pkrow .pkown[aria-pressed="true"]{background:#cfa84f;color:#2a0e12}
 .pkrow .tpbtn{width:auto;flex:0 1 auto;max-width:50%;min-height:40px;padding:6px 12px;gap:6px;font-size:14px;border-width:1.5px;border-radius:999px}
 .pkrow .tpbtn .te{font-size:17px}.pkrow .tpbtn .tl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.pkrow .tpbtn .tc{display:none}.pkrow .tpbtn .car{font-size:12px;margin-left:2px}
 .tpk.tpk2{margin:0 0 12px}.tpk.tpk2:empty{display:none}
@@ -3036,6 +3036,26 @@ function tidyDaily(){try{if(S.screen!=="daily")return;const d=dailyDone();if(!d)
  if(!app.querySelector(".dtidy")){const m=document.createElement("i");m.className="dtidy";m.hidden=true;app.appendChild(m)}
 }catch(e){}}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyDaily()}catch(e){}return r}}catch(e){}},104);
+/* ---------- Seasonal themes: one card, switch + today's theme + a row of round swatches (no fold-out) ---------- */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.seabox{border:1.5px solid rgba(207,168,79,.4);border-radius:16px;padding:6px 12px 12px;margin:0 0 14px}
+.seabox .swrow{background:none!important;border:0!important;padding:0!important;margin:0!important;min-height:52px}
+.seabox .swrow>span:first-child{text-align:left;flex:1}.seabox .swrow .sst{display:block;font-size:13px;font-weight:400;opacity:.8;margin-top:2px}
+.seastrip{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 4px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.seastrip .skt{flex:0 0 76px;width:76px;min-height:0!important;height:auto!important;background:none!important;border:0!important;padding:0!important;margin:0!important;display:flex!important;flex-direction:column;align-items:center;gap:6px;scroll-snap-align:start;box-shadow:none!important}
+.seastrip .skt .ssw{width:56px;height:56px;border-radius:50%;border:2px solid rgba(255,255,255,.25);display:block}
+.seastrip .skt.on .ssw,.seastrip .skt[aria-pressed="true"] .ssw{border:3px solid #cfa84f;box-shadow:0 0 0 3px rgba(207,168,79,.3)}
+.seastrip .skt>span:not(.ssw):not(.tpr){font-size:12px;line-height:1.2;text-align:center;white-space:normal;text-shadow:none!important}
+.seastrip .skt .tpr{display:none!important}
+.seabox .snote{font-size:12px;opacity:.75;margin-top:6px}
+</style>`)}catch(e){}
+function tidySeas(){try{if(S.screen!=="ach")return;const det=document.querySelector("#app details.seas");const st=document.querySelector('#app [data-act="seastog"]');if(!det||!st||det.parentElement.classList.contains("seabox"))return;
+ const box=document.createElement("div");box.className="seabox";st.insertAdjacentElement("beforebegin",box);box.appendChild(st);
+ const tiles=[...det.querySelectorAll(".skt")];const strip=document.createElement("div");strip.className="seastrip";strip.setAttribute("role","group");strip.setAttribute("aria-label","Seasonal themes");
+ let cur="";tiles.forEach(t=>{const bg=t.style.background;t.style.background="";const sw=document.createElement("span");sw.className="ssw";sw.setAttribute("aria-hidden","true");sw.style.background=bg;t.insertBefore(sw,t.firstChild);if(t.classList.contains("on"))cur=(t.querySelector("span:not(.ssw)")||{}).textContent||"";strip.appendChild(t)});
+ const onS=st.getAttribute("aria-checked")==="true";const lab=st.querySelector("span");if(lab&&!lab.querySelector(".sst")){lab.insertAdjacentHTML("beforeend",`<span class="sst">${onS?(cur?`On now: ${esc(cur)}`:"Switch on by themselves at the right time of year"):"Off. Your own colours stay all year"}</span>`)}
+ if(tiles.length)box.appendChild(strip);const p=det.querySelector("p");if(p){p.className="snote";p.textContent="Tap one to try it now. They switch on by themselves at the right time of year.";box.appendChild(p)}det.remove()}catch(e){}}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidySeas()}catch(e){}return r}}catch(e){}},105);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
