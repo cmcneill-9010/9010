@@ -2678,8 +2678,8 @@ function exclExplicit(q,t){try{const L=q&&q.excl;if(!L||!L.length)return null;co
 const STOPW2=new Set("a an the be to of and or more less my your get go do make with for in on at it is are more better new".split(" "));
 function tokW(s){return nzW(s).split(" ").filter(w=>w.length>=3&&!STOPW2.has(w))}
 function nzW(s){return String(s||"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim()}
-function stemw(w){return w.replace(/(ing|ier|iest|ily|ies|ied|ed|er|est|ly|s|y)$/,"")}
-function tokHit(q,t){try{const tw=tokW(t).map(stemw).filter(w=>w.length>=3);if(!tw.length)return null;const sc=[];for(const it of q.items){if(it.group)continue;const iw=new Set([it.n].concat((DATA.aliases||{})[it.n]||[]).flatMap(n=>tokW(n).map(stemw)));const hit=tw.filter(w=>[...iw].some(z=>z===w||(w.length>=4&&(z.startsWith(w)||w.startsWith(z))))).length;if(hit)sc.push([hit,it])}if(!sc.length)return null;sc.sort((a,b)=>b[0]-a[0]);if(sc.length>1&&sc[1][0]===sc[0][0])return null;return sc[0][1]}catch(e){return null}}
+function stemw(w){if(w.length<=4)return w;const r=w.replace(/(ing|ier|iest|ily|ies|ied|ed|er|est|ly|s|y)$/,"");return r.length>=3?r:w}
+function tokHit(q,t){try{const tw=tokW(t).map(stemw).filter(w=>w.length>=3);if(!tw.length)return null;const sc=[];for(const it of q.items){if(it.group)continue;const iw=new Set([it.n].concat((DATA.aliases||{})[it.n]||[]).flatMap(n=>tokW(n).map(stemw)).filter(z=>z.length>=3));const hit=tw.filter(w=>[...iw].some(z=>z===w||(w.length>=4&&z.length>=4&&(z.startsWith(w)||w.startsWith(z))))).length;if(hit)sc.push([hit,it])}if(!sc.length)return null;sc.sort((a,b)=>b[0]-a[0]);if(sc.length>1&&sc[1][0]===sc[0][0])return null;return sc[0][1]}catch(e){return null}}
 setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,a){const m=_mi.apply(this,arguments);try{if(!(m&&m.it)&&!(m&&m.dym&&m.dym.length)){const x=exclExplicit(q,a);if(x)return{it:{n:x.n,p:0,tail:1,lx:1,why:x.why},tail:1};const it=tokHit(q,a);if(it)return{dym:[it.n]}}}catch(e){}return m};
  const _ts=tableScore;tableScore=function(c){const r=_ts.apply(this,arguments);try{const q=DIX[c&&c.did];if(q&&q.excl)c.entries.forEach(e=>{if(!e||!e.a)return;const x=exclExplicit(q,e.a);if(x)e.note=`“${x.n}” isn’t in this data (${x.why}), so it counts as near 0%.`})}catch(e){}return r}}catch(e){}},47);
 /* Meaning map (WordNet, built offline): q.lk suggests the listed answer a word belongs to; q.uvk names shared word sets (DATA.uv) of correct answers that count at near 0% */
@@ -3056,6 +3056,21 @@ function tidySeas(){try{if(S.screen!=="ach")return;const det=document.querySelec
  const onS=st.getAttribute("aria-checked")==="true";const lab=st.querySelector("span");if(lab&&!lab.querySelector(".sst")){lab.insertAdjacentHTML("beforeend",`<span class="sst">${onS?(cur?`On now: ${esc(cur)}`:"Switch on by themselves at the right time of year"):"Off. Your own colours stay all year"}</span>`)}
  if(tiles.length)box.appendChild(strip);const p=det.querySelector("p");if(p){p.className="snote";p.textContent="Tap one to try it now. They switch on by themselves at the right time of year.";box.appendChild(p)}det.remove()}catch(e){}}
 setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidySeas()}catch(e){}return r}}catch(e){}},105);
+/* Pie chart: pie on top, list full width below; unnamed rows faded instead of red text */
+try{document.head.insertAdjacentHTML("beforeend",`<style>
+.pie{flex-direction:column!important;align-items:stretch!important;flex-wrap:nowrap!important}
+.pie>svg{align-self:center;margin:0 auto 8px}
+.pie .lg2{width:100%;flex:none!important}
+.lg2>div{align-items:flex-start!important;padding:3px 0}
+.lg2>div>i{margin-top:4px}
+.lg2>div>span .miss{display:none}
+.lg2>div:has(.miss){opacity:.62}
+.lg2>div>span .mute{display:block;font-size:12px;color:var(--gold2);opacity:1}
+.lg2>div>span .mute:empty{display:none}
+.lg2 b{flex:0 0 auto;padding-left:8px}
+</style>`)}catch(e){}
+function tidyPie(){try{document.querySelectorAll("#app .pie").forEach(pc=>{const p=pc.parentElement&&pc.parentElement.querySelector("p.mute");if(p&&!p.dataset.t){p.dataset.t="1";p.innerHTML=p.innerHTML.replace("Red text marks items nobody named.","Faded rows are answers nobody gave.")}})}catch(e){}}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyPie()}catch(e){}return r}}catch(e){}},106);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
