@@ -3029,8 +3029,8 @@ function tidyDaily(){try{if(S.screen!=="daily")return;const d=dailyDone();if(!d)
  /* one leaderboard fold */
  const la=app.querySelector('[data-act="dlgans"]'),lb=[...app.querySelectorAll('[data-act="acctscr"]')].find(b=>/leaderboard/i.test(b.textContent));
  if(la||lb){const det=mk("🏆","Leaderboard",UI.dLbOpen,"dLbOpen");det.classList.add("dtidy");const anchor=lb||la;anchor.insertAdjacentElement("beforebegin",det);const inn=det.querySelector(".dfin");
-  if(la){la.innerHTML=`${esc(la.textContent.replace(/^\s*\S+\s+/,"").trim())}`;la.className="ghost";la.style.cssText="width:100%;margin:0 0 8px";inn.appendChild(la)}
   try{if(typeof boardBlock==="function"){const t=document.createElement("div");t.innerHTML=boardBlock(d);const h=t.querySelector("h2");if(h)h.remove();inn.appendChild(t)}}catch(e){}
+  if(la){la.innerHTML=`${esc(la.textContent.replace(/^\s*\S+\s+/,"").trim())}`;la.className="ghost";la.style.cssText="width:100%;margin:10px 0 0";if(UI.dtab==="lg"&&dLeague())inn.appendChild(la);else la.remove()}
   if(lb)lb.remove();
   if(!det.parentElement.closest(".card")){}}
  if(!app.querySelector(".dtidy")){const m=document.createElement("i");m.className="dtidy";m.hidden=true;app.appendChild(m)}
