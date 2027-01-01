@@ -2730,6 +2730,26 @@ function tidyPick(){
  const own=document.getElementById("own");
  if(own&&!own.dataset.tidy){own.dataset.tidy="1";const su=own.querySelector("summary");if(su)su.innerHTML=`<span aria-hidden="true">✏️</span> Write your own question`;const inn=own.querySelector(".in");if(inn){const rw=inn.querySelector('[data-act="wrw"]'),wa=inn.querySelector('[data-act="wask"]'),p=inn.querySelector("p");const d=document.createElement("div");d.className="own2";if(rw){rw.className="ghost";rw.innerHTML="Tidy it up";rw.setAttribute("aria-label","Tidy up the wording");d.appendChild(rw)}if(wa){wa.className="go";wa.style.cssText="";wa.innerHTML="Ask it as it is";d.appendChild(wa)}const ip=inn.querySelector("input");if(ip){ip.placeholder="e.g. forest area by country";ip.setAttribute("aria-label","Your question idea")}if(p)p.textContent="Everyone guesses, then you check the answers.";inn.appendChild(d);if(p)inn.appendChild(p)}}
 }
+/* ---------- Tidier menu: one place for settings, one for questions ---------- */
+A.qsrc=()=>{UI.sheet="qsrc";render()};
+function tidyMenus(){
+ const ov=document.getElementById("ov");const sh=ov&&ov.querySelector('.sheet[aria-label="Menu"],.sheet .mnu')&&ov.querySelector(".sheet");
+ if(sh&&sh.querySelector(".mnu")&&!sh.dataset.tidy){sh.dataset.tidy="1";
+  ["reset","joinscr","league","haptog","about","tut","cheats"].forEach(a=>{const b=sh.querySelector(`.mrow[data-act="${a}"]`);if(b)b.remove()});
+  sh.querySelectorAll(".mgrp").forEach(g=>{if(!g.querySelector(".mrow")){const l=g.previousElementSibling;if(l&&l.classList.contains("mlab"))l.remove();g.remove()}});
+  const gs=sh.querySelector('.mrow[data-act="gamesheet"] span:last-child');if(gs)gs.textContent="Game settings";
+  const bk=sh.querySelector('.mrow[data-act="bankscr"]');if(bk){bk.dataset.act="qsrc";const t=bk.querySelector("span:last-child");if(t)t.textContent="Questions and sources"}
+  const lab=[...sh.querySelectorAll(".mlab")].find(x=>/Settings/.test(x.textContent));if(lab)lab.textContent="Settings"}
+ const g=ov&&ov.querySelector('.sheet[aria-label="Gameplay"] .p');
+ if(g&&!g.dataset.tidy){g.dataset.tidy="1";const l=g.querySelector(".lab");if(l)l.textContent="Game settings";const row=(act,em,t,sub,on)=>`<button class="ghost" data-act="${act}" style="display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left"><span>${em} ${t}${sub?`<br><span class="mute" style="font-size:12px">${sub}</span>`:""}</span>${on==null?"":`<b style="color:${on?"var(--gold2)":"inherit"}">${on?"On":"Off"}</b>`}</button>`;
+  const hon=!!(window.HAPTIC&&HAPTIC.on());const anim=g.querySelector('[data-act="animtog"]');const h=row("haptog","📳","Vibration","A buzz when you tap and score",hon)+row("tut","🎓","Learn to play","A quick guide to the rules",null)+((typeof chAny==="function"&&chAny())?row("cheats","🕹️","Cheats","Codes you’ve unlocked",null):"");
+  if(anim)anim.insertAdjacentHTML("afterend",h)}
+ if(UI.sheet==="qsrc"&&ov&&!ov.querySelector(".qsrcp")){ov.innerHTML=`<div class="sheet" data-act="closesheet" role="dialog" aria-modal="true" aria-label="Questions and sources"><div class="p mnu qsrcp"><div class="lab">Questions and sources</div><div class="mgrp"><button class="mrow" data-act="bankscr"><span class="mic bm" aria-hidden="true">📚</span><span>Question bank<br><span class="mute" style="font-size:12px">Find, pack, write and review questions</span></span></button><button class="mrow" data-act="about"><span class="mic bm" aria-hidden="true">📖</span><span>Sources<br><span class="mute" style="font-size:12px">Where every figure comes from</span></span></button></div><button class="ghost" data-act="closesheet" style="text-align:center;margin-top:4px">Close</button></div></div>`}
+ if(S.screen==="stats"){const h2=document.querySelector("#app h2");if(h2&&!document.getElementById("mhlink")){h2.insertAdjacentHTML("afterend",`<button id="mhlink" class="ghost" data-act="league" style="width:100%;margin:0 0 12px;display:flex;align-items:center;gap:10px;min-height:48px"><span aria-hidden="true">🧠</span><span style="flex:1;text-align:left">Mental handicaps</span><span aria-hidden="true">›</span></button>`)}}
+}
+setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,arguments);try{tidyMenus()}catch(e){}return r}}catch(e){}},85);
+/* menu buttons always close the menu first */
+setTimeout(()=>{try{["bankscr","about","league","tut","cheats","statscr","acctscr","achscr","home"].forEach(n=>{const f=A[n];if(typeof f!=="function"||f._cl)return;const w=function(){if(UI.sheet==="qsrc"||UI.sheet==="menu")UI.sheet=null;return f.apply(this,arguments)};w._cl=1;A[n]=w})}catch(e){}},90);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
