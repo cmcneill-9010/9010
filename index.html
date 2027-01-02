@@ -2975,8 +2975,8 @@ function tidyHome2(){
  const pair=document.createElement("div");pair.className="hpair";if(nw){nw.className=cont?"ghost":"go";nw.textContent="New game";pair.appendChild(nw)}
  pair.insertAdjacentHTML("beforeend",`<button class="ghost" data-act="joinscr">Join a game</button>`);act.appendChild(pair);
  const tiles=document.createElement("div");tiles.className="htiles";
- if(daily){const d=(typeof dailyDone==="function")?dailyDone():null;daily.className="ghost htile";daily.removeAttribute("style");daily.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("📅","1.2em"))||"📅"}</span> Daily</b><span class="hs">${d?`Done · ${esc(fmt(d.score))} off`:"5 questions, new today"}</span>${d?`<span class="hs" style="opacity:.7">See the leaderboard</span>`:""}`;daily.setAttribute("aria-label",d?`Daily challenge, done today, ${fmt(d.score)} off. See the leaderboard`:"Daily challenge, 5 questions, new today");tiles.appendChild(daily)}
- if(nx){const lab=nx.getAttribute("aria-label")||"";const m=lab.match(/^Next achievement: (.*?)(?:, (\d+) of (\d+))?$/);const nm=m?m[1]:"",a=m&&m[2]?+m[2]:0,t=m&&m[3]?+m[3]:0;nx.className="ghost htile";nx.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("🏅","1.2em"))||"🏅"}</span> Next up</b><span class="hs">${esc(nm)}${t?` · ${a} of ${t}`:""}</span>${!t&&window.NXD?`<span class="hs" style="opacity:.7">${esc(window.NXD)}</span>`:""}${t?`<span class="hpb" aria-hidden="true"><i style="width:${Math.min(100,Math.round(a/t*100))}%"></i></span>`:""}`;tiles.appendChild(nx)}
+ if(daily){const d=(typeof dailyDone==="function")?dailyDone():null;daily.className="ghost htile";daily.removeAttribute("style");daily.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("📅","1.2em"))||"📅"}</span> Daily</b><span class="hs">${d?`Done · ${esc(fmt(d.score))} off`:"5 questions"}</span><span class="hs hs2">${d?"See the leaderboard":"New today"}</span>`;daily.setAttribute("aria-label",d?`Daily challenge, done today, ${fmt(d.score)} off. See the leaderboard`:"Daily challenge, 5 questions, new today");tiles.appendChild(daily)}
+ if(nx){const lab=nx.getAttribute("aria-label")||"";const m=lab.match(/^Next achievement: (.*?)(?:, (\d+) of (\d+))?$/);const nm=m?m[1]:"",a=m&&m[2]?+m[2]:0,t=m&&m[3]?+m[3]:0;nx.className="ghost htile";nx.innerHTML=`<b><span class="nic" aria-hidden="true">${(window.NCOLI&&NCOLI("🏅","1.2em"))||"🏅"}</span> Next up</b><span class="hs">${esc(nm)}</span>${t?`<span class="hs hs2">${a} of ${t}</span>`:""}${!t&&window.NXD?`<span class="hs hs2">${esc(window.NXD)}</span>`:""}${t?`<span class="hpb" aria-hidden="true"><i style="width:${Math.min(100,Math.round(a/t*100))}%"></i></span>`:""}`;tiles.appendChild(nx)}
  if(tiles.children.length)act.appendChild(tiles);if(pop)act.appendChild(pop);
  try{if(typeof swapIcons==="function")swapIcons(act)}catch(e){}
 }
@@ -3603,6 +3603,18 @@ setTimeout(()=>{try{const _rn=render;render=function(){const r=_rn.apply(this,ar
  const tw=document.createTreeWalker(b,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode())if(n.data.trim()==="Home")n.data="End game";
  const ic=b.querySelector(".mi,.mic,.ico")||b.firstElementChild;if(ic&&ic.textContent.trim()!=="End game")ic.textContent="🚩";b.setAttribute("data-endrow","1");
  h.insertAdjacentElement("afterend",b)}}}catch(e){}return r};render()}catch(e){console.log("menuend",e)}},107);
+
+/* ---------- Icons sit dead centre in their tiles: the gap meant for a following word goes when there is no word ---------- */
+document.head.insertAdjacentHTML("beforeend",`<style>.mic{display:inline-flex!important;align-items:center;justify-content:center;line-height:1}.mic .nic{display:flex;align-items:center;justify-content:center}.mic svg{margin:0!important;vertical-align:0!important;display:block}</style>`);
+
+/* ---------- Home tiles: everything centred, both tiles the same shape, progress bar along the foot ---------- */
+document.head.insertAdjacentHTML("beforeend",`<style>
+#app .htile{position:relative;display:flex!important;flex-direction:column;align-items:center!important;justify-content:center!important;text-align:center!important;gap:3px;padding:14px 12px 22px!important}
+#app .htile>b{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;margin:0}
+#app .htile>b .nic{display:inline-flex;margin:0}#app .htile>b svg{margin:0!important;vertical-align:0!important;display:block}
+#app .htile .hs{display:block;width:100%;margin:0;text-align:center;text-wrap:balance}#app .htile .hs2{opacity:.75}
+#app .htile .hpb{position:absolute;left:16px;right:16px;bottom:11px;width:auto;margin:0}
+</style>`);
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}
