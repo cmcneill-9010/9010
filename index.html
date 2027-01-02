@@ -2582,8 +2582,8 @@ setTimeout(()=>{try{const _mi=matchItem;matchItem=function(q,ans){const r=_mi.ap
 function loadLearned(){try{const c=accCfg();if(!c)return Promise.resolve();return fetch(c.supabaseUrl+"/rest/v1/alias_learned?select=qid,typed,answer&limit=5000",{headers:sbH(c),cache:"no-store"}).then(r=>r.json()).then(L=>{if(Array.isArray(L))L.forEach(x=>{(ALEARN[x.qid]=ALEARN[x.qid]||{})[x.typed]=x.answer})}).catch(()=>{})}catch(e){return Promise.resolve()}}
 setTimeout(()=>{try{const _dg=A.dgo;A.dgo=async function(){try{await Promise.race([loadLearned(),new Promise(r=>setTimeout(r,1500))])}catch(e){}return _dg.apply(this,arguments)}}catch(e){}},0);
 /* ---------- 3. re-score today's daily if an answer that missed now counts ---------- */
-function dRescore(){try{const d=dailyDone();if(!d||!(d.rows||[]).length||d.rescored===JSON.stringify(ALEARN).length)return;const ids=dailyIds(d.day)||[];let ch=false;
- d.rows.forEach((x,i)=>{if(!x.pen||!x.a)return;const q=DIX[ids[i]];if(!q)return;const m=matchItem(q,x.a);if(m&&m.it&&!m.it.group&&m.it.p!=null){const nd=Math.round(Math.abs(+m.it.p-10)*10)/10;if(nd<(+x.diff||99)){x.a=m.it.n;x.p=+m.it.p;x.diff=nd;x.pen=false;x.fixed=1;ch=true}}});
+function dRescore(){try{const d=dailyDone();if(!d||!(d.rows||[]).length||!(typeof DATA!=="undefined"&&DATA&&DATA.questions&&DATA.uv&&DATA.uv["D:birds"])||!d.rows.some(x=>x.pen&&x.a))return;/* checked every time: a fix made later the same day must still come through */const ids=(d.ids&&d.ids.length?d.ids:dailyIds(d.day))||[];let ch=false;
+ d.rows.forEach((x,i)=>{if(!x.pen||!x.a)return;const q=DIX[ids[i]];if(!q)return;const m=matchItem(q,x.a);if(m&&m.it&&!m.it.group&&m.it.p!=null){const rp=Math.round(+m.it.p),nd=Math.abs(rp-10);/* rounded exactly as in play */if(nd<(+x.diff||99)){try{const rw=(S.players||[]).length===1&&S.rounds[i]&&S.rounds[i].q===x.q&&(S.rounds[i].rows||[])[0];if(rw&&rw.pen){rw.a=m.it.n;rw.p=rp;rw.diff=nd;rw.pen=false;save()}}catch(e){}x.a=m.it.n;x.p=rp;x.diff=nd;x.pen=false;x.fixed=1;ch=true}}});
  d.rescored=JSON.stringify(ALEARN).length;if(ch){d.score=Math.round(d.rows.reduce((t,x)=>t+(+x.diff||0),0)*10)/10;d.grid=d.rows.map(dEmoji).join("");LSs("-daily",d);try{dailySubmit(d)}catch(e){}toast("✅ An answer you gave now counts, so your daily score has been updated to "+fmt(d.score)+".");render()}else LSs("-daily",d)}catch(e){}}
 setTimeout(()=>{try{const _vd=viewDaily;viewDaily=function(){try{if(!UI.dresc){UI.dresc=1;Promise.race([loadLearned(),new Promise(r=>setTimeout(r,2000))]).then(()=>{dRescore();UI.dresc=0})}}catch(e){}return _vd.apply(this,arguments)}}catch(e){}},0);
 /* ---------- 2. "This should count" on the daily review ---------- */
@@ -3383,7 +3383,7 @@ setTimeout(()=>{try{const _sc=A.score;A.score=async function(){const c0=S.cur;tr
  const r=await _sc.apply(this,arguments);try{const c=S.cur;if(!c||c.step!=="rev")return r;const back=[];const REC=/real answer|near 0%|10 off/;
   c.entries.forEach((e,i)=>{if(!e||!e.a||!String(e.a).trim())return;const nm=S.players[i];if(typeof isBot==="function"&&isBot(nm))return;const miss=(e.p===""||e.p==null||isNaN(+e.p));
    if(e.rra){if(miss){const k=e.rra;e.a=k;e.p=0;e.kept=1;e.note=`“${k}” stays: a real answer, just not one that scores. 0%, so 10 off.`}delete e.rra;return}
-   if(!e.rr&&!miss&&+e.p===0&&REC.test(e.note||"")){e.rr=1;e.rra=e.a;const w=e.a.trim();e.msg=`“${w}” is ${kindOf(DIX[c.did],w)}, but it isn’t in the data set. Have another go, or type it again to keep it at 0%.`;if(S.daily)UI.err=e.msg;e.a="";e.p="";e.note="";e.sug=[];e.dym=[];back.push(i)}});
+   if(!e.rr&&!miss&&+e.p===0&&REC.test(e.note||"")&&!String(e.a).includes(KEEPCH)){e.rr=1;e.rra=e.a;const w=e.a.trim();e.msg=`“${w}” is ${kindOf(DIX[c.did],w)}, but it isn’t in the data set. Have another go, or type it again to keep it at 0%.`;if(S.daily)UI.err=e.msg;e.a="";e.p="";e.note="";e.sug=[];e.dym=[];back.push(i)}});
   if(back.length){c.step="ans";c.rv=0;UI.fx=0;save();render();const el=document.querySelector(`[data-f="ans:${back[0]}"]`)||document.querySelector('#app input');if(el)el.scrollIntoView({block:"center"})}}catch(x){}return r}}catch(e){}},113);
 
 /* ---------- Not-counted notes in Info ---------- */
@@ -3486,7 +3486,7 @@ const MX=(()=>{
   try{const x=exactExcl(q,t);if(x)return zero(x.n,x.why)}catch(e){}
   try{const l=lexHit(q,t);if(l&&l.it)return l}catch(e){}
   const ent=real(Object.assign(Object.create(q),{op:0}),t);if(ent)return zero(ent);
-  if(!keep){const d=near(q,t);const sm=d.find(n=>nz(n)===a);if(sm)return zero(sm);/* never "did you mean" the very same words */if(d.length)return{dym:d}}
+  {const d=near(q,t);const sm=d.find(n=>nz(n)===a);if(sm)return zero(sm);/* never "did you mean" the very same words */if(!keep&&d.length)return{dym:d}}
   const r=real(q,t);if(r)return zero(r);
   if(!keep&&q.op){const w=ws(t),W=words();if(W.size&&w.length<=6){let ch=0;const o=w.map(x=>{if(wordOK(x)||x.length<4)return x;for(const k of W)if(k[0]===x[0]&&Math.abs(k.length-x.length)<=1&&osa(x,k,1)<=1&&!/^s?$/.test(k.slice(x.length))){ch=1;return k}return x});if(ch&&o.every(wordOK)){const fx=o.join(" ");const m=accept(q,fx);return{dym:[m&&m.it?m.it.n:fx.replace(/^[a-z]/,c=>c.toUpperCase())]}}}}
   return{sug:[]}}
@@ -3628,6 +3628,19 @@ setTimeout(()=>{try{const _sc=A.score;A.score=async function(){try{const c=S.cur
   if(real&&!e.rr){e.rr=1;e.rra=w;e.la="";c.dym=[];e.a="";e.p="";e.note="";e.sug=[];e.dym=[];e.tid="";e.msg=`“${w}” is ${kindOf(q,w)}, but it isn’t in the data set. Have another go, or type it again to keep it at 0%.`;UI.err=e.msg;UI.fx=0;save();render();const el=document.querySelector('[data-f="ans:0"]');if(el)el.focus({preventScroll:true});return}
   if(e.rr&&e.rra&&!m.it&&(keep||!(m.dym||[]).length)){const k=e.rra;toast(`“${w}” isn’t one we know, so “${k}” stays at 0%.`);e.a=k} /* the second go never leaves you worse off than the first */
   if(real||m.it||e.a!==raw){e.rra="";UI.err=""}}}catch(x){console.log("dreal",x)}return _sc.apply(this,arguments)}}catch(e){}},173);
+
+/* ---------- Joined on your own phone: the second go for a real answer that isn't listed happens on that phone, before it's sent ---------- */
+setTimeout(()=>{try{const _ps=A.psend;A.psend=function(){const p=PS;let zero="";try{const q=p&&roomQ(p),raw=String(p&&p.a||""),w=raw.replace(/\u200b/g,"").trim();
+  if(p&&!p.sent&&p.phase==="q"&&!(p.endsAt&&Date.now()>p.endsAt)&&w&&q&&q.items){if(p.rrid!==p.id){p.rrid=p.id;p.rr=0;p.rra=""}
+   const keep=raw.includes(KEEPCH)||p.la&&nz(p.la)===nz(w),m=MX.match(q,keep?w+KEEPCH:w),real=m.it&&m.it.tail&&!(+m.it.p>0);
+   if(real&&!p.rr){p.rr=1;p.rra=w;p.a="";p.la="";p.dl=null;p.ok="";p.err=`“${w}” is ${kindOf(q,w)}, but it isn’t in the data set. Have another go, or type it again to keep it at 0%.`;render();setTimeout(()=>{const el=document.getElementById("pa");if(el)el.focus()},60);return}
+   if(p.rr&&p.rra&&!m.it&&(keep||!(m.dym||[]).length)){toast(`“${w}” isn’t one we know, so “${p.rra}” stays at 0%.`);zero=p.rra;p.a=p.rra+KEEPCH}
+   else if(real){zero=w;p.a=w+KEEPCH}}}catch(x){console.log("preal",x)}
+  const r=_ps.apply(this,arguments);try{if(zero&&p.sent){p.ok=`Sent: “${zero}” is real but not in the data set, so 0%`;render()}}catch(x){}return r};
+ const _hc=hostCheck;hostCheck=function(i){const r=_hc.apply(this,arguments);try{const c=S.cur,e=c.entries[i],m=e&&e.a&&MX.match(DIX[c.did],e.a);if(m&&m.it&&m.it.tail&&!(+m.it.p>0)&&/^✅ Counted/.test(e.msg||"")){e.msg=`“${String(e.a).replace(/\u200b/g,"").trim()}” is real, but it isn’t in the data set: 0%`;render()}}catch(x){}return r}}catch(e){}},174);
+
+/* ---------- Re-check today's finished daily as soon as the questions have loaded, not only on the daily screen ---------- */
+(()=>{let n=0;const t=setInterval(()=>{n++;try{if(typeof DATA!=="undefined"&&DATA&&DATA.uv&&DATA.uv["D:birds"]){clearInterval(t);setTimeout(()=>{try{dRescore()}catch(e){}},900)}}catch(e){}if(n>120)clearInterval(t)},500)})();
 
 /* ---------- V4i: quick start, join from home, Big Juicy share card ---------- */
 function quickNames(){const n=S.names.map(x=>String(x||"").trim()),f=n.filter(Boolean);return{n,f,named:f.length>=2}}

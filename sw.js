@@ -1,4 +1,4 @@
-const V="9010-vg181";const FILES=["./","index.html","bank.bin","bank.x","d.x","config.js","manifest.webmanifest","icons/icon-192-v5b.png","icons/icon-512-v5b.png","icons/apple-touch-icon-v5b.png"];
+const V="9010-vg182";const FILES=["./","index.html","bank.bin","bank.x","d.x","config.js","manifest.webmanifest","icons/icon-192-v5b.png","icons/icon-512-v5b.png","icons/apple-touch-icon-v5b.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 const put=(req,r)=>{if(r&&r.ok){const c=r.clone();caches.open(V).then(x=>x.put(req,c))}return r};
